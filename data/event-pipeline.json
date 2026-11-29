@@ -45,7 +45,68 @@
    "added": "2026-11-26"
   }
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "name": "Heart Attack & Stroke Risk Detectable Decades Before Diagnosis",
+   "start": "2026-11-29",
+   "end": "2026-11-29",
+   "url": "https://www.labroots.com/trending/nocat/31456/heart-attack-stroke-risk-detectable-decades-diagnosis",
+   "city": "",
+   "country": "",
+   "online": false,
+   "guessed": true,
+   "source": "Labroots virtual events",
+   "seen": "2026-11-29"
+  },
+  {
+   "name": "Nanoplastics Linked to Colorectal Cancer in New Study",
+   "start": "2026-11-29",
+   "end": "2026-11-29",
+   "url": "https://www.labroots.com/trending/nocat/31411/nanoplastics-linked-colorectal-cancer-study",
+   "city": "",
+   "country": "",
+   "online": false,
+   "guessed": true,
+   "source": "Labroots virtual events",
+   "seen": "2026-11-29"
+  },
+  {
+   "name": "Early Research May Lead to New Autism Treatment",
+   "start": "2026-11-29",
+   "end": "2026-11-29",
+   "url": "https://www.labroots.com/trending/nocat/31404/research-lead-autism-treatment",
+   "city": "",
+   "country": "",
+   "online": false,
+   "guessed": true,
+   "source": "Labroots virtual events",
+   "seen": "2026-11-29"
+  },
+  {
+   "name": "Marijuana Use May Raise Stroke & Cardiovascular Disease Risk",
+   "start": "2026-11-29",
+   "end": "2026-11-29",
+   "url": "https://www.labroots.com/trending/nocat/31417/marijuana-raise-stroke-cardiovascular-disease-risk",
+   "city": "",
+   "country": "",
+   "online": false,
+   "guessed": true,
+   "source": "Labroots virtual events",
+   "seen": "2026-11-29"
+  },
+  {
+   "name": "ELIXIR STEERS Policy Еvent 2027",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "url": "https://www.eurosciencejobs.com/conferences/2845/elixir_steers_policy_vent_2027",
+   "city": "",
+   "country": "",
+   "online": false,
+   "guessed": true,
+   "source": "EuroScienceJobs conferences",
+   "seen": "2026-11-29"
+  }
+ ],
  "dismissed": [
   {
    "name": "Novel Mechanism of Wound Healing Helps Tumors Evade Immunity",
@@ -2501,9 +2562,9 @@
    "nextKnown": false
   }
  ],
- "lastListingScan": "2026-11-22",
+ "lastListingScan": "2026-11-29",
  "listingScanReport": [
-  "EuroScienceJobs conferences: HTTP 200, 13 events on page",
+  "EuroScienceJobs conferences: HTTP 200, 14 events on page",
   "Labroots virtual events: HTTP 200, 26 events on page",
   "Showsbee Basel: HTTP 200, 0 events on page",
   "Tradefairdates Basel: HTTP 200, 0 events on page",
