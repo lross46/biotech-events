@@ -1,87 +1,76 @@
 {
- "updated": "2026-11-28T06:45:50Z",
+ "updated": "2026-11-29T06:41:08Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
-  "date": "2026-11-28T06:45:50Z",
+  "date": "2026-11-29T06:41:08Z",
   "points": [
    {
     "sec": "results",
-    "text": "A Wolbachia field trial dominated the day's results: releasing mosquitoes carrying the virus-blocking bacterium cut dengue in children sharply, the strongest evidence yet for a biological control strategy now scaling across Asia and Latin America. In the clinic, Celltrion said 60 Japanese Crohn's patients switched from intravenous infliximab to subcutaneous Remsima SC held remission over 44 weeks with no discontinuations, supporting a 2027 Japanese launch into a market where its IV biosimilar already holds 48% of prescriptions. Handok reported a phase 3 win for Tenelia as add-on diabetes therapy in Korea, and Hanmi showed animal data for its triple agonist zantrutide cutting body weight 39.9% against 25.3% for tirzepatide, plus 10.6% weight loss at 64 weeks with efpeglenatide. Smaller items included first dosing in Gabather's phase 2 psychiatric study and a Korean finding that cholesterol can climb within four weeks of starting upadacitinib.",
+    "text": "A thin holiday-weekend day for trial readouts, mostly from Korea. Celltrion presented 44-week phase 3 data in 60 Japanese Crohn's patients who switched from IV infliximab to subcutaneous Remsima SC, with remission holding and no dose increases, building its case for a 2027 Japan launch. Daewoong published a PK/PD model to guide dosing of its investigational autoimmune JAK inhibitor plodicitinib.",
     "ids": [
-     "97000879829f",
      "0f0ecb3d1fe1",
-     "80e2898d1111",
-     "78223c85a844",
-     "126cf33c89ac"
+     "31ca27f6d56c"
     ]
    },
    {
     "sec": "science",
-    "text": "Protein design led the science: RFdiffusion3 was shown to scaffold atomic functional sites in biopolymers, and a preprint mapping more than 1,300 binder selections against 96 targets, about a trillion interactions, derived interpretable rules for why some proteins yield binders and others resist. On the industrial side, work on binuclear copper enzymes for selective radical halogenation and a preprint making acid-tolerant yeasts genetically tractable both point at cheaper biocatalytic and organic-acid production, while another preprint modelled coupled microbial electrolysis cells to turn methane into chemicals. In medicine, Nature Medicine reviewed a TB platform trial that picked two regimens built on ganfeborole and BTZ-043 for further development, Gladstone reported that lowering inhaled oxygen tripled lifespan in mice with a mitochondrial brain disorder, and an engineered molecular glue stabilised chromosomes in ageing eggs. Methods news included REVEAL, a native mass-spectrometry approach that reads which lipids bind brain GPCRs.",
+    "text": "Cancer and ageing biology led. An MIT team reported in Science that metastatic colon cancer cells switch on the YAP1 repair programme, boosted in mice by a high-fat diet through ceramide, and named the enzymes DEGS1 and DEGS2 as drug targets. Yale showed in Nature Aging that two years of moderate calorie restriction in the CALERIE trial lowered the inflammatory protein C3 independently of weight loss, and Gladstone found low-oxygen air tripled lifespan in mice with a mitochondrial brain disorder. A USC study linked two lesser-known PFAS to up to 2.5 times the odds of liver cancer. For engineering biology, a bioRxiv preprint described MiPS, a light-based way to pick single cells in microfluidic mother machines on dynamic traits, aimed at strain and library screening; a Griffith team proposed allergies begin with energy failure in barrier cells.",
     "ids": [
-     "e259ab308608",
-     "074b9fe09a06",
-     "7f3a718f1531",
-     "9afb13b81f38",
-     "ffc5f1a041f3",
-     "b72bf8e079d1"
+     "356fb02882fb",
+     "9e20a2be2f9d",
+     "b72bf8e079d1",
+     "da4ea7f6a15c",
+     "e44e3eb94d4a",
+     "0e3483613beb"
     ]
    },
    {
     "sec": "approvals",
-    "text": "The MHRA had a busy week, approving obicetrapib for lowering LDL cholesterol, extending Jazz's zanidatamab to HER2-positive gastroesophageal cancer on the strength of a 914-patient study showing about seven months longer survival, and clearing Regeneron's bispecific linvoseltamab for late-line myeloma, where 71% of 117 patients responded. The main setback was the FDA extending its review of Vertex's IgA nephropathy drug povetacicept by three months amid safety questions, a delay on one of the company's most valuable late-stage assets. In devices and diagnostics, Mediwhale won a first FDA 510(k) for AI that estimates ten-year cardiovascular risk from retinal photographs, Singapore's HSA registered Gene Solutions' SPOT-MAS 10 multi-cancer blood test, and Korea cleared a saliva-based glucose monitor. EMA's PRAC meeting opened no new referrals, leaving intravenous iron as its one ongoing case.",
+    "text": "The FDA extended its review of Vertex's IgA nephropathy drug povetacicept by three months amid questions about possible safety concerns, delaying a closely watched kidney launch. In diagnostics, a commentary argued GRAIL's Galleri multicancer blood test should not be approved despite September's split FDA panel vote, citing detection of under a third of cancers over three screens. The MHRA cleared Jazz's zanidatamab for HER2-positive gastroesophageal cancer and Regeneron's bispecific linvoseltamab for late-line myeloma, Korean firm Mediwhale won its first FDA 510(k) for retinal-photo AI cardiovascular risk software, and EMA's PRAC met without new referrals.",
     "ids": [
-     "fe769e0b20e3",
+     "35089857be09",
+     "842164f736ef",
      "2f5e52dda755",
      "a4526d2ad36b",
-     "35089857be09",
-     "948490a91323",
-     "6166d3eaaad1"
+     "948490a91323"
     ]
    },
    {
     "sec": "policy",
-    "text": "Access and pricing dominated. EMA's DARWIN EU study of more than 1.6 million people in ten countries found obesity has been the most common reason for starting a GLP-1 medicine in several European populations since 2022, with fewer than 14% of new users lacking a diabetes or obesity diagnosis, and Korea separately told patients to stop GLP-1 drugs before pregnancy over possible vision risks. Korean clinicians said the country's practice of benchmarking new drugs against discounted older ones has left Skyrizi's Crohn's indication waiting three years for reimbursement and pushed Lilly to abandon Omvoh's launch, while oncologists pressed for conditional coverage of new cancer drugs. Outside medicines, a GFI Europe analysis showed Europe committed EUR 1.27 billion of public money to alternative-protein research from 2020 to 2025 and hosts 30% of the world's researchers in the field, but China's output grew 92% in two years against 60% in Europe. The Lancet also reported that the race to lead the WHO is turning on trust in the agency.",
+    "text": "An EMA-run DARWIN EU study of more than 1.6 million people found obesity has become the most common reason for starting GLP-1 medicines in several European countries since 2022, data regulators will use for supply and safety planning. In Korea, clinicians said reimbursement rules that benchmark new drugs against discounted older ones are leaving Crohn's patients waiting years for newer treatments. UKHSA reported that only a third of people with long-term conditions have had this season's flu vaccine.",
     "ids": [
      "a70e493e24bc",
      "62846c7f065d",
-     "f4948bea89af",
-     "8a07065edee1",
-     "b6915ef5409f"
+     "9fc277a47503"
     ]
    },
    {
     "sec": "money",
-    "text": "Deal flow was quiet after Sanofi's $41 billion agreement to buy Insmed earlier in the week, which remains the year's largest biopharma acquisition. EQT Healthcare Growth agreed to take a majority stake in UK specialty pharma Kelso Pharma, which sells about 14 endocrine, gastrointestinal and CNS medicines in more than 30 countries, with closing expected in the first quarter of 2027 and no price disclosed. Asian partnering carried the rest: Ferring will test Peptron's SmartDepot long-acting injectable platform on its candidates, Samsung Bioepis picked Shenzhen protein-degradation startup InnoTar for its China open-innovation programme, and TVM Capital Healthcare invested in cross-border CRO HiRO. In food and fermentation, Cranfield University and HyphaPro began work on an iron-binding animal-free egg protein, and Korea's AriBio switched to a direct Kospi listing after scrapping a Kosdaq merger.",
+    "text": "Deal flow stayed quiet over the US holiday. EQT Healthcare Growth agreed to take a majority stake in UK specialty pharma Kelso Pharma, which sells about 14 medicines in more than 30 countries, for an undisclosed sum. Ferring will test Peptron's SmartDepot long-acting injectable platform on its candidates, Samsung Bioepis picked Chinese degrader start-up InnoTar for its open-innovation programme, and in bioprocessing multiQure chose Andelyn Biosciences to make GMP AAV5 vector for its Huntington's gene therapy MQ-201.",
     "ids": [
      "64be6463f92d",
      "6ea80041510a",
      "2a0da9f9039a",
-     "e7594ed6464b",
-     "0d9ed074d3c1",
-     "caa9d910b560"
+     "2026-11-27-multiqure-mq201-andelyn-manufacturing"
     ]
    },
    {
     "sec": "companies",
-    "text": "Industrial biotech supplied the biggest corporate news: Carbios updated investors on its enzymatic PET recycling projects, the clearest signal yet of where its plant and licensing plans stand after a difficult year. In biosimilars, Alvotech said it will appeal a US preliminary injunction over AVT05, its Simponi copy, which puts a launch at risk. Korean firms rounded out the day, with GC Cell reporting 100,000 cumulative packs of its 2007-approved autologous cell therapy Immuncell-LC, CG MedTech launching the first product from its human tissue CDMO deal with Kolon Pharma, Pfizer bringing the first maternal RSV vaccine to Korea at a list price well below antibody shots, and Yuhan elevating its research and manufacturing chiefs to co-deputy CEOs at its centennial.",
+    "text": "Asia-Pacific supplied most of the corporate news. Pfizer launched Abrysvo in Korea as the country's first maternal RSV vaccine, setting up a contest with infant antibody shots, and Haleon opened a Singapore innovation hub with plans to invest more than S$100 million in Asia-Pacific R&D. GC Cell passed 100,000 packs sold of its cell therapy Immuncell-LC, CG MedTech launched its first human tissue CDMO product, and Yuhan's dual appointments were read as a shift in CEO succession.",
     "ids": [
-     "305fb221eee7",
-     "3e32d5b6b483",
-     "2f0512c3e110",
      "95be66cac47c",
-     "485346ad3feb"
+     "2026-11-27-haleon-singapore-apac-innovation-hub",
+     "2f0512c3e110",
+     "485346ad3feb",
+     "bfa3d5958250"
     ]
    },
    {
     "sec": "biodef",
-    "text": "Surveillance and containment ran through the biosecurity stories. Nature Medicine reported that combining wastewater and clinical sequencing tracked the spread and evolution of measles during South Africa's 2024-25 outbreaks at high resolution, a method now relevant as cases climb in Europe and North America. UKHSA warned that only about a third of people in England with long-term conditions have had this season's flu vaccine, and the South China Morning Post reported that China broke up a cross-border blood smuggling ring over biosecurity concerns. Australia's fire ant incursion in Sydney was blamed partly on ignored biosecurity advice, and in the US, families of infants sickened in the ByHeart infant formula botulism outbreak moved to sue the company's founders.",
+    "text": "A quiet day for outbreaks and biosecurity, with no new incidents reported since yesterday's stories on Sydney's fire ant outbreak and China's blood-smuggling bust.",
     "ids": [
-     "6106d689463a",
-     "9fc277a47503",
-     "80c23f9c05fb",
      "9675719e1947",
-     "81488a6b2d1a"
+     "80c23f9c05fb"
     ]
    }
   ]
@@ -33875,39 +33864,6 @@
     }
    }
   },
-  "f41982ea77a2": {
-   "dup": "385b6b8d84ab"
-  },
-  "ae2c2f2af8f1": {
-   "drop": true
-  },
-  "2a867e9caa3f": {
-   "dup": "cce1e8a0867c"
-  },
-  "17889d68391c": {
-   "dup": "ab5869ce7dde"
-  },
-  "5054295fd008": {
-   "drop": true
-  },
-  "902645308a9e": {
-   "dup": "bc823937dab7"
-  },
-  "0d0fe8cb2dee": {
-   "dup": "40868eb33b33"
-  },
-  "c38f0a67d86a": {
-   "dup": "04291cd45243"
-  },
-  "56355854f5d0": {
-   "dup": "979f2cdfe213"
-  },
-  "cc9a3e48b4de": {
-   "dup": "54b1007c94a9"
-  },
-  "9b8bb6fca945": {
-   "dup": "7033247a9022"
-  },
   "e76cde0fccb3": {
    "drop": true
   },
@@ -33941,128 +33897,8 @@
   "d9ca5d3cfcdd": {
    "drop": true
   },
-  "20521c33baf8": {
-   "drop": true
-  },
-  "ed59cac9cb20": {
-   "drop": true
-  },
-  "177b5a82f954": {
-   "drop": true
-  },
-  "924cc232c6fd": {
-   "drop": true
-  },
-  "28d116671d65": {
-   "drop": true
-  },
-  "c4abcfcedc30": {
-   "drop": true
-  },
-  "c9f2ae0be47f": {
-   "drop": true
-  },
-  "117aae1623ca": {
-   "drop": true
-  },
-  "9aa3c52daa02": {
-   "drop": true
-  },
-  "71fdc5e86e0b": {
-   "drop": true
-  },
-  "3410a3a32c4f": {
-   "drop": true
-  },
-  "95fd5590299f": {
-   "drop": true
-  },
-  "853f91393b8c": {
-   "drop": true
-  },
-  "5f7954c5c2aa": {
-   "drop": true
-  },
-  "37d89b69cd66": {
-   "drop": true
-  },
-  "f0b1ac535edc": {
-   "drop": true
-  },
-  "2b4ffd35a9f8": {
-   "drop": true
-  },
-  "a6d3cd997921": {
-   "drop": true
-  },
-  "5055da58bc2b": {
-   "drop": true
-  },
-  "8a44324cbc09": {
-   "drop": true
-  },
-  "0f41725d515d": {
-   "drop": true
-  },
-  "2eefd8082bbc": {
-   "drop": true
-  },
-  "b907d9f6333a": {
-   "drop": true
-  },
-  "378ea7820b7b": {
-   "drop": true
-  },
-  "8c222f2b2b61": {
-   "drop": true
-  },
-  "62c9ab5851a4": {
-   "drop": true
-  },
-  "d4336bac1ec2": {
-   "drop": true
-  },
-  "3c025f8beabc": {
-   "drop": true
-  },
-  "9a105d43596d": {
-   "drop": true
-  },
-  "a2e38dc6d493": {
-   "drop": true
-  },
-  "e366a93242ec": {
-   "drop": true
-  },
-  "3290ad6b9377": {
-   "drop": true
-  },
-  "1a3931999cdc": {
-   "drop": true
-  },
-  "1504754b868b": {
-   "drop": true
-  },
-  "5df484c06490": {
-   "drop": true
-  },
-  "25b3db394835": {
-   "drop": true
-  },
-  "c3452eb9e69e": {
-   "drop": true
-  },
-  "63393d4f2933": {
-   "drop": true
-  },
   "9f611e5c35d5": {
    "dup": "84cd714b0375"
-  },
-  "b19e0202ed57": {
-   "dup": "fe769e0b20e3"
-  },
-  "fe552efb5eb4": {
-   "dup": "b6758698640b"
   },
   "fe769e0b20e3": {
    "cat": "regulatory",
@@ -34723,227 +34559,8 @@
     }
    }
   },
-  "032da4bcd98e": {
-   "drop": true
-  },
   "34fce8a8a1ef": {
    "dup": "1d227e306c74"
-  },
-  "a60c0b89bb1a": {
-   "drop": true
-  },
-  "92dcdb7f48ab": {
-   "drop": true
-  },
-  "69d37ed6fa6d": {
-   "drop": true
-  },
-  "411d9bb64474": {
-   "drop": true
-  },
-  "ab4857cda25f": {
-   "drop": true
-  },
-  "2ce6cf59a503": {
-   "drop": true
-  },
-  "063432e61894": {
-   "drop": true
-  },
-  "e14d61d760d7": {
-   "drop": true
-  },
-  "dac2a8196bfb": {
-   "drop": true
-  },
-  "ebc94fda6110": {
-   "drop": true
-  },
-  "9630e640f37f": {
-   "drop": true
-  },
-  "caa88a34c27d": {
-   "drop": true
-  },
-  "ee778fe7aaff": {
-   "drop": true
-  },
-  "666e986c74ad": {
-   "dup": "e686b4e44a33"
-  },
-  "64a5544f102d": {
-   "dup": "e686b4e44a33"
-  },
-  "4b9f7391ad67": {
-   "dup": "e686b4e44a33"
-  },
-  "491caa6d13b4": {
-   "dup": "1d227e306c74"
-  },
-  "427db492e630": {
-   "dup": "3f4fba47b43f"
-  },
-  "6bc292900158": {
-   "dup": "979f2cdfe213"
-  },
-  "41105c51cda1": {
-   "dup": "979f2cdfe213"
-  },
-  "6a9f70dd6e77": {
-   "dup": "e686b4e44a33"
-  },
-  "94e901923161": {
-   "dup": "e686b4e44a33"
-  },
-  "794342d38870": {
-   "dup": "84cd714b0375"
-  },
-  "6133b93283ea": {
-   "drop": true
-  },
-  "b1ef7c26ae0e": {
-   "drop": true
-  },
-  "32ae5ed0e522": {
-   "drop": true
-  },
-  "6a5a93a49d5c": {
-   "drop": true
-  },
-  "ac581d0dc72e": {
-   "drop": true
-  },
-  "b4faeccc0a3b": {
-   "drop": true
-  },
-  "900db8730271": {
-   "drop": true
-  },
-  "a9f672b4d736": {
-   "drop": true
-  },
-  "7e1841113022": {
-   "drop": true
-  },
-  "e6b4cba648b7": {
-   "drop": true
-  },
-  "36eecef30aed": {
-   "dup": "87767322f59f"
-  },
-  "9d4d3a1f22a7": {
-   "drop": true
-  },
-  "4561c5b354f2": {
-   "drop": true
-  },
-  "7a75a19a8a1f": {
-   "drop": true
-  },
-  "4709dbe21e48": {
-   "drop": true
-  },
-  "ce43626e7626": {
-   "dup": "68110f7dd02f"
-  },
-  "93aa0cf86ec7": {
-   "drop": true
-  },
-  "dd28de888c59": {
-   "drop": true
-  },
-  "300cc615e318": {
-   "drop": true
-  },
-  "3d94e8dac93e": {
-   "drop": true
-  },
-  "bf86288b5bd7": {
-   "drop": true
-  },
-  "f75660b0eba2": {
-   "drop": true
-  },
-  "73c78aa6eff9": {
-   "drop": true
-  },
-  "e1be469f1156": {
-   "drop": true
-  },
-  "b7603e2873d1": {
-   "drop": true
-  },
-  "e976d78ff5fb": {
-   "drop": true
-  },
-  "bf41f0a6347c": {
-   "drop": true
-  },
-  "3c2e55f07dfe": {
-   "drop": true
-  },
-  "843785d32d84": {
-   "drop": true
-  },
-  "a836c0e24b4b": {
-   "dup": "2d75e27c9a10"
-  },
-  "64639c5eec3a": {
-   "drop": true
-  },
-  "cf8630d40b0b": {
-   "drop": true
-  },
-  "e1784aa1cbbb": {
-   "drop": true
-  },
-  "9010867c084c": {
-   "drop": true
-  },
-  "1b2183e27892": {
-   "drop": true
-  },
-  "fa0dceed502f": {
-   "drop": true
-  },
-  "8fe599d3b4bd": {
-   "drop": true
-  },
-  "b04bce038039": {
-   "drop": true
-  },
-  "3bc547f2bc40": {
-   "drop": true
-  },
-  "6595cc199d99": {
-   "drop": true
-  },
-  "881a7b2eb8bf": {
-   "drop": true
-  },
-  "8ef80a22de35": {
-   "drop": true
-  },
-  "a9d1e324ac71": {
-   "drop": true
-  },
-  "ec064b182e6e": {
-   "drop": true
-  },
-  "e8a8cbfab5b9": {
-   "dup": "0f0310b9aa87"
-  },
-  "3863df2dad4f": {
-   "dup": "1b69813af09c"
-  },
-  "e6759e6d095a": {
-   "dup": "63f8b3d9dd19"
-  },
-  "f7a0ca6f672e": {
-   "dup": "5482b601006c"
-  },
-  "03d0e64b6457": {
-   "dup": "825e070bb2f8"
   },
   "3cbdafd91fcd": {
    "drop": true
@@ -35069,9 +34686,6 @@
    "drop": true
   },
   "c4a3cc0b25d6": {
-   "drop": true
-  },
-  "dcd0a9398372": {
    "drop": true
   },
   "8a350686e0c6": {
@@ -35674,6 +35288,294 @@
     "tools": {
      "score": 3,
      "why": "Materials for DNA nanotechnology."
+    }
+   }
+  },
+  "555c9937b736": {
+   "dup": "3827df8fdb2e"
+  },
+  "fd65494ef9c5": {
+   "dup": "f55eacedcd3f"
+  },
+  "004056a2ddeb": {
+   "dup": "2026-11-23-cms-negotiated-prices-2028"
+  },
+  "5519930aba67": {
+   "drop": true
+  },
+  "a8090533df1f": {
+   "dup": "a6087b284607"
+  },
+  "a55dbc0fea09": {
+   "dup": "eeece3668fba"
+  },
+  "b038fe50f359": {
+   "dup": "eed11edeb1f2"
+  },
+  "0824280d3925": {
+   "drop": true
+  },
+  "90ae09a68dbe": {
+   "drop": true
+  },
+  "62d3628730b8": {
+   "drop": true
+  },
+  "c39f0d728f63": {
+   "drop": true
+  },
+  "4865ee51444c": {
+   "drop": true
+  },
+  "b531e3cf00a5": {
+   "drop": true
+  },
+  "5edef8180aa2": {
+   "drop": true
+  },
+  "0c70a4d6402d": {
+   "dup": "f55eacedcd3f"
+  },
+  "9e0f16506d13": {
+   "dup": "2026-11-23-cms-negotiated-prices-2028"
+  },
+  "20300bbaef89": {
+   "dup": "efd7eef444b5"
+  },
+  "aa5d1ab7aa2f": {
+   "drop": true
+  },
+  "36a304ba2db1": {
+   "dup": "abdefc56b7d6"
+  },
+  "3e2c535c318e": {
+   "dup": "ecd5a9460578"
+  },
+  "f4aded391d08": {
+   "drop": true
+  },
+  "e4a1c73ad003": {
+   "drop": true
+  },
+  "3e99ca189776": {
+   "drop": true
+  },
+  "e7bf66dd53a3": {
+   "dup": "3ef489a07a8d"
+  },
+  "65fac7c198e5": {
+   "drop": true
+  },
+  "d804b83312aa": {
+   "dup": "e686b4e44a33"
+  },
+  "4c79422f8ae6": {
+   "drop": true
+  },
+  "4c1cb0f8234c": {
+   "drop": true
+  },
+  "e94ada18eee9": {
+   "drop": true
+  },
+  "d6a2c747b77e": {
+   "drop": true
+  },
+  "83e5d862125d": {
+   "drop": true
+  },
+  "0364c1efb93d": {
+   "drop": true
+  },
+  "4c14094a6994": {
+   "drop": true
+  },
+  "568f47576a0f": {
+   "drop": true
+  },
+  "5adc85d60cd7": {
+   "drop": true
+  },
+  "508d70c7c34e": {
+   "dup": "b25ad6cc1f05"
+  },
+  "6f5810efe492": {
+   "drop": true
+  },
+  "1bd4dba7ea88": {
+   "drop": true
+  },
+  "78dfcbf926f2": {
+   "drop": true
+  },
+  "764f5abc985e": {
+   "dup": "f4d0b5b79193"
+  },
+  "f0d12dba6473": {
+   "drop": true
+  },
+  "6eb5dc587fb3": {
+   "drop": true
+  },
+  "ce33162dc67e": {
+   "drop": true
+  },
+  "bc097550e2c2": {
+   "drop": true
+  },
+  "5f898b161db3": {
+   "dup": "2026-11-23-cms-negotiated-prices-2028"
+  },
+  "8a1a1c2fbf81": {
+   "dup": "6f0b69c863c4"
+  },
+  "9298da5d93ae": {
+   "drop": true
+  },
+  "7b7087c423e0": {
+   "dup": "1d227e306c74"
+  },
+  "f71f279d1909": {
+   "dup": "979f2cdfe213"
+  },
+  "263a3f3caf04": {
+   "drop": true
+  },
+  "976e6e475b99": {
+   "dup": "ab5869ce7dde"
+  },
+  "267662145bbc": {
+   "dup": "80b54054d2b5"
+  },
+  "d955e170eb15": {
+   "dup": "0f72ebb7fb82"
+  },
+  "0714e07ec9b8": {
+   "dup": "bc823937dab7"
+  },
+  "97139d895214": {
+   "drop": true
+  },
+  "39d646e1f805": {
+   "drop": true
+  },
+  "0ab7f70e16c8": {
+   "drop": true
+  },
+  "6eabb660cadf": {
+   "drop": true
+  },
+  "8d4a68fb33f8": {
+   "drop": true
+  },
+  "357b7d6248da": {
+   "drop": true
+  },
+  "33b279823c65": {
+   "drop": true
+  },
+  "0e3483613beb": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Griffith University researchers led by Peter Smith propose in the journal Allergy that allergies may start with an energy failure in the mitochondria of epithelial barrier cells, which then sets off the immune response, rather than with an overactive immune system. Support was strongest in eosinophilic esophagitis, where 13 patient groups showed reduced mitophagy; eczema showed barrier and antioxidant defects, while asthma and nasal polyps showed no support. The authors call it a hypothesis and next want to measure these cells in infants before allergies develop.",
+   "rel": {
+    "healthcare": {
+     "score": 5,
+     "why": "Reframes allergy as a barrier-cell problem, which could shift prevention."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Points to barrier-cell metabolism as a possible drug target."
+    }
+   }
+  },
+  "9e20a2be2f9d": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Yale researchers led by Vishwa Deep Dixit report in Nature Aging that two years of moderate calorie restriction (11-14% fewer calories) in the NIH CALERIE trial lowered blood levels of complement component 3 (C3), an immune protein linked to ageing and inflammation, in 42 participants. The drop did not track weight loss, and in mice C3 came mainly from ageing fat-tissue macrophages; blocking C3 with a drug reduced age-related inflammation. There is no human evidence yet that blocking C3 extends healthy life; the team is looking at whether approved complement inhibitors could be tested.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Suggests repurposing approved complement inhibitors for age-related inflammation."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Links a dietary intervention to a measurable ageing biomarker."
+    }
+   }
+  },
+  "356fb02882fb": {
+   "cat": "science",
+   "imp": 6,
+   "summary": "MIT researchers led by Omer Yilmaz report in Science that metastatic colon cancer cells switch on YAP1, a tissue-repair programme, and that a high-fat diet boosts it in mice by raising ceramide production. Genetically blocking YAP1 or the ceramide-making enzymes DEGS1 and DEGS2 sharply reduced tumours taking hold in mouse livers. In human tumour data the YAP1 programme was more active in metastases, more so with higher BMI, and linked to poorer survival. The team next wants drugs against DEGS1 and DEGS2, and says the results do not yet support diet advice for patients.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Names DEGS1/DEGS2 as druggable targets for preventing colon cancer metastasis."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Links obesity and diet to how colon cancer spreads."
+    }
+   }
+  },
+  "da4ea7f6a15c": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "USC researchers report in Environmental Health Perspectives that two lesser-studied PFAS, PFHpA and PFNA, were linked to liver cancer in a nested case-control study of 223 cases and 223 matched controls from the Multiethnic Cohort, with blood taken about 7.8 years before diagnosis. People in the top quarter of exposure had roughly 2 to 2.5 times the odds of liver cancer, and the PFHpA link was stronger in people genetically prone to fatty liver disease. It is an association study; the NIH-funded team plans to examine more exposures.",
+   "rel": {
+    "healthcare": {
+     "score": 6,
+     "why": "Adds evidence for PFAS regulation and for screening people at genetic risk of fatty liver disease."
+    },
+    "diagnostics": {
+     "score": 3,
+     "why": "Combines exposure and genetic risk in liver cancer risk assessment."
+    }
+   }
+  },
+  "842164f736ef": {
+   "cat": "regulatory",
+   "imp": 6,
+   "summary": "In a commentary republished from The Conversation, University of Virginia emeritus professor Andrew Wolf argues that GRAIL's Galleri multicancer blood test does not justify approval despite the FDA advisory panel vote on 23 September (10-0 on safety, 6-4 on effectiveness, 7-2 that benefits outweigh risks, with some members wanting 'early' dropped from the label). He cites trial data showing the test found under 31% of cancers over three annual screens and 21% of early-stage ones, with a 52% positive predictive value, and no evidence yet that it cuts deaths. The FDA has not said when it will decide.",
+   "rel": {
+    "diagnostics": {
+     "score": 8,
+     "why": "The first multicancer early detection test nearing FDA approval sets the bar for the whole category."
+    },
+    "healthcare": {
+     "score": 6,
+     "why": "Questions whether population cancer blood screening improves outcomes, at $949 out of pocket."
+    }
+   }
+  },
+  "334d4e0dfd63": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Researchers describe SPACE-immune, a method that profiles proteins and signalling inside individual blood immune cells (PBMCs) at subcellular resolution, something flow cytometry and droplet sequencing cannot do. Applied to stimulated immune cells, it showed different activation states and where signalling molecules sit within the cell. Not yet peer-reviewed.",
+   "rel": {
+    "tools": {
+     "score": 6,
+     "why": "A new spatial multiomics method for routine blood immune profiling."
+    },
+    "diagnostics": {
+     "score": 3,
+     "why": "Could add detail to immune-status testing from blood samples."
+    }
+   }
+  },
+  "e44e3eb94d4a": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Researchers present Microscopic PhotoSelection (MiPS), which picks out single cells growing in 'mother machine' microfluidic devices by light, so variants can be chosen on complex, time-resolved traits seen under the microscope rather than the few fluorescence readouts FACS can sort on. The authors pitch it for screening genetic variant libraries in synthetic biology and strain engineering. Not yet peer-reviewed.",
+   "rel": {
+    "synbio": {
+     "score": 6,
+     "why": "Lets strain engineers select library variants on dynamic single-cell behaviour."
+    },
+    "tools": {
+     "score": 6,
+     "why": "A new single-cell selection technique for microfluidic screening."
     }
    }
   }
@@ -36950,6 +36852,52 @@
     "synbio": {
      "score": 3,
      "why": "Engineered bacterial polysaccharides as therapeutics."
+    }
+   }
+  },
+  {
+   "id": "2026-11-27-haleon-singapore-apac-innovation-hub",
+   "title": "Haleon to invest over S$100 million in R&D across Asia-Pacific with Singapore innovation hub",
+   "url": "https://www.biospectrumasia.com/news/30/28726/haleon-plans-to-invest-over-s100-m-in-research-and-innovation-across-apac.html",
+   "source": "BioSpectrum Asia",
+   "kind": "news",
+   "published": "2026-11-27T00:00:00Z",
+   "cat": "other",
+   "imp": 4,
+   "summary": "Consumer health company Haleon has set up a Future of Health Innovation Hub in Singapore, backed by the city-state's Economic Development Board, and plans to invest more than S$100 million (about US$80 million) in research and innovation across Asia-Pacific. The money covers university and health-tech partnerships around brands including Sensodyne, Centrum and Caltrate.",
+   "rel": {
+    "healthcare": {
+     "score": 4,
+     "why": "Consumer health R&D investment in Asia-Pacific."
+    },
+    "investment": {
+     "score": 3,
+     "why": "Adds to Singapore's run of corporate R&D hub commitments."
+    }
+   }
+  },
+  {
+   "id": "2026-11-27-multiqure-mq201-andelyn-manufacturing",
+   "title": "multiQure picks Andelyn Biosciences to make MQ-201 Huntington's gene therapy",
+   "url": "https://www.biospectrumasia.com/news/40/28747/multiqure-begins-manufacturing-phase-for-mq-201-huntingtons-disease-gene-therapy-and-selects-andelyn-biosciences-as-manufacturing-partner.html",
+   "source": "BioSpectrum Asia",
+   "kind": "news",
+   "published": "2026-11-27T00:00:00Z",
+   "cat": "contracts",
+   "imp": 4,
+   "summary": "multiQure has moved its Huntington's disease gene therapy MQ-201 into manufacturing and chosen Andelyn Biosciences of Columbus, Ohio, to make GMP plasmid and AAV5 vector for planned clinical use. A first-stage agreement is signed and a broader framework is being finalised; the next step is dosing the first patients. The field's lead, uniQure's AMT-130, is under FDA priority review with a target date of 1 May 2027.",
+   "rel": {
+    "cellgene": {
+     "score": 6,
+     "why": "Another AAV gene therapy for Huntington's heading to the clinic."
+    },
+    "bioprocessing": {
+     "score": 5,
+     "why": "A viral vector CDMO contract for clinical supply."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Adds competition behind AMT-130 in Huntington's."
     }
    }
   }
