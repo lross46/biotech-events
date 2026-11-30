@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-23T05:48:06Z",
+ "updated": "2026-11-30T05:47:24Z",
  "horizon": "Events from now to about 18 months ahead",
  "events": [
   {
@@ -1191,7 +1191,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "og-computational-antibody-dec-2026",
@@ -1220,7 +1220,7 @@
     "in silico"
    ],
    "added": "2026-11-09",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "free": false,
@@ -1257,7 +1257,7 @@
     "BIA"
    ],
    "added": "2026-11-23",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "free": null,
@@ -1282,7 +1282,7 @@
     }
    },
    "added": "2026-11-06",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "selectbio-poc-dx-kl-2026",
@@ -1318,7 +1318,7 @@
     "rapid tests"
    ],
    "added": "2026-11-09",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "labroots-precision-oncology-dec-2026",
@@ -1382,7 +1382,7 @@
     }
    },
    "added": "2026-11-06",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "free": null,
@@ -1417,7 +1417,7 @@
     "machine learning"
    ],
    "added": "2026-11-06",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "biofit-2026",
@@ -1451,7 +1451,7 @@
     "tech transfer"
    ],
    "added": "2026-10-26",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "free": false,
@@ -1487,7 +1487,7 @@
     "awards"
    ],
    "added": "2026-11-23",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "ash-2026",
@@ -1530,7 +1530,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "arablab-ksa-2026",
@@ -1562,7 +1562,7 @@
     "ARABLAB"
    ],
    "added": "2026-11-09",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "biotech-showcase-2027",
@@ -1639,7 +1639,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25",
+   "checked": "2026-11-30",
    "keywords": [
     "JPM",
     "JPM week"
@@ -3349,7 +3349,7 @@
     }
    },
    "added": "2026-11-06",
-   "checked": "2026-11-06"
+   "checked": "2026-11-30"
   },
   {
    "id": "future-food-tech-sf-2027",
@@ -3829,7 +3829,7 @@
     "Biopharma APAC Confex"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-11-30"
   },
   {
    "free": null,
@@ -5204,8 +5204,8 @@
   {
    "id": "asgct-2027",
    "name": "ASGCT 2027 Annual Meeting",
-   "start": "2027-05-04",
-   "end": "2027-05-08",
+   "start": "2027-05-03",
+   "end": "2027-05-07",
    "type": "conference",
    "format": "inperson",
    "region": "namerica",
@@ -5242,7 +5242,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25",
+   "checked": "2026-11-30",
    "keywords": [
     "gene therapy",
     "cell therapy",
@@ -5486,7 +5486,7 @@
     "ATMP"
    ],
    "added": "2026-11-09",
-   "checked": "2026-11-09"
+   "checked": "2026-11-30"
   },
   {
    "id": "labroots-precision-med-2027",
@@ -6375,7 +6375,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25"
+   "checked": "2026-11-30"
   },
   {
    "id": "africa-health-excon-2027",
@@ -7661,7 +7661,7 @@
     "CDMO"
    ],
    "added": "2026-11-09",
-   "checked": "2026-11-09"
+   "checked": "2026-11-30"
   },
   {
    "free": false,
@@ -8468,7 +8468,7 @@
     "licensing"
    ],
    "added": "2026-11-23",
-   "checked": "2026-11-23"
+   "checked": "2026-11-30"
   },
   {
    "id": "world-biosecurity-europe-2027",
@@ -8818,7 +8818,7 @@
     "RSNA"
    ],
    "added": "2026-11-09",
-   "checked": "2026-11-09"
+   "checked": "2026-11-30"
   },
   {
    "free": true,
@@ -9016,6 +9016,1362 @@
    ],
    "added": "2026-11-23",
    "checked": "2026-11-23"
+  },
+  {
+   "id": "aes-2026",
+   "name": "American Epilepsy Society (AES) Annual Meeting 2026",
+   "start": "2026-12-04",
+   "end": "2026-12-08",
+   "type": "conference",
+   "format": "hybrid",
+   "region": "namerica",
+   "city": "Denver",
+   "country": "USA",
+   "organiser": "American Epilepsy Society",
+   "url": "https://aesnet.org/AES-annual-meeting",
+   "free": false,
+   "summary": "Annual meeting of the American Epilepsy Society for clinicians, scientists and industry working on epilepsy, at the Colorado Convention Center. Drug and device makers present new trial data.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Epilepsy drug developers present clinical data and pipelines."
+    },
+    "healthcare": {
+     "score": 7,
+     "why": "Neurologists and epilepsy care teams are the core audience."
+    },
+    "meddevices": {
+     "score": 5,
+     "why": "Neurostimulation and seizure-monitoring devices are shown."
+    },
+    "cellgene": {
+     "score": 3,
+     "why": "Some gene therapy work for genetic epilepsies."
+    }
+   },
+   "keywords": [
+    "AES",
+    "epilepsy",
+    "neurology"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "adpd-2027",
+   "name": "AD/PD 2027: International Conference on Alzheimer's and Parkinson's Diseases",
+   "start": "2027-03-16",
+   "end": "2027-03-20",
+   "type": "conference",
+   "format": "hybrid",
+   "region": "europe",
+   "city": "Barcelona",
+   "country": "Spain",
+   "organiser": "Kenes Group",
+   "url": "https://adpd.kenes.com/",
+   "free": false,
+   "summary": "Global conference on Alzheimer's, Parkinson's and related neurodegenerative diseases, from basic science to clinical trials and biomarkers. Attended by researchers, clinicians and industry.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Neurodegeneration drug developers present trial results and pipelines."
+    },
+    "diagnostics": {
+     "score": 6,
+     "why": "Blood and imaging biomarkers for dementia are a major theme."
+    },
+    "healthcare": {
+     "score": 6,
+     "why": "Clinicians working on dementia and movement disorders attend."
+    },
+    "cellgene": {
+     "score": 3,
+     "why": "Some gene therapy approaches for Parkinson's."
+    }
+   },
+   "keywords": [
+    "ADPD",
+    "Alzheimer's",
+    "Parkinson's",
+    "neurodegeneration",
+    "dementia"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "sabcs-2026",
+   "name": "San Antonio Breast Cancer Symposium (SABCS) 2026",
+   "start": "2026-12-08",
+   "end": "2026-12-11",
+   "type": "symposium",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "San Antonio",
+   "country": "USA",
+   "organiser": "AACR / UT Health San Antonio",
+   "url": "https://www.aacr.org/meeting/san-antonio-breast-cancer-symposium-2026/",
+   "free": false,
+   "summary": "Leading international meeting on breast cancer biology, prevention, diagnosis and treatment. Oncologists, researchers and drug makers present practice-changing trial data.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Major venue for breast cancer drug trial readouts."
+    },
+    "healthcare": {
+     "score": 7,
+     "why": "Breast cancer clinicians are the core audience."
+    },
+    "diagnostics": {
+     "score": 5,
+     "why": "Biomarker and screening research sessions."
+    }
+   },
+   "keywords": [
+    "SABCS",
+    "breast cancer",
+    "oncology"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "rsna-2026",
+   "name": "RSNA 2026 Annual Meeting",
+   "start": "2026-11-29",
+   "end": "2026-12-03",
+   "type": "conference",
+   "format": "hybrid",
+   "region": "namerica",
+   "city": "Chicago",
+   "country": "USA",
+   "organiser": "Radiological Society of North America",
+   "url": "https://www.rsna.org/annual-meeting",
+   "free": false,
+   "summary": "The world's largest radiology meeting and imaging trade show at McCormick Place, for radiologists, imaging scientists and device and AI companies.",
+   "rel": {
+    "meddevices": {
+     "score": 9,
+     "why": "Major global showcase for imaging equipment makers."
+    },
+    "ai": {
+     "score": 8,
+     "why": "Large AI and imaging informatics exhibit and sessions."
+    },
+    "healthcare": {
+     "score": 7,
+     "why": "Radiology departments and health systems attend."
+    },
+    "diagnostics": {
+     "score": 7,
+     "why": "Medical imaging is a core diagnostic field."
+    }
+   },
+   "keywords": [
+    "RSNA",
+    "radiology",
+    "medical imaging"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "medica-2027",
+   "name": "MEDICA 2027",
+   "start": "2027-11-15",
+   "end": "2027-11-18",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "europe",
+   "city": "Düsseldorf",
+   "country": "Germany",
+   "organiser": "Messe Düsseldorf",
+   "url": "https://www.medica-tradefair.com/",
+   "free": false,
+   "summary": "The world's largest medical trade fair, covering medical devices, diagnostics, lab equipment, digital health and hospital technology. Runs alongside COMPAMED.",
+   "rel": {
+    "meddevices": {
+     "score": 10,
+     "why": "The biggest global showcase for medical device makers and suppliers."
+    },
+    "diagnostics": {
+     "score": 8,
+     "why": "Large lab and diagnostics halls."
+    },
+    "healthcare": {
+     "score": 8,
+     "why": "Hospital technology and digital health."
+    },
+    "ai": {
+     "score": 5,
+     "why": "AI and health IT forums."
+    }
+   },
+   "keywords": [
+    "MEDICA",
+    "medtech"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "compamed-2027",
+   "name": "COMPAMED 2027",
+   "start": "2027-11-15",
+   "end": "2027-11-18",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "europe",
+   "city": "Düsseldorf",
+   "country": "Germany",
+   "organiser": "Messe Düsseldorf",
+   "url": "https://www.compamed-tradefair.com/",
+   "free": false,
+   "summary": "Trade fair for suppliers to the medical device industry: components, materials, microsystems and contract manufacturing. Runs in parallel with MEDICA.",
+   "rel": {
+    "meddevices": {
+     "score": 9,
+     "why": "Supply chain and components for medical device makers."
+    },
+    "diagnostics": {
+     "score": 5,
+     "why": "Microfluidics and sensor suppliers for diagnostic devices."
+    },
+    "tools": {
+     "score": 3,
+     "why": "Some lab-on-chip and microsystem technology."
+    }
+   },
+   "keywords": [
+    "COMPAMED",
+    "medtech supply"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "lab-innovations-2027",
+   "name": "Lab Innovations 2027",
+   "start": "2027-11-03",
+   "end": "2027-11-04",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "uk",
+   "city": "Birmingham",
+   "country": "UK",
+   "organiser": "Easyfairs",
+   "url": "https://www.lab-innovations.com/",
+   "free": true,
+   "summary": "UK laboratory trade show at the NEC for lab managers and scientists, covering instruments, automation, consumables and lab software.",
+   "rel": {
+    "tools": {
+     "score": 9,
+     "why": "Lab instruments, automation and consumables are the focus."
+    },
+    "diagnostics": {
+     "score": 4,
+     "why": "Clinical lab suppliers exhibit."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Pharma QC and R&D lab staff attend."
+    }
+   },
+   "keywords": [
+    "lab show",
+    "NEC",
+    "laboratory"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "fi-europe-2027",
+   "name": "Food ingredients Europe (Fi Europe) 2027",
+   "start": "2027-11-30",
+   "end": "2027-12-02",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "europe",
+   "city": "Paris",
+   "country": "France",
+   "organiser": "Informa Markets",
+   "url": "https://www.figlobal.com/europe/",
+   "free": false,
+   "summary": "Major European food and beverage ingredients trade show at Paris Expo Porte de Versailles, including alternative proteins and fermentation-derived ingredients.",
+   "rel": {
+    "agrifood": {
+     "score": 9,
+     "why": "The main European food ingredients show."
+    },
+    "fermentation": {
+     "score": 6,
+     "why": "Precision-fermentation and biotech ingredient suppliers exhibit."
+    },
+    "industrial": {
+     "score": 4,
+     "why": "Enzymes and bio-based ingredients."
+    }
+   },
+   "keywords": [
+    "Fi Europe",
+    "food ingredients",
+    "Hi Europe"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "bioprocessuk-2027",
+   "name": "bioProcessUK 2027",
+   "start": "2027-11-23",
+   "end": "2027-11-25",
+   "type": "conference",
+   "format": "inperson",
+   "region": "uk",
+   "city": "Glasgow",
+   "country": "UK",
+   "organiser": "BioIndustry Association (BIA)",
+   "url": "https://bioindustry.org/events/our-events/bioprocessuk.html",
+   "free": false,
+   "summary": "The BIA's annual UK bioprocessing conference for manufacturing scientists, CDMOs and suppliers.",
+   "rel": {
+    "bioprocessing": {
+     "score": 10,
+     "why": "UK bioprocessing and manufacturing is the theme."
+    },
+    "cellgene": {
+     "score": 5,
+     "why": "Advanced therapy manufacturing sessions."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "Biologics manufacturers attend."
+    }
+   },
+   "keywords": [
+    "BIA",
+    "bioprocessing",
+    "biomanufacturing"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "cphi-india-2027",
+   "name": "CPHI & PMEC India 2027",
+   "start": "2027-11-22",
+   "end": "2027-11-26",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "apac",
+   "city": "Delhi",
+   "country": "India",
+   "organiser": "Informa Markets",
+   "url": "https://www.cphi.com/india/",
+   "free": false,
+   "summary": "India's main pharma ingredients and machinery trade show: CPHI at Yashobhoomi (IICC) Delhi and PMEC machinery at IEML Greater Noida.",
+   "rel": {
+    "pharma": {
+     "score": 9,
+     "why": "APIs, generics and pharma supply chain are the focus."
+    },
+    "bioprocessing": {
+     "score": 5,
+     "why": "Contract manufacturing and processing equipment."
+    },
+    "investment": {
+     "score": 3,
+     "why": "Some partnering for Indian pharma."
+    }
+   },
+   "keywords": [
+    "CPHI India",
+    "PMEC",
+    "pharma expo"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "advanced-therapies-usa-2027",
+   "name": "Advanced Therapies USA 2027",
+   "start": "2027-11-16",
+   "end": "2027-11-17",
+   "type": "conference",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "Boston",
+   "country": "USA",
+   "organiser": "Terrapinn",
+   "url": "https://www.terrapinn.com/conference/advanced-therapies-usa/index.stm",
+   "free": false,
+   "summary": "Commercial cell and gene therapy congress at the Hynes Convention Center for developers, manufacturers and investors.",
+   "rel": {
+    "cellgene": {
+     "score": 10,
+     "why": "Cell and gene therapy commercialisation is the focus."
+    },
+    "bioprocessing": {
+     "score": 6,
+     "why": "CGT manufacturing tracks and CDMOs."
+    },
+    "investment": {
+     "score": 4,
+     "why": "Investors and partnering."
+    }
+   },
+   "keywords": [
+    "CGT",
+    "ATMP",
+    "advanced therapies"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "biomanufacturing-world-summit-2027",
+   "name": "Biomanufacturing World Summit 2027",
+   "start": "2027-11-10",
+   "end": "2027-11-12",
+   "type": "conference",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "Carlsbad",
+   "country": "USA",
+   "organiser": "Executive Platforms",
+   "url": "https://www.executiveplatforms.com/bmws/",
+   "free": false,
+   "summary": "Executive summit for biomanufacturing leaders at Omni La Costa near San Diego, covering capacity, technology and supply chain.",
+   "rel": {
+    "bioprocessing": {
+     "score": 9,
+     "why": "Biomanufacturing operations leaders are the audience."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "Biopharma manufacturing executives attend."
+    },
+    "cellgene": {
+     "score": 4,
+     "why": "Some advanced therapy manufacturing content."
+    }
+   },
+   "keywords": [
+    "BMWS",
+    "biomanufacturing"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "medtech-world-europe-2027",
+   "name": "MedTech World Europe 2027",
+   "start": "2027-11-10",
+   "end": "2027-11-12",
+   "type": "conference",
+   "format": "inperson",
+   "region": "europe",
+   "city": "Valletta",
+   "country": "Malta",
+   "organiser": "MedTech World",
+   "url": "https://med-tech.world/malta/",
+   "free": false,
+   "summary": "Medtech conference and expo in Malta for device companies, startups, investors and regulators.",
+   "rel": {
+    "meddevices": {
+     "score": 9,
+     "why": "Medical device innovation and regulation are the focus."
+    },
+    "investment": {
+     "score": 5,
+     "why": "Medtech investor and startup sessions."
+    },
+    "ai": {
+     "score": 4,
+     "why": "Digital health and AI tracks."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Health system buyers attend."
+    }
+   },
+   "keywords": [
+    "MedTech World",
+    "Malta"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "fpp-cms-amsterdam-2027",
+   "name": "Future of Protein Production x Cultured Meat Symposium Amsterdam 2027",
+   "start": "2027-11-23",
+   "end": "2027-11-24",
+   "type": "conference",
+   "format": "inperson",
+   "region": "europe",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "organiser": "Future of Protein Production",
+   "url": "https://www.futureofproteinproduction.com",
+   "free": false,
+   "summary": "Alternative protein summit at EXPO Greater Amsterdam covering precision fermentation, biomass fermentation, plant proteins and cultivated meat.",
+   "rel": {
+    "agrifood": {
+     "score": 9,
+     "why": "Alternative protein production is the theme."
+    },
+    "fermentation": {
+     "score": 9,
+     "why": "Precision and biomass fermentation are major tracks."
+    },
+    "bioprocessing": {
+     "score": 5,
+     "why": "Scale-up and manufacturing of food biotech."
+    },
+    "synbio": {
+     "score": 4,
+     "why": "Strain engineering for food proteins."
+    },
+    "investment": {
+     "score": 4,
+     "why": "Alt-protein investors attend."
+    }
+   },
+   "keywords": [
+    "FPP",
+    "cultured meat",
+    "alternative protein"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "obesityweek-2027",
+   "name": "ObesityWeek 2027",
+   "start": "2027-11-07",
+   "end": "2027-11-10",
+   "type": "conference",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "Orlando",
+   "country": "USA",
+   "organiser": "The Obesity Society",
+   "url": "https://obesityweek.org/",
+   "free": false,
+   "summary": "The Obesity Society's annual meeting at the Orange County Convention Center, covering obesity science, treatment and new medicines such as GLP-1 drugs.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Obesity drug developers present trial data."
+    },
+    "healthcare": {
+     "score": 7,
+     "why": "Clinicians and researchers in obesity medicine."
+    }
+   },
+   "keywords": [
+    "obesity",
+    "GLP-1",
+    "TOS"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "pharmapack-europe-2027",
+   "name": "Pharmapack Europe 2027",
+   "start": "2027-01-27",
+   "end": "2027-01-28",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "europe",
+   "city": "Paris",
+   "country": "France",
+   "organiser": "Informa Markets (CPHI)",
+   "url": "https://www.cphi.com/",
+   "free": false,
+   "summary": "Trade show for pharmaceutical packaging and drug delivery devices at Paris Expo Porte de Versailles.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Drug packaging and delivery for pharma makers."
+    },
+    "meddevices": {
+     "score": 6,
+     "why": "Injectors, inhalers and drug-delivery devices."
+    }
+   },
+   "keywords": [
+    "Pharmapack",
+    "drug delivery",
+    "packaging"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "cphi-americas-2027",
+   "name": "CPHI Americas 2027",
+   "start": "2027-05-25",
+   "end": "2027-05-26",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "Miami Beach",
+   "country": "USA",
+   "organiser": "Informa Markets",
+   "url": "https://www.cphi.com/",
+   "free": false,
+   "summary": "Pharma supply chain trade show for ingredients, contract services and manufacturing at Miami Beach Convention Center.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Pharma ingredients and outsourcing."
+    },
+    "bioprocessing": {
+     "score": 5,
+     "why": "CDMOs and manufacturing services."
+    }
+   },
+   "keywords": [
+    "CPHI Americas"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "cphi-korea-2027",
+   "name": "CPHI Korea 2027",
+   "start": "2027-08-24",
+   "end": "2027-08-26",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "apac",
+   "city": "Seoul",
+   "country": "South Korea",
+   "organiser": "Informa Markets",
+   "url": "https://www.cphi.com/",
+   "free": false,
+   "summary": "Korean pharma and biopharma supply chain trade show at COEX Seoul.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Pharma ingredients and outsourcing in Korea."
+    },
+    "bioprocessing": {
+     "score": 6,
+     "why": "Korea's biologics CDMOs exhibit."
+    }
+   },
+   "keywords": [
+    "CPHI Korea"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "cphi-sea-2027",
+   "name": "CPHI South East Asia 2027",
+   "start": "2027-07-13",
+   "end": "2027-07-15",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "apac",
+   "city": "Kuala Lumpur",
+   "country": "Malaysia",
+   "organiser": "Informa Markets",
+   "url": "https://www.cphi.com/",
+   "free": false,
+   "summary": "Pharma supply chain trade show for South East Asia at MITEC Kuala Lumpur.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Pharma ingredients and manufacturing in the region."
+    },
+    "bioprocessing": {
+     "score": 4,
+     "why": "Contract manufacturing services."
+    }
+   },
+   "keywords": [
+    "CPHI SEA"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "iscb-uk-2027",
+   "name": "ISCB UK 2027",
+   "start": "2027-04-20",
+   "end": "2027-04-22",
+   "type": "conference",
+   "format": "inperson",
+   "region": "uk",
+   "city": "Glasgow",
+   "country": "UK",
+   "organiser": "International Society for Computational Biology",
+   "url": "https://www.iscb.org/uk2027",
+   "free": false,
+   "summary": "Single-track UK meeting of the International Society for Computational Biology at the University of Strathclyde, covering bioinformatics, AI/ML, genomics and structural biology.",
+   "rel": {
+    "ai": {
+     "score": 8,
+     "why": "Machine learning and computational biology are the focus."
+    },
+    "tools": {
+     "score": 6,
+     "why": "Genomics and omics data analysis methods."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Some translational and drug discovery talks."
+    }
+   },
+   "keywords": [
+    "ISCB",
+    "bioinformatics",
+    "computational biology"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "microbiome-agbiotech-2027",
+   "name": "Microbiome AgBioTech Summit 2027",
+   "start": "2027-03-30",
+   "end": "2027-04-01",
+   "type": "conference",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "Raleigh",
+   "country": "USA",
+   "organiser": "Hanson Wade",
+   "url": "https://microbiome-agbiotech.com/",
+   "free": false,
+   "summary": "Industry-led summit on agricultural microbiome products and biologicals, covering soil and plant microbiome science, field validation and regulation.",
+   "rel": {
+    "agrifood": {
+     "score": 9,
+     "why": "Agricultural biologicals and crop microbiome products are the focus."
+    },
+    "industrial": {
+     "score": 4,
+     "why": "Production of microbial ag products."
+    },
+    "synbio": {
+     "score": 4,
+     "why": "Engineered microbes for agriculture."
+    },
+    "fermentation": {
+     "score": 3,
+     "why": "Fermentation-made biologicals."
+    }
+   },
+   "keywords": [
+    "ag biologicals",
+    "microbiome",
+    "biostimulants"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "napb-2027",
+   "name": "National Association of Plant Breeders (NAPB) Annual Meeting 2027",
+   "start": "2027-08-01",
+   "end": "2027-08-05",
+   "type": "conference",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "Fargo",
+   "country": "USA",
+   "organiser": "NAPB / North Dakota State University",
+   "url": "https://napbannualmeeting.org/",
+   "free": false,
+   "summary": "Annual US plant breeding meeting on crop genetics, genomics and breeding technology, with workshops and industry exhibits.",
+   "rel": {
+    "agrifood": {
+     "score": 8,
+     "why": "Crop breeding and genetics are the focus."
+    },
+    "tools": {
+     "score": 4,
+     "why": "Genomic selection and phenotyping tools."
+    },
+    "synbio": {
+     "score": 3,
+     "why": "Some gene editing in breeding."
+    }
+   },
+   "keywords": [
+    "plant breeding",
+    "crop genetics",
+    "NAPB"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "bio-webinar-jpm-2026",
+   "name": "BIO webinar: Five Weeks Out, getting ready for JPM Week",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "time": "13:00 ET",
+   "type": "webinar",
+   "format": "online",
+   "region": "global",
+   "organiser": "BIO",
+   "url": "https://www.bio.org/webinars",
+   "free": null,
+   "summary": "BIO webinar for biotech companies preparing investor meetings around J.P. Morgan Healthcare week in January.",
+   "rel": {
+    "investment": {
+     "score": 7,
+     "why": "Fundraising and investor meeting preparation."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Aimed at biotech drug developers."
+    }
+   },
+   "keywords": [
+    "JPM",
+    "fundraising"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "bio-webinar-big-2027",
+   "name": "BIO webinar: BIO Partnering how-to for BIG Summit 2027",
+   "start": "2027-01-28",
+   "end": "2027-01-28",
+   "time": "13:00 ET",
+   "type": "webinar",
+   "format": "online",
+   "region": "global",
+   "organiser": "BIO",
+   "url": "https://www.bio.org/webinars",
+   "free": null,
+   "summary": "BIO webinar on using the BIO partnering system ahead of the BIO Investment & Growth Summit in Miami Beach.",
+   "rel": {
+    "investment": {
+     "score": 6,
+     "why": "Prepares companies for investor partnering meetings."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Aimed at biotech companies."
+    }
+   },
+   "keywords": [
+    "BIG Summit",
+    "partnering"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "lsx-nordic-2027",
+   "name": "LSX Nordic Congress 2027",
+   "start": "2027-05-13",
+   "end": "2027-05-14",
+   "type": "partnering",
+   "format": "inperson",
+   "region": "europe",
+   "city": "Copenhagen",
+   "country": "Denmark",
+   "organiser": "Informa Connect (LSX)",
+   "url": "https://informaconnect.com/lsx-nordic-congress/",
+   "free": false,
+   "summary": "Life science executive partnering congress at the Radisson Blu Scandinavia Hotel for Nordic biotech, medtech and healthtech companies and investors.",
+   "rel": {
+    "investment": {
+     "score": 8,
+     "why": "Partnering between Nordic companies and investors."
+    },
+    "pharma": {
+     "score": 6,
+     "why": "Nordic biotech drug developers present."
+    },
+    "meddevices": {
+     "score": 4,
+     "why": "Medtech companies attend."
+    }
+   },
+   "keywords": [
+    "LSX",
+    "Nordic",
+    "partnering"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "analytica-2028",
+   "name": "analytica 2028",
+   "start": "2028-04-25",
+   "end": "2028-04-28",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "europe",
+   "city": "Munich",
+   "country": "Germany",
+   "organiser": "Messe München",
+   "url": "https://analytica.de/de/muenchen/",
+   "free": false,
+   "summary": "Leading international trade fair for laboratory technology, analysis, biotechnology and diagnostics, with a scientific conference.",
+   "rel": {
+    "tools": {
+     "score": 10,
+     "why": "Lab instruments, analysis and automation are the core of the show."
+    },
+    "diagnostics": {
+     "score": 6,
+     "why": "Clinical lab and diagnostics halls."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Pharma QC and R&D labs attend."
+    },
+    "bioprocessing": {
+     "score": 3,
+     "why": "Some bioanalytics for manufacturing."
+    }
+   },
+   "keywords": [
+    "analytica",
+    "laboratory",
+    "lab show"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "analytica-usa-2027",
+   "name": "analytica USA 2027",
+   "start": "2027-11-02",
+   "end": "2027-11-04",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "Boston",
+   "country": "USA",
+   "organiser": "Messe München",
+   "url": "https://analytica-us.com/en/",
+   "free": false,
+   "summary": "US edition of the analytica laboratory technology trade fair, for lab, analysis and life science equipment buyers.",
+   "rel": {
+    "tools": {
+     "score": 9,
+     "why": "Lab and analytical instruments are the focus."
+    },
+    "diagnostics": {
+     "score": 4,
+     "why": "Clinical lab suppliers exhibit."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Pharma labs attend."
+    }
+   },
+   "keywords": [
+    "analytica",
+    "lab show"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "analytica-china-2027",
+   "name": "analytica China 2027",
+   "start": "2027-11-03",
+   "end": "2027-11-05",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "apac",
+   "city": "Shanghai",
+   "country": "China",
+   "organiser": "Messe München",
+   "url": "https://analyticachina.com.cn/en-us/",
+   "free": false,
+   "summary": "China's large laboratory technology, analysis and biotechnology trade fair in Shanghai.",
+   "rel": {
+    "tools": {
+     "score": 9,
+     "why": "Lab, analysis and life science instruments are the focus."
+    },
+    "diagnostics": {
+     "score": 5,
+     "why": "Diagnostics and clinical lab exhibitors."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Pharma labs attend."
+    }
+   },
+   "keywords": [
+    "analytica",
+    "China",
+    "lab show"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "analytica-lab-india-2027",
+   "name": "analytica Lab India 2027",
+   "start": "2027-04-21",
+   "end": "2027-04-23",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "apac",
+   "city": "Mumbai",
+   "country": "India",
+   "organiser": "Messe München",
+   "url": "https://analyticalabindia.com/",
+   "free": false,
+   "summary": "Indian laboratory technology and analysis trade fair for lab, pharma and biotech buyers.",
+   "rel": {
+    "tools": {
+     "score": 8,
+     "why": "Lab and analytical instruments."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Indian pharma labs are a main audience."
+    }
+   },
+   "keywords": [
+    "analytica",
+    "India",
+    "lab show"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "achema-middle-east-2027",
+   "name": "ACHEMA Middle East 2027",
+   "start": "2027-10-11",
+   "end": "2027-10-13",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "mena",
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "organiser": "DECHEMA",
+   "url": "https://www.achema.de/en/the-achema/achema-middle-east",
+   "free": false,
+   "summary": "Middle East edition of ACHEMA for the process industries, covering chemical, pharma and biotech process engineering.",
+   "rel": {
+    "bioprocessing": {
+     "score": 6,
+     "why": "Process equipment for pharma and biotech plants."
+    },
+    "industrial": {
+     "score": 6,
+     "why": "Chemical and bio-based process industries."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "Pharma manufacturing equipment."
+    }
+   },
+   "keywords": [
+    "ACHEMA",
+    "process industry"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "cphi-spain-2027",
+   "name": "CPHI Spain 2027",
+   "start": "2027-06-01",
+   "end": "2027-06-02",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "europe",
+   "city": "Barcelona",
+   "country": "Spain",
+   "organiser": "Informa Markets",
+   "url": "https://www.cphi.com/spain/",
+   "free": false,
+   "summary": "Pharma supply chain trade show in Barcelona for ingredients, contract services and manufacturing.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Pharma ingredients and outsourcing."
+    },
+    "bioprocessing": {
+     "score": 4,
+     "why": "CDMOs exhibit."
+    }
+   },
+   "keywords": [
+    "CPHI Spain"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "pharmapack-asia-2027",
+   "name": "Pharmapack Asia 2027",
+   "start": "2027-09-06",
+   "end": "2027-09-07",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "apac",
+   "city": "Singapore",
+   "country": "Singapore",
+   "organiser": "Informa Markets",
+   "url": "https://www.pharmapackasia.com",
+   "free": false,
+   "summary": "Asian trade show for pharmaceutical packaging and drug delivery devices at Marina Bay Sands.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Drug packaging and delivery."
+    },
+    "meddevices": {
+     "score": 6,
+     "why": "Drug-delivery devices."
+    }
+   },
+   "keywords": [
+    "Pharmapack"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "chemspec-europe-2027",
+   "name": "Chemspec Europe 2027",
+   "start": "2027-05-24",
+   "end": "2027-05-25",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "europe",
+   "city": "Basel",
+   "country": "Switzerland",
+   "organiser": "Chemspec / Messe Basel",
+   "url": "https://www.chemspeceurope.com/",
+   "free": false,
+   "summary": "Trade show for fine and speciality chemicals, including custom synthesis and APIs for pharma.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "API and intermediate suppliers for drug makers."
+    },
+    "industrial": {
+     "score": 5,
+     "why": "Speciality chemicals including bio-based routes."
+    }
+   },
+   "keywords": [
+    "fine chemicals",
+    "APIs"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "asgct-ltfu-summit-2026",
+   "name": "ASGCT Virtual Summit: Long-Term Follow-Up and Patient Outcomes",
+   "start": "2026-12-02",
+   "end": "2026-12-03",
+   "type": "webinar",
+   "format": "online",
+   "region": "global",
+   "organiser": "ASGCT",
+   "url": "https://www.asgct.org/events-meetings/asgct-virtual-summit-long-term-follow-up-and-patient-outcomes",
+   "free": null,
+   "summary": "Online ASGCT summit on long-term follow-up of patients treated with cell and gene therapies.",
+   "rel": {
+    "cellgene": {
+     "score": 9,
+     "why": "Long-term safety and outcomes of gene therapies."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Patient follow-up and registries."
+    }
+   },
+   "keywords": [
+    "ASGCT",
+    "gene therapy"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "asgct-pdufa-webinar-2026",
+   "name": "ASGCT Regulatory Webinar: Navigating PDUFA VIII",
+   "start": "2026-12-09",
+   "end": "2026-12-09",
+   "type": "webinar",
+   "format": "online",
+   "region": "global",
+   "organiser": "ASGCT",
+   "url": "https://www.asgct.org/events-meetings/regulatory-webinar-series-navigating-pdufa-viii",
+   "free": null,
+   "summary": "ASGCT webinar on the next FDA user-fee agreement (PDUFA VIII) and what it means for cell and gene therapy developers.",
+   "rel": {
+    "cellgene": {
+     "score": 8,
+     "why": "FDA rules for gene therapy developers."
+    },
+    "pharma": {
+     "score": 6,
+     "why": "PDUFA affects all drug reviews."
+    }
+   },
+   "keywords": [
+    "PDUFA",
+    "FDA",
+    "regulatory"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "asgct-empowering-patients-2027",
+   "name": "ASGCT Empowering Patients 2027: A Cell and Gene Therapies Summit",
+   "start": "2027-03-10",
+   "end": "2027-03-11",
+   "type": "webinar",
+   "format": "online",
+   "region": "global",
+   "organiser": "ASGCT",
+   "url": "https://www.asgct.org/events-meetings/empowering-patients-2027-a-cell-and-gene-therapies-summit",
+   "free": true,
+   "summary": "Free online ASGCT summit for patients and advocates on cell and gene therapies.",
+   "rel": {
+    "cellgene": {
+     "score": 8,
+     "why": "Patient-facing cell and gene therapy education."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Patient access and care."
+    }
+   },
+   "keywords": [
+    "ASGCT",
+    "patients"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "embl-gut-microbiomes-2026",
+   "name": "EMBL: Unlocking the functional diversity of gut microbiomes",
+   "start": "2026-12-08",
+   "end": "2026-12-10",
+   "type": "conference",
+   "format": "hybrid",
+   "region": "europe",
+   "city": "Heidelberg",
+   "country": "Germany",
+   "organiser": "EMBL",
+   "url": "https://www.embl.org/about/info/course-and-conference-office/events/gmd26-01/",
+   "free": false,
+   "summary": "EMBL conference on gut microbiome function, for microbiologists and computational biologists.",
+   "rel": {
+    "healthcare": {
+     "score": 5,
+     "why": "Microbiome links to human health."
+    },
+    "tools": {
+     "score": 5,
+     "why": "Metagenomics and omics methods."
+    },
+    "agrifood": {
+     "score": 3,
+     "why": "Diet and microbiome."
+    }
+   },
+   "keywords": [
+    "microbiome",
+    "EMBL"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "embl-drug-resistance-2027",
+   "name": "EMBL Symposium: Mechanisms of drug resistance and tolerance in bacteria, fungi and cancer",
+   "start": "2027-03-09",
+   "end": "2027-03-12",
+   "type": "symposium",
+   "format": "hybrid",
+   "region": "europe",
+   "city": "Heidelberg",
+   "country": "Germany",
+   "organiser": "EMBL",
+   "url": "https://www.embl.org/about/info/course-and-conference-office/events/ees27-05/",
+   "free": false,
+   "summary": "EMBL symposium on how microbes and tumours resist drugs, for academic and industry researchers.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Drug resistance matters for antibiotic and cancer drug discovery."
+    },
+    "biosecurity": {
+     "score": 4,
+     "why": "Antimicrobial resistance as a health threat."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Clinical resistance problems."
+    }
+   },
+   "keywords": [
+    "AMR",
+    "drug resistance",
+    "EMBL"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
+  },
+  {
+   "id": "embl-ai-biology-2027",
+   "name": "EMBL Symposium: AI and biology",
+   "start": "2027-05-11",
+   "end": "2027-05-14",
+   "type": "symposium",
+   "format": "hybrid",
+   "region": "europe",
+   "city": "Heidelberg",
+   "country": "Germany",
+   "organiser": "EMBL",
+   "url": "https://www.embl.org/about/info/course-and-conference-office/events/ees27-12/",
+   "free": false,
+   "summary": "EMBL symposium on machine learning and AI in biological research, for life scientists and computational researchers.",
+   "rel": {
+    "ai": {
+     "score": 9,
+     "why": "AI applied to biology is the theme."
+    },
+    "tools": {
+     "score": 5,
+     "why": "Computational and data tools for research."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Some drug discovery applications."
+    }
+   },
+   "keywords": [
+    "AI",
+    "machine learning",
+    "EMBL"
+   ],
+   "added": "2026-11-30",
+   "checked": "2026-11-30"
   }
  ]
 }

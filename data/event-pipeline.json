@@ -1,112 +1,10 @@
 {
  "about": "Working file for the weekly event update (see UPDATING.md). Not shown in the app.",
- "updated": "2026-11-26T06:46:37Z",
+ "updated": "2026-11-30",
  "lastGapCheck": "2026-11-16",
- "lastOrganiserCheck": null,
- "leads": [
-  {
-   "name": "American Epilepsy Society Annual Meeting 2026",
-   "dates": "Dec. 4-8, 2026",
-   "city": "Denver",
-   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=33947",
-   "source": "Korea Biomedical Review",
-   "added": "2026-11-23"
-  },
-  {
-   "name": "AD/PD 2027 (International Conference on Alzheimer's and Parkinson's Diseases)",
-   "dates": "March 16-20, 2027",
-   "city": "Barcelona",
-   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=33955",
-   "source": "Korea Biomedical Review",
-   "added": "2026-11-23"
-  },
-  {
-   "name": "San Antonio Breast Cancer Symposium (SABCS) 2026",
-   "dates": "December 8-11, 2026",
-   "city": "San Antonio",
-   "url": "https://www.prnewswire.com/news-releases/lilly-highlights-strength-of-breast-cancer-portfolio-with-new-data-across-validated-drivers-of-hormone-receptor-positive-disease-at-the-2026-san-antonio-breast-cancer-symposium-302948353.html",
-   "source": "PR Newswire",
-   "added": "2026-11-24"
-  },
-  {
-   "name": "RSNA 2026 Annual Meeting",
-   "dates": "November 29 - December 2, 2026",
-   "city": "Chicago",
-   "url": "https://www.prnewswire.com/news-releases/ferrum-health-selected-as-enterprise-imaging-ai-partner-for-allegheny-health-network-part-of-highmark-health-302948541.html",
-   "source": "PR Newswire",
-   "added": "2026-11-24"
-  },
-  {
-   "name": "Boehringer Ingelheim Korea - KHIDI oncology partnering day",
-   "dates": "February 2027",
-   "city": "Seoul",
-   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=33994",
-   "source": "Korea Biomedical Review",
-   "added": "2026-11-26"
-  }
- ],
- "candidates": [
-  {
-   "name": "Heart Attack & Stroke Risk Detectable Decades Before Diagnosis",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "url": "https://www.labroots.com/trending/nocat/31456/heart-attack-stroke-risk-detectable-decades-diagnosis",
-   "city": "",
-   "country": "",
-   "online": false,
-   "guessed": true,
-   "source": "Labroots virtual events",
-   "seen": "2026-11-29"
-  },
-  {
-   "name": "Nanoplastics Linked to Colorectal Cancer in New Study",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "url": "https://www.labroots.com/trending/nocat/31411/nanoplastics-linked-colorectal-cancer-study",
-   "city": "",
-   "country": "",
-   "online": false,
-   "guessed": true,
-   "source": "Labroots virtual events",
-   "seen": "2026-11-29"
-  },
-  {
-   "name": "Early Research May Lead to New Autism Treatment",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "url": "https://www.labroots.com/trending/nocat/31404/research-lead-autism-treatment",
-   "city": "",
-   "country": "",
-   "online": false,
-   "guessed": true,
-   "source": "Labroots virtual events",
-   "seen": "2026-11-29"
-  },
-  {
-   "name": "Marijuana Use May Raise Stroke & Cardiovascular Disease Risk",
-   "start": "2026-11-29",
-   "end": "2026-11-29",
-   "url": "https://www.labroots.com/trending/nocat/31417/marijuana-raise-stroke-cardiovascular-disease-risk",
-   "city": "",
-   "country": "",
-   "online": false,
-   "guessed": true,
-   "source": "Labroots virtual events",
-   "seen": "2026-11-29"
-  },
-  {
-   "name": "ELIXIR STEERS Policy Еvent 2027",
-   "start": "2027-01-12",
-   "end": "2027-01-12",
-   "url": "https://www.eurosciencejobs.com/conferences/2845/elixir_steers_policy_vent_2027",
-   "city": "",
-   "country": "",
-   "online": false,
-   "guessed": true,
-   "source": "EuroScienceJobs conferences",
-   "seen": "2026-11-29"
-  }
- ],
+ "lastOrganiserCheck": "2026-11-30",
+ "leads": [],
+ "candidates": [],
  "dismissed": [
   {
    "name": "Novel Mechanism of Wound Healing Helps Tumors Evade Immunity",
@@ -283,6 +181,30 @@
   {
    "name": "RNA Leaders Europe - Shaping the Future of RNA Innovation Through Strategic Partnerships",
    "reason": "no official dates readable yet; on watch list"
+  },
+  {
+   "name": "Heart Attack & Stroke Risk Detectable Decades Before Diagnosis",
+   "reason": "news article, not an event"
+  },
+  {
+   "name": "Nanoplastics Linked to Colorectal Cancer in New Study",
+   "reason": "news article, not an event"
+  },
+  {
+   "name": "Early Research May Lead to New Autism Treatment",
+   "reason": "news article, not an event"
+  },
+  {
+   "name": "Marijuana Use May Raise Stroke & Cardiovascular Disease Risk",
+   "reason": "news article, not an event"
+  },
+  {
+   "name": "ELIXIR STEERS Policy Еvent 2027",
+   "reason": "small EU project policy meeting, too small"
+  },
+  {
+   "name": "Bisnow Boston Biotech Summit",
+   "reason": "commercial real-estate breakfast, not biotech"
   }
  ],
  "organisers": [
@@ -303,7 +225,9 @@
   {
    "name": "Informa Markets: CPHI",
    "url": "https://www.cphi.com/",
-   "kind": "trade shows"
+   "kind": "trade shows",
+   "checked": "2026-11-30",
+   "note": "+8 (Pharmapack Europe/Asia, CPHI Americas, Korea, SEA, Spain, India 2027)"
   },
   {
    "name": "Oxford Global",
@@ -378,47 +302,65 @@
   {
    "name": "Demy-Colton (Biotech Showcase)",
    "url": "https://biotechshowcase.com/",
-   "kind": "investor"
+   "kind": "investor",
+   "checked": "2026-11-30",
+   "note": "site blocks fetch; Biotech Showcase 2027 already listed"
   },
   {
    "name": "Easyfairs",
    "url": "https://www.easyfairs.com/",
-   "kind": "trade shows"
+   "kind": "trade shows",
+   "checked": "2026-11-30",
+   "note": "calendar JS-only; Lab Innovations 2027 added via its own site"
   },
   {
    "name": "Messe Basel (MCH Group)",
    "url": "https://www.messe-basel.com/",
-   "kind": "venue"
+   "kind": "venue",
+   "checked": "2026-11-30",
+   "note": "+1 (Chemspec Europe); DIA Europe, Fierce Pharma Week already listed"
   },
   {
    "name": "Messe Frankfurt / DECHEMA (ACHEMA)",
    "url": "https://www.achema.de/",
-   "kind": "trade shows"
+   "kind": "trade shows",
+   "checked": "2026-11-30",
+   "note": "+1 (ACHEMA Middle East)"
   },
   {
    "name": "Messe München (analytica)",
    "url": "https://analytica.de/",
-   "kind": "trade shows"
+   "kind": "trade shows",
+   "checked": "2026-11-30",
+   "note": "+4 (analytica 2028, USA, China, Lab India)"
   },
   {
    "name": "Messe Düsseldorf (MEDICA, COMPAMED)",
    "url": "https://www.medica-tradefair.com/",
-   "kind": "trade shows"
+   "kind": "trade shows",
+   "checked": "2026-11-30",
+   "note": "+2 (MEDICA, COMPAMED 2027)"
   },
   {
    "name": "ExCeL London",
    "url": "https://www.excel.london/whats-on",
-   "kind": "venue"
+   "kind": "venue",
+   "checked": "2026-11-30",
+   "note": "0 new (Festival of Genomics listed); list only runs to Sep 2027"
   },
   {
    "name": "RAI Amsterdam",
    "url": "https://www.rai.nl/en/",
-   "kind": "venue"
+   "kind": "venue",
+   "checked": "2026-11-30",
+   "note": "calendar JS-only"
   },
   {
    "name": "Labroots",
    "url": "https://www.labroots.com/virtual-events",
-   "kind": "webinars/online"
+   "kind": "webinars/online",
+   "checked": "2026-11-30",
+   "note": "no dated events past Nov 2026 on list page"
   },
   {
    "name": "Keystone Symposia",
@@ -444,12 +386,16 @@
   {
    "name": "EMBL / EMBO events",
    "url": "https://www.embl.org/events/",
-   "kind": "symposia"
+   "kind": "symposia",
+   "checked": "2026-11-30",
+   "note": "+3 (gut microbiomes, drug resistance, AI and biology); many academic courses skipped"
   },
   {
    "name": "Wellcome Connecting Science",
    "url": "https://coursesandconferences.wellcomeconnectingscience.org/",
-   "kind": "symposia"
+   "kind": "symposia",
+   "checked": "2026-11-30",
+   "note": "0 added: listing gives no venue (AI x BIO Jun 2027, Organoids Sep 2027 worth checking)"
   },
   {
    "name": "SLAS",
@@ -461,12 +407,16 @@
   {
    "name": "ISCT",
    "url": "https://www.isctglobal.org/",
-   "kind": "conferences"
+   "kind": "conferences",
+   "checked": "2026-11-30",
+   "note": "0 new (ISCT 2027 listed; 2028 no dates)"
   },
   {
    "name": "ASGCT",
    "url": "https://www.asgct.org/",
-   "kind": "conferences"
+   "kind": "conferences",
+   "checked": "2026-11-30",
+   "note": "+3 online events; annual meeting dates fixed to 3-7 May 2027"
   },
   {
    "name": "Alliance for Regenerative Medicine",
@@ -534,7 +484,9 @@
   {
    "name": "Jefferies / JPMorgan healthcare (investor weeks)",
    "url": "https://www.jpmorgan.com/about-us/events-conferences/health-care-conference",
-   "kind": "investor"
+   "kind": "investor",
+   "checked": "2026-11-30",
+   "note": "0 new (JPM 2027 listed)"
   },
   {
    "name": "IMAPAC",
@@ -591,7 +543,7 @@
    "lastStart": "2026-11-04",
    "lastId": "advanced-therapies-usa-2026",
    "url": "https://www.terrapinn.com/congress/advanced-therapies-usa",
-   "nextKnown": false
+   "nextKnown": true
   },
   {
    "series": "Advanced Therapies Week",
@@ -792,7 +744,7 @@
    "lastStart": "2026-11-09",
    "lastId": "biomanufacturing-world-summit-2026",
    "url": "https://executiveplatforms.com/bmws/",
-   "nextKnown": false
+   "nextKnown": true
   },
   {
    "series": "Biopharma Asia Pacific Conference, Exhibition & Awards",
@@ -840,7 +792,7 @@
    "lastStart": "2026-11-17",
    "lastId": "bioprocessuk-2026",
    "url": "https://bioindustry.org/events/our-events/bioprocessuk.html",
-   "nextKnown": false
+   "nextKnown": true
   },
   {
    "series": "Biotech Showcase",
@@ -912,7 +864,7 @@
    "lastStart": "2026-11-16",
    "lastId": "compamed-2026",
    "url": "https://www.compamed-tradefair.com/",
-   "nextKnown": false
+   "nextKnown": true
   },
   {
    "series": "CPHI & PMEC China",
@@ -928,7 +880,7 @@
    "lastStart": "2026-11-23",
    "lastId": "cphi-india-2026",
    "url": "https://www.cphi.com/india/",
-   "nextKnown": false
+   "nextKnown": true
   },
   {
    "series": "CPHI Frankfurt",
@@ -1048,7 +1000,7 @@
    "lastStart": "2026-11-17",
    "lastId": "fi-europe-2026",
    "url": "https://figlobal.com/europe",
-   "nextKnown": false
+   "nextKnown": true
   },
   {
    "series": "Food Sciences & Technology Conference : Precision Fermentation for Future Foods",
@@ -1080,7 +1032,7 @@
    "lastStart": "2026-11-04",
    "lastId": "fpp-cms-amsterdam-2026",
    "url": "https://futureofproteinproduction.com",
-   "nextKnown": false
+   "nextKnown": true
   },
   {
    "series": "HLTH USA",
@@ -1144,7 +1096,7 @@
    "lastStart": "2026-11-04",
    "lastId": "lab-innovations-2026",
    "url": "https://www.lab-innovations.com/",
-   "nextKnown": false
+   "nextKnown": true
   },
   {
    "series": "Laboratory Automation Virtual Event Series",
@@ -1176,7 +1128,7 @@
    "lastStart": "2026-11-16",
    "lastId": "medica-2026",
    "url": "https://www.medica-tradefair.com/",
-   "nextKnown": false,
+   "nextKnown": true,
    "note": "Team France Export lists MEDICA/COMPAMED 2027 as 15-18 Nov 2027; official site not yet showing 2027 dates (2026-11-09)."
   },
   {
@@ -1766,7 +1718,7 @@
    "lastYear": 2027,
    "lastStart": "2027-11-14",
    "lastId": "rsna-2027",
-   "url": "https://www.rsna.org/annual-meeting/future-and-past-meetings",
+   "url": "https://www.rsna.org/annual-meeting",
    "nextKnown": false
   },
   {
@@ -2039,7 +1991,8 @@
    "lastStart": "2026-09-15",
    "lastId": null,
    "url": "https://car-tcr-summit.com/",
-   "nextKnown": false
+   "nextKnown": false,
+   "note": "returning 8-9 Sep 2027, city not yet stated"
   },
   {
    "series": "World Bispecific Summit US",
@@ -2059,9 +2012,9 @@
   },
   {
    "series": "Microbiome AgBioTech Summit",
-   "lastYear": 2026,
-   "lastStart": "2026-06-08",
-   "lastId": null,
+   "lastYear": 2027,
+   "lastStart": "2027-03-30",
+   "lastId": "microbiome-agbiotech-2027",
    "url": "https://microbiome-agbiotech.com/",
    "nextKnown": false
   },
@@ -2119,7 +2072,7 @@
    "lastStart": "2026-11-11",
    "lastId": null,
    "url": "https://med-tech.world/",
-   "nextKnown": false
+   "nextKnown": true
   },
   {
    "series": "BioSupply Chain Asia",
@@ -2207,7 +2160,8 @@
    "lastStart": "2026-03-10",
    "lastId": null,
    "url": "https://www.bioprocessingeurope.com/",
-   "nextKnown": false
+   "nextKnown": false,
+   "note": "provisionally 5-7 Oct 2027 Barcelona (Biocat); not yet on official site"
   },
   {
    "series": "Precision Med TRI-CON",
@@ -2228,9 +2182,9 @@
   {
    "series": "BioJapan",
    "lastYear": 2026,
-   "lastStart": null,
+   "lastStart": "2026-10-07",
    "lastId": null,
-   "url": "https://jcd-expo.jp/en/",
+   "url": "https://www.jetro.go.jp/en/database/j-messe/tradefair/detail/158622",
    "nextKnown": false
   },
   {
@@ -2271,7 +2225,7 @@
    "lastStart": "2026-11-14",
    "lastId": null,
    "url": "https://obesityweek.org/",
-   "nextKnown": false
+   "nextKnown": true
   },
   {
    "series": "Long COVID International Conference",
@@ -2326,7 +2280,7 @@
    "lastYear": 2026,
    "lastStart": null,
    "lastId": null,
-   "url": "https://www.danskindustri.dk/",
+   "url": "https://www.danskindustri.dk/brancher/di-lifescience/",
    "nextKnown": false
   },
   {
@@ -2560,6 +2514,179 @@
    "lastId": "usda-biosafety-symposium-2027",
    "url": "https://absa.org/event/usda-ars-9th-international-biosafety-biocontainment-symposium-strengthening-biorisk-management-across-fields-farms-and-frontiers/",
    "nextKnown": false
+  },
+  {
+   "series": "AES Annual Meeting",
+   "lastYear": 2026,
+   "lastStart": "2026-12-04",
+   "lastId": "aes-2026",
+   "url": "https://aesnet.org/AES-annual-meeting",
+   "nextKnown": false
+  },
+  {
+   "series": "AD/PD Conference",
+   "lastYear": 2027,
+   "lastStart": "2027-03-16",
+   "lastId": "adpd-2027",
+   "url": "https://adpd.kenes.com/",
+   "nextKnown": false
+  },
+  {
+   "series": "San Antonio Breast Cancer Symposium",
+   "lastYear": 2026,
+   "lastStart": "2026-12-08",
+   "lastId": "sabcs-2026",
+   "url": "https://www.aacr.org/meeting/san-antonio-breast-cancer-symposium-2026/",
+   "nextKnown": false
+  },
+  {
+   "series": "ISCB UK",
+   "lastYear": 2027,
+   "lastStart": "2027-04-20",
+   "lastId": "iscb-uk-2027",
+   "url": "https://www.iscb.org/uk2027",
+   "nextKnown": false
+  },
+  {
+   "series": "NAPB Annual Meeting",
+   "lastYear": 2027,
+   "lastStart": "2027-08-01",
+   "lastId": "napb-2027",
+   "url": "https://napbannualmeeting.org/",
+   "nextKnown": false
+  },
+  {
+   "series": "LSX Nordic Congress",
+   "lastYear": 2027,
+   "lastStart": "2027-05-13",
+   "lastId": "lsx-nordic-2027",
+   "url": "https://informaconnect.com/lsx-nordic-congress/",
+   "nextKnown": false
+  },
+  {
+   "series": "Pharmapack Europe",
+   "lastYear": 2027,
+   "lastStart": "2027-01-27",
+   "lastId": "pharmapack-europe-2027",
+   "url": "https://www.cphi.com/",
+   "nextKnown": false
+  },
+  {
+   "series": "CPHI Americas",
+   "lastYear": 2027,
+   "lastStart": "2027-05-25",
+   "lastId": "cphi-americas-2027",
+   "url": "https://www.cphi.com/",
+   "nextKnown": false
+  },
+  {
+   "series": "CPHI Korea",
+   "lastYear": 2027,
+   "lastStart": "2027-08-24",
+   "lastId": "cphi-korea-2027",
+   "url": "https://www.cphi.com/",
+   "nextKnown": false
+  },
+  {
+   "series": "CPHI South East Asia",
+   "lastYear": 2027,
+   "lastStart": "2027-07-13",
+   "lastId": "cphi-sea-2027",
+   "url": "https://www.cphi.com/",
+   "nextKnown": false
+  },
+  {
+   "series": "CPHI Spain",
+   "lastYear": 2027,
+   "lastStart": "2027-06-01",
+   "lastId": "cphi-spain-2027",
+   "url": "https://www.cphi.com/spain/",
+   "nextKnown": false
+  },
+  {
+   "series": "Pharmapack Asia",
+   "lastYear": 2027,
+   "lastStart": "2027-09-06",
+   "lastId": "pharmapack-asia-2027",
+   "url": "https://www.pharmapackasia.com",
+   "nextKnown": false
+  },
+  {
+   "series": "analytica (Munich)",
+   "lastYear": 2028,
+   "lastStart": "2028-04-25",
+   "lastId": "analytica-2028",
+   "url": "https://analytica.de/de/muenchen/",
+   "nextKnown": false
+  },
+  {
+   "series": "analytica USA",
+   "lastYear": 2027,
+   "lastStart": "2027-11-02",
+   "lastId": "analytica-usa-2027",
+   "url": "https://analytica-us.com/en/",
+   "nextKnown": false
+  },
+  {
+   "series": "analytica China",
+   "lastYear": 2027,
+   "lastStart": "2027-11-03",
+   "lastId": "analytica-china-2027",
+   "url": "https://analyticachina.com.cn/en-us/",
+   "nextKnown": false
+  },
+  {
+   "series": "analytica Lab India",
+   "lastYear": 2027,
+   "lastStart": "2027-04-21",
+   "lastId": "analytica-lab-india-2027",
+   "url": "https://analyticalabindia.com/",
+   "nextKnown": false
+  },
+  {
+   "series": "ACHEMA Middle East",
+   "lastYear": 2027,
+   "lastStart": "2027-10-11",
+   "lastId": "achema-middle-east-2027",
+   "url": "https://www.achema.de/en/the-achema/achema-middle-east",
+   "nextKnown": false
+  },
+  {
+   "series": "Chemspec Europe",
+   "lastYear": 2027,
+   "lastStart": "2027-05-24",
+   "lastId": "chemspec-europe-2027",
+   "url": "https://www.chemspeceurope.com/",
+   "nextKnown": false
+  },
+  {
+   "series": "Boehringer Ingelheim Korea - KHIDI oncology partnering day",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=33994",
+   "nextKnown": false
+  },
+  {
+   "series": "IBioIC Annual Conference",
+   "url": "https://ibioicconference.com/",
+   "nextKnown": false,
+   "lastStart": "2026-03-10"
+  },
+  {
+   "series": "IFIB International Forum on Industrial Biotechnology and Bioeconomy",
+   "url": "https://www.ifib.bio/",
+   "nextKnown": false,
+   "lastStart": "2026-10-01"
+  },
+  {
+   "series": "CRISPR AgBio Congress",
+   "url": "https://crispr-agbio-congress.com/",
+   "nextKnown": false,
+   "lastStart": "2026-03-23"
+  },
+  {
+   "series": "Applied Synthetic Biology in Europe (ASBE)",
+   "url": "https://synbioeurope.efbiotechnology.org/",
+   "nextKnown": false,
+   "lastStart": "2026-11-04"
   }
  ],
  "lastListingScan": "2026-11-29",
