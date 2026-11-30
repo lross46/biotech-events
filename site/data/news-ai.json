@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T06:41:34Z",
+ "updated": "2026-11-30T13:41:48Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
-  "date": "2026-11-30T06:41:34Z",
+  "date": "2026-11-30T13:41:48Z",
   "points": [
    {
     "sec": "results",
@@ -24,10 +24,11 @@
    },
    {
     "sec": "approvals",
-    "text": "Asia led. China's NMPA approved Onconic's acid blocker Jaqbo (zastaprazan) for erosive GERD through licensee Livzon, triggering a $5 million milestone, and Vietnam approved HK inno.N's rival K-CAB, its sixth Southeast Asian market. RSNA 2026 opened in Chicago with device news: Nanovision showed what it calls the first commercial phased-array CT, cleared in China, ScreenPoint's mammography risk tool TRI5 awaits FDA 510(k), and Philips expects FDA clearance of a helium-free 3T MRI around March 2027. Last week's FDA delay on Vertex's povetacicept remains the main pending US decision.",
+    "text": "Asia led. China's NMPA approved Onconic's acid blocker Jaqbo (zastaprazan) for erosive GERD through licensee Livzon, triggering a $5 million milestone, and Vietnam approved HK inno.N's rival K-CAB, its sixth Southeast Asian market. RSNA 2026 opened in Chicago with device news: Nanovision showed what it calls the first commercial phased-array CT, cleared in China, ScreenPoint's mammography risk tool TRI5 awaits FDA 510(k), and Philips expects FDA clearance of a helium-free 3T MRI around March 2027. In the US, the FDA accepted DBV Technologies’ application for the Viaskin Peanut patch in children aged 4 to 7, with a decision due 29 September 2027; it would be the only approved peanut immunotherapy for that age group. Last week's FDA delay on Vertex's povetacicept remains the main pending US decision.",
     "ids": [
      "2026-11-30-onconic-jaqbo-china-approval",
      "2026-11-30-hk-inno-n-k-cab-vietnam",
+     "99149888cbab",
      "257fc1cf493a",
      "af901706e67f",
      "2026-11-30-korean-ai-firms-rsna-2026"
@@ -61,8 +62,10 @@
    },
    {
     "sec": "biodef",
-    "text": "Quiet: no new outbreaks or biosecurity incidents were reported over the weekend; the only item was WHO's note on Jordan-Iraq lab biosafety cooperation.",
+    "text": "WHO/Europe and ECDC marked World AIDS Day with their annual report: 96,971 HIV diagnoses across the European Region in 2025, down from a rate of 16.6 to 10.8 per 100,000 since 2016, but with the east carrying most cases and 63% diagnosed late; the EU/EEA meets two of three 95-95-95 targets. Valneva won a US Defense Department order worth $53–75 million for its Japanese encephalitis vaccine. No new outbreaks were reported; WHO also noted Jordan-Iraq lab biosafety cooperation.",
     "ids": [
+     "d1701179da91",
+     "b07299e9c2bb",
      "391ecc709cc1"
     ]
    }
@@ -29877,23 +29880,7 @@
    }
   },
   "b64052a283d0": {
-   "cat": "science",
-   "imp": 5,
-   "summary": "Illumina says its AI lab won the 2026 Virtual Cell Challenge run by the Arc Institute, beating about 1,500 competitors at predicting how unseen cell lines respond to gene knockdowns. The entry used its Billion Cell Atlas of CRISPR perturbations across more than 200 cell lines and a new algorithm, CellularAI, which it released as open source the same day.",
-   "rel": {
-    "ai": {
-     "score": 7,
-     "why": "A leading result in predicting cell responses with AI 'virtual cell' models."
-    },
-    "tools": {
-     "score": 6,
-     "why": "Showcases a large perturbation dataset from a major sequencing company."
-    },
-    "pharma": {
-     "score": 3,
-     "why": "Virtual cell models aim to speed target discovery."
-    }
-   }
+   "dup": "712f139571bd"
   },
   "f17afb070bb8": {
    "cat": "policy",
@@ -33857,39 +33844,6 @@
     }
    }
   },
-  "e76cde0fccb3": {
-   "drop": true
-  },
-  "627c2f8070d6": {
-   "drop": true
-  },
-  "07f21725217d": {
-   "drop": true
-  },
-  "b261d9381863": {
-   "drop": true
-  },
-  "33447ee16cb5": {
-   "drop": true
-  },
-  "ccc14dfa7ecf": {
-   "drop": true
-  },
-  "bb9d8b8ec19c": {
-   "drop": true
-  },
-  "4e43af49351c": {
-   "drop": true
-  },
-  "6895caf56282": {
-   "drop": true
-  },
-  "d23d45ec2d3a": {
-   "drop": true
-  },
-  "9f611e5c35d5": {
-   "dup": "84cd714b0375"
-  },
   "fe769e0b20e3": {
    "cat": "regulatory",
    "imp": 7,
@@ -34548,9 +34502,6 @@
      "why": "Brings DNA-computing-style circuits into living cells."
     }
    }
-  },
-  "3cbdafd91fcd": {
-   "drop": true
   },
   "35089857be09": {
    "cat": "regulatory",
@@ -35484,6 +35435,846 @@
   },
   "ed965bb933d9": {
    "drop": true
+  },
+  "34fce8a8a1ef": {
+   "dup": "1d227e306c74"
+  },
+  "62a4043cd133": {
+   "drop": true
+  },
+  "8eb0d0638506": {
+   "drop": true
+  },
+  "4ba5df44eca7": {
+   "drop": true
+  },
+  "c8a27a2a4da4": {
+   "drop": true
+  },
+  "9d83f278139f": {
+   "drop": true
+  },
+  "748118afcbed": {
+   "drop": true
+  },
+  "55541fbe83fb": {
+   "drop": true
+  },
+  "2497758c090a": {
+   "drop": true
+  },
+  "67199b17fbdb": {
+   "drop": true
+  },
+  "fa25739fd8c9": {
+   "drop": true
+  },
+  "8f9b985859bc": {
+   "drop": true
+  },
+  "4657e7b51e3e": {
+   "drop": true
+  },
+  "bc21a0e64180": {
+   "drop": true
+  },
+  "7f5448cd88b8": {
+   "drop": true
+  },
+  "3bb126e05867": {
+   "drop": true
+  },
+  "a02f92b56269": {
+   "drop": true
+  },
+  "880374658d54": {
+   "drop": true
+  },
+  "8f6feb3cc85d": {
+   "drop": true
+  },
+  "ba4e7a11a33c": {
+   "drop": true
+  },
+  "dbcefded7e8b": {
+   "drop": true
+  },
+  "357b7d6248da": {
+   "drop": true
+  },
+  "28554c4e7055": {
+   "drop": true
+  },
+  "3d3ea815955b": {
+   "drop": true
+  },
+  "d5c04bc9db37": {
+   "drop": true
+  },
+  "c77fb9a85045": {
+   "drop": true
+  },
+  "400f043d0868": {
+   "drop": true
+  },
+  "90ae09a68dbe": {
+   "drop": true
+  },
+  "cb0dd4a3327d": {
+   "drop": true
+  },
+  "5db71f2770ee": {
+   "drop": true
+  },
+  "f125678af450": {
+   "drop": true
+  },
+  "fc96063e2980": {
+   "drop": true
+  },
+  "8ebbfe45f993": {
+   "drop": true
+  },
+  "1565972466be": {
+   "dup": "45ad23b987b3"
+  },
+  "3684ffb14ec9": {
+   "dup": "7a394850a89e"
+  },
+  "7a7057420a13": {
+   "dup": "57d2f91438dc"
+  },
+  "e27513e6c3ba": {
+   "drop": true
+  },
+  "f673ea1c4408": {
+   "drop": true
+  },
+  "441a2146f94d": {
+   "dup": "6106d689463a"
+  },
+  "c9f2ae0be47f": {
+   "drop": true
+  },
+  "f0b1ac535edc": {
+   "drop": true
+  },
+  "378ea7820b7b": {
+   "drop": true
+  },
+  "9b8bb6fca945": {
+   "dup": "7033247a9022"
+  },
+  "8c222f2b2b61": {
+   "drop": true
+  },
+  "9a105d43596d": {
+   "drop": true
+  },
+  "a2e38dc6d493": {
+   "drop": true
+  },
+  "e366a93242ec": {
+   "drop": true
+  },
+  "3290ad6b9377": {
+   "drop": true
+  },
+  "1a3931999cdc": {
+   "drop": true
+  },
+  "1504754b868b": {
+   "drop": true
+  },
+  "b19e0202ed57": {
+   "dup": "fe769e0b20e3"
+  },
+  "fe552efb5eb4": {
+   "dup": "b6758698640b"
+  },
+  "63393d4f2933": {
+   "drop": true
+  },
+  "0c70a4d6402d": {
+   "dup": "f55eacedcd3f"
+  },
+  "9e0f16506d13": {
+   "dup": "2026-11-23-cms-negotiated-prices-2028"
+  },
+  "20300bbaef89": {
+   "dup": "efd7eef444b5"
+  },
+  "aa5d1ab7aa2f": {
+   "drop": true
+  },
+  "36a304ba2db1": {
+   "dup": "abdefc56b7d6"
+  },
+  "3e2c535c318e": {
+   "dup": "ecd5a9460578"
+  },
+  "f4aded391d08": {
+   "drop": true
+  },
+  "e4a1c73ad003": {
+   "drop": true
+  },
+  "3e99ca189776": {
+   "drop": true
+  },
+  "e7bf66dd53a3": {
+   "dup": "3ef489a07a8d"
+  },
+  "d804b83312aa": {
+   "dup": "e686b4e44a33"
+  },
+  "4c79422f8ae6": {
+   "drop": true
+  },
+  "4c1cb0f8234c": {
+   "drop": true
+  },
+  "e94ada18eee9": {
+   "drop": true
+  },
+  "d6a2c747b77e": {
+   "drop": true
+  },
+  "83e5d862125d": {
+   "drop": true
+  },
+  "0364c1efb93d": {
+   "drop": true
+  },
+  "4c14094a6994": {
+   "drop": true
+  },
+  "568f47576a0f": {
+   "drop": true
+  },
+  "5adc85d60cd7": {
+   "drop": true
+  },
+  "508d70c7c34e": {
+   "dup": "b25ad6cc1f05"
+  },
+  "6f5810efe492": {
+   "drop": true
+  },
+  "1bd4dba7ea88": {
+   "drop": true
+  },
+  "78dfcbf926f2": {
+   "drop": true
+  },
+  "764f5abc985e": {
+   "dup": "f4d0b5b79193"
+  },
+  "f0d12dba6473": {
+   "drop": true
+  },
+  "ce33162dc67e": {
+   "drop": true
+  },
+  "bc097550e2c2": {
+   "drop": true
+  },
+  "6eb5dc587fb3": {
+   "drop": true
+  },
+  "3bc547f2bc40": {
+   "drop": true
+  },
+  "e8a8cbfab5b9": {
+   "dup": "0f0310b9aa87"
+  },
+  "3863df2dad4f": {
+   "dup": "1b69813af09c"
+  },
+  "dcd0a9398372": {
+   "drop": true
+  },
+  "f7a0ca6f672e": {
+   "dup": "5482b601006c"
+  },
+  "e6759e6d095a": {
+   "dup": "63f8b3d9dd19"
+  },
+  "6595cc199d99": {
+   "drop": true
+  },
+  "881a7b2eb8bf": {
+   "drop": true
+  },
+  "8ef80a22de35": {
+   "drop": true
+  },
+  "03d0e64b6457": {
+   "dup": "825e070bb2f8"
+  },
+  "a9d1e324ac71": {
+   "drop": true
+  },
+  "666e986c74ad": {
+   "dup": "e686b4e44a33"
+  },
+  "64a5544f102d": {
+   "dup": "e686b4e44a33"
+  },
+  "4b9f7391ad67": {
+   "dup": "e686b4e44a33"
+  },
+  "2ce6cf59a503": {
+   "drop": true
+  },
+  "063432e61894": {
+   "drop": true
+  },
+  "491caa6d13b4": {
+   "dup": "1d227e306c74"
+  },
+  "427db492e630": {
+   "dup": "3f4fba47b43f"
+  },
+  "6bc292900158": {
+   "dup": "979f2cdfe213"
+  },
+  "e14d61d760d7": {
+   "drop": true
+  },
+  "41105c51cda1": {
+   "dup": "979f2cdfe213"
+  },
+  "dac2a8196bfb": {
+   "drop": true
+  },
+  "ebc94fda6110": {
+   "drop": true
+  },
+  "94e901923161": {
+   "dup": "e686b4e44a33"
+  },
+  "9630e640f37f": {
+   "drop": true
+  },
+  "caa88a34c27d": {
+   "drop": true
+  },
+  "ee778fe7aaff": {
+   "drop": true
+  },
+  "6a9f70dd6e77": {
+   "dup": "e686b4e44a33"
+  },
+  "ab4857cda25f": {
+   "drop": true
+  },
+  "032da4bcd98e": {
+   "drop": true
+  },
+  "5f898b161db3": {
+   "dup": "2026-11-23-cms-negotiated-prices-2028"
+  },
+  "8a1a1c2fbf81": {
+   "dup": "6f0b69c863c4"
+  },
+  "9298da5d93ae": {
+   "drop": true
+  },
+  "7b7087c423e0": {
+   "dup": "1d227e306c74"
+  },
+  "f71f279d1909": {
+   "dup": "979f2cdfe213"
+  },
+  "263a3f3caf04": {
+   "drop": true
+  },
+  "976e6e475b99": {
+   "dup": "ab5869ce7dde"
+  },
+  "267662145bbc": {
+   "dup": "80b54054d2b5"
+  },
+  "d955e170eb15": {
+   "dup": "0f72ebb7fb82"
+  },
+  "0714e07ec9b8": {
+   "dup": "bc823937dab7"
+  },
+  "97139d895214": {
+   "drop": true
+  },
+  "39d646e1f805": {
+   "drop": true
+  },
+  "ec064b182e6e": {
+   "drop": true
+  },
+  "794342d38870": {
+   "dup": "84cd714b0375"
+  },
+  "6133b93283ea": {
+   "drop": true
+  },
+  "b1ef7c26ae0e": {
+   "drop": true
+  },
+  "32ae5ed0e522": {
+   "drop": true
+  },
+  "6a5a93a49d5c": {
+   "drop": true
+  },
+  "0ab7f70e16c8": {
+   "drop": true
+  },
+  "b4faeccc0a3b": {
+   "drop": true
+  },
+  "ac581d0dc72e": {
+   "drop": true
+  },
+  "900db8730271": {
+   "drop": true
+  },
+  "a9f672b4d736": {
+   "drop": true
+  },
+  "e6b4cba648b7": {
+   "drop": true
+  },
+  "36eecef30aed": {
+   "dup": "87767322f59f"
+  },
+  "4561c5b354f2": {
+   "drop": true
+  },
+  "9d4d3a1f22a7": {
+   "drop": true
+  },
+  "7a75a19a8a1f": {
+   "drop": true
+  },
+  "4709dbe21e48": {
+   "drop": true
+  },
+  "ce43626e7626": {
+   "dup": "68110f7dd02f"
+  },
+  "93aa0cf86ec7": {
+   "drop": true
+  },
+  "dd28de888c59": {
+   "drop": true
+  },
+  "3d94e8dac93e": {
+   "drop": true
+  },
+  "300cc615e318": {
+   "drop": true
+  },
+  "bf86288b5bd7": {
+   "drop": true
+  },
+  "f75660b0eba2": {
+   "drop": true
+  },
+  "73c78aa6eff9": {
+   "drop": true
+  },
+  "e1be469f1156": {
+   "drop": true
+  },
+  "b7603e2873d1": {
+   "drop": true
+  },
+  "e976d78ff5fb": {
+   "drop": true
+  },
+  "bf41f0a6347c": {
+   "drop": true
+  },
+  "3c2e55f07dfe": {
+   "drop": true
+  },
+  "843785d32d84": {
+   "drop": true
+  },
+  "a836c0e24b4b": {
+   "dup": "2d75e27c9a10"
+  },
+  "cf8630d40b0b": {
+   "drop": true
+  },
+  "e1784aa1cbbb": {
+   "drop": true
+  },
+  "9010867c084c": {
+   "drop": true
+  },
+  "1b2183e27892": {
+   "drop": true
+  },
+  "6eabb660cadf": {
+   "drop": true
+  },
+  "fa0dceed502f": {
+   "drop": true
+  },
+  "2c9478fe9756": {
+   "dup": "e686b4e44a33"
+  },
+  "00a71efff1c2": {
+   "dup": "2026-11-30-hk-inno-n-k-cab-vietnam"
+  },
+  "135716688be2": {
+   "dup": "2026-11-30-onconic-jaqbo-china-approval"
+  },
+  "99bb9a58bede": {
+   "dup": "2026-11-30-snuh-harvard-quantum-dots-glioblastoma"
+  },
+  "aafbefd552c9": {
+   "dup": "2026-11-30-korean-ai-firms-rsna-2026"
+  },
+  "9fe1a4a62d01": {
+   "dup": "2026-11-30-celltrion-suzhou-open-innovation-centre"
+  },
+  "ad88135028b5": {
+   "dup": "d1701179da91"
+  },
+  "bd1ce4ecb00e": {
+   "drop": true
+  },
+  "2efb3988e5f3": {
+   "drop": true
+  },
+  "cd2850b19eb0": {
+   "drop": true
+  },
+  "55a529c8debd": {
+   "drop": true
+  },
+  "cdf3fdd81065": {
+   "drop": true
+  },
+  "37c53ecd7705": {
+   "drop": true
+  },
+  "e3b9d7d4610c": {
+   "drop": true
+  },
+  "4fb617c879c5": {
+   "drop": true
+  },
+  "14c5137aa6e6": {
+   "drop": true
+  },
+  "61c7c1f0101b": {
+   "drop": true
+  },
+  "99149888cbab": {
+   "cat": "regulatory",
+   "imp": 6,
+   "summary": "DBV Technologies says the FDA has accepted its Biologics License Application for the Viaskin Peanut patch in children aged 4 to 7 with peanut allergy, under standard review with a PDUFA target date of 29 September 2027. If approved, it would be the only FDA-approved peanut immunotherapy for that age group; the company cites peanut allergy in about 1 in 50 US children. The FDA's Day 74 letter is the next step.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "A first epicutaneous immunotherapy for young children with peanut allergy heads to an FDA decision."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Would add a treatment option for a common childhood food allergy."
+    }
+   }
+  },
+  "b07299e9c2bb": {
+   "cat": "contracts",
+   "imp": 5,
+   "summary": "Valneva says the US Department of Defense signed a new contract for its Japanese encephalitis vaccine IXIARO worth at least $53 million and up to $75 million over 18 months, effective immediately. Substantial shipments are expected in December 2026, and Valneva reaffirmed 2026 product sales guidance of €135–150 million.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "A sizeable government order underpins a travel-vaccine maker's revenue."
+    },
+    "defence": {
+     "score": 5,
+     "why": "Supplies a vaccine used to protect deployed US troops."
+    },
+    "biosecurity": {
+     "score": 3,
+     "why": "Government stockpiling of a vaccine against a mosquito-borne virus."
+    }
+   }
+  },
+  "d1701179da91": {
+   "cat": "other",
+   "imp": 6,
+   "summary": "WHO/Europe and ECDC's annual HIV surveillance report counts 96,971 diagnoses across the WHO European Region in 2025, 10.8 per 100,000, down from 16.6 in 2016. The EU/EEA recorded 23,591 (5.2 per 100,000) and meets two of the three 95-95-95 targets, with diagnosis at 93%. The eastern subregion carries most cases (60,890, 23.7 per 100,000) and 63% are diagnosed late, so the agencies call for responses tailored to each subregion, including same-day treatment and wider PrEP.",
+   "rel": {
+    "healthcare": {
+     "score": 7,
+     "why": "Sets the picture of HIV testing and treatment gaps across Europe."
+    },
+    "biosecurity": {
+     "score": 6,
+     "why": "Official infectious-disease surveillance showing where transmission is still concentrated."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Points to demand for wider PrEP and earlier treatment."
+    }
+   }
+  },
+  "712f139571bd": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "The Scientist explains how Illumina's four-person team won the second Arc Institute Virtual Cell Challenge and its $100,000 prize with its CellularAI model. Teams had to predict CRISPRi knockdown effects for 300 genes across three cell lines with almost no public data; Illumina scored 0.44 against 0.31–0.34 for the next six teams, including Xaira and Flowstate. Illumina's Billion Cell Atlas of Perturb-seq data is expected to reach a billion cells early next year.",
+   "rel": {
+    "ai": {
+     "score": 7,
+     "why": "A public benchmark of AI models that predict cell responses to gene perturbation."
+    },
+    "tools": {
+     "score": 6,
+     "why": "Shows the value of Illumina's large Perturb-seq dataset as a platform."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Virtual cell models aim to speed target discovery."
+    }
+   }
+  },
+  "d9bfe554c90b": {
+   "cat": "other",
+   "imp": 3,
+   "summary": "Korea Biomedical Review profiles proton therapy at Korea's National Cancer Center, which brought the treatment to the country two decades ago when patients travelled to the US or Japan for it. The centre's focus is now on building evidence on which patients benefit most and how best to treat them.",
+   "rel": {
+    "healthcare": {
+     "score": 5,
+     "why": "Covers how a national cancer centre is refining the use of proton therapy."
+    },
+    "meddevices": {
+     "score": 4,
+     "why": "Proton therapy is a high-cost radiotherapy technology."
+    }
+   }
+  },
+  "43295082585f": {
+   "cat": "other",
+   "imp": 4,
+   "summary": "Samyang Biopharm is developing a dual-RNA therapy for cystic fibrosis meant to restore function of the key CFTR protein regardless of the patient's mutation, which could help patients who do not benefit from existing modulators. Only the headline and opening were available; development stage was not stated.",
+   "rel": {
+    "cellgene": {
+     "score": 5,
+     "why": "An RNA medicine approach aimed at mutation-agnostic treatment of a genetic disease."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "Targets the CF patients left out by current CFTR modulators."
+    }
+   }
+  },
+  "c5adbb9d19fe": {
+   "cat": "regulatory",
+   "imp": 3,
+   "summary": "Korea's Ministry of Food and Drug Safety granted orphan drug designation to LucasBio's investigational T-cell therapy for BK virus-associated haemorrhagic cystitis, a potentially serious complication after stem cell transplantation.",
+   "rel": {
+    "cellgene": {
+     "score": 6,
+     "why": "Regulatory step for a virus-specific T-cell therapy."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Orphan status gives a small Korean developer regulatory incentives."
+    }
+   }
+  },
+  "fc36817e83ac": {
+   "cat": "other",
+   "imp": 4,
+   "summary": "BioSpace looks at Incyte and Revolution Medicines competing head to head with KRAS-targeted drugs in pancreatic cancer while other developers close in. Only the headline was available for this summary.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Competitive picture in one of oncology's most watched drug classes."
+    }
+   }
+  },
+  "5a18ae14c53d": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "The Scientist reports on how open competitions are giving AI drug discovery a reality check by testing models on blind benchmarks. Only the headline was available for this summary.",
+   "rel": {
+    "ai": {
+     "score": 6,
+     "why": "Independent benchmarking of AI drug-discovery claims."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Shapes how much weight drug developers put on AI predictions."
+    }
+   }
+  },
+  "63dd698e0ec3": {
+   "cat": "clinical",
+   "imp": 3,
+   "summary": "Abbisko Therapeutics says the first patient was dosed in the dose-expansion stage of a phase 2 study combining its oral PD-L1 inhibitor ABSK043 (lumipodlin) with Allist's oral KRAS G12C inhibitor glecirasib, a chemotherapy-free regimen for first-line KRAS G12C-mutated, PD-L1-positive non-small cell lung cancer. Enrolment size and readout timing were not disclosed.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Tests an all-oral immunotherapy plus KRAS combination in first-line lung cancer."
+    }
+   }
+  },
+  "b2b894b921e9": {
+   "cat": "clinical",
+   "imp": 3,
+   "summary": "Paulex Bio says the first participants were dosed in its phase 1/2a trial in Australia of PAL-119, an oral DYRK1A inhibitor and PKA agonist meant to regenerate insulin-producing beta cells in type 1 and type 2 diabetes. Phase 1 covers healthy volunteers; the randomised, placebo-controlled phase 2a in adults with diabetes will use the doses chosen. The primary endpoint is safety and tolerability.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "An early test of a beta-cell regeneration drug for diabetes."
+    }
+   }
+  },
+  "b890b6ce1e22": {
+   "cat": "other",
+   "imp": 3,
+   "summary": "Korea's Innovo Therapeutics says it aims to cover most of its R&D costs from its own business revenue by 2030. Only the headline was available for this summary.",
+   "rel": {
+    "pharma": {
+     "score": 3,
+     "why": "Funding strategy of a small Korean drug developer."
+    },
+    "investment": {
+     "score": 3,
+     "why": "Less reliance on outside capital for R&D."
+    }
+   }
+  },
+  "66740861c05c": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "HKUST researchers report in Nature Communications a new organelle, the 'dracosphera', in the deep-sea mollusc Chaetoderma shenloong: a 10–15 micrometre sphere with more than 20 membrane layers housing on average over 1,600 sulfur-oxidising bacterial symbionts per host cell. Its proposed role in regulating oxygen supply to the bacteria is still a hypothesis.",
+   "rel": {
+    "synbio": {
+     "score": 3,
+     "why": "A natural compartment for hosting bacteria that informs engineered symbiosis work."
+    }
+   }
+  },
+  "6702cb582687": {
+   "cat": "other",
+   "imp": 3,
+   "summary": "A Green Queen opinion piece argues that when big purchases feel out of reach, consumers spend on small premium treats such as $20 smoothies, a shift it says is both a warning and an opportunity for the food industry and alternative proteins.",
+   "rel": {
+    "agrifood": {
+     "score": 4,
+     "why": "Consumer-spending trends that shape demand for alternative proteins."
+    }
+   }
+  },
+  "fae3577da8d6": {
+   "cat": "deals",
+   "imp": 3,
+   "summary": "Qure.ai launched qTrack, an agentic AI platform for hospitals to build care workflows, and a new AI reporting capability at RSNA 2026. The company says it has 40 FDA-cleared findings and deployments in more than 250 US hospitals, and it has acquired Dedomena's medical imaging data and related assets.",
+   "rel": {
+    "ai": {
+     "score": 6,
+     "why": "Agentic AI and a data acquisition in radiology."
+    },
+    "meddevices": {
+     "score": 5,
+     "why": "AI imaging software regulated as a medical device."
+    },
+    "diagnostics": {
+     "score": 3,
+     "why": "Supports diagnostic imaging workflows."
+    }
+   }
+  },
+  "ac626bad87f7": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A metagenomic study of eye swabs from Amhara, Ethiopia, compares ocular microbiomes across trachoma severity and Chlamydia trachomatis infection, the leading infectious cause of blindness. Not yet peer-reviewed.",
+   "rel": {
+    "healthcare": {
+     "score": 4,
+     "why": "Bears on control of a neglected tropical disease."
+    },
+    "diagnostics": {
+     "score": 3,
+     "why": "Metagenomics as a tool for trachoma surveillance."
+    }
+   }
+  },
+  "1191eb334b30": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Researchers show that HIV-1 protein Vpr targets the Polycomb subunit BCOR for degradation, countering the chromatin silencing that helps keep the provirus latent. Not yet peer-reviewed.",
+   "rel": {
+    "pharma": {
+     "score": 3,
+     "why": "Latency mechanisms inform HIV cure strategies."
+    }
+   }
+  },
+  "154e193ec671": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A preprint maps the accessory genome of ICP1, a virulent phage that preys on Vibrio cholerae in patients and water, identifying genes it uses to evade host defences. Not yet peer-reviewed.",
+   "rel": {
+    "synbio": {
+     "score": 3,
+     "why": "Phage anti-defence genes are a toolkit for phage engineering."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Relevant to phage approaches against cholera."
+    }
+   }
+  },
+  "c388a16d86fe": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Using a fluorescence screen, researchers systematically discovered plasmid-dependent inoviruses that infect bacteria through conjugation machinery and found broad infectivity across divergent IncF plasmids. Not yet peer-reviewed.",
+   "rel": {
+    "synbio": {
+     "score": 4,
+     "why": "Phages that target plasmids could be tools to curb plasmid spread."
+    },
+    "tools": {
+     "score": 3,
+     "why": "Adds a screening method for phage discovery."
+    }
+   }
+  },
+  "3b965d7576dd": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "The gut parasite Entamoeba histolytica emits acetaldehyde from its anaerobic metabolism as a volatile signal that disperses bacterial biofilms, a preprint reports. Not yet peer-reviewed.",
+   "rel": {
+    "healthcare": {
+     "score": 3,
+     "why": "Sheds light on how a major intestinal pathogen invades the gut microbiome."
+    }
+   }
+  },
+  "ae5630ac1554": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A preprint builds a phylogeny of bacterial plasmids based on their replication proteins to resolve deep evolutionary relationships among the plasmids that spread antimicrobial resistance. Not yet peer-reviewed.",
+   "rel": {
+    "synbio": {
+     "score": 4,
+     "why": "Plasmid classification underpins vector design and tracking."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Helps track plasmids carrying resistance genes."
+    }
+   }
   }
  },
  "extra": [
