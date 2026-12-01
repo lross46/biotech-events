@@ -216,7 +216,7 @@
    "reason": "news article, not an event"
   },
   {
-   "name": "ELIXIR STEERS Policy \u0415vent 2027",
+   "name": "ELIXIR STEERS Policy Еvent 2027",
    "reason": "small EU project policy meeting, too small"
   },
   {
@@ -300,7 +300,7 @@
    "url": "https://conferences.biocentury.com/",
    "kind": "investor/partnering",
    "checked": "2026-11-23",
-   "note": "2 added (Grand Rounds US and Europe); East-West and Bio\u20acquity already listed"
+   "note": "2 added (Grand Rounds US and Europe); East-West and Bio€quity already listed"
   },
   {
    "name": "EBD Group",
@@ -345,14 +345,14 @@
    "note": "+1 (ACHEMA Middle East)"
   },
   {
-   "name": "Messe M\u00fcnchen (analytica)",
+   "name": "Messe München (analytica)",
    "url": "https://analytica.de/",
    "kind": "trade shows",
    "checked": "2026-11-30",
    "note": "+4 (analytica 2028, USA, China, Lab India)"
   },
   {
-   "name": "Messe D\u00fcsseldorf (MEDICA, COMPAMED)",
+   "name": "Messe Düsseldorf (MEDICA, COMPAMED)",
    "url": "https://www.medica-tradefair.com/",
    "kind": "trade shows",
    "checked": "2026-11-30",
@@ -667,7 +667,7 @@
    "nextKnown": false
   },
   {
-   "series": "BIO Asia\u2013Taiwan",
+   "series": "BIO Asia–Taiwan",
    "lastYear": 2027,
    "lastStart": "2027-07-27",
    "lastId": "bio-asia-taiwan-2027",
@@ -705,7 +705,7 @@
    "lastId": "bio-europe-2026",
    "url": "https://informaconnect.com/bioeurope/",
    "nextKnown": false,
-   "note": "2027 edition moves to Stockholmsm\u00e4ssan, Stockholm, late October 2027 (exact dates not yet announced, checked 2026-11-09)."
+   "note": "2027 edition moves to Stockholmsmässan, Stockholm, late October 2027 (exact dates not yet announced, checked 2026-11-09)."
   },
   {
    "series": "BIO-Europe Spring",
@@ -724,7 +724,7 @@
    "nextKnown": false
   },
   {
-   "series": "BIO\u20acquity Europe",
+   "series": "BIO€quity Europe",
    "lastYear": 2027,
    "lastStart": "2027-05-10",
    "lastId": "bioequity-europe-2027",
@@ -1557,7 +1557,7 @@
    "nextKnown": false
   },
   {
-   "series": "Keystone: Computational Drug Discovery \u2013 Tools Across the Translational Pipeline",
+   "series": "Keystone: Computational Drug Discovery – Tools Across the Translational Pipeline",
    "lastYear": 2027,
    "lastStart": "2027-02-22",
    "lastId": "keystone-comp-drug-discovery-2027",
@@ -2501,7 +2501,7 @@
    "nextKnown": false
   },
   {
-   "series": "6th BioCentury Grand Rounds \u2013 U.S.",
+   "series": "6th BioCentury Grand Rounds – U.S.",
    "lastYear": 2027,
    "lastStart": "2027-04-12",
    "lastId": "biocentury-grand-rounds-us-2027",
@@ -2509,7 +2509,7 @@
    "nextKnown": false
   },
   {
-   "series": "7th BioCentury Grand Rounds \u2013 Europe",
+   "series": "7th BioCentury Grand Rounds – Europe",
    "lastYear": 2027,
    "lastStart": "2027-09-27",
    "lastId": "biocentury-grand-rounds-europe-2027",
