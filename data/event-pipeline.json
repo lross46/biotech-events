@@ -1,6 +1,6 @@
 {
  "about": "Working file for the weekly event update (see UPDATING.md). Not shown in the app.",
- "updated": "2026-11-30",
+ "updated": "2026-12-02T06:48:01Z",
  "lastGapCheck": "2026-11-16",
  "lastOrganiserCheck": "2026-11-30",
  "leads": [
@@ -19,6 +19,14 @@
    "url": "https://www.globenewswire.com/news-release/2026/11/30/3411882/0/en/belite-bio-announces-oral-presentations-at-the-floretina-icoor-meeting-2026-and-the-eyenovate-retina-futura-clinical-trials-conference.html",
    "source": "GlobeNewswire",
    "added": "2026-12-01"
+  },
+  {
+   "name": "Healthcare+ Expo Taiwan 2026",
+   "dates": null,
+   "city": "Taipei",
+   "url": "https://www.globenewswire.com/news-release/2026/12/01/3413459/0/en/sl-science-to-showcase-preclinical-gdt-cell-therapy-programs-for-glioblastoma-and-pancreatic-cancer-at-healthcare-expo-taiwan-2026.html",
+   "source": "GlobeNewswire",
+   "added": "2026-12-02"
   }
  ],
  "candidates": [],
