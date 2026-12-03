@@ -1,91 +1,85 @@
 {
- "updated": "2026-12-02T06:47:40Z",
+ "updated": "2026-12-03T06:43:22Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
-  "date": "2026-12-02T06:47:40Z",
+  "date": "2026-12-03T06:43:22Z",
   "points": [
    {
     "sec": "results",
-    "text": "Lundbeck's bexicaserin cut monthly motor seizures by 47% against 4% on placebo in the phase 3 DEEp OCEAN trial in developmental and epileptic encephalopathies, vindicating its $2.5B purchase of Longboard and sending the shares up more than 14%; a filing is planned for mid-2027. J&J's oral IL-23 pill Icotyde produced about 70% clinical response against 47% on placebo at week 12 in phase 2 in Crohn's disease, strengthening a drug it expects to sell more than $10B of a year, and its IL-13/TSLP bispecific also cleared a mid-stage atopic dermatitis trial. Summit's ivonescimab data in first-line lung cancer continued to lift the stock. Elsewhere the picture was mixed: Novartis' Rhapsido pill split its phase 3 results in hidradenitis suppurativa, Zenas' BMS-partnered antibody failed in lupus, and AbbVie is taking its psychedelic bretisilocin into phase 3 despite missing a key depression endpoint. A late-stage trial in 535 women showed the first dedicated preventive treatment for menstrual migraine cut migraine days, Pharming reported positive phase 2 data in common variable immunodeficiency, and Umoja dosed the first patient with a dual-target in vivo CAR-T in myeloma.",
+    "text": "Argenx's C2 inhibitor empasiprubart was non-inferior to intravenous immunoglobulin on grip strength at 24 weeks in the 154-patient phase 3 EMPASSION trial in multifocal motor neuropathy and beat it on daily function, lining up regulatory talks for what could be the company's second drug after Vyvgart; the shares rose more than 18%. That joins Lundbeck's bexicaserin, which cut motor seizures by 47% against 4% on placebo in phase 3 in rare epilepsies, and J&J's oral IL-23 pill Icotyde, which reached about 70% clinical response in phase 2 in Crohn's disease. The rest was mixed: Novartis' Rhapsido split its hidradenitis results, Zenas' antibody failed in lupus, and AbbVie is taking bretisilocin into phase 3 despite a missed depression endpoint.",
     "ids": [
+     "2026-12-02-argenx-empasiprubart-empassion-mmn",
      "45e35f94238d",
      "e9ba90b6268a",
      "f866a4c01e98",
-     "bb1774c87b05",
-     "6938147a4b09",
-     "1f063ef709d6"
+     "bb1774c87b05"
     ]
    },
    {
     "sec": "science",
-    "text": "Nature used an editorial to ask how often AI-designed molecules actually work in living systems and called for better measurement and reporting, on the same day OpenAI launched a benchmark exam for AI drug discovery models, so the field now has both the critique and a yardstick. In industrial biology, researchers reported a self-healing system that keeps hydrogenase enzymes producing hydrogen in the presence of oxygen, removing the strict anaerobic requirement that has blocked enzymatic biohydrogen, and a separate preprint found beta-1,3-glucan rather than chitin is the ordered component of hard mushroom pulps, which matters for turning fungal waste into materials. Work on plant 'biofactories' for edible therapeutic peptides and a critique disputing a large 'dark proteome' survey of new human proteins both bear on how reliable current platforms are. Smaller items included an AI model reading whole-genome data to predict DNA repair defects in tumours, commercial computers running on human neurons, and Colossal's announcement of two more gene-edited dire wolves.",
+    "text": "Nature questioned how often AI-designed molecules actually work in living systems and called for better reporting, on the day OpenAI released a benchmark for AI drug discovery models. In industrial and materials biology, researchers kept hydrogen-producing hydrogenase enzymes working in the presence of oxygen, removing a long-standing barrier to enzymatic biohydrogen, and NTU Singapore reported non-toxic light-activated curing compounds that work with soybean-oil resins and produced printed microfluidics and a stretchy skin adhesive. Smaller items covered mushroom-waste materials, plant biofactories for edible peptides, a dispute over a large 'dark proteome' survey and an AI model that predicts DNA repair defects from tumour genomes.",
     "ids": [
      "7fc353640431",
      "98d5c5d90497",
+     "2026-12-02-ntu-diazirine-photoinitiators",
      "01b5c1071cff",
-     "a8e1cb9e360a",
-     "23efb8489f33",
-     "6af599dd6ba7"
+     "a8e1cb9e360a"
     ]
    },
    {
     "sec": "approvals",
-    "text": "The biggest regulatory news came from outside medicines: China's National Health Commission cleared Shanghai startup Changing Bio to sell precision-fermented beta-lactoglobulin, the first animal-free whey protein approved in the country, and UnSugar won an FDA 'no questions' letter for the sweet protein brazzein and has begun commercial supply in the US. In drugs, Korea's MFDS approved Gilead's Trodelvy for first-line advanced triple-negative breast cancer on two phase 3 trials, and the European Commission added ulcerative colitis to Samsung Bioepis' Stelara biosimilar Pyzchiva, covering the use that accounts for most ustekinumab prescribing. Setbacks ran the other way for Candel, told its prostate cancer data are incomplete, and Vertex, whose kidney drug review slipped three months. Devices were busy: Medtronic gained FDA approval for wrist access in renal denervation, J&J cleared a faster pulsed field ablation platform, NeoGenomics won Medicare coverage for a colorectal residual disease test, and Tandem's Mobi pump recall is now linked to more than 1,200 injuries.",
+    "text": "Food biotech led again: the UK extended its cultivated meat sandbox to March 2028 and widened it to precision fermentation, with Ivy Farm, Aleph Farms and Mosa Meat among firms under review, following China's first approval of animal-free whey for Changing Bio and an FDA 'no questions' letter for UnSugar's fermented sweet protein brazzein. In drugs, Korea approved Gilead's Trodelvy for first-line triple-negative breast cancer and extended coverage of UCB's Bimzelx to psoriatic arthritis and ankylosing spondylitis. Capricor said it never received the FDA letter the agency cited in its second rejection of deramiocel and is weighing formal dispute resolution. Medtronic and J&J won device clearances, and Tandem's pump recall is now linked to more than 1,200 injuries.",
     "ids": [
+     "2026-12-02-uk-fsa-sandbox-extended-precision-fermentation",
      "752ec18b9b33",
      "68944e7cd280",
-     "4bc0f5294caf",
-     "12da018a1413",
-     "a81f39c6135c",
-     "0af254dd9a01"
+     "2026-12-02-capricor-ceo-fda-dispute",
+     "4bc0f5294caf"
     ]
    },
    {
     "sec": "policy",
-    "text": "Robert F. Kennedy Jr. named Sara Brenner acting FDA commissioner in place of the departing Kyle Diamantas, which analysts read as all but confirming the agency will have no confirmed head for the rest of this presidential term. A US House report took aim at biotech deals originating in China and the clinical data behind them, just as Endpoints reported that most favoured nation pricing protections are now being written into licensing contracts, so the two main engines of current pipeline growth, cheap Chinese assets and US pricing, are both under pressure. The FDA told a radiology meeting that how it will regulate generative AI remains an open question, leaving developers without a clear route to market. In Korea, insurance coverage began for Rimqarto, the country's first homegrown CAR-T, with a patient group pressing for second-line access; Eisai filed for reimbursement of Leqembi; regulators are weighing real-world evidence for drug and digital therapy combinations; and a National Assembly forum heard that Korea runs the world's sixth largest trial volume but sees only 5% of new drugs launched within a year. The DEA also made telehealth prescribing of controlled medicines permanent.",
+    "text": "Sara Brenner became acting FDA commissioner as Kyle Diamantas leaves, which analysts read as no confirmed FDA head for the rest of the term, while a US House report targeted China-sourced biotech deals and most favoured nation pricing terms began appearing in licensing contracts. The FDA said its approach to generative AI remains open. Korea was busy: 61 medical AI companies warned that provisional reimbursement of about 1-3% of procedure fees is below cost, the drug reviewer HIRA put GLP-1 obesity drug supply at $1.86B and plans tighter prescribing alerts, and parliament passed a 2027 health budget up 8.4% to about $15.6B. The DEA made telehealth prescribing of controlled drugs permanent.",
     "ids": [
      "11d1beff6e91",
      "d3e47e13c64d",
      "f9f7e18db05f",
-     "61a0164bd9b7",
-     "31d777533657",
-     "2026-12-02-korea-clinical-trial-ranking-forum"
+     "2026-12-03-korea-medical-ai-reimbursement-warning",
+     "2026-12-02-korea-glp1-supply-hira-oversight",
+     "2026-12-03-korea-health-ministry-2027-budget"
     ]
    },
    {
     "sec": "money",
-    "text": "Shionogi agreed to buy its UK partner F2G for $800M upfront and up to $1.55B in all, taking full control of the oral antifungal olorofim that the FDA rejected in 2023 and that has since met non-inferiority in phase 3, with a filing due by year-end. AI-driven discovery drew two more large commitments: Eli Lilly signed a deal worth more than $1B in milestones with Biolojic Design for multi-specific antibodies, and Biogen followed Lilly into China's Metis TechBio with a $515M agreement for muscle-targeted lipid nanoparticles. Zydus bought Swiss injectables maker Sintetica for $226M, Labcorp agreed to take selected assets of Mako Medical, and a former BeOne executive launched Bravera Bio around a Chinese cancer asset worth up to $1.19B. On the tools and manufacturing side, ARPA-H funded five teams to build distributed manufacturing for genetic medicines, Oxford's Refeyn raised more than $32M for biomanufacturing analytics, Singapore's NeoSci Ventures closed S$70M for its first fund, and 7-Eleven Japan agreed to develop products with NoMy's fermented koji protein. A Sidley analysis found earnouts now appear in fewer but larger deals.",
+    "text": "Shionogi agreed to buy F2G for $800M upfront and up to $1.55B, taking the oral antifungal olorofim towards a filing by year-end. CatalYm raised a €140.8M ($155M) series E led by Pacific Bridge NY, with Novartis's venture fund joining, to take its GDF-15 antibody visugromab through late-stage cancer and cachexia trials, nearly triple the median European round. AI discovery deals continued with Lilly and Biolojic Design (over $1B in milestones) and Biogen with China's Metis TechBio ($515M). Zydus bought Sintetica for $226M, ARPA-H funded distributed manufacturing of genetic medicines, Refeyn raised over $32M for bioprocess analytics, and the Development Bank of Japan backed extracellular vesicle developer EVIA.",
     "ids": [
      "c2cae1b14aa1",
+     "2026-12-02-catalym-series-e-visugromab",
      "9400424a23a4",
      "3d005e19c975",
-     "7dfd18a1e9d0",
-     "a36a753bb25b",
-     "2026-12-02-biopharma-earnouts-sidley-analysis"
+     "7dfd18a1e9d0"
     ]
    },
    {
     "sec": "companies",
-    "text": "Layoffs across biopharma are easing, with about 115 fewer announcements in the first ten and a half months of 2026 than in the same period of 2025 and roughly 52,000 US life-science jobs added since March, though analysts warn that China licensing and interest rates could reverse it. J&J put $850M of its $55B US pledge behind research and manufacturing sites in California and Puerto Rico, and Bayer committed €500M to expanding in Beijing, while Fierce reported phase 1 trial starts dipping as China takes what it calls a dominant position in early clinical work. BioNTech hired GSK's top oncology researcher. In tools and devices, Philips said its helium-free MRI systems will reach the US and Korea in 2027 with magnets holding 7 litres of helium instead of about 1,500, Merck KGaA's MilliporeSigma set out a new technology strategy, and Korea's Hutom booked its first commercial sale of surgical planning software in Hong Kong. Dyadic began a strategic review that could end in a sale of its C1 and Dapibus protein platforms, and a Lonza executive argued CDMOs should share the savings and the risk from process intensification.",
+    "text": "BioSpace counted at least 1,519 job cuts at 32 Massachusetts biotechs this year, with 11 cutting at least half their staff and four, including Lyra, shutting, even as industry-wide layoff announcements are running about 115 below 2025. Lunit launched its first generative AI product with Microsoft, drafting chest X-ray reports for radiologists through Dragon Copilot. J&J put $850M into US research and manufacturing sites and Bayer committed €500M in Beijing. Celltrion's Truxima has led US rituximab prescriptions for nine months, Philips will bring helium-free MRI to the US and Korea in 2027, Dyadic began a strategic review, and Xi'an Jiaotong-Liverpool University opened an AI drug discovery centre.",
     "ids": [
+     "2026-12-03-massachusetts-biotech-layoffs-2026",
      "7f0b92d9d481",
+     "2026-12-03-lunit-microsoft-fms-rsna",
      "332b51159a85",
-     "4817e0ded577",
-     "a70439f58db7",
-     "d8063846514b",
-     "d50a69e39bfe"
+     "2026-12-03-celltrion-truxima-us-share"
     ]
    },
    {
     "sec": "biodef",
-    "text": "Deaths in the Democratic Republic of Congo's Ebola outbreak have reached 6,000 while health workers face attacks, by far the most serious event in this section. A new IHME analysis in The Lancet put dengue at 37.5M symptomatic infections and 52,700 deaths in 2023, with more than 70% of cases in Latin America and the Caribbean, and found it is the only major infectious disease whose burden is higher than in 2000. In the UK, UKHSA reported five suspected or confirmed invasive meningococcal cases in south-east London since April, four of them closely related MenB strains linked through a local community, and has offered antibiotics and vaccine at three schools. EFSA and ECDC jointly assessed the animal and public health risks of Shamonda virus, CIDRAP noted a second avian flu case in Oregon, and Valneva secured a US defence contract worth up to $75M to supply its Japanese encephalitis vaccine Ixiaro. A preprint also described a way to measure antibodies against Crimean-Congo haemorrhagic fever virus in ordinary BSL-2 laboratories rather than BSL-4 containment.",
+    "text": "No new outbreak or biosecurity news turned up since the last review. The Democratic Republic of Congo's Ebola outbreak remains the most serious event, with deaths at 6,000 and attacks on health workers. An IHME analysis in The Lancet put dengue at 37.5M symptomatic infections and 52,700 deaths in 2023, the only major infectious disease whose burden is higher than in 2000. UKHSA is tracking a MenB cluster in south-east London, EFSA and ECDC assessed Shamonda virus, Oregon reported a second avian flu case, and Valneva won a US defence contract worth up to $75M for its Japanese encephalitis vaccine.",
     "ids": [
      "24e8fc41a170",
      "433eff3d29c3",
      "bbee277061dd",
      "204fb832dfac",
-     "885559be8163",
-     "fc01ae965fa2"
+     "885559be8163"
     ]
    }
   ]
@@ -40587,6 +40581,304 @@
     "pharma": {
      "score": 5,
      "why": "Deal structure affects what sellers ultimately receive."
+    }
+   }
+  },
+  {
+   "id": "2026-12-02-argenx-empasiprubart-empassion-mmn",
+   "title": "Argenx's C2 inhibitor improves grip strength in rare disease, teeing up regulatory talks",
+   "url": "https://www.biospace.com/drug-development/argenxs-c2-inhibitor-improves-grip-strength-in-rare-disease-teeing-up-regulatory-talks",
+   "source": "BioSpace",
+   "kind": "news",
+   "published": "2026-12-02T15:50:00Z",
+   "cat": "clinical",
+   "imp": 7,
+   "summary": "Argenx's phase 3 EMPASSION trial in 154 people with multifocal motor neuropathy found its C2 inhibitor empasiprubart non-inferior to intravenous immunoglobulin, the standard of care, on grip strength in the most affected hand at week 24, with an 18.82 kPa advantage. It also beat IVIg on secondary measures including patient-reported daily function, and safety was generally clean. Full data will go to a medical meeting before talks with regulators; the shares rose more than 18% on a drug that could become argenx's second marketed medicine after Vyvgart.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "A pivotal win that could give argenx a second product and an IVIg alternative in a rare neuropathy."
+    },
+    "investment": {
+     "score": 5,
+     "why": "Shares jumped 18% and analysts called the result above their bull case."
+    }
+   }
+  },
+  {
+   "id": "2026-12-02-catalym-series-e-visugromab",
+   "title": "CatalYm bags $155M to advance asset for cancer and muscle, fat wasting",
+   "url": "https://www.biospace.com/business/catalym-bags-155m-to-advance-asset-for-cancer-and-muscle-fat-wasting",
+   "source": "BioSpace",
+   "kind": "news",
+   "published": "2026-12-02T12:59:00Z",
+   "cat": "funding",
+   "imp": 6,
+   "summary": "Munich and San Francisco based CatalYm closed a €140.8M ($155M) series E to take visugromab, an antibody against the stress protein GDF-15, through late-stage trials in solid tumours and cancer-related cachexia. Pacific Bridge NY led, with Forbion, Glide Healthcare, new investors ATHOS, Kos Biotechnology Partners and TaiAx, and Novartis's venture fund. BioSpace notes the round is nearly triple the median European biotech raise of $58M; other visugromab studies cover lung, liver and bladder cancer.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Funds late-stage work on a closely watched GDF-15 antibody in cancer and cachexia."
+    },
+    "investment": {
+     "score": 7,
+     "why": "One of the larger European private biotech rounds this year."
+    }
+   }
+  },
+  {
+   "id": "2026-12-02-capricor-ceo-fda-dispute",
+   "title": "Capricor CEO vows to 'keep going' after second rejection and 'unacceptable' FDA comms error",
+   "url": "https://www.biospace.com/fda/capricor-ceo-vows-to-keep-going-after-second-rejection-and-unacceptable-fda-comms-error",
+   "source": "BioSpace",
+   "kind": "news",
+   "published": "2026-12-02T16:29:00Z",
+   "cat": "regulatory",
+   "imp": 5,
+   "summary": "After the FDA's second rejection of its Duchenne cell therapy deramiocel, which the agency tied to data integrity problems found at a summer inspection of the phase 3 HOPE-3 trial, Capricor's CEO said the company never received the Regulatory Responsibility Letter the FDA said it had sent, and that the agency called its statement an error. Capricor disputes the findings, has hired an outside law firm and is weighing a Type A meeting and formal dispute resolution, but rejects running a new placebo-controlled trial.",
+   "rel": {
+    "cellgene": {
+     "score": 6,
+     "why": "Decides the path for a cell therapy in Duchenne after two rejections."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "A public dispute over how the FDA handles data integrity findings."
+    }
+   }
+  },
+  {
+   "id": "2026-12-03-massachusetts-biotech-layoffs-2026",
+   "title": "11 Massachusetts biotechs will axe at least 50% of their workforces",
+   "url": "https://www.biospace.com/job-trends/11-massachusetts-biotechs-will-axe-at-least-50-of-their-workforces",
+   "source": "BioSpace",
+   "kind": "news",
+   "published": "2026-12-03T05:00:00Z",
+   "cat": "other",
+   "imp": 5,
+   "summary": "BioSpace counts at least 1,519 job cuts at 32 Massachusetts biotech and pharma companies through November 2026, with 11 cutting at least half their staff. Adecto, Aviceda, EveryONE Medicines and Lyra have shut or are winding down; Fulcrum is cutting about 85%, TScan 75% (96 people) and EyePoint about 53% (105). Takeda's 250 Cambridge cuts were the largest single figure, and Replimune cut 224 in two rounds.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Shows how deep the downturn has run in the largest US biotech cluster."
+    },
+    "investment": {
+     "score": 4,
+     "why": "Closures and deep cuts reflect funding pressure on small biotechs."
+    }
+   }
+  },
+  {
+   "id": "2026-12-02-uk-fsa-sandbox-extended-precision-fermentation",
+   "title": "UK Extends Cultivated Meat Sandbox by a Year After EU Deal Fuels Rush for Approvals",
+   "url": "https://www.greenqueen.com.hk/uk-fsa-sandbox-cultivated-meat-precision-fermentation-regulatory-approval-eu/",
+   "source": "Green Queen",
+   "kind": "news",
+   "published": "2026-12-02T00:00:00Z",
+   "cat": "regulatory",
+   "imp": 6,
+   "summary": "The UK Food Standards Agency's cultivated meat sandbox has been extended by a year to March 2028 and widened to cover precision fermentation, with extra money from the science department for the FSA and Food Standards Scotland. The sandbox started in March 2025 with £1.6M and has issued eight guidance documents. The move follows an EU-UK food deal that exempts novel foods until October 2029, and Ivy Farm, Aleph Farms and Mosa Meat are among firms under FSA review.",
+   "rel": {
+    "agrifood": {
+     "score": 8,
+     "why": "Keeps the UK's fast-track route open for cultivated meat approvals."
+    },
+    "fermentation": {
+     "score": 7,
+     "why": "Precision fermentation products now fall inside the sandbox."
+    },
+    "synbio": {
+     "score": 4,
+     "why": "Engineered-microbe food ingredients gain a clearer UK route."
+    }
+   }
+  },
+  {
+   "id": "2026-12-03-korea-health-ministry-2027-budget",
+   "title": "Health and welfare ministry's 2027 budget rises 11.5%, with health spending up 8.4%",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34077",
+   "source": "Korea Biomedical Review",
+   "kind": "news",
+   "published": "2026-12-03T05:58:00Z",
+   "cat": "policy",
+   "imp": 4,
+   "summary": "Korea's National Assembly approved a 2027 health and welfare ministry budget of 153.34 trillion won, up 11.5% and 4.57 trillion won above the government's proposal. Health spending rises 8.4% to 20.61 trillion won ($15.6B), including 15.46 trillion won for health insurance, up 8%, and 5.14 trillion won for healthcare services, up 9.7%.",
+   "rel": {
+    "healthcare": {
+     "score": 6,
+     "why": "Sets Korea's 2027 public health and insurance spending."
+    }
+   }
+  },
+  {
+   "id": "2026-12-02-korea-glp1-supply-hira-oversight",
+   "title": "Korea's GLP-1 obesity drug supply hits $1.86 billion as HIRA steps up oversight",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34062",
+   "source": "Korea Biomedical Review",
+   "kind": "news",
+   "published": "2026-12-02T07:21:00Z",
+   "cat": "policy",
+   "imp": 4,
+   "summary": "Cumulative supply of GLP-1 obesity drugs in Korea reached about 2.47 trillion won ($1.86B) by October 2026, the Health Insurance Review and Assessment Service said. Its drug-safety system sent about 2.1 million alerts on Wegovy and Mounjaro since October 2024, which prescribers mostly ignored, so HIRA plans acknowledgement requirements and a system upgrade from 2028.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Sizes one of Asia's fastest-growing obesity drug markets."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Regulator tightening oversight of obesity drug prescribing."
+    }
+   }
+  },
+  {
+   "id": "2026-12-03-korea-bimzelx-coverage-psa-as",
+   "title": "Korea expands coverage of UCB's Bimzelx to treat psoriatic arthritis and ankylosing spondylitis",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34070",
+   "source": "Korea Biomedical Review",
+   "kind": "news",
+   "published": "2026-12-03T02:19:00Z",
+   "cat": "regulatory",
+   "imp": 3,
+   "summary": "Korea's national health insurance now covers UCB's IL-17A/F antibody Bimzelx for adults with psoriatic arthritis or severe ankylosing spondylitis who responded poorly to at least two earlier drugs, on top of psoriasis. Coverage continues only with a response at 16 weeks and reassessment every six months.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Widens reimbursed use of a newer IL-17 drug in Korea."
+    }
+   }
+  },
+  {
+   "id": "2026-12-03-celltrion-truxima-us-share",
+   "title": "Celltrion's blood cancer drug Truxima holds US lead as newer biosimilars gain ground",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34066",
+   "source": "Korea Biomedical Review",
+   "kind": "news",
+   "published": "2026-12-03T00:51:00Z",
+   "cat": "other",
+   "imp": 4,
+   "summary": "Celltrion says IQVIA data show its rituximab biosimilar Truxima has led the US rituximab market for nine months, with about 39% of prescriptions in October. Its adalimumab biosimilar Yuflyma rose from 5% to about 13% share this year, Steqeyma reached about 15% of ustekinumab, and Avtozma won preferred status with all three big PBMs.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Tracks how Korean biosimilars are taking US market share."
+    },
+    "bioprocessing": {
+     "score": 3,
+     "why": "Biosimilar volumes drive antibody manufacturing demand."
+    }
+   }
+  },
+  {
+   "id": "2026-12-03-lunit-microsoft-fms-rsna",
+   "title": "[RSNA 2026] Lunit and Microsoft bring hospital-tuned AI report drafts to radiologists",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34072",
+   "source": "Korea Biomedical Review",
+   "kind": "news",
+   "published": "2026-12-03T04:03:00Z",
+   "cat": "other",
+   "imp": 5,
+   "summary": "Lunit launched Foundation Model Services, its first generative AI product, built with Microsoft over 17 months: it drafts chest X-ray reports and passes them to Microsoft's Dragon Copilot for a radiologist to review, and is sold through Microsoft Marketplace. Hospitals can fine-tune it on a few thousand of their own images; early tests at SimonMed and Sol Radiology improved acceptance, and a breast imaging version is next.",
+   "rel": {
+    "ai": {
+     "score": 7,
+     "why": "A foundation-model radiology product from a leading medical AI firm with Microsoft distribution."
+    },
+    "diagnostics": {
+     "score": 6,
+     "why": "Automates first-draft reporting for chest imaging."
+    },
+    "meddevices": {
+     "score": 4,
+     "why": "Software as a medical device sold into hospital workflows."
+    }
+   }
+  },
+  {
+   "id": "2026-12-03-korea-medical-ai-reimbursement-warning",
+   "title": "Korean medical AI firms warn low reimbursement rates could threaten industry's future",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34069",
+   "source": "Korea Biomedical Review",
+   "kind": "news",
+   "published": "2026-12-03T02:23:00Z",
+   "cat": "policy",
+   "imp": 4,
+   "summary": "Korea's medical device industry association and 61 companies including Lunit, Vuno and JLK asked the health ministry for fair pricing as it builds a permanent coverage framework for medical AI. They say provisional payments equal roughly 1-3% of the underlying procedure fee, which they warn is below cost and could deter R&D.",
+   "rel": {
+    "ai": {
+     "score": 6,
+     "why": "Reimbursement rules will decide whether Korea's medical AI firms can earn at home."
+    },
+    "meddevices": {
+     "score": 5,
+     "why": "Sets payment for AI-based device software."
+    }
+   }
+  },
+  {
+   "id": "2026-12-02-evia-life-sciences-dbj-investment",
+   "title": "EVIA Life Sciences announces investment from Development Bank of Japan",
+   "url": "https://www.biospectrumasia.com/news/26/28753/evia-life-sciences-announces-investment-from-development-bank-of-japan.html",
+   "source": "BioSpectrum Asia",
+   "kind": "news",
+   "published": "2026-12-02T00:00:00Z",
+   "cat": "funding",
+   "imp": 3,
+   "summary": "Development Bank of Japan has invested an undisclosed sum in EVIA Life Sciences, a US-founded company making extracellular vesicle therapies from reprogrammed progenitor cells. Its lead programme targets liver fibrosis in MASH, and the company says DBJ brings long-term capital and Japanese partners for the move to the clinic.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Early funding for an extracellular vesicle approach to MASH fibrosis."
+    },
+    "cellgene": {
+     "score": 3,
+     "why": "Built on a cell-reprogramming platform."
+    }
+   }
+  },
+  {
+   "id": "2026-12-02-xjtlu-ai-drug-discovery-centre",
+   "title": "XJTLU opens Centre of Excellence for AI-native drug discovery in China",
+   "url": "https://www.biospectrumasia.com/news/26/28755/xjtlu-opens-centre-of-excellence-for-ai-native-drug-discovery-in-china.html",
+   "source": "BioSpectrum Asia",
+   "kind": "news",
+   "published": "2026-12-02T00:00:00Z",
+   "cat": "other",
+   "imp": 3,
+   "summary": "Xi'an Jiaotong-Liverpool University opened a Centre of Excellence for AI-driven Therapeutics in China, led by computer scientist Xin Gao, with about 2,000 square metres and 40 to 50 researchers. It aims to build a closed-loop system from target discovery to preclinical candidates, including foundation models and AI research agents; no funding figure was given.",
+   "rel": {
+    "ai": {
+     "score": 5,
+     "why": "New academic hub for AI-first drug discovery in China."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Targets early discovery up to preclinical candidates."
+    }
+   }
+  },
+  {
+   "id": "2026-12-02-ntu-diazirine-photoinitiators",
+   "title": "Singapore develops non-toxic 'light-activated' compound for safer 3D printing and advanced biomaterials",
+   "url": "https://www.biospectrumasia.com/news/26/28754/singapore-develops-non-toxic-light-activated-compound-for-safer-3d-printing-and-advanced-biomaterials.html",
+   "source": "BioSpectrum Asia",
+   "kind": "science",
+   "published": "2026-12-02T00:00:00Z",
+   "cat": "science",
+   "imp": 5,
+   "summary": "NTU Singapore chemists reported in NPG Asia Materials a new class of light-activated compounds, aryl diazirine photoinitiators, that are non-toxic to human cells and outperform current industrial ones while cutting material shrinkage. They work with water-based and soybean-oil resins, and the team printed microfluidic channels and a skin adhesive that stretches over 3.5 times its length for securing catheters.",
+   "rel": {
+    "industrial": {
+     "score": 6,
+     "why": "Safer curing chemistry that works with bio-based resins."
+    },
+    "meddevices": {
+     "score": 5,
+     "why": "Enables biocompatible printed parts and skin adhesives."
+    },
+    "tools": {
+     "score": 3,
+     "why": "Useful for printing microfluidic lab devices."
     }
    }
   }
