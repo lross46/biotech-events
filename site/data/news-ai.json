@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-03T13:46:23Z",
+ "updated": "2026-12-04T06:41:40Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
-  "date": "2026-12-03T13:46:23Z",
+  "date": "2026-12-04T06:41:40Z",
   "points": [
    {
     "sec": "results",
-    "text": "Argenx's C2 inhibitor empasiprubart was non-inferior to intravenous immunoglobulin on grip strength at 24 weeks in the 154-patient phase 3 EMPASSION trial in multifocal motor neuropathy and beat it on daily function, lining up regulatory talks for what could be the company's second drug after Vyvgart; the shares rose more than 18%. That joins Lundbeck's bexicaserin, which cut motor seizures by 47% against 4% on placebo in phase 3 in rare epilepsies, and J&J's oral IL-23 pill Icotyde, which reached about 70% clinical response in phase 2 in Crohn's disease. In gastric cancer, adding the CD47 blocker evorpacept to standard therapy in ASPEN-06 raised responses to 40.3% from 26.6% and doubled their duration, though it missed its statistical benchmark. The rest was mixed: Novartis' Rhapsido split its hidradenitis results, Zenas' antibody failed in lupus, and AbbVie is taking bretisilocin into phase 3 despite a missed depression endpoint.",
+    "text": "Biogen's litifilimab missed in two phase 3 systemic lupus trials of more than 1,100 people but met its goal in cutaneous lupus, giving Biogen what it calls the first filing-ready study in that disease; its shares rose more than 15%. Arrowhead's RNAi drug ARO-ALK7 roughly doubled weight loss on low-dose tirzepatide (about 11% against 5% at 24 weeks) in an early trial. Earlier, argenx's C2 inhibitor empasiprubart was non-inferior to intravenous immunoglobulin on grip strength at 24 weeks in the 154-patient phase 3 EMPASSION trial in multifocal motor neuropathy and beat it on daily function, lining up regulatory talks for what could be the company's second drug after Vyvgart; the shares rose more than 18%. That joins Lundbeck's bexicaserin, which cut motor seizures by 47% against 4% on placebo in phase 3 in rare epilepsies, and J&J's oral IL-23 pill Icotyde, which reached about 70% clinical response in phase 2 in Crohn's disease. In gastric cancer, adding the CD47 blocker evorpacept to standard therapy in ASPEN-06 raised responses to 40.3% from 26.6% and doubled their duration, though it missed its statistical benchmark. The rest was mixed: Novartis' Rhapsido split its hidradenitis results, Zenas' antibody failed in lupus, and AbbVie is taking bretisilocin into phase 3 despite a missed depression endpoint.",
     "ids": [
+     "2026-12-03-biogen-litifilimab-lupus-phase3",
      "2026-12-02-argenx-empasiprubart-empassion-mmn",
+     "2026-12-03-arrowhead-aro-alk7-obesity",
      "45e35f94238d",
-     "e9ba90b6268a",
-     "d28750539eaa",
-     "f866a4c01e98"
+     "e9ba90b6268a"
     ]
    },
    {
@@ -39,8 +39,9 @@
    },
    {
     "sec": "policy",
-    "text": "HHS and USDA published the first draft US definition of ultra-processed foods, covering products built on additives such as artificial colours, sweeteners and preservatives while exempting infant formula, medical and single-ingredient foods, and said inclusion does not itself mean a food is harmful; a companion proposal adds protein to school meals and stops juice counting as fruit. Sara Brenner became acting FDA commissioner as Kyle Diamantas leaves, a US House report targeted China-sourced biotech deals, and most favoured nation pricing terms began appearing in licensing contracts, with POLITICO reporting Europe squeezed between US pricing pressure and China's biotech rise. In Korea, 61 medical AI firms warned provisional reimbursement is below cost, HIRA put GLP-1 obesity drug supply at $1.86B, and parliament passed a 2027 health budget up 8.4%.",
+    "text": "China issued its first national five-year biomanufacturing plan, aiming to double the sector's output by 2030 with 30 large industrial clusters, at least 15% non-grain feedstocks and faster approval of cultivated meat and microbial protein. HHS and USDA published the first draft US definition of ultra-processed foods, covering products built on additives such as artificial colours, sweeteners and preservatives while exempting infant formula, medical and single-ingredient foods, and said inclusion does not itself mean a food is harmful; a companion proposal adds protein to school meals and stops juice counting as fruit. Sara Brenner became acting FDA commissioner as Kyle Diamantas leaves, a US House report targeted China-sourced biotech deals, and most favoured nation pricing terms began appearing in licensing contracts, with POLITICO reporting Europe squeezed between US pricing pressure and China's biotech rise. In Korea, 61 medical AI firms warned provisional reimbursement is below cost, HIRA put GLP-1 obesity drug supply at $1.86B, and parliament passed a 2027 health budget up 8.4%. Korea's drug regulator also got a record budget, including funds for its new AI-assisted review system.",
     "ids": [
+     "2026-12-03-china-biomanufacturing-five-year-plan",
      "64c9a4f7605d",
      "11d1beff6e91",
      "b6edf0b32293",
@@ -50,20 +51,22 @@
    },
    {
     "sec": "money",
-    "text": "Shionogi agreed to buy F2G for $800M upfront and up to $1.55B, taking the oral antifungal olorofim towards a filing by year-end. CatalYm raised a €140.8M ($153M) series E led by Pacific Bridge NY, with Novartis's venture fund joining, for late-stage trials of its GDF-15 antibody visugromab in lung and liver cancer and cachexia. Cancer and devices drew more capital: Alterome took up to $140M in a series C led by Boxer Capital and Goldman Sachs for its selective KRAS inhibitor, and VDyne raised $167M for a transcatheter tricuspid valve. AI discovery dealmaking continued, with Gilead paying $25M upfront to add two targets to a Genesis Molecular AI alliance now worth up to $1.3B, alongside Lilly–Biolojic and Biogen–Metis TechBio. ARPA-H also funded distributed manufacturing of genetic medicines, including an RNA award to Waterfall.",
+    "text": "Shionogi agreed to buy F2G for $800M upfront and up to $1.55B, taking the oral antifungal olorofim towards a filing by year-end. CatalYm raised a €140.8M ($153M) series E led by Pacific Bridge NY, with Novartis's venture fund joining, for late-stage trials of its GDF-15 antibody visugromab in lung and liver cancer and cachexia. Cancer and devices drew more capital: Alterome took up to $140M in a series C led by Boxer Capital and Goldman Sachs for its selective KRAS inhibitor, and VDyne raised $167M for a transcatheter tricuspid valve. AI discovery dealmaking continued, with Gilead paying $25M upfront to add two targets to a Genesis Molecular AI alliance now worth up to $1.3B, alongside Lilly–Biolojic and Biogen–Metis TechBio. SK Biopharmaceuticals closed its up-to-$795M licence for Biohaven's epilepsy drug opakalim despite an FDA partial hold, and Planted won a €20M EIB loan to quintuple fermented-protein capacity in Germany. ARPA-H also funded distributed manufacturing of genetic medicines, including an RNA award to Waterfall.",
     "ids": [
      "c2cae1b14aa1",
      "3973ea781646",
      "8a0a9b4270a2",
      "42493b893705",
-     "3f6a61561dbb"
+     "3f6a61561dbb",
+     "2026-12-03-sk-biopharm-closes-biohaven-opakalim"
     ]
    },
    {
     "sec": "companies",
-    "text": "BioSpace counted at least 1,519 job cuts at 32 Massachusetts biotechs this year, with 11 cutting at least half their staff and four, including Lyra, shutting, even as industry-wide layoff announcements are running about 115 below 2025. Lunit launched its first generative AI product with Microsoft, drafting chest X-ray reports for radiologists through Dragon Copilot. J&J put $850M into US research and manufacturing sites and Bayer committed €500M in Beijing. Celltrion's Truxima has led US rituximab prescriptions for nine months, Philips will bring helium-free MRI to the US and Korea in 2027, Dyadic began a strategic review, and Xi'an Jiaotong-Liverpool University opened an AI drug discovery centre.",
+    "text": "BioSpace counted at least 1,519 job cuts at 32 Massachusetts biotechs this year, with 11 cutting at least half their staff and four, including Lyra, shutting, even as industry-wide layoff announcements are running about 115 below 2025. Lunit launched its first generative AI product with Microsoft, drafting chest X-ray reports for radiologists through Dragon Copilot. In cultivated meat, never-used bioreactors from Eat Just's unopened S$61M GOOD Meat plant in Singapore were seized under a court order and go to auction on 15 December. J&J put $850M into US research and manufacturing sites and Bayer committed €500M in Beijing. Celltrion's Truxima has led US rituximab prescriptions for nine months, Philips will bring helium-free MRI to the US and Korea in 2027, Dyadic began a strategic review, and Xi'an Jiaotong-Liverpool University opened an AI drug discovery centre.",
     "ids": [
      "71a185974d96",
+     "2026-12-03-good-meat-singapore-assets-auction",
      "7f0b92d9d481",
      "7c12107ed13d",
      "332b51159a85",
@@ -41602,6 +41605,198 @@
     "tools": {
      "score": 3,
      "why": "Useful for printing microfluidic lab devices."
+    }
+   }
+  },
+  {
+   "id": "2026-12-03-biogen-litifilimab-lupus-phase3",
+   "title": "Biogen's closely watched lupus drug delivers mixed results in late-stage trials",
+   "url": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
+   "source": "BioPharma Dive",
+   "kind": "news",
+   "published": "2026-12-03T15:57:00Z",
+   "cat": "clinical",
+   "imp": 7,
+   "summary": "Biogen's litifilimab failed to beat placebo on disease activity in two phase 3 studies in systemic lupus that together enrolled more than 1,100 people, with placebo responses higher than in earlier testing. A third study, in cutaneous lupus, met its main goal: more patients on monthly dosing had a 70% or greater improvement in disease activity after 24 weeks. Biogen called it the first positive study that could support a filing in cutaneous lupus, which it puts at about 300,000 US patients, and its shares rose more than 15%.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Late-stage readout that sets a first filing path in cutaneous lupus for a big biotech."
+    },
+    "investment": {
+     "score": 5,
+     "why": "Moved Biogen shares more than 15% on the day."
+    }
+   }
+  },
+  {
+   "id": "2026-12-03-arrowhead-aro-alk7-obesity",
+   "title": "Arrowhead details updated data for RNAi obesity drug",
+   "url": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
+   "source": "BioPharma Dive",
+   "kind": "news",
+   "published": "2026-12-03T16:16:00Z",
+   "cat": "clinical",
+   "imp": 6,
+   "summary": "Arrowhead reported interim phase 1/2a data for its RNAi drug ARO-ALK7 in people with type 2 diabetes and obesity. After 24 weeks, patients on ARO-ALK7 plus low-dose tirzepatide lost about 11% of body weight, against about 5% on tirzepatide plus placebo, and also lost more fat and had better HbA1c. The drug was generally well tolerated with no serious side effects; safety is the trial's primary endpoint.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Early evidence that an RNAi add-on can double weight loss on a low GLP-1 dose."
+    },
+    "cellgene": {
+     "score": 4,
+     "why": "siRNA medicine moving into the obesity market."
+    }
+   }
+  },
+  {
+   "id": "2026-12-03-sk-biopharm-closes-biohaven-opakalim",
+   "title": "SK Biopharmaceuticals completes $795 million Biohaven licensing deal despite FDA partial clinical hold",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34084",
+   "source": "Korea Biomedical Review",
+   "kind": "news",
+   "published": "2026-12-03T09:24:47Z",
+   "cat": "deals",
+   "imp": 6,
+   "summary": "SK Biopharmaceuticals closed its deal for worldwide rights to Biohaven's epilepsy candidate opakalim and its Kv7 ion channel platform, announced in August, after the US antitrust waiting period expired. It paid $350 million upfront, owes $50 million more in a year and up to $395 million in milestones. The FDA placed a partial clinical hold on opakalim trials, disclosed in September, and the two companies agreed to share any extra costs; more than 1,300 patients have received the drug in trials.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "A large Korean in-licensing deal for a late-stage epilepsy drug."
+    },
+    "investment": {
+     "score": 4,
+     "why": "$350 million upfront paid despite an open FDA hold."
+    }
+   }
+  },
+  {
+   "id": "2026-12-03-china-biomanufacturing-five-year-plan",
+   "title": "China's first five-year plan for biomanufacturing aims to double output and back cultivated meat and microbial proteins",
+   "url": "https://www.greenqueen.com.hk/chinas-five-year-plan-for-biomanufacturing-cultivated-meat-microbial-proteins/",
+   "source": "Green Queen",
+   "kind": "news",
+   "published": "2026-12-03T00:00:00Z",
+   "cat": "policy",
+   "imp": 8,
+   "summary": "China's industry ministry, the NDRC, the education ministry and the Chinese Academy of Sciences issued the country's first national five-year biomanufacturing plan, with 19 goals in six areas, including doubling the sector's output value by 2030. Major firms should spend at least 5% of output on R&D and non-grain feedstocks should reach at least 15%. It targets 10 clusters with revenue above ¥50B ($7.5B) and 20 above ¥10B, and promises faster approval of novel proteins such as cultivated meat and microbial protein.",
+   "rel": {
+    "industrial": {
+     "score": 9,
+     "why": "National targets and clusters for the world's largest biomanufacturing push."
+    },
+    "synbio": {
+     "score": 7,
+     "why": "Sets state backing for engineered-organism production at scale."
+    },
+    "fermentation": {
+     "score": 7,
+     "why": "Explicit support for microbial proteins and non-grain feedstocks."
+    },
+    "agrifood": {
+     "score": 7,
+     "why": "Promises faster approval of cultivated meat and novel proteins."
+    },
+    "bioprocessing": {
+     "score": 6,
+     "why": "Capacity build-out across large manufacturing clusters."
+    }
+   }
+  },
+  {
+   "id": "2026-12-03-planted-eib-loan-memmingen",
+   "title": "Planted secures $21.6m EIB loan, eyes B2B opportunity for fermented whole cuts",
+   "url": "https://agfundernews.com/planted-secures-21-6m-eib-loan-eyes-b2b-opportunity-for-fermented-whole-cuts",
+   "source": "AgFunderNews",
+   "kind": "news",
+   "published": "2026-12-03T12:20:22Z",
+   "cat": "funding",
+   "imp": 5,
+   "summary": "Swiss plant-based meat maker Planted secured €20 million ($21.6 million) in venture debt from the European Investment Bank to expand its Memmingen, Germany plant, where it has already invested more than €25 million. It aims to raise capacity from 150 to 750 tons a month and to sell its fermented whole-muscle protein to food manufacturers. Its German retail sales rose 66% over ten months, though it cut about 11% of staff over the past year.",
+   "rel": {
+    "agrifood": {
+     "score": 7,
+     "why": "EU-backed scale-up of a leading European meat-alternative producer."
+    },
+    "fermentation": {
+     "score": 6,
+     "why": "Expands capacity for fermented whole-cut protein fivefold."
+    },
+    "investment": {
+     "score": 4,
+     "why": "Public venture debt filling a gap in alt-protein funding."
+    }
+   }
+  },
+  {
+   "id": "2026-12-03-good-meat-singapore-assets-auction",
+   "title": "Exclusive: GOOD Meat's Singapore cultivated meat assets seized, set for auction",
+   "url": "https://agfundernews.com/exclusive-good-meats-singapore-cultivated-meat-equipment-seized-set-for-auction",
+   "source": "AgFunderNews",
+   "kind": "news",
+   "published": "2026-12-03T20:20:18Z",
+   "cat": "other",
+   "imp": 6,
+   "summary": "Unused bioreactors at the Singapore address of Eat Just's GOOD Meat, including 6,000-, 4,500- and 2,000-litre ABEC vessels and a 1,000-litre Sartorius unit, were seized under a Supreme Court enforcement order dated August 2025 and will be auctioned for the sheriff on 15 December. The S$61 million plant was due to open in early 2023 but never did. CEO Josh Tetrick did not comment on the seizure, saying the company has moved away from current processing approaches towards lower-cost methods.",
+   "rel": {
+    "agrifood": {
+     "score": 7,
+     "why": "A flagship cultivated-meat plant ends in a court-ordered sale."
+    },
+    "bioprocessing": {
+     "score": 5,
+     "why": "Large never-commissioned bioreactors return to the market."
+    },
+    "investment": {
+     "score": 4,
+     "why": "Signal of the cost problems facing cultivated-meat scale-up."
+    }
+   }
+  },
+  {
+   "id": "2026-12-04-korea-mfds-2027-budget",
+   "title": "Korea raises drug and food safety budget by 6.4% for 2027, prioritizing drug abuse prevention",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34091",
+   "source": "Korea Biomedical Review",
+   "kind": "news",
+   "published": "2026-12-04T02:17:20Z",
+   "cat": "policy",
+   "imp": 4,
+   "summary": "Korea's Ministry of Food and Drug Safety gets a record 2027 budget of 885 billion won ($671.3 million), up 6.4%. It includes 11.9 billion won for controlled-substance controls, 4 billion won for a new addiction management system, 8 billion won for the orphan and essential drug centre, and 6.3 billion won to expand its AI-assisted drug review system, which became fully operational this week.",
+   "rel": {
+    "healthcare": {
+     "score": 5,
+     "why": "Funding priorities of Korea's drug and food regulator."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Expands AI-assisted review of drug approvals."
+    },
+    "ai": {
+     "score": 3,
+     "why": "Regulator funds an AI review system now in full use."
+    }
+   }
+  },
+  {
+   "id": "2026-12-04-boryung-cheiron-ai-regulatory",
+   "title": "Boryung to invest in US AI startup Cheiron, deploy its platform companywide",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34092",
+   "source": "Korea Biomedical Review",
+   "kind": "news",
+   "published": "2026-12-04T04:59:36Z",
+   "cat": "deals",
+   "imp": 3,
+   "summary": "Korean drugmaker Boryung will roll out US startup Cheiron's AI platform across the company, starting with global regulatory affairs, and plans to take an undisclosed equity stake. Cheiron, founded in 2024 in Los Altos, California, raised an $8 million seed round in July led by Menlo Ventures.",
+   "rel": {
+    "ai": {
+     "score": 5,
+     "why": "Pharma adopting an AI platform for regulatory work."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Mid-sized Korean drugmaker's digital investment."
     }
    }
   }
