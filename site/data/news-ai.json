@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-04T06:41:40Z",
+ "updated": "2026-12-04T13:43:57Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
-  "date": "2026-12-04T06:41:40Z",
+  "date": "2026-12-04T13:44:12Z",
   "points": [
    {
     "sec": "results",
-    "text": "Biogen's litifilimab missed in two phase 3 systemic lupus trials of more than 1,100 people but met its goal in cutaneous lupus, giving Biogen what it calls the first filing-ready study in that disease; its shares rose more than 15%. Arrowhead's RNAi drug ARO-ALK7 roughly doubled weight loss on low-dose tirzepatide (about 11% against 5% at 24 weeks) in an early trial. Earlier, argenx's C2 inhibitor empasiprubart was non-inferior to intravenous immunoglobulin on grip strength at 24 weeks in the 154-patient phase 3 EMPASSION trial in multifocal motor neuropathy and beat it on daily function, lining up regulatory talks for what could be the company's second drug after Vyvgart; the shares rose more than 18%. That joins Lundbeck's bexicaserin, which cut motor seizures by 47% against 4% on placebo in phase 3 in rare epilepsies, and J&J's oral IL-23 pill Icotyde, which reached about 70% clinical response in phase 2 in Crohn's disease. In gastric cancer, adding the CD47 blocker evorpacept to standard therapy in ASPEN-06 raised responses to 40.3% from 26.6% and doubled their duration, though it missed its statistical benchmark. The rest was mixed: Novartis' Rhapsido split its hidradenitis results, Zenas' antibody failed in lupus, and AbbVie is taking bretisilocin into phase 3 despite a missed depression endpoint.",
+    "text": "Biogen's litifilimab missed in two phase 3 systemic lupus trials of more than 1,100 people but met its goal in cutaneous lupus, giving Biogen what it calls the first filing-ready study in that disease; its shares rose more than 15%. J&J said an intravesical, device-released version of Balversa beat chemotherapy in phase 3 in intermediate-risk non-muscle-invasive bladder cancer. Arrowhead's RNAi drug ARO-ALK7 roughly doubled weight loss on low-dose tirzepatide (about 11% against 5% at 24 weeks) in an early trial. Earlier, argenx's C2 inhibitor empasiprubart was non-inferior to intravenous immunoglobulin on grip strength at 24 weeks in the 154-patient phase 3 EMPASSION trial in multifocal motor neuropathy and beat it on daily function, lining up regulatory talks for what could be the company's second drug after Vyvgart; the shares rose more than 18%. That joins Lundbeck's bexicaserin, which cut motor seizures by 47% against 4% on placebo in phase 3 in rare epilepsies, and J&J's oral IL-23 pill Icotyde, which reached about 70% clinical response in phase 2 in Crohn's disease. In gastric cancer, adding the CD47 blocker evorpacept to standard therapy in ASPEN-06 raised responses to 40.3% from 26.6% and doubled their duration, though it missed its statistical benchmark. The rest was mixed: Novartis' Rhapsido split its hidradenitis results, Zenas' antibody failed in lupus, and AbbVie is taking bretisilocin into phase 3 despite a missed depression endpoint.",
     "ids": [
-     "2026-12-03-biogen-litifilimab-lupus-phase3",
+     "3ce6013f6e77",
+     "32c64d60a465",
      "2026-12-02-argenx-empasiprubart-empassion-mmn",
-     "2026-12-03-arrowhead-aro-alk7-obesity",
-     "45e35f94238d",
-     "e9ba90b6268a"
+     "0d837444e6d9",
+     "45e35f94238d"
     ]
    },
    {
@@ -28,25 +28,25 @@
    },
    {
     "sec": "approvals",
-    "text": "Devices and diabetes led the new approvals: the FDA cleared Abbott's Amulet 360 left atrial appendage occluder on the strength of the 458-patient VERITAS study (96.3% complete closure at one year), approved Boston Scientific's SEISMIQ coronary lithotripsy catheter and Illumina's TruSight panel as a companion test for Lilly's Retevmo, and approved a higher 25 mg dose of Novo's oral Ozempic pill. Food biotech stayed busy: the UK extended its cultivated meat sandbox to March 2028 and widened it to precision fermentation, after China's first animal-free whey approval and an FDA 'no questions' letter for UnSugar's brazzein. Korea approved Gilead's Trodelvy in first-line triple-negative breast cancer and widened Bimzelx coverage. Capricor says it never received the FDA letter cited in its second deramiocel rejection.",
+    "text": "The FDA granted accelerated approval to Ono/Deciphera's Velexbru (tirabrutinib), the first drug specifically for relapsed primary CNS lymphoma, after 68% of 47 patients responded. Devices and diabetes led the rest: the FDA cleared Abbott's Amulet 360 left atrial appendage occluder on the strength of the 458-patient VERITAS study (96.3% complete closure at one year), approved Boston Scientific's SEISMIQ coronary lithotripsy catheter and Illumina's TruSight panel as a companion test for Lilly's Retevmo, and approved a higher 25 mg dose of Novo's oral Ozempic pill. Food biotech stayed busy: the UK extended its cultivated meat sandbox to March 2028 and widened it to precision fermentation, after China's first animal-free whey approval and an FDA 'no questions' letter for UnSugar's brazzein. Korea approved Gilead's Trodelvy in first-line triple-negative breast cancer and widened Bimzelx coverage. Capricor says it never received the FDA letter cited in its second deramiocel rejection.",
     "ids": [
+     "3ccb0d0e7913",
      "49a9b3ba5f85",
-     "75b88158daa3",
+     "70df04ae6aec",
      "06e7a32eb7bb",
-     "2f25f776147e",
-     "2026-12-02-capricor-ceo-fda-dispute"
+     "2f25f776147e"
     ]
    },
    {
     "sec": "policy",
-    "text": "China issued its first national five-year biomanufacturing plan, aiming to double the sector's output by 2030 with 30 large industrial clusters, at least 15% non-grain feedstocks and faster approval of cultivated meat and microbial protein. HHS and USDA published the first draft US definition of ultra-processed foods, covering products built on additives such as artificial colours, sweeteners and preservatives while exempting infant formula, medical and single-ingredient foods, and said inclusion does not itself mean a food is harmful; a companion proposal adds protein to school meals and stops juice counting as fruit. Sara Brenner became acting FDA commissioner as Kyle Diamantas leaves, a US House report targeted China-sourced biotech deals, and most favoured nation pricing terms began appearing in licensing contracts, with POLITICO reporting Europe squeezed between US pricing pressure and China's biotech rise. In Korea, 61 medical AI firms warned provisional reimbursement is below cost, HIRA put GLP-1 obesity drug supply at $1.86B, and parliament passed a 2027 health budget up 8.4%. Korea's drug regulator also got a record budget, including funds for its new AI-assisted review system.",
+    "text": "The EU published its new pharmaceutical legislation, what EMA calls the most significant reform of EU medicines law in years: it enters into force on 23 December and mostly applies from December 2028, cuts EMA's committees from five to two, shortens assessments from 210 to 180 days and adds a transferable exclusivity voucher for priority antimicrobials. In the US, CMS proposed Medicare coverage of glucose monitors for non-insulin type 2 diabetes, but narrower than hoped, sending Dexcom down more than 15%, and the NIH plans to require preprints at journal submission. China issued its first five-year biomanufacturing plan, aiming to double output by 2030 and speed approval of cultivated meat and microbial protein. Also: a draft US definition of ultra-processed foods, Sara Brenner as acting FDA commissioner, proposed US curbs forcing a rethink of China biotech deals, and higher 2027 health and drug-safety budgets in Korea.",
     "ids": [
-     "2026-12-03-china-biomanufacturing-five-year-plan",
+     "466add150e6f",
+     "ae483b93b427",
+     "81fd32cd1780",
+     "74a63aedfd26",
      "64c9a4f7605d",
-     "11d1beff6e91",
-     "b6edf0b32293",
-     "5070c18583e5",
-     "2026-12-03-korea-health-ministry-2027-budget"
+     "26c547eb3fe8"
     ]
    },
    {
@@ -58,7 +58,7 @@
      "8a0a9b4270a2",
      "42493b893705",
      "3f6a61561dbb",
-     "2026-12-03-sk-biopharm-closes-biohaven-opakalim"
+     "c7e711e82c04"
     ]
    },
    {
@@ -66,7 +66,7 @@
     "text": "BioSpace counted at least 1,519 job cuts at 32 Massachusetts biotechs this year, with 11 cutting at least half their staff and four, including Lyra, shutting, even as industry-wide layoff announcements are running about 115 below 2025. Lunit launched its first generative AI product with Microsoft, drafting chest X-ray reports for radiologists through Dragon Copilot. In cultivated meat, never-used bioreactors from Eat Just's unopened S$61M GOOD Meat plant in Singapore were seized under a court order and go to auction on 15 December. J&J put $850M into US research and manufacturing sites and Bayer committed €500M in Beijing. Celltrion's Truxima has led US rituximab prescriptions for nine months, Philips will bring helium-free MRI to the US and Korea in 2027, Dyadic began a strategic review, and Xi'an Jiaotong-Liverpool University opened an AI drug discovery centre.",
     "ids": [
      "71a185974d96",
-     "2026-12-03-good-meat-singapore-assets-auction",
+     "1cc4037de185",
      "7f0b92d9d481",
      "7c12107ed13d",
      "332b51159a85",
@@ -75,11 +75,12 @@
    },
    {
     "sec": "biodef",
-    "text": "Five human H5N1 avian flu cases were reported in Oregon and Washington, with the virus also found in wastewater in Washington's Yakima Valley, after weeks of rising activity in North American poultry and dairy herds. The Democratic Republic of Congo's Ebola outbreak remains the most serious event, with deaths at 6,000 and attacks on health workers. An IHME analysis in The Lancet put dengue at 37.5M symptomatic infections and 52,700 deaths in 2023, the only major infectious disease whose burden is higher than in 2000. UKHSA is tracking a MenB cluster in south-east London, the EU gathered cyber and biosafety experts in Nairobi to harden African laboratories, and Valneva won a US defence contract worth up to $75M for its Japanese encephalitis vaccine.",
+    "text": "Five human H5N1 avian flu cases were reported in Oregon and Washington, with the virus also found in wastewater in Washington's Yakima Valley, after weeks of rising activity in North American poultry and dairy herds. The Democratic Republic of Congo's Ebola outbreak remains the most serious event, with deaths at 6,000 and attacks on health workers. An IHME analysis in The Lancet put dengue at 37.5M symptomatic infections and 52,700 deaths in 2023, the only major infectious disease whose burden is higher than in 2000. More than seven years after Wolbachia mosquito releases in Yogyakarta, dengue seroprevalence there is about half its former level, a Nature Medicine study found. England recorded a record 15,287 hepatitis B diagnoses in 2025, driven by opt-out testing. UKHSA is also tracking a MenB cluster in south-east London, the EU gathered cyber and biosafety experts in Nairobi to harden African laboratories, and Valneva won a US defence contract worth up to $75M for its Japanese encephalitis vaccine.",
     "ids": [
      "a83e113b51f5",
      "24e8fc41a170",
      "433eff3d29c3",
+     "6a1d7595d05c",
      "578d9fdd0984",
      "885559be8163"
     ]
@@ -36976,213 +36977,6 @@
     }
    }
   },
-  "263a3f3caf04": {
-   "drop": true
-  },
-  "0824280d3925": {
-   "drop": true
-  },
-  "a55dbc0fea09": {
-   "dup": "eeece3668fba"
-  },
-  "555c9937b736": {
-   "dup": "3827df8fdb2e"
-  },
-  "a8090533df1f": {
-   "dup": "a6087b284607"
-  },
-  "b038fe50f359": {
-   "dup": "eed11edeb1f2"
-  },
-  "89b9f8bc760e": {
-   "drop": true
-  },
-  "f954e0e2b744": {
-   "drop": true
-  },
-  "e3e2cff585a1": {
-   "drop": true
-  },
-  "879e3f298126": {
-   "drop": true
-  },
-  "9631bfdb2133": {
-   "drop": true
-  },
-  "3f12678df72f": {
-   "drop": true
-  },
-  "2ed60cec8be7": {
-   "drop": true
-  },
-  "0858ee85935b": {
-   "drop": true
-  },
-  "e3b053e45d0d": {
-   "drop": true
-  },
-  "cd5350606a8f": {
-   "drop": true
-  },
-  "dc4eed29c9e3": {
-   "drop": true
-  },
-  "1974527f3a0a": {
-   "drop": true
-  },
-  "ed61e50d2ed5": {
-   "drop": true
-  },
-  "7d53b4e4d06b": {
-   "drop": true
-  },
-  "dfb8e693e0e6": {
-   "drop": true
-  },
-  "b98195a94ebf": {
-   "drop": true
-  },
-  "e6c748e61d83": {
-   "drop": true
-  },
-  "f706c67adfcc": {
-   "drop": true
-  },
-  "01af16abed49": {
-   "drop": true
-  },
-  "fca67a207924": {
-   "drop": true
-  },
-  "74a484fbffff": {
-   "drop": true
-  },
-  "0dfe28602aa2": {
-   "drop": true
-  },
-  "7d31f6bae557": {
-   "drop": true
-  },
-  "9d60f772e1f3": {
-   "drop": true
-  },
-  "aa63f9967b1e": {
-   "drop": true
-  },
-  "43601b130aa2": {
-   "drop": true
-  },
-  "d2acbb19c6c3": {
-   "drop": true
-  },
-  "530f949616ec": {
-   "drop": true
-  },
-  "cb8710b408a4": {
-   "drop": true
-  },
-  "8688a8fd86d3": {
-   "drop": true
-  },
-  "53fc206d7bab": {
-   "drop": true
-  },
-  "dd820060bcdb": {
-   "drop": true
-  },
-  "299bba9df213": {
-   "drop": true
-  },
-  "7f92691906d8": {
-   "drop": true
-  },
-  "cb72a63677c7": {
-   "drop": true
-  },
-  "eb5f3e24a8e9": {
-   "drop": true
-  },
-  "c161af185c9a": {
-   "drop": true
-  },
-  "38efeaf98a65": {
-   "drop": true
-  },
-  "b0635f5da84c": {
-   "drop": true
-  },
-  "9744d630442b": {
-   "drop": true
-  },
-  "7c367cd98834": {
-   "drop": true
-  },
-  "428bc466317b": {
-   "drop": true
-  },
-  "3933b35edb06": {
-   "drop": true
-  },
-  "2e7ff32c0ebe": {
-   "drop": true
-  },
-  "f0e53e580e28": {
-   "drop": true
-  },
-  "e6814c29af02": {
-   "drop": true
-  },
-  "1a27b5205766": {
-   "drop": true
-  },
-  "6932ecfcbe5d": {
-   "drop": true
-  },
-  "e20719f09e0e": {
-   "drop": true
-  },
-  "0fcc4b544aee": {
-   "drop": true
-  },
-  "58aeedf92c6e": {
-   "drop": true
-  },
-  "041d4abd0559": {
-   "drop": true
-  },
-  "b4ec556c8aa5": {
-   "drop": true
-  },
-  "6eece8d21581": {
-   "drop": true
-  },
-  "7d3a9a873c1d": {
-   "drop": true
-  },
-  "bfef97504627": {
-   "drop": true
-  },
-  "23ecafd1112a": {
-   "drop": true
-  },
-  "e765b1cf2cd7": {
-   "drop": true
-  },
-  "794c7552467e": {
-   "drop": true
-  },
-  "29e719a2f5fa": {
-   "drop": true
-  },
-  "b38b1b52873b": {
-   "drop": true
-  },
-  "b9940dc10b92": {
-   "drop": true
-  },
-  "af5952ff5bbb": {
-   "drop": true
-  },
   "1f1f47a2a1f0": {
    "cat": "policy",
    "imp": 3,
@@ -37193,63 +36987,6 @@
      "why": "New state-funded home rehabilitation benefit in Korea."
     }
    }
-  },
-  "1fdf66c18c4a": {
-   "drop": true
-  },
-  "807c090c345f": {
-   "drop": true
-  },
-  "b21df0c959e4": {
-   "drop": true
-  },
-  "6379892678e7": {
-   "dup": "c2cae1b14aa1"
-  },
-  "2b2b75340926": {
-   "dup": "c2cae1b14aa1"
-  },
-  "0e6a197ad694": {
-   "dup": "c2cae1b14aa1"
-  },
-  "ef6458665313": {
-   "dup": "45e35f94238d"
-  },
-  "ee1a0032f506": {
-   "dup": "45e35f94238d"
-  },
-  "b566279f4148": {
-   "dup": "e9ba90b6268a"
-  },
-  "7850d3e5e6ee": {
-   "dup": "9400424a23a4"
-  },
-  "1472395615d6": {
-   "dup": "9400424a23a4"
-  },
-  "b6b01b11c36d": {
-   "dup": "11d1beff6e91"
-  },
-  "f1c3679c2e9e": {
-   "dup": "11d1beff6e91"
-  },
-  "e3bc0ec0b7c3": {
-   "dup": "11d1beff6e91"
-  },
-  "f2dae322cc97": {
-   "dup": "11d1beff6e91"
-  },
-  "d8553671f908": {
-   "dup": "433eff3d29c3"
-  },
-  "0ff3eabed9ae": {
-   "dup": "89707a469f2f"
-  },
-  "7d116b504603": {
-   "dup": "a81f39c6135c"
-  },
-  "585f2f964569": {
-   "dup": "2026-11-25-alkem-fda-warning-letter"
   },
   "53621103823d": {
    "cat": "clinical",
@@ -37542,9 +37279,6 @@
     }
    }
   },
-  "9db58ab57002": {
-   "dup": "86f3580f051d"
-  },
   "9a1d2ee9ae4f": {
    "cat": "regulatory",
    "imp": 4,
@@ -37794,9 +37528,6 @@
      "why": "Imaging capacity underpins diagnosis across specialties."
     }
    }
-  },
-  "80f1bc01bbf1": {
-   "dup": "2829b580c11a"
   },
   "3fab0c61dbfe": {
    "cat": "deals",
@@ -38463,79 +38194,7 @@
   "24ac542879fb": {
    "drop": true
   },
-  "79a8c3abc1ca": {
-   "drop": true
-  },
-  "86adca26189b": {
-   "drop": true
-  },
-  "b3d2183a283a": {
-   "drop": true
-  },
   "19613e3b1ac6": {
-   "drop": true
-  },
-  "02e0a53099de": {
-   "drop": true
-  },
-  "c1c7fece500b": {
-   "drop": true
-  },
-  "188a3e402d25": {
-   "drop": true
-  },
-  "b12653a67605": {
-   "drop": true
-  },
-  "0a6654fe0ad0": {
-   "drop": true
-  },
-  "33f2550ed120": {
-   "drop": true
-  },
-  "73ab5868d1b1": {
-   "drop": true
-  },
-  "fbde47965bd3": {
-   "drop": true
-  },
-  "05e55df37f9c": {
-   "drop": true
-  },
-  "3d8203a92abe": {
-   "drop": true
-  },
-  "22ecb3c1345f": {
-   "drop": true
-  },
-  "c708be8ec3b7": {
-   "drop": true
-  },
-  "230b48610a1f": {
-   "drop": true
-  },
-  "d052ad1990ec": {
-   "drop": true
-  },
-  "a51b5955b66f": {
-   "drop": true
-  },
-  "e961a03955b6": {
-   "drop": true
-  },
-  "96bcdd4519c1": {
-   "drop": true
-  },
-  "936041ae6bfe": {
-   "drop": true
-  },
-  "c9472499da84": {
-   "drop": true
-  },
-  "08b4eaa823a6": {
-   "drop": true
-  },
-  "4329f605a20d": {
    "drop": true
   },
   "2bb885681679": {
@@ -38598,20 +38257,8 @@
   "900691a1c8a3": {
    "dup": "947515fe3dae"
   },
-  "dbed980c10e2": {
-   "dup": "947515fe3dae"
-  },
-  "62f20b038054": {
-   "dup": "6c1e104f6dda"
-  },
-  "09e5a048e7fd": {
-   "dup": "12d9a839d9d2"
-  },
   "15ae842d805d": {
    "dup": "46b1e76ebef9"
-  },
-  "ef00d655dca4": {
-   "drop": true
   },
   "aa4c20956930": {
    "drop": true
@@ -38700,19 +38347,7 @@
    }
   },
   "75b88158daa3": {
-   "cat": "regulatory",
-   "imp": 6,
-   "summary": "The FDA approved a higher 25 mg dose of Novo Nordisk's oral semaglutide, sold as Ozempic pill, for adults with type 2 diabetes. Novo says the dose significantly reduces HbA1c and that it is the only GLP-1 peptide pill approved for type 2 diabetes, positioning it against oral rivals such as Lilly's orforglipron.",
-   "rel": {
-    "pharma": {
-     "score": 7,
-     "why": "Strengthens Novo's oral GLP-1 franchise as competition rises."
-    },
-    "healthcare": {
-     "score": 4,
-     "why": "Adds a higher-dose oral option for type 2 diabetes."
-    }
-   }
+   "dup": "70df04ae6aec"
   },
   "a07c1da83de6": {
    "cat": "deals",
@@ -39703,39 +39338,6 @@
   "4fd2cd0b533c": {
    "drop": true
   },
-  "e76cde0fccb3": {
-   "drop": true
-  },
-  "9f611e5c35d5": {
-   "dup": "84cd714b0375"
-  },
-  "627c2f8070d6": {
-   "drop": true
-  },
-  "07f21725217d": {
-   "drop": true
-  },
-  "b261d9381863": {
-   "drop": true
-  },
-  "33447ee16cb5": {
-   "drop": true
-  },
-  "ccc14dfa7ecf": {
-   "drop": true
-  },
-  "bb9d8b8ec19c": {
-   "drop": true
-  },
-  "4e43af49351c": {
-   "drop": true
-  },
-  "d23d45ec2d3a": {
-   "drop": true
-  },
-  "6895caf56282": {
-   "drop": true
-  },
   "75247b023e57": {
    "cat": "science",
    "imp": 5,
@@ -39878,6 +39480,1701 @@
      "why": "One of the larger European private biotech rounds this year."
     }
    }
+  },
+  "ad88135028b5": {
+   "dup": "d1701179da91"
+  },
+  "55a529c8debd": {
+   "drop": true
+  },
+  "e910fbabe5fe": {
+   "drop": true
+  },
+  "ea35fa7a8875": {
+   "drop": true
+  },
+  "eea154332fbd": {
+   "drop": true
+  },
+  "eea168cfe74d": {
+   "drop": true
+  },
+  "8922e5e772fd": {
+   "drop": true
+  },
+  "80ab4134b69e": {
+   "drop": true
+  },
+  "c2e1dc460646": {
+   "drop": true
+  },
+  "0e2139f14b1d": {
+   "drop": true
+  },
+  "3ca14a80cabe": {
+   "drop": true
+  },
+  "c5d17f34c980": {
+   "dup": "204fb832dfac"
+  },
+  "39d646e1f805": {
+   "drop": true
+  },
+  "9b8bb6fca945": {
+   "dup": "7033247a9022"
+  },
+  "90ae09a68dbe": {
+   "drop": true
+  },
+  "032da4bcd98e": {
+   "drop": true
+  },
+  "ab4857cda25f": {
+   "drop": true
+  },
+  "063432e61894": {
+   "drop": true
+  },
+  "666e986c74ad": {
+   "dup": "e686b4e44a33"
+  },
+  "794342d38870": {
+   "dup": "84cd714b0375"
+  },
+  "ac581d0dc72e": {
+   "drop": true
+  },
+  "b4faeccc0a3b": {
+   "drop": true
+  },
+  "900db8730271": {
+   "drop": true
+  },
+  "63393d4f2933": {
+   "drop": true
+  },
+  "b19e0202ed57": {
+   "dup": "fe769e0b20e3"
+  },
+  "ec064b182e6e": {
+   "drop": true
+  },
+  "28554c4e7055": {
+   "drop": true
+  },
+  "400f043d0868": {
+   "drop": true
+  },
+  "8ebbfe45f993": {
+   "drop": true
+  },
+  "1565972466be": {
+   "dup": "45ad23b987b3"
+  },
+  "3684ffb14ec9": {
+   "dup": "7a394850a89e"
+  },
+  "3396725c476e": {
+   "drop": true
+  },
+  "9f08f6730569": {
+   "drop": true
+  },
+  "ed965bb933d9": {
+   "drop": true
+  },
+  "3e99ca189776": {
+   "drop": true
+  },
+  "4c79422f8ae6": {
+   "drop": true
+  },
+  "764f5abc985e": {
+   "dup": "f4d0b5b79193"
+  },
+  "f0d12dba6473": {
+   "drop": true
+  },
+  "6eb5dc587fb3": {
+   "drop": true
+  },
+  "ce33162dc67e": {
+   "drop": true
+  },
+  "bc097550e2c2": {
+   "drop": true
+  },
+  "357b7d6248da": {
+   "drop": true
+  },
+  "19550b7c7178": {
+   "drop": true
+  },
+  "62cad9daf74d": {
+   "drop": true
+  },
+  "7aae8bef5c7f": {
+   "drop": true
+  },
+  "da9d6f1ed031": {
+   "drop": true
+  },
+  "19896f903658": {
+   "drop": true
+  },
+  "a211127c7ab3": {
+   "drop": true
+  },
+  "e46864666531": {
+   "drop": true
+  },
+  "65dce8834fee": {
+   "drop": true
+  },
+  "5af55c74e93f": {
+   "drop": true
+  },
+  "3ce6013f6e77": {
+   "cat": "clinical",
+   "imp": 7,
+   "summary": "Biogen's litifilimab failed to beat placebo on disease activity in two phase 3 studies in systemic lupus that together enrolled more than 1,100 people, with placebo responses higher than in earlier testing. A third study, in cutaneous lupus, met its main goal: more patients on monthly dosing had a 70% or greater improvement in disease activity after 24 weeks. Biogen called it the first positive study that could support a filing in cutaneous lupus, which it puts at about 300,000 US patients, and its shares rose more than 15%.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Late-stage readout that sets a first filing path in cutaneous lupus for a big biotech."
+    },
+    "investment": {
+     "score": 5,
+     "why": "Moved Biogen shares more than 15% on the day."
+    }
+   }
+  },
+  "0d837444e6d9": {
+   "cat": "clinical",
+   "imp": 6,
+   "summary": "Arrowhead reported interim phase 1/2a data for its RNAi drug ARO-ALK7 in people with type 2 diabetes and obesity. After 24 weeks, patients on ARO-ALK7 plus low-dose tirzepatide lost about 11% of body weight, against about 5% on tirzepatide plus placebo, and also lost more fat and had better HbA1c. The drug was generally well tolerated with no serious side effects; safety is the trial's primary endpoint.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Early evidence that an RNAi add-on can double weight loss on a low GLP-1 dose."
+    },
+    "cellgene": {
+     "score": 4,
+     "why": "siRNA medicine moving into the obesity market."
+    }
+   }
+  },
+  "c7e711e82c04": {
+   "cat": "deals",
+   "imp": 6,
+   "summary": "SK Biopharmaceuticals closed its deal for worldwide rights to Biohaven's epilepsy candidate opakalim and its Kv7 ion channel platform, announced in August, after the US antitrust waiting period expired. It paid $350 million upfront, owes $50 million more in a year and up to $395 million in milestones. The FDA placed a partial clinical hold on opakalim trials, disclosed in September, and the two companies agreed to share any extra costs; more than 1,300 patients have received the drug in trials.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "A large Korean in-licensing deal for a late-stage epilepsy drug."
+    },
+    "investment": {
+     "score": 4,
+     "why": "$350 million upfront paid despite an open FDA hold."
+    }
+   }
+  },
+  "74a63aedfd26": {
+   "cat": "policy",
+   "imp": 8,
+   "summary": "China's industry ministry, the NDRC, the education ministry and the Chinese Academy of Sciences issued the country's first national five-year biomanufacturing plan, with 19 goals in six areas, including doubling the sector's output value by 2030. Major firms should spend at least 5% of output on R&D and non-grain feedstocks should reach at least 15%. It targets 10 clusters with revenue above ¥50B ($7.5B) and 20 above ¥10B, and promises faster approval of novel proteins such as cultivated meat and microbial protein.",
+   "rel": {
+    "industrial": {
+     "score": 9,
+     "why": "National targets and clusters for the world's largest biomanufacturing push."
+    },
+    "synbio": {
+     "score": 7,
+     "why": "Sets state backing for engineered-organism production at scale."
+    },
+    "fermentation": {
+     "score": 7,
+     "why": "Explicit support for microbial proteins and non-grain feedstocks."
+    },
+    "agrifood": {
+     "score": 7,
+     "why": "Promises faster approval of cultivated meat and novel proteins."
+    },
+    "bioprocessing": {
+     "score": 6,
+     "why": "Capacity build-out across large manufacturing clusters."
+    }
+   }
+  },
+  "f6876bfae138": {
+   "cat": "funding",
+   "imp": 5,
+   "summary": "Swiss plant-based meat maker Planted secured €20 million ($21.6 million) in venture debt from the European Investment Bank to expand its Memmingen, Germany plant, where it has already invested more than €25 million. It aims to raise capacity from 150 to 750 tons a month and to sell its fermented whole-muscle protein to food manufacturers. Its German retail sales rose 66% over ten months, though it cut about 11% of staff over the past year.",
+   "rel": {
+    "agrifood": {
+     "score": 7,
+     "why": "EU-backed scale-up of a leading European meat-alternative producer."
+    },
+    "fermentation": {
+     "score": 6,
+     "why": "Expands capacity for fermented whole-cut protein fivefold."
+    },
+    "investment": {
+     "score": 4,
+     "why": "Public venture debt filling a gap in alt-protein funding."
+    }
+   }
+  },
+  "1cc4037de185": {
+   "cat": "other",
+   "imp": 6,
+   "summary": "Unused bioreactors at the Singapore address of Eat Just's GOOD Meat, including 6,000-, 4,500- and 2,000-litre ABEC vessels and a 1,000-litre Sartorius unit, were seized under a Supreme Court enforcement order dated August 2025 and will be auctioned for the sheriff on 15 December. The S$61 million plant was due to open in early 2023 but never did. CEO Josh Tetrick did not comment on the seizure, saying the company has moved away from current processing approaches towards lower-cost methods.",
+   "rel": {
+    "agrifood": {
+     "score": 7,
+     "why": "A flagship cultivated-meat plant ends in a court-ordered sale."
+    },
+    "bioprocessing": {
+     "score": 5,
+     "why": "Large never-commissioned bioreactors return to the market."
+    },
+    "investment": {
+     "score": 4,
+     "why": "Signal of the cost problems facing cultivated-meat scale-up."
+    }
+   }
+  },
+  "d7618070c29f": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "Korea's Ministry of Food and Drug Safety gets a record 2027 budget of 885 billion won ($671.3 million), up 6.4%. It includes 11.9 billion won for controlled-substance controls, 4 billion won for a new addiction management system, 8 billion won for the orphan and essential drug centre, and 6.3 billion won to expand its AI-assisted drug review system, which became fully operational this week.",
+   "rel": {
+    "healthcare": {
+     "score": 5,
+     "why": "Funding priorities of Korea's drug and food regulator."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Expands AI-assisted review of drug approvals."
+    },
+    "ai": {
+     "score": 3,
+     "why": "Regulator funds an AI review system now in full use."
+    }
+   }
+  },
+  "1ff791f76a82": {
+   "drop": true
+  },
+  "80bb7dd750ac": {
+   "drop": true
+  },
+  "6b1c0ea20db5": {
+   "drop": true
+  },
+  "609bb179de7e": {
+   "drop": true
+  },
+  "619f9ddd2435": {
+   "drop": true
+  },
+  "f29eab96e141": {
+   "drop": true
+  },
+  "b629feb2ef80": {
+   "drop": true
+  },
+  "fcb93f314b74": {
+   "drop": true
+  },
+  "3870e2d2e9de": {
+   "drop": true
+  },
+  "0c52d440ae34": {
+   "drop": true
+  },
+  "532e012321b6": {
+   "drop": true
+  },
+  "fdbd466156a7": {
+   "drop": true
+  },
+  "f465bc1244b4": {
+   "drop": true
+  },
+  "d02568a8eeb4": {
+   "drop": true
+  },
+  "34e0b205d2dc": {
+   "drop": true
+  },
+  "55dffc432bef": {
+   "drop": true
+  },
+  "8c49801745ee": {
+   "drop": true
+  },
+  "ef743464e587": {
+   "drop": true
+  },
+  "626acb1584ec": {
+   "drop": true
+  },
+  "1b06a681f68f": {
+   "drop": true
+  },
+  "e840a6a1b8bd": {
+   "drop": true
+  },
+  "167146ce7f8a": {
+   "drop": true
+  },
+  "915eaac4d4a6": {
+   "drop": true
+  },
+  "7a886207f067": {
+   "drop": true
+  },
+  "6c9cb062e33b": {
+   "drop": true
+  },
+  "1c7278abc6d5": {
+   "drop": true
+  },
+  "573c7b3b9746": {
+   "drop": true
+  },
+  "995be0d801cd": {
+   "drop": true
+  },
+  "e66266c07edb": {
+   "drop": true
+  },
+  "5dfd3987eaa2": {
+   "drop": true
+  },
+  "5db89425cc85": {
+   "drop": true
+  },
+  "b7efb9d6f621": {
+   "drop": true
+  },
+  "cf441dfcec29": {
+   "drop": true
+  },
+  "1c7dca662a53": {
+   "drop": true
+  },
+  "618d3a5242c5": {
+   "drop": true
+  },
+  "a6054997472c": {
+   "drop": true
+  },
+  "ccc91ce4b841": {
+   "drop": true
+  },
+  "3b562fd9a3da": {
+   "drop": true
+  },
+  "2203eb06f6d0": {
+   "drop": true
+  },
+  "fc3cef971b97": {
+   "drop": true
+  },
+  "c29b2aec1509": {
+   "drop": true
+  },
+  "2ffbbd672acc": {
+   "drop": true
+  },
+  "a604237fd63e": {
+   "drop": true
+  },
+  "d41f8b8acefe": {
+   "drop": true
+  },
+  "a453826ae6c3": {
+   "drop": true
+  },
+  "671b1d0eedf3": {
+   "drop": true
+  },
+  "46f55daa8562": {
+   "drop": true
+  },
+  "14ca94d157dd": {
+   "drop": true
+  },
+  "e38c5f3e32cd": {
+   "drop": true
+  },
+  "945b90b37708": {
+   "drop": true
+  },
+  "15a7a8d2921e": {
+   "drop": true
+  },
+  "e20b80f8259b": {
+   "drop": true
+  },
+  "64cd9a72af77": {
+   "drop": true
+  },
+  "02a2b48ac5f4": {
+   "drop": true
+  },
+  "fd546853fbf1": {
+   "drop": true
+  },
+  "f39a884cca1e": {
+   "drop": true
+  },
+  "34d1f0f56e3e": {
+   "drop": true
+  },
+  "a3cd352ddefc": {
+   "drop": true
+  },
+  "c9a40f0c982d": {
+   "drop": true
+  },
+  "34f268d48346": {
+   "drop": true
+  },
+  "a88825f23ba0": {
+   "drop": true
+  },
+  "b7264a70dd46": {
+   "drop": true
+  },
+  "42aa3cef84d5": {
+   "drop": true
+  },
+  "4d258c3e4b06": {
+   "drop": true
+  },
+  "d37467f8389a": {
+   "drop": true
+  },
+  "e62880a14466": {
+   "drop": true
+  },
+  "f11e92639fca": {
+   "drop": true
+  },
+  "e007f9391fd9": {
+   "drop": true
+  },
+  "21fecaabc58e": {
+   "drop": true
+  },
+  "6364eae8071c": {
+   "drop": true
+  },
+  "7dbd1946c66d": {
+   "drop": true
+  },
+  "aafcff6ccfe3": {
+   "drop": true
+  },
+  "d791fc254d24": {
+   "drop": true
+  },
+  "6af190b7dfbc": {
+   "drop": true
+  },
+  "3018be2fc7b5": {
+   "drop": true
+  },
+  "5b14de87727b": {
+   "drop": true
+  },
+  "2476bc358c3a": {
+   "drop": true
+  },
+  "309a0b2fd95a": {
+   "drop": true
+  },
+  "5acec490d426": {
+   "drop": true
+  },
+  "c3c043031e49": {
+   "drop": true
+  },
+  "127955769b4b": {
+   "drop": true
+  },
+  "642efb54ee82": {
+   "drop": true
+  },
+  "bbced4e23cc7": {
+   "drop": true
+  },
+  "3009a9033388": {
+   "drop": true
+  },
+  "a7622de8692b": {
+   "drop": true
+  },
+  "6f535ec0e011": {
+   "drop": true
+  },
+  "661e5c90cd45": {
+   "drop": true
+  },
+  "cee9abefbeb4": {
+   "drop": true
+  },
+  "a1024ca3222a": {
+   "drop": true
+  },
+  "f2a2ca651db6": {
+   "drop": true
+  },
+  "9f1c34657637": {
+   "drop": true
+  },
+  "ca1532190870": {
+   "drop": true
+  },
+  "44cbb47a0d3a": {
+   "drop": true
+  },
+  "0c8dcd091d5e": {
+   "drop": true
+  },
+  "69bfc326f90b": {
+   "drop": true
+  },
+  "d64122c145b3": {
+   "drop": true
+  },
+  "ed2b0596a5a3": {
+   "drop": true
+  },
+  "5da55a3d2ee9": {
+   "drop": true
+  },
+  "4dbb084db389": {
+   "drop": true
+  },
+  "feba85d43949": {
+   "drop": true
+  },
+  "8e5c3b4d239b": {
+   "drop": true
+  },
+  "4f26c93926d1": {
+   "drop": true
+  },
+  "cbceca940583": {
+   "drop": true
+  },
+  "62fb37dfdf12": {
+   "drop": true
+  },
+  "87171da23638": {
+   "drop": true
+  },
+  "7127b667c0f3": {
+   "drop": true
+  },
+  "ff243770bbb3": {
+   "drop": true
+  },
+  "9eaeac513451": {
+   "drop": true
+  },
+  "140e1251ac3c": {
+   "drop": true
+  },
+  "d96419ba680f": {
+   "drop": true
+  },
+  "7863dfeb0668": {
+   "drop": true
+  },
+  "a0f9ee94494f": {
+   "drop": true
+  },
+  "cc29ae029b11": {
+   "drop": true
+  },
+  "7be934628b97": {
+   "drop": true
+  },
+  "c385adeaee17": {
+   "drop": true
+  },
+  "b65681ef1f23": {
+   "drop": true
+  },
+  "ce2755023f36": {
+   "drop": true
+  },
+  "76b4caa66a67": {
+   "drop": true
+  },
+  "0af852b1e106": {
+   "drop": true
+  },
+  "685d35f7639f": {
+   "drop": true
+  },
+  "8859b2fa892e": {
+   "drop": true
+  },
+  "729c60f21e2d": {
+   "drop": true
+  },
+  "49b0ea4af98b": {
+   "drop": true
+  },
+  "1ac4c5271a12": {
+   "drop": true
+  },
+  "b400102310cb": {
+   "drop": true
+  },
+  "cfc8cabf77e7": {
+   "drop": true
+  },
+  "21d18ebd9950": {
+   "drop": true
+  },
+  "3b177fa0f83c": {
+   "drop": true
+  },
+  "ce6e78b92e1c": {
+   "drop": true
+  },
+  "bed1a32e87c9": {
+   "drop": true
+  },
+  "9ff31e3a3bb7": {
+   "drop": true
+  },
+  "a7b36491d3c2": {
+   "drop": true
+  },
+  "99a2af070309": {
+   "drop": true
+  },
+  "70df04ae6aec": {
+   "cat": "regulatory",
+   "imp": 6,
+   "summary": "The FDA approved a higher 25 mg dose of Novo Nordisk's oral semaglutide, sold as Ozempic pill, for adults with type 2 diabetes. Novo says the dose significantly reduces HbA1c and that it is the only GLP-1 peptide pill approved for type 2 diabetes, positioning it against oral rivals such as Lilly's orforglipron.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Strengthens Novo's oral GLP-1 franchise as competition rises."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Adds a higher-dose oral option for type 2 diabetes."
+    }
+   }
+  },
+  "2945fc63fb66": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "A Lancet World Report looks at the new tuberculosis vaccines now in clinical studies and the practical hurdles in getting them to the people who need them most, from manufacturing and financing to delivery in high-burden countries. TB remains the leading infectious killer, and no new TB vaccine has reached use since BCG.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Several TB vaccine candidates are in late clinical development."
+    },
+    "healthcare": {
+     "score": 6,
+     "why": "Access and delivery in high-burden health systems is the central question."
+    },
+    "biosecurity": {
+     "score": 3,
+     "why": "TB is a major infectious disease threat."
+    }
+   }
+  },
+  "3d2a815c2554": {
+   "cat": "other",
+   "imp": 4,
+   "summary": "The Gates Foundation is looking for new ways to work with Korean drug and biotech companies on vaccines, therapeutics and diagnostics, following the opening of its Seoul office. The foundation and the Korea-based RIGHT Foundation brought companies together to discuss partnerships for global health products.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Opens funding and partnership routes for Korean vaccine and drug makers."
+    },
+    "diagnostics": {
+     "score": 3,
+     "why": "Diagnostics are one of the named areas."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Aimed at global health products for low-income countries."
+    }
+   }
+  },
+  "b40f2269e12c": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "Korea's health insurance reimbursement committee recommended coverage of AbbVie's Skyrizi (risankizumab) for Crohn's disease, three years after it was approved there. A patient group welcomed the decision and urged quick price negotiations so patients can get access.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Reimbursement for a major IL-23 biologic in a key Asian market."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Shows Korea's slow path from approval to insurance coverage."
+    }
+   }
+  },
+  "2e6ad0c45bae": {
+   "cat": "other",
+   "imp": 4,
+   "summary": "Samsung Medison plans to launch its EVO X10 tablet-based ultrasound system in the US anaesthesia market in May 2027, bringing AI tools from its premium scanners to a portable device, the company said at RSNA 2026.",
+   "rel": {
+    "meddevices": {
+     "score": 6,
+     "why": "New portable ultrasound entering the US anaesthesia market."
+    },
+    "ai": {
+     "score": 4,
+     "why": "Carries AI imaging tools to point-of-care ultrasound."
+    }
+   }
+  },
+  "d4306d9c906f": {
+   "cat": "deals",
+   "imp": 4,
+   "summary": "Korean brain-imaging AI firm Neurophet expects the US to make up about 35% of its revenue next year now that RapidAI has started selling its Alzheimer's imaging software to US hospitals. The software supports the brain scans needed to monitor patients on anti-amyloid drugs.",
+   "rel": {
+    "ai": {
+     "score": 6,
+     "why": "Commercial US launch of AI neuroimaging software via a distribution deal."
+    },
+    "meddevices": {
+     "score": 4,
+     "why": "Regulated imaging software for Alzheimer's care."
+    },
+    "diagnostics": {
+     "score": 3,
+     "why": "Supports Alzheimer's diagnosis and monitoring."
+    }
+   }
+  },
+  "32c64d60a465": {
+   "cat": "clinical",
+   "imp": 7,
+   "summary": "Johnson & Johnson reported positive topline phase 3 results for an intravesical version of its FGFR inhibitor Balversa (erdafitinib), released inside the bladder by a device (formerly TAR-210), which beat chemotherapy in intermediate-risk non-muscle-invasive bladder cancer. J&J says it could fill an unmet need for these patients; full data have not yet been shown.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Phase 3 win for a new drug-device approach in bladder cancer."
+    },
+    "meddevices": {
+     "score": 4,
+     "why": "The drug is delivered by an intravesical releasing system."
+    }
+   }
+  },
+  "d9d2ae0f9f8c": {
+   "cat": "clinical",
+   "imp": 6,
+   "summary": "GSK has started a phase 3 trial to test whether its shingles vaccine Shingrix lowers the risk of heart attack and stroke. A positive result could widen the case for vaccinating older adults with the blockbuster vaccine.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Tests a new cardiovascular use for a blockbuster vaccine."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Could change vaccination advice for older adults."
+    }
+   }
+  },
+  "ef4ee6bbfe3d": {
+   "cat": "regulatory",
+   "imp": 5,
+   "summary": "Incyte has taken positive phase 3 data for its oral JAK1 inhibitor povorcitinib in prurigo nodularis to the FDA, after the drug won its first approval in Europe. Povorcitinib already has a US application under review in another indication.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Expands a new oral JAK1 drug into a second inflammatory skin disease."
+    }
+   }
+  },
+  "b16509aa1bc5": {
+   "cat": "regulatory",
+   "imp": 4,
+   "summary": "The UK pharma industry watchdog's appeal board has ordered an audit of Sanofi after the company failed to allay concerns about its marketing compliance, a case that began with a complaint from Pfizer.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Compliance sanction on a major drugmaker in the UK."
+    }
+   }
+  },
+  "073f90ddca46": {
+   "cat": "other",
+   "imp": 4,
+   "summary": "Ardelyx is cutting 20% of its staff in a $60 million reorganisation to focus on its IBS-C drug Ibsrela, after an earlier reset of its sales outlook.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Restructuring at a commercial-stage gastroenterology company."
+    },
+    "investment": {
+     "score": 3,
+     "why": "Signals pressure on small commercial biotechs."
+    }
+   }
+  },
+  "a22fc936031c": {
+   "cat": "clinical",
+   "imp": 5,
+   "summary": "Ono Pharmaceutical's oral epigenetic regulator missed the main goal of a phase 2 study in Alzheimer's disease. Ono says it remains committed to the drug and plans to move it into phase 3 regardless.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Phase 2 miss for an oral Alzheimer's candidate with phase 3 still planned."
+    }
+   }
+  },
+  "34ec21df3170": {
+   "cat": "other",
+   "imp": 4,
+   "summary": "After years of falling occupancy in the biggest US biotech hubs, the life sciences real estate market began to recover in 2026, driven by early-stage biotechs and manufacturing, according to a new industry report.",
+   "rel": {
+    "investment": {
+     "score": 4,
+     "why": "A read on the health of US biotech hubs and lab demand."
+    },
+    "bioprocessing": {
+     "score": 3,
+     "why": "Manufacturing space demand is one driver of the rebound."
+    }
+   }
+  },
+  "c39d6bd7ade4": {
+   "cat": "other",
+   "imp": 5,
+   "summary": "Novo Nordisk is opening a $250 million AI-focused R&D facility in Waltham, Massachusetts, and launching a global programme to incubate new biotechs, joining other European drugmakers expanding research in the Boston area.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Major R&D investment by a top obesity drugmaker."
+    },
+    "ai": {
+     "score": 5,
+     "why": "The new site is built around AI-driven research."
+    },
+    "investment": {
+     "score": 3,
+     "why": "Includes an incubator programme for new biotechs."
+    }
+   }
+  },
+  "c6deb28525eb": {
+   "cat": "other",
+   "imp": 4,
+   "summary": "Lemba Therapeutics has come out of stealth with an RNA-silencing platform aimed at 'trained immunity', the long-term reprogramming of innate immune cells, and a first spinout, Maruva Therapeutics. It plans a series of further spinouts from the platform.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "New RNA-silencing platform company targeting innate immunity."
+    },
+    "cellgene": {
+     "score": 3,
+     "why": "Uses RNA silencing as its therapeutic modality."
+    }
+   }
+  },
+  "2c79a99e5097": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Researchers found raised levels of the active form of the protein meprin-beta, which may be linked to the build-up of beta-amyloid in the brain in Alzheimer's disease. The work points to a possible new contributor to amyloid production beyond the classic enzymes.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Suggests a possible new target in Alzheimer's disease."
+    }
+   }
+  },
+  "0024b6e275f9": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Researchers built a tunable CRISPR-based knockdown system to map genetic interactions in Mycobacterium tuberculosis, helping reveal what uncharacterised genes do and pointing to new drug targets.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "New drug targets for tuberculosis."
+    },
+    "tools": {
+     "score": 5,
+     "why": "A CRISPR interference method for mapping bacterial gene interactions."
+    },
+    "biosecurity": {
+     "score": 3,
+     "why": "TB is a major drug-resistant infectious threat."
+    }
+   }
+  },
+  "33c747f6e7ed": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Researchers found that protein clumping and mitochondrial failure feed each other in amyotrophic lateral sclerosis (ALS), driving neuron loss, and that one protein can break this cycle, making it a promising therapy target.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Identifies a potential target for ALS drugs."
+    }
+   }
+  },
+  "38b83adee2f2": {
+   "cat": "other",
+   "imp": 5,
+   "summary": "A Good Food Institute report with Next Rung Technology, based on more than 40 companies and experts, finds plant-based meat costs two to four times more than meat in the US, with modelled costs 24-103% above parity and ingredients making up 55-62% of costs. Owned plants run at under half capacity. It calls for cheaper ingredients, efficiency gains, input cost targets and public loans and grants for scale-up.",
+   "rel": {
+    "agrifood": {
+     "score": 8,
+     "why": "Sets out the cost gap and fixes for plant-based meat."
+    },
+    "fermentation": {
+     "score": 3,
+     "why": "Cheaper protein ingredients include fermentation-derived ones."
+    },
+    "investment": {
+     "score": 3,
+     "why": "Calls for scale-up finance from investors and governments."
+    }
+   }
+  },
+  "7ba95b25a59b": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Food System Innovations' Food Intelligence Lab and Proxy Foods AI used an expert-guided AI optimisation system that raised sensory scores of a dairy-free Greek yoghurt by 29% and a plant-based cottage cheese by 26% in 10 rounds, beating a food scientist's result. Its open-source TasteBench benchmark, built on more than 21,000 human ratings, found the best AI predicted consumer verdicts 66% of the time, about as well as a typical panellist.",
+   "rel": {
+    "agrifood": {
+     "score": 7,
+     "why": "AI speeds up taste development of alternative proteins."
+    },
+    "ai": {
+     "score": 6,
+     "why": "A new open benchmark for AI taste prediction."
+    }
+   }
+  },
+  "486016e2d678": {
+   "cat": "clinical",
+   "imp": 4,
+   "summary": "ImPact Biotech says updated phase 3 ENLIGHTED data for padeliporfin vascular-targeted photodynamic therapy showed complete response in 71% (59 of 83) of evaluable patients with low-grade upper tract urothelial cancer. The data were presented at SUO 2026.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Phase 3 data for a kidney-sparing treatment in a rare urothelial cancer."
+    },
+    "meddevices": {
+     "score": 3,
+     "why": "The therapy is light-activated with an endoscopic device."
+    }
+   }
+  },
+  "030a0bd3b0fe": {
+   "cat": "regulatory",
+   "imp": 5,
+   "summary": "Six of WuXi Biologics' manufacturing facilities in China passed a GMP inspection by the European Medicines Agency, Contract Pharma reports. The result supports the contract manufacturer's supply of biologics to Europe.",
+   "rel": {
+    "bioprocessing": {
+     "score": 7,
+     "why": "EU GMP clearance for a leading biologics CDMO's plants."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Matters for drugmakers that source biologics from WuXi."
+    }
+   }
+  },
+  "ae483b93b427": {
+   "cat": "policy",
+   "imp": 7,
+   "summary": "CMS proposed on 3 December that Medicare cover continuous glucose monitors for people with type 2 diabetes who do not take insulin, but only if they have tried a non-insulin drug for three months and have an A1c above 7% or time in range below 70%. That is narrower than Abbott and Dexcom hoped; CMS rated the evidence low certainty. Analysts estimate about 6 million newly eligible people. Dexcom shares fell more than 15% and Abbott's more than 3%. Comments are due 16 January, with a final decision possible by mid-2027.",
+   "rel": {
+    "meddevices": {
+     "score": 9,
+     "why": "Sets Medicare access for CGMs in a large new population."
+    },
+    "healthcare": {
+     "score": 6,
+     "why": "Changes diabetes care coverage for millions of US patients."
+    },
+    "investment": {
+     "score": 4,
+     "why": "Sharp share falls for Dexcom and Abbott."
+    }
+   }
+  },
+  "c97a927bd206": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "A study showed cancer cells can share resources needed for growth directly through connections between cells, suggesting a tumour behaves like a cooperative ecosystem and pointing to a possible vulnerability to target.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Suggests a new way to attack tumour growth."
+    }
+   }
+  },
+  "aeb8dd828815": {
+   "cat": "funding",
+   "imp": 4,
+   "summary": "Talus Bio raised $14 million to develop its Ptarmigan AI models for structure-free drug discovery and to scale MARMOT, its proteomics platform that measures how compounds interact with proteins.",
+   "rel": {
+    "ai": {
+     "score": 6,
+     "why": "Funding for AI drug discovery that does not need protein structures."
+    },
+    "tools": {
+     "score": 5,
+     "why": "Scales a proteomics platform for drug-protein interactions."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Early-stage drug discovery."
+    }
+   }
+  },
+  "4eff83d3f5a1": {
+   "cat": "policy",
+   "imp": 5,
+   "summary": "Democratic Rep. Jake Auchincloss and five colleagues proposed four bipartisan drug pricing bills instead of expanding the Inflation Reduction Act's price negotiation, ahead of Democrats taking control of Congress in January.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Possible alternative routes for US drug pricing law."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Affects US drug costs."
+    }
+   }
+  },
+  "7ba400c57b96": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "The Interfaith Center on Corporate Responsibility, a coalition of more than 300 institutional investors, filed shareholder proposals asking J&J, AbbVie, Pfizer, Merck and Eli Lilly to disclose how they work out the R&D costs behind prices of newly launched medicines. The investors say no clear data back the claim that R&D spending justifies high prices.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Shareholder pressure on big pharma pricing transparency."
+    },
+    "investment": {
+     "score": 3,
+     "why": "Investor activism at the largest drugmakers."
+    }
+   }
+  },
+  "26c547eb3fe8": {
+   "cat": "policy",
+   "imp": 6,
+   "summary": "Reuters reports that proposed US restrictions on biotech dealings with China are forcing companies to rethink deals with Chinese biotechs. The US Treasury's draft rules, published in October, cover investments and joint ventures in Chinese biotech while largely sparing licensing deals.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "China out-licensing has become a major source of drug assets."
+    },
+    "investment": {
+     "score": 6,
+     "why": "Changes how investors structure China-linked deals."
+    },
+    "defence": {
+     "score": 3,
+     "why": "Driven by national security concerns."
+    }
+   }
+  },
+  "5ff138fc4cae": {
+   "cat": "other",
+   "imp": 4,
+   "summary": "Data show hospital use of generative AI is growing rapidly, STAT reports, alongside news on how the FDA regulates AI in radiology and a privacy update for ChatGPT's health features.",
+   "rel": {
+    "ai": {
+     "score": 6,
+     "why": "Measures fast adoption of generative AI in hospitals."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Changes in clinical workflows."
+    }
+   }
+  },
+  "5b8fdff81f57": {
+   "cat": "other",
+   "imp": 5,
+   "summary": "UKHSA reported a record 15,287 new hepatitis B diagnoses in England in 2025, up 17% from 13,066 in 2024, driven largely by opt-out testing in emergency departments since 2022. About 49% of people with chronic hepatitis B are now diagnosed, up from 31% in 2021, so around half remain unaware.",
+   "rel": {
+    "healthcare": {
+     "score": 6,
+     "why": "Shows the impact of opt-out testing on viral hepatitis."
+    },
+    "biosecurity": {
+     "score": 6,
+     "why": "National surveillance of a blood-borne virus."
+    },
+    "diagnostics": {
+     "score": 4,
+     "why": "Testing expansion is behind the rise."
+    }
+   }
+  },
+  "3ccb0d0e7913": {
+   "cat": "regulatory",
+   "imp": 7,
+   "summary": "The FDA granted accelerated approval to Ono subsidiary Deciphera's Velexbru (tirabrutinib), an oral BTK inhibitor, for adults with primary CNS lymphoma that returned or progressed after at least one prior regimen including high-dose methotrexate. It is the first drug approved specifically for this rare brain cancer. In the 47-patient phase 2 PROSPECT study, 68% responded, with a median response duration of 9.3 months; a confirmatory trial is under way.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "First approved treatment for relapsed primary CNS lymphoma."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "New option for a rare cancer with poor outcomes."
+    }
+   }
+  },
+  "596befc5c64d": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "In mice with Pseudomonas aeruginosa lung infection, repeated phage doses delivered into the lungs triggered antibodies against both the phage and the bacterium. The finding matters for phage therapy of antibiotic-resistant infections, where repeated dosing is common and antibodies could blunt treatment. Not yet peer-reviewed.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Informs dosing of phage therapy for resistant infections."
+    },
+    "biosecurity": {
+     "score": 3,
+     "why": "Relevant to treatments for antimicrobial resistance."
+    }
+   }
+  },
+  "a1fce2a6ce8a": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Researchers fine-tuned a protein language model on a single enzyme family to generate new PET-degrading enzymes, getting round the small number of characterised PET hydrolases, and report that generated enzymes were functional. Not yet peer-reviewed.",
+   "rel": {
+    "industrial": {
+     "score": 7,
+     "why": "New enzymes for biological recycling of PET plastic."
+    },
+    "ai": {
+     "score": 6,
+     "why": "Uses fine-tuned protein language models for enzyme design."
+    },
+    "synbio": {
+     "score": 5,
+     "why": "AI-driven enzyme engineering."
+    }
+   }
+  },
+  "fec085df13e7": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Researchers built compact synthetic promoters that switch on a therapeutic gene only when cells are stressed, using the unfolded protein response, so a gene therapy can respond to disease activity instead of running constantly. Not yet peer-reviewed.",
+   "rel": {
+    "cellgene": {
+     "score": 7,
+     "why": "A self-regulating gene therapy design."
+    },
+    "synbio": {
+     "score": 7,
+     "why": "Synthetic promoter circuits that sense cellular stress."
+    }
+   }
+  },
+  "ed0afa2656d4": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Researchers engineered microbes to make preassembled amide 'diads', precursors that perform better than conventional nylon salts for making high-molecular-weight nylons, offering a more sustainable biological route to these polymers. Not yet peer-reviewed.",
+   "rel": {
+    "industrial": {
+     "score": 7,
+     "why": "Bio-based route to nylon precursors."
+    },
+    "synbio": {
+     "score": 6,
+     "why": "Engineered microbial pathways for polymer building blocks."
+    },
+    "fermentation": {
+     "score": 4,
+     "why": "Microbial production of chemicals."
+    }
+   }
+  },
+  "0a76e9834530": {
+   "cat": "other",
+   "imp": 5,
+   "summary": "Hamburg startup MicroHarvest turns sugar beet molasses into a bacterial protein of over 60% crude protein for pet food and aquafeed, and says high productivity lets it use smaller bioreactors and simpler processing, so it needs no green premium. A contract manufacturer makes five tons a week; a 15,000-ton plant in Saxony-Anhalt targets late 2028. It is raising equity, debt and grants, aiming to close in Q1, after a federal grant of up to EUR 5.5 million and a first offtake deal.",
+   "rel": {
+    "fermentation": {
+     "score": 8,
+     "why": "Scale-up economics of single-cell protein by fermentation."
+    },
+    "agrifood": {
+     "score": 6,
+     "why": "Alternative protein for feed and pet food."
+    },
+    "bioprocessing": {
+     "score": 4,
+     "why": "Productivity cuts bioreactor capex."
+    }
+   }
+  },
+  "92844cd7c1f6": {
+   "cat": "regulatory",
+   "imp": 5,
+   "summary": "The UK MHRA published guidance setting out a risk-based approach to the clinical evidence needed to support companion diagnostics, the tests used to select patients for specific treatments.",
+   "rel": {
+    "diagnostics": {
+     "score": 7,
+     "why": "Sets UK evidence requirements for companion diagnostics."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Affects targeted drugs that need a companion test."
+    }
+   }
+  },
+  "06d3de568b31": {
+   "cat": "policy",
+   "imp": 3,
+   "summary": "The UK MHRA opened a consultation on its statutory fees, proposing ongoing cost recovery and fees to fund higher-value services.",
+   "rel": {
+    "pharma": {
+     "score": 3,
+     "why": "Changes UK regulatory fees for drug and device makers."
+    },
+    "meddevices": {
+     "score": 3,
+     "why": "Device fees are covered too."
+    }
+   }
+  },
+  "785886a33e95": {
+   "cat": "regulatory",
+   "imp": 4,
+   "summary": "The UK MHRA told users to stop using Steriflush prefilled syringes supplied in procedure packs and quarantine stock, after Sterisets Manufacturing began a recall directed by Portugal's regulator Infarmed following concerns found in an inspection.",
+   "rel": {
+    "meddevices": {
+     "score": 6,
+     "why": "Device safety recall across UK procedure packs."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Hospitals must quarantine affected stock."
+    }
+   }
+  },
+  "fcee0366bd28": {
+   "cat": "policy",
+   "imp": 5,
+   "summary": "Cosmetic clinics and med spas are increasingly marketing unproven anti-ageing exosome treatments despite FDA warnings about possible harm and little scientific support, STAT reports.",
+   "rel": {
+    "cellgene": {
+     "score": 5,
+     "why": "Unapproved cell-derived products undermine the regenerative medicine field."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Patient safety risk from unregulated treatments."
+    }
+   }
+  },
+  "327fbc2dee9a": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "Democrats are preparing investigations into Health Secretary Robert F. Kennedy Jr. once they take control of Congress, covering vaccines, measles and a trip to Fiji, STAT reports.",
+   "rel": {
+    "healthcare": {
+     "score": 5,
+     "why": "Congressional oversight of US health and vaccine policy."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Vaccine policy affects vaccine makers."
+    }
+   }
+  },
+  "1bad5c638404": {
+   "cat": "policy",
+   "imp": 6,
+   "summary": "BioPharma Dive sets out five drug policy fights for the new Congress that takes over in January 2027: scrutiny of the Trump administration's most-favoured-nation pricing deals with 27 companies, a possible widening of Medicare price negotiation, using drug savings to fund other health priorities, the Biotech Investment National Security Act tightening China deal scrutiny, and AI regulation in trials, products and care.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Sets the US legislative agenda on pricing and China deals."
+    },
+    "investment": {
+     "score": 4,
+     "why": "China deal rules affect dealmaking."
+    },
+    "ai": {
+     "score": 3,
+     "why": "AI regulation may come into play."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Medicare drug pricing changes."
+    }
+   }
+  },
+  "7c9a56bd1b0e": {
+   "cat": "regulatory",
+   "imp": 6,
+   "summary": "At RSNA, Harrison.ai said its draft-reporting software won FDA breakthrough designation, after a pilot showed reporting time cut by 49%. Aidoc said reviewers agreed with about 96% of chest X-ray and 97% of CT reports drafted with its tool in 20,000 cases, slightly above unaided reports. Radiology Partners said 91% of AI-drafted chest X-ray reports were error-free across 237,000 exams, against 83% for radiologists alone, with efficiency up about 30%.",
+   "rel": {
+    "ai": {
+     "score": 8,
+     "why": "Evidence that AI can draft radiology reports at scale."
+    },
+    "meddevices": {
+     "score": 6,
+     "why": "Regulated imaging software heading to FDA review."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Could ease radiologist workload."
+    }
+   }
+  },
+  "f0df10096540": {
+   "cat": "funding",
+   "imp": 6,
+   "summary": "VDyne raised $167 million, led by Vensana Capital, to fund a 520-patient pivotal trial comparing its TriNova transcatheter tricuspid valve head-to-head with Edwards Lifesciences' Evoque, the first such valve approved in the US in 2024. The FDA cleared the trial in April.",
+   "rel": {
+    "meddevices": {
+     "score": 8,
+     "why": "Large round for a head-to-head structural heart device trial."
+    },
+    "investment": {
+     "score": 5,
+     "why": "One of the bigger medtech venture rounds."
+    }
+   }
+  },
+  "3b84094df1e8": {
+   "cat": "deals",
+   "imp": 4,
+   "summary": "Swiss cell-line developer NewBiologix and Turkish gene therapy company Synastra plan to extend their manufacturing collaboration across Synastra's rAAV gene therapy pipeline, using NewBiologix's stable cell lines for AAV production.",
+   "rel": {
+    "bioprocessing": {
+     "score": 6,
+     "why": "Stable cell lines for AAV manufacturing."
+    },
+    "cellgene": {
+     "score": 5,
+     "why": "Supports an AAV gene therapy pipeline."
+    }
+   }
+  },
+  "b0bb50346ec6": {
+   "cat": "funding",
+   "imp": 5,
+   "summary": "CatalYm raised $153 million to advance its lead drug for cancer and for muscle and fat wasting, BioSpace reports.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Large private round for a clinical-stage oncology biotech."
+    },
+    "investment": {
+     "score": 5,
+     "why": "Sizeable venture financing."
+    }
+   }
+  },
+  "1dc816ac4f33": {
+   "cat": "funding",
+   "imp": 6,
+   "summary": "Shanghai's JeYou Pharmaceuticals, a partner of GSK-owned RAPT, raised a 1.7 billion yuan (about $255 million) Series B for its pipeline of more than 40 assets, at least 10 of them already in the clinic.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Large China biotech financing with a broad clinical pipeline."
+    },
+    "investment": {
+     "score": 6,
+     "why": "One of the bigger private rounds in China biotech."
+    }
+   }
+  },
+  "466add150e6f": {
+   "cat": "policy",
+   "imp": 9,
+   "summary": "The new EU pharmaceutical legislation was published, concluding what EMA calls the most significant reform of EU medicines law in years. It enters into force on 23 December 2026 and mostly applies from December 2028. EMA's five scientific committees shrink to two (CHMP and PRAC), assessment of new medicines drops from 210 to 180 days, and a transferable data exclusivity voucher rewards priority antimicrobials. Comments on implementing guidance are open until 31 January 2027.",
+   "rel": {
+    "pharma": {
+     "score": 10,
+     "why": "Rewrites EU rules for approving and protecting medicines."
+    },
+    "healthcare": {
+     "score": 6,
+     "why": "Changes access to medicines across the EU."
+    },
+    "biosecurity": {
+     "score": 4,
+     "why": "New incentives for antimicrobials against resistance."
+    },
+    "investment": {
+     "score": 4,
+     "why": "Exclusivity rules shape the value of EU launches."
+    }
+   }
+  },
+  "4ad7d92bf0eb": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Nature Medicine asks experts whether medicine is ready for agentic AI, as autonomous AI systems move from drug discovery into hospital workflows, and what their growing independence means for clinical oversight.",
+   "rel": {
+    "ai": {
+     "score": 6,
+     "why": "Oversight of autonomous AI in care."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Hospital adoption of AI agents."
+    }
+   }
+  },
+  "66421c3a128e": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Natsal survey data in The Lancet show Britain's HPV vaccination programme drove a dramatic fall in HPV-16/18 infection between 1999 and 2024, putting WHO cervical cancer elimination targets within reach if sustained. Women from minority ethnic and religious groups, and those born outside the UK, were less likely to be vaccinated.",
+   "rel": {
+    "healthcare": {
+     "score": 6,
+     "why": "Population evidence on vaccine impact and gaps."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Real-world impact of HPV vaccines."
+    }
+   }
+  },
+  "6a1d7595d05c": {
+   "cat": "science",
+   "imp": 6,
+   "summary": "Seven years after Wolbachia-carrying Aedes aegypti mosquitoes were released across Yogyakarta, Indonesia, Wolbachia remained at high frequency and dengue seroprevalence fell about twofold, a Nature Medicine study reports. An accompanying editorial says it adds to evidence that the method gives lasting dengue control.",
+   "rel": {
+    "biosecurity": {
+     "score": 7,
+     "why": "Long-term vector control against a spreading arbovirus."
+    },
+    "healthcare": {
+     "score": 6,
+     "why": "Lasting cut in dengue infection at city scale."
+    },
+    "synbio": {
+     "score": 3,
+     "why": "Biological control using a bacterial symbiont."
+    }
+   }
+  },
+  "2e43941c8843": {
+   "cat": "other",
+   "imp": 5,
+   "summary": "J&J plans to spend nearly $750 million across three facilities in Puerto Rico and more than $100 million expanding its electrophysiology R&D, while WuXi AppTec grows its US presence and Bayer and WuXi Biologics expand in China, Endpoints reports.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Manufacturing investment by big pharma and CDMOs."
+    },
+    "bioprocessing": {
+     "score": 5,
+     "why": "New manufacturing capacity in the US and China."
+    },
+    "meddevices": {
+     "score": 3,
+     "why": "Part of J&J's spend is for electrophysiology devices."
+    }
+   }
+  },
+  "ef2da1375a22": {
+   "cat": "clinical",
+   "imp": 5,
+   "summary": "Pioneering Medicines, Flagship Pioneering's internal drug development team, has entered the clinic for the first time, about seven years after it was set up, with an obesity drug described as similar to Rhythm Pharmaceuticals' medicine.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "First clinical entry for Flagship's in-house drug unit, in obesity."
+    }
+   }
+  },
+  "d118c7823018": {
+   "cat": "clinical",
+   "imp": 5,
+   "summary": "A STAT analysis finds the brain tumour survival data behind ImmunityBio's cancer treatment are fragile, raising questions about owner Patrick Soon-Shiong's theory of how the therapy works.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Questions the evidence for a high-profile immunotherapy."
+    },
+    "investment": {
+     "score": 3,
+     "why": "Relevant to ImmunityBio's valuation."
+    }
+   }
+  },
+  "06c8c93b6c44": {
+   "cat": "clinical",
+   "imp": 3,
+   "summary": "Annovis Bio says it has published phase 3 data showing its once-daily pill buntanetap improved cognition in Parkinson's patients who also had Alzheimer's pathology. This is the company's own account of a subgroup.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Phase 3 subgroup claim for a neurodegeneration pill."
+    }
+   }
+  },
+  "c68a88e09efa": {
+   "cat": "other",
+   "imp": 4,
+   "summary": "Breast, prostate and gastric cancer AI algorithms are coming together in one digital pathology viewer, The Scientist reports, though regulatory status in each region will decide which ones labs can use.",
+   "rel": {
+    "diagnostics": {
+     "score": 6,
+     "why": "AI cancer diagnostics consolidated in one pathology platform."
+    },
+    "ai": {
+     "score": 5,
+     "why": "Clinical AI algorithms in pathology."
+    }
+   }
+  },
+  "34e06c655db5": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Researchers built a detailed molecular map of early human development and found surprising differences between lab-grown embryo models and real human embryos. The map could help make better embryo models for research on fertility and pregnancy.",
+   "rel": {
+    "tools": {
+     "score": 5,
+     "why": "A reference map to benchmark stem cell embryo models."
+    },
+    "cellgene": {
+     "score": 3,
+     "why": "Relevant to stem-cell-derived models."
+    }
+   }
+  },
+  "33f2452bef9a": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "About one in five Rohingya refugees are infected with hepatitis C, Science reports, pointing to a large untreated burden of a curable disease in the camps.",
+   "rel": {
+    "healthcare": {
+     "score": 5,
+     "why": "Large hepatitis C burden in a refugee population."
+    },
+    "biosecurity": {
+     "score": 4,
+     "why": "Infectious disease in crowded camps."
+    }
+   }
+  },
+  "208b0f160a3b": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "A Science perspective asks whether the success of CAR-T cell therapies in blood cancers taught the field the wrong lesson, questioning how that model has shaped efforts in other diseases.",
+   "rel": {
+    "cellgene": {
+     "score": 7,
+     "why": "Rethinks the direction of CAR-T development."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Shapes cell therapy strategy."
+    }
+   }
+  },
+  "0d41fe498035": {
+   "cat": "science",
+   "imp": 6,
+   "summary": "NEJM published a report of fatal cerebral oedema after a gene therapy designed to cross the blood-brain barrier. The case is a safety signal for the new generation of brain-targeted gene therapy vectors.",
+   "rel": {
+    "cellgene": {
+     "score": 8,
+     "why": "Fatal safety event with a brain-targeted gene therapy."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Relevant to CNS gene therapy developers."
+    }
+   }
+  },
+  "d2668d54d618": {
+   "cat": "policy",
+   "imp": 3,
+   "summary": "In a STAT opinion piece, researchers argue it is too early to declare victory against the Trump administration's moves against science, saying the lack of a full takeover of US biomedical research should not be mistaken for a truce.",
+   "rel": {
+    "healthcare": {
+     "score": 3,
+     "why": "US biomedical research policy."
+    }
+   }
+  },
+  "81fd32cd1780": {
+   "cat": "policy",
+   "imp": 7,
+   "summary": "The NIH plans a sweeping mandate requiring funded scientists to post their manuscripts online as preprints as soon as they submit them to journals, Nature reports, a move that could transform academic publishing.",
+   "rel": {
+    "tools": {
+     "score": 4,
+     "why": "Changes how NIH-funded research is shared."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Faster access to academic findings."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "US biomedical research policy."
+    }
+   }
+  },
+  "20ae9f0a6600": {
+   "dup": "d9d2ae0f9f8c"
+  },
+  "d7a835df28a9": {
+   "dup": "d9d2ae0f9f8c"
+  },
+  "7c497fc85305": {
+   "dup": "3ce6013f6e77"
+  },
+  "53220ff09781": {
+   "dup": "3ce6013f6e77"
+  },
+  "04e3ace0029f": {
+   "dup": "3ce6013f6e77"
+  },
+  "f541d0fcd4e0": {
+   "dup": "3ce6013f6e77"
+  },
+  "4f09c67e4c75": {
+   "dup": "1cc4037de185"
+  },
+  "061eed4610ca": {
+   "dup": "f6876bfae138"
+  },
+  "a1cb5b82f9fe": {
+   "dup": "3ccb0d0e7913"
+  },
+  "440c1cd475b6": {
+   "dup": "6a1d7595d05c"
+  },
+  "b7c4afc867f4": {
+   "dup": "f866a4c01e98"
+  },
+  "f1d0be4b3316": {
+   "dup": "f4d0b5b79193"
   }
  },
  "extra": [
@@ -41605,177 +42902,6 @@
     "tools": {
      "score": 3,
      "why": "Useful for printing microfluidic lab devices."
-    }
-   }
-  },
-  {
-   "id": "2026-12-03-biogen-litifilimab-lupus-phase3",
-   "title": "Biogen's closely watched lupus drug delivers mixed results in late-stage trials",
-   "url": "https://www.biopharmadive.com/news/biogen-lupus-results-litifilimab-clinical-trial/876253/",
-   "source": "BioPharma Dive",
-   "kind": "news",
-   "published": "2026-12-03T15:57:00Z",
-   "cat": "clinical",
-   "imp": 7,
-   "summary": "Biogen's litifilimab failed to beat placebo on disease activity in two phase 3 studies in systemic lupus that together enrolled more than 1,100 people, with placebo responses higher than in earlier testing. A third study, in cutaneous lupus, met its main goal: more patients on monthly dosing had a 70% or greater improvement in disease activity after 24 weeks. Biogen called it the first positive study that could support a filing in cutaneous lupus, which it puts at about 300,000 US patients, and its shares rose more than 15%.",
-   "rel": {
-    "pharma": {
-     "score": 8,
-     "why": "Late-stage readout that sets a first filing path in cutaneous lupus for a big biotech."
-    },
-    "investment": {
-     "score": 5,
-     "why": "Moved Biogen shares more than 15% on the day."
-    }
-   }
-  },
-  {
-   "id": "2026-12-03-arrowhead-aro-alk7-obesity",
-   "title": "Arrowhead details updated data for RNAi obesity drug",
-   "url": "https://www.biopharmadive.com/news/arrowhead-rnai-obesity-alk7-study-results/876257/",
-   "source": "BioPharma Dive",
-   "kind": "news",
-   "published": "2026-12-03T16:16:00Z",
-   "cat": "clinical",
-   "imp": 6,
-   "summary": "Arrowhead reported interim phase 1/2a data for its RNAi drug ARO-ALK7 in people with type 2 diabetes and obesity. After 24 weeks, patients on ARO-ALK7 plus low-dose tirzepatide lost about 11% of body weight, against about 5% on tirzepatide plus placebo, and also lost more fat and had better HbA1c. The drug was generally well tolerated with no serious side effects; safety is the trial's primary endpoint.",
-   "rel": {
-    "pharma": {
-     "score": 7,
-     "why": "Early evidence that an RNAi add-on can double weight loss on a low GLP-1 dose."
-    },
-    "cellgene": {
-     "score": 4,
-     "why": "siRNA medicine moving into the obesity market."
-    }
-   }
-  },
-  {
-   "id": "2026-12-03-sk-biopharm-closes-biohaven-opakalim",
-   "title": "SK Biopharmaceuticals completes $795 million Biohaven licensing deal despite FDA partial clinical hold",
-   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34084",
-   "source": "Korea Biomedical Review",
-   "kind": "news",
-   "published": "2026-12-03T09:24:47Z",
-   "cat": "deals",
-   "imp": 6,
-   "summary": "SK Biopharmaceuticals closed its deal for worldwide rights to Biohaven's epilepsy candidate opakalim and its Kv7 ion channel platform, announced in August, after the US antitrust waiting period expired. It paid $350 million upfront, owes $50 million more in a year and up to $395 million in milestones. The FDA placed a partial clinical hold on opakalim trials, disclosed in September, and the two companies agreed to share any extra costs; more than 1,300 patients have received the drug in trials.",
-   "rel": {
-    "pharma": {
-     "score": 7,
-     "why": "A large Korean in-licensing deal for a late-stage epilepsy drug."
-    },
-    "investment": {
-     "score": 4,
-     "why": "$350 million upfront paid despite an open FDA hold."
-    }
-   }
-  },
-  {
-   "id": "2026-12-03-china-biomanufacturing-five-year-plan",
-   "title": "China's first five-year plan for biomanufacturing aims to double output and back cultivated meat and microbial proteins",
-   "url": "https://www.greenqueen.com.hk/chinas-five-year-plan-for-biomanufacturing-cultivated-meat-microbial-proteins/",
-   "source": "Green Queen",
-   "kind": "news",
-   "published": "2026-12-03T00:00:00Z",
-   "cat": "policy",
-   "imp": 8,
-   "summary": "China's industry ministry, the NDRC, the education ministry and the Chinese Academy of Sciences issued the country's first national five-year biomanufacturing plan, with 19 goals in six areas, including doubling the sector's output value by 2030. Major firms should spend at least 5% of output on R&D and non-grain feedstocks should reach at least 15%. It targets 10 clusters with revenue above ¥50B ($7.5B) and 20 above ¥10B, and promises faster approval of novel proteins such as cultivated meat and microbial protein.",
-   "rel": {
-    "industrial": {
-     "score": 9,
-     "why": "National targets and clusters for the world's largest biomanufacturing push."
-    },
-    "synbio": {
-     "score": 7,
-     "why": "Sets state backing for engineered-organism production at scale."
-    },
-    "fermentation": {
-     "score": 7,
-     "why": "Explicit support for microbial proteins and non-grain feedstocks."
-    },
-    "agrifood": {
-     "score": 7,
-     "why": "Promises faster approval of cultivated meat and novel proteins."
-    },
-    "bioprocessing": {
-     "score": 6,
-     "why": "Capacity build-out across large manufacturing clusters."
-    }
-   }
-  },
-  {
-   "id": "2026-12-03-planted-eib-loan-memmingen",
-   "title": "Planted secures $21.6m EIB loan, eyes B2B opportunity for fermented whole cuts",
-   "url": "https://agfundernews.com/planted-secures-21-6m-eib-loan-eyes-b2b-opportunity-for-fermented-whole-cuts",
-   "source": "AgFunderNews",
-   "kind": "news",
-   "published": "2026-12-03T12:20:22Z",
-   "cat": "funding",
-   "imp": 5,
-   "summary": "Swiss plant-based meat maker Planted secured €20 million ($21.6 million) in venture debt from the European Investment Bank to expand its Memmingen, Germany plant, where it has already invested more than €25 million. It aims to raise capacity from 150 to 750 tons a month and to sell its fermented whole-muscle protein to food manufacturers. Its German retail sales rose 66% over ten months, though it cut about 11% of staff over the past year.",
-   "rel": {
-    "agrifood": {
-     "score": 7,
-     "why": "EU-backed scale-up of a leading European meat-alternative producer."
-    },
-    "fermentation": {
-     "score": 6,
-     "why": "Expands capacity for fermented whole-cut protein fivefold."
-    },
-    "investment": {
-     "score": 4,
-     "why": "Public venture debt filling a gap in alt-protein funding."
-    }
-   }
-  },
-  {
-   "id": "2026-12-03-good-meat-singapore-assets-auction",
-   "title": "Exclusive: GOOD Meat's Singapore cultivated meat assets seized, set for auction",
-   "url": "https://agfundernews.com/exclusive-good-meats-singapore-cultivated-meat-equipment-seized-set-for-auction",
-   "source": "AgFunderNews",
-   "kind": "news",
-   "published": "2026-12-03T20:20:18Z",
-   "cat": "other",
-   "imp": 6,
-   "summary": "Unused bioreactors at the Singapore address of Eat Just's GOOD Meat, including 6,000-, 4,500- and 2,000-litre ABEC vessels and a 1,000-litre Sartorius unit, were seized under a Supreme Court enforcement order dated August 2025 and will be auctioned for the sheriff on 15 December. The S$61 million plant was due to open in early 2023 but never did. CEO Josh Tetrick did not comment on the seizure, saying the company has moved away from current processing approaches towards lower-cost methods.",
-   "rel": {
-    "agrifood": {
-     "score": 7,
-     "why": "A flagship cultivated-meat plant ends in a court-ordered sale."
-    },
-    "bioprocessing": {
-     "score": 5,
-     "why": "Large never-commissioned bioreactors return to the market."
-    },
-    "investment": {
-     "score": 4,
-     "why": "Signal of the cost problems facing cultivated-meat scale-up."
-    }
-   }
-  },
-  {
-   "id": "2026-12-04-korea-mfds-2027-budget",
-   "title": "Korea raises drug and food safety budget by 6.4% for 2027, prioritizing drug abuse prevention",
-   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34091",
-   "source": "Korea Biomedical Review",
-   "kind": "news",
-   "published": "2026-12-04T02:17:20Z",
-   "cat": "policy",
-   "imp": 4,
-   "summary": "Korea's Ministry of Food and Drug Safety gets a record 2027 budget of 885 billion won ($671.3 million), up 6.4%. It includes 11.9 billion won for controlled-substance controls, 4 billion won for a new addiction management system, 8 billion won for the orphan and essential drug centre, and 6.3 billion won to expand its AI-assisted drug review system, which became fully operational this week.",
-   "rel": {
-    "healthcare": {
-     "score": 5,
-     "why": "Funding priorities of Korea's drug and food regulator."
-    },
-    "pharma": {
-     "score": 4,
-     "why": "Expands AI-assisted review of drug approvals."
-    },
-    "ai": {
-     "score": 3,
-     "why": "Regulator funds an AI review system now in full use."
     }
    }
   },
