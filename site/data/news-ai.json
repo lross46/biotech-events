@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T06:45:36Z",
+ "updated": "2026-12-05T13:40:53Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
   "date": "2026-12-05T06:45:36Z",
@@ -41654,6 +41654,454 @@
      "why": "Autonomy in surgical robotics."
     }
    }
+  },
+  "c44b6414aedc": {
+   "dup": "332b51159a85"
+  },
+  "30cf77f223ad": {
+   "drop": true
+  },
+  "03bf17746476": {
+   "drop": true
+  },
+  "5814c129c348": {
+   "drop": true
+  },
+  "a0f9ee94494f": {
+   "drop": true
+  },
+  "a3877e162470": {
+   "drop": true
+  },
+  "defa5c09c836": {
+   "dup": "ffb658f9fa3b"
+  },
+  "fb4bcd1d4f3d": {
+   "drop": true
+  },
+  "b55477a4a57b": {
+   "dup": "2026-12-02-argenx-empasiprubart-empassion-mmn"
+  },
+  "e117ffb7fc63": {
+   "drop": true
+  },
+  "7d5b5ba4e343": {
+   "drop": true
+  },
+  "00bede295483": {
+   "drop": true
+  },
+  "c684e731ed5f": {
+   "dup": "3973ea781646"
+  },
+  "aa4c20956930": {
+   "drop": true
+  },
+  "86e451c690fe": {
+   "drop": true
+  },
+  "741a8f44a6b1": {
+   "dup": "68944e7cd280"
+  },
+  "a057c8b1d44b": {
+   "dup": "3973ea781646"
+  },
+  "037b5834e5ca": {
+   "dup": "8a0a9b4270a2"
+  },
+  "2a3a6b135894": {
+   "dup": "2026-12-02-argenx-empasiprubart-empassion-mmn"
+  },
+  "ee49641c10f7": {
+   "drop": true
+  },
+  "7be934628b97": {
+   "drop": true
+  },
+  "c385adeaee17": {
+   "drop": true
+  },
+  "b65681ef1f23": {
+   "drop": true
+  },
+  "ce2755023f36": {
+   "drop": true
+  },
+  "76b4caa66a67": {
+   "drop": true
+  },
+  "0af852b1e106": {
+   "drop": true
+  },
+  "685d35f7639f": {
+   "drop": true
+  },
+  "8859b2fa892e": {
+   "drop": true
+  },
+  "729c60f21e2d": {
+   "drop": true
+  },
+  "49b0ea4af98b": {
+   "drop": true
+  },
+  "1ac4c5271a12": {
+   "drop": true
+  },
+  "4fd2cd0b533c": {
+   "drop": true
+  },
+  "fb867d963c3e": {
+   "drop": true
+  },
+  "24ac542879fb": {
+   "drop": true
+  },
+  "19550b7c7178": {
+   "drop": true
+  },
+  "62cad9daf74d": {
+   "drop": true
+  },
+  "da9d6f1ed031": {
+   "drop": true
+  },
+  "19896f903658": {
+   "drop": true
+  },
+  "a211127c7ab3": {
+   "drop": true
+  },
+  "7aae8bef5c7f": {
+   "drop": true
+  },
+  "e46864666531": {
+   "drop": true
+  },
+  "65dce8834fee": {
+   "drop": true
+  },
+  "e910fbabe5fe": {
+   "drop": true
+  },
+  "5af55c74e93f": {
+   "drop": true
+  },
+  "ea35fa7a8875": {
+   "drop": true
+  },
+  "eea154332fbd": {
+   "drop": true
+  },
+  "eea168cfe74d": {
+   "drop": true
+  },
+  "c5d17f34c980": {
+   "dup": "204fb832dfac"
+  },
+  "3ca14a80cabe": {
+   "drop": true
+  },
+  "80ab4134b69e": {
+   "drop": true
+  },
+  "c2e1dc460646": {
+   "drop": true
+  },
+  "ad88135028b5": {
+   "dup": "d1701179da91"
+  },
+  "55a529c8debd": {
+   "drop": true
+  },
+  "3396725c476e": {
+   "drop": true
+  },
+  "ed965bb933d9": {
+   "drop": true
+  },
+  "9f08f6730569": {
+   "drop": true
+  },
+  "357b7d6248da": {
+   "drop": true
+  },
+  "28554c4e7055": {
+   "drop": true
+  },
+  "8ebbfe45f993": {
+   "drop": true
+  },
+  "b400102310cb": {
+   "drop": true
+  },
+  "63393d4f2933": {
+   "drop": true
+  },
+  "3e99ca189776": {
+   "drop": true
+  },
+  "4c79422f8ae6": {
+   "drop": true
+  },
+  "764f5abc985e": {
+   "dup": "f4d0b5b79193"
+  },
+  "f0d12dba6473": {
+   "drop": true
+  },
+  "ce33162dc67e": {
+   "drop": true
+  },
+  "6eb5dc587fb3": {
+   "drop": true
+  },
+  "bc097550e2c2": {
+   "drop": true
+  },
+  "cfc8cabf77e7": {
+   "drop": true
+  },
+  "21d18ebd9950": {
+   "drop": true
+  },
+  "3b177fa0f83c": {
+   "drop": true
+  },
+  "ce6e78b92e1c": {
+   "drop": true
+  },
+  "bed1a32e87c9": {
+   "drop": true
+  },
+  "666e986c74ad": {
+   "dup": "e686b4e44a33"
+  },
+  "063432e61894": {
+   "drop": true
+  },
+  "ab4857cda25f": {
+   "drop": true
+  },
+  "032da4bcd98e": {
+   "drop": true
+  },
+  "39d646e1f805": {
+   "drop": true
+  },
+  "ec064b182e6e": {
+   "drop": true
+  },
+  "794342d38870": {
+   "dup": "84cd714b0375"
+  },
+  "ec815396d5e5": {
+   "dup": "2026-12-05-ge-healthcare-spectral-ct-korea"
+  },
+  "4385e2b5f947": {
+   "dup": "a0b2196141a4"
+  },
+  "d751a7eb91db": {
+   "drop": true
+  },
+  "2471cba16488": {
+   "drop": true
+  },
+  "01b8cf7cafc9": {
+   "drop": true
+  },
+  "c6b1cc5f699a": {
+   "drop": true
+  },
+  "8c31195b1e60": {
+   "drop": true
+  },
+  "f9ecbf1dd141": {
+   "drop": true
+  },
+  "bf0dca659d07": {
+   "drop": true
+  },
+  "e3e09134d170": {
+   "drop": true
+  },
+  "080dfbbcf31c": {
+   "drop": true
+  },
+  "86ed882d28c9": {
+   "drop": true
+  },
+  "94d3baa22705": {
+   "drop": true
+  },
+  "1dd08a384353": {
+   "drop": true
+  },
+  "eace311d8296": {
+   "drop": true
+  },
+  "4d25f9e1b125": {
+   "drop": true
+  },
+  "af7cbb033471": {
+   "drop": true
+  },
+  "d405a315b759": {
+   "drop": true
+  },
+  "11f6d98ecdc0": {
+   "drop": true
+  },
+  "34f2f25f1e4e": {
+   "drop": true
+  },
+  "c668a22cac07": {
+   "cat": "clinical",
+   "imp": 6,
+   "summary": "Boehringer Ingelheim says updated Phase Ib Beamion LUNG-1 data for zongertinib (Hernexeos) in 74 untreated patients with HER2-mutant advanced non-small cell lung cancer showed a 78% response rate and median progression-free survival of 16.5 months, up from 14.4 months at the last cut, with median response lasting 16.7 months and no new safety signals. Data were shown at ESMO Asia. The drug already has US accelerated approval; the first-line Phase III Beamion LUNG-2 has finished enrolling.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Strengthens the case for an oral HER2 TKI as first-line therapy ahead of Phase III readout."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Could change first-line options for a small genetically defined lung cancer group."
+    }
+   }
+  },
+  "e1af7224f59f": {
+   "cat": "other",
+   "imp": 4,
+   "summary": "Varda Space Industries says its W-7 capsule landed at the Koonibba range in South Australia on 4 December after about six weeks in orbit, carrying a PROTAC small molecule crystallised in microgravity. It was Varda's third reentry in 30 days, after W-8 and W-9 in November, and its fifth return this year. The company names no pharma partner or customer.",
+   "rel": {
+    "bioprocessing": {
+     "score": 5,
+     "why": "Shows a regular cadence for orbital drug crystallisation runs."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Microgravity crystal forms could matter for formulation of small molecules."
+    }
+   }
+  },
+  "a0f60dfdab01": {
+   "cat": "funding",
+   "imp": 5,
+   "summary": "BioWorld reports that private biopharma financings reached their highest monthly level of 2026 in November while IPOs stalled. The full figures are behind a paywall; the trend follows several postponed or shrunken US listings this autumn.",
+   "rel": {
+    "investment": {
+     "score": 7,
+     "why": "Signals investors favouring private rounds over public listings into year end."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Affects how drug developers fund pipelines in 2027."
+    }
+   }
+  },
+  "e5922d86edef": {
+   "cat": "deals",
+   "imp": 4,
+   "summary": "GreenMatter Biotech says plastics maker BioLogiQ has joined it, with Joe H. Wicker Jr. named chief executive and chairman of the combined business. The headline gives no deal terms.",
+   "rel": {
+    "industrial": {
+     "score": 6,
+     "why": "Consolidation among bio-based plastics and materials firms."
+    }
+   }
+  },
+  "d6ae1e429d40": {
+   "cat": "regulatory",
+   "imp": 3,
+   "summary": "Co-Diagnostics says its Indian joint venture CoSara Diagnostics has received CDSCO clearance to manufacture and sell its SARAGENE nucleic acid extraction kit in India, following clinical and regulatory submissions in October.",
+   "rel": {
+    "diagnostics": {
+     "score": 5,
+     "why": "Adds a locally made sample-prep kit for molecular testing in India."
+    }
+   }
+  },
+  "ec5cae454757": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "A Scientist feature argues that quantum computing for drug discovery shares investors and computing infrastructure with the AI boom, so a fall in AI valuations could cut funding for quantum drug research regardless of its scientific merit.",
+   "rel": {
+    "ai": {
+     "score": 5,
+     "why": "Links AI market risk to adjacent computational drug discovery bets."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Quantum R&D is an early-stage discovery tool for drug makers."
+    }
+   }
+  },
+  "76280f73ce34": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Researchers report CIRTSv2-ZFP36F126N, a programmable RNA knockdown system built from human proteins that degrades target transcripts without a nuclease, aiming to avoid the off-target effects, toxicity and immune reactions of existing encodable tools. Not yet peer-reviewed.",
+   "rel": {
+    "cellgene": {
+     "score": 6,
+     "why": "A human-derived, nuclease-free RNA silencing tool could suit gene-delivered therapies."
+    },
+    "tools": {
+     "score": 5,
+     "why": "Offers a cleaner way to knock down RNA in research."
+    },
+    "synbio": {
+     "score": 4,
+     "why": "Engineered protein module for programmable RNA control."
+    }
+   }
+  },
+  "c15423abd0ef": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "A preprint describes bispecific antibodies that use the polymeric immunoglobulin receptor (pIgR) to move target antigens out of circulation, addressing the antigen build-up that occurs when therapeutic antibodies form long-lived immune complexes. Not yet peer-reviewed.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "A new route to clear soluble targets could improve antibody drug design."
+    }
+   }
+  },
+  "a936aa7c5dbf": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Researchers built a high-throughput chemical transcriptomics pipeline and recorded human cell responses to a library of about 380 small molecules made by gut microbes, identifying metabolites that modulate host stress responses. Not yet peer-reviewed.",
+   "rel": {
+    "tools": {
+     "score": 4,
+     "why": "Provides an atlas resource for microbiome metabolite research."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Points to microbial molecules as possible drug leads."
+    }
+   }
+  },
+  "2d516c15a987": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "A preprint reports a machine-learning method that flags a common antibiotic-resistance plasmid (OXA-48) from routine MALDI-TOF lab spectra, aiming at earlier detection in hospital labs. Not yet peer-reviewed.",
+   "rel": {
+    "diagnostics": {
+     "score": 6,
+     "why": "Could add resistance screening to equipment labs already run."
+    },
+    "ai": {
+     "score": 4,
+     "why": "Applies ML to routine clinical lab data."
+    }
+   }
+  },
+  "7f51e6ebfcfc": {
+   "drop": true
+  },
+  "6fb0bc7532ac": {
+   "drop": true
   }
  },
  "extra": [
