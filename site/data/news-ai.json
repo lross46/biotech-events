@@ -1,87 +1,90 @@
 {
- "updated": "2026-12-04T13:43:57Z",
+ "updated": "2026-12-05T06:45:36Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
-  "date": "2026-12-04T13:44:12Z",
+  "date": "2026-12-05T06:45:36Z",
   "points": [
    {
     "sec": "results",
-    "text": "Biogen's litifilimab missed in two phase 3 systemic lupus trials of more than 1,100 people but met its goal in cutaneous lupus, giving Biogen what it calls the first filing-ready study in that disease; its shares rose more than 15%. J&J said an intravesical, device-released version of Balversa beat chemotherapy in phase 3 in intermediate-risk non-muscle-invasive bladder cancer. Arrowhead's RNAi drug ARO-ALK7 roughly doubled weight loss on low-dose tirzepatide (about 11% against 5% at 24 weeks) in an early trial. Earlier, argenx's C2 inhibitor empasiprubart was non-inferior to intravenous immunoglobulin on grip strength at 24 weeks in the 154-patient phase 3 EMPASSION trial in multifocal motor neuropathy and beat it on daily function, lining up regulatory talks for what could be the company's second drug after Vyvgart; the shares rose more than 18%. That joins Lundbeck's bexicaserin, which cut motor seizures by 47% against 4% on placebo in phase 3 in rare epilepsies, and J&J's oral IL-23 pill Icotyde, which reached about 70% clinical response in phase 2 in Crohn's disease. In gastric cancer, adding the CD47 blocker evorpacept to standard therapy in ASPEN-06 raised responses to 40.3% from 26.6% and doubled their duration, though it missed its statistical benchmark. The rest was mixed: Novartis' Rhapsido split its hidradenitis results, Zenas' antibody failed in lupus, and AbbVie is taking bretisilocin into phase 3 despite a missed depression endpoint.",
+    "text": "Biogen's litifilimab missed in two phase 3 systemic lupus trials of more than 1,100 people but met its goal in cutaneous lupus, giving Biogen what it calls the first filing-ready study in that disease. J&J said an intravesical, device-released version of Balversa beat chemotherapy in phase 3 in intermediate-risk non-muscle-invasive bladder cancer. In rare epilepsy, the pill Jazz gained in its $820M Actio buyout cut total seizures by 96.9% in 11 patients with KCNT1-related epilepsy, all with at least a 50% reduction, and Lundbeck's bexicaserin cut motor seizures by 47% against 4% on placebo in phase 3. Vaxcyte shares fell nearly 20% after infant data for its pneumococcal vaccine VAX-31 fell short against four strains where Pfizer's rival shot did better. Arrowhead's RNAi drug ARO-ALK7 roughly doubled weight loss on low-dose tirzepatide in an early trial. Also: Incyte's povorcitinib won two phase 3 prurigo nodularis trials, Ono is taking an Alzheimer's pill into phase 3 despite a phase 2 miss, and GSK started a phase 3 on whether Shingrix prevents heart attacks and strokes.",
     "ids": [
      "3ce6013f6e77",
      "32c64d60a465",
-     "2026-12-02-argenx-empasiprubart-empassion-mmn",
+     "4c275e1570e9",
+     "cf665eb3909a",
      "0d837444e6d9",
      "45e35f94238d"
     ]
    },
    {
     "sec": "science",
-    "text": "Gene editing took a step towards precise in vivo repair: a Nature team recruited the repair protein CtIP to Cas9 cut sites while blocking 53BP1, achieving accurate gene insertion in non-dividing liver cells and restoring clotting in haemophilia B mice at lower AAV doses. Nature also reported that PARP inhibitors rearrange centromeric DNA, a possible explanation for their blood toxicity and a new synthetic-lethal target. In industrial and materials biology, researchers kept hydrogen-producing hydrogenase enzymes working in the presence of oxygen, a study showed enzymes dismantle polymer networks according to their topology (useful for designing recyclable plastics), and a fungus–bacteria partnership was shown to sustain plant growth with less nitrogen fertiliser. Nature separately questioned how often AI-designed molecules work in living systems, the day OpenAI released an AI drug discovery benchmark.",
+    "text": "Gene and cell therapy safety came under scrutiny: new details on a child's death after Capsida's gene therapy, which used an engineered capsid to reach the brain from a blood infusion, raised questions about this intravenous brain-targeting approach that many companies are pursuing, and Nature Medicine used cases of enterocolitis after the CAR-T therapy Carvykti to argue for long-term monitoring of living drugs. On the positive side, a Nature team made Cas9 gene insertion accurate in non-dividing liver cells by recruiting the repair protein CtIP, restoring clotting in haemophilia B mice. In industrial biology, Korean researchers found a bacterial enzyme that partially oxidises polyethylene, a plastic far harder to break down than PET, and other teams kept hydrogen-producing hydrogenases working in oxygen and used AI to improve the taste of plant-based meat and dairy. Also: a picowell RNA-seq screen found a VHL molecular glue degrader of GEMIN3, a Nature Cancer study showed tumour cells take DNA building blocks from neighbours, and a gene interaction map pointed to new tuberculosis drug targets.",
     "ids": [
+     "b5714556380d",
+     "b175ac31fa80",
      "8e5e9312cd1e",
-     "3ce8b7cdbb43",
+     "a93275cfb359",
      "f4cfab393604",
-     "12d9a839d9d2",
-     "7fc353640431"
+     "7ba95b25a59b"
     ]
    },
    {
     "sec": "approvals",
-    "text": "The FDA granted accelerated approval to Ono/Deciphera's Velexbru (tirabrutinib), the first drug specifically for relapsed primary CNS lymphoma, after 68% of 47 patients responded. Devices and diabetes led the rest: the FDA cleared Abbott's Amulet 360 left atrial appendage occluder on the strength of the 458-patient VERITAS study (96.3% complete closure at one year), approved Boston Scientific's SEISMIQ coronary lithotripsy catheter and Illumina's TruSight panel as a companion test for Lilly's Retevmo, and approved a higher 25 mg dose of Novo's oral Ozempic pill. Food biotech stayed busy: the UK extended its cultivated meat sandbox to March 2028 and widened it to precision fermentation, after China's first animal-free whey approval and an FDA 'no questions' letter for UnSugar's brazzein. Korea approved Gilead's Trodelvy in first-line triple-negative breast cancer and widened Bimzelx coverage. Capricor says it never received the FDA letter cited in its second deramiocel rejection.",
+    "text": "The FDA approved Roche's Gazyva for moderate-to-severe systemic lupus, the first anti-CD20 B-cell therapy for the disease, after 76.7% reached an SRI-4 response at one year against 53.5% on placebo in the ALLEGORY trial. It also granted accelerated approval to Ono/Deciphera's Velexbru (tirabrutinib), the first drug for relapsed primary CNS lymphoma. Alvotech won three US biosimilar approvals in a day, including Jyelei, an interchangeable Eylea copy that Teva can launch this quarter under a Regeneron settlement, plus copies of Simponi and Prolia/Xgeva. AbbVie and Genmab, in contrast, delayed their first-line DLBCL filing for epcoritamab after the FDA asked for an independent review of the phase 3 data. In devices, the FDA cleared Boston Scientific's Seismiq coronary lithotripsy catheter against J&J's Shockwave and Abbott's Amulet 360 occluder. Outside human medicine, EMA's vets committee backed EovaxIL-5, the first therapeutic vaccine for animals, for summer eczema in horses, and the UK extended its cultivated-meat sandbox to precision fermentation.",
     "ids": [
+     "a0b2196141a4",
      "3ccb0d0e7913",
-     "49a9b3ba5f85",
-     "70df04ae6aec",
-     "06e7a32eb7bb",
-     "2f25f776147e"
+     "00696486aee0",
+     "877aed71c605",
+     "b19d63c2ce8c",
+     "b3110c700809"
     ]
    },
    {
     "sec": "policy",
-    "text": "The EU published its new pharmaceutical legislation, what EMA calls the most significant reform of EU medicines law in years: it enters into force on 23 December and mostly applies from December 2028, cuts EMA's committees from five to two, shortens assessments from 210 to 180 days and adds a transferable exclusivity voucher for priority antimicrobials. In the US, CMS proposed Medicare coverage of glucose monitors for non-insulin type 2 diabetes, but narrower than hoped, sending Dexcom down more than 15%, and the NIH plans to require preprints at journal submission. China issued its first five-year biomanufacturing plan, aiming to double output by 2030 and speed approval of cultivated meat and microbial protein. Also: a draft US definition of ultra-processed foods, Sara Brenner as acting FDA commissioner, proposed US curbs forcing a rethink of China biotech deals, and higher 2027 health and drug-safety budgets in Korea.",
+    "text": "The EU published its new pharmaceutical legislation, the biggest reform of EU medicines law in two decades: it enters into force on 23 December, mostly applies from December 2028, shortens EMA assessments from 210 to 180 days and adds a transferable exclusivity voucher for priority antimicrobials. In the US, the FDA said it will tighten oversight and quality standards for mRNA vaccines, a fresh signal of scrutiny for the platform, and CMS proposed Medicare coverage of glucose monitors for non-insulin type 2 diabetes, narrower than hoped. China issued its first five-year biomanufacturing plan, aiming to double output by 2030 and speed approval of cultivated meat and microbial protein. Also: Sara Brenner returns as acting FDA commissioner amid record leadership turnover, the Supreme Court left Maine's school vaccine mandate in place, bipartisan bills target biosimilar competition, proposed US curbs are forcing a rethink of China biotech deals, and STAT examined how the US would deliver the first psychedelic therapies.",
     "ids": [
      "466add150e6f",
+     "72289633ce53",
      "ae483b93b427",
-     "81fd32cd1780",
      "74a63aedfd26",
-     "64c9a4f7605d",
-     "26c547eb3fe8"
+     "11d1beff6e91",
+     "b039feaa3cc1"
     ]
    },
    {
     "sec": "money",
-    "text": "Shionogi agreed to buy F2G for $800M upfront and up to $1.55B, taking the oral antifungal olorofim towards a filing by year-end. CatalYm raised a €140.8M ($153M) series E led by Pacific Bridge NY, with Novartis's venture fund joining, for late-stage trials of its GDF-15 antibody visugromab in lung and liver cancer and cachexia. Cancer and devices drew more capital: Alterome took up to $140M in a series C led by Boxer Capital and Goldman Sachs for its selective KRAS inhibitor, and VDyne raised $167M for a transcatheter tricuspid valve. AI discovery dealmaking continued, with Gilead paying $25M upfront to add two targets to a Genesis Molecular AI alliance now worth up to $1.3B, alongside Lilly–Biolojic and Biogen–Metis TechBio. SK Biopharmaceuticals closed its up-to-$795M licence for Biohaven's epilepsy drug opakalim despite an FDA partial hold, and Planted won a €20M EIB loan to quintuple fermented-protein capacity in Germany. ARPA-H also funded distributed manufacturing of genetic medicines, including an RNA award to Waterfall.",
+    "text": "Shionogi agreed to buy F2G for $800M upfront and up to $1.55B, taking the oral antifungal olorofim towards a filing by year-end. CatalYm raised a $153M series E for late-stage trials of its GDF-15 antibody visugromab in cancer and cachexia, and Shanghai's JeYou raised $255M, its second round this year, for a 40-drug pipeline. Devices and AI drew money too: VDyne raised $167M for a head-to-head tricuspid valve trial, and Gilead added two targets to a Genesis Molecular AI alliance now worth up to $1.3B. Fierce detailed how Blackstone Life Sciences is funding big pharmas' late-stage trials for royalties as R&D budgets tighten. Also: SK Biopharmaceuticals closed its up-to-$795M Biohaven epilepsy licence despite an FDA partial hold, and Planted won a €20M EIB loan to quintuple fermented-protein capacity in Germany.",
     "ids": [
      "c2cae1b14aa1",
      "3973ea781646",
-     "8a0a9b4270a2",
+     "1dc816ac4f33",
      "42493b893705",
-     "3f6a61561dbb",
-     "c7e711e82c04"
+     "65e3e66197a5",
+     "f6876bfae138"
     ]
    },
    {
     "sec": "companies",
-    "text": "BioSpace counted at least 1,519 job cuts at 32 Massachusetts biotechs this year, with 11 cutting at least half their staff and four, including Lyra, shutting, even as industry-wide layoff announcements are running about 115 below 2025. Lunit launched its first generative AI product with Microsoft, drafting chest X-ray reports for radiologists through Dragon Copilot. In cultivated meat, never-used bioreactors from Eat Just's unopened S$61M GOOD Meat plant in Singapore were seized under a court order and go to auction on 15 December. J&J put $850M into US research and manufacturing sites and Bayer committed €500M in Beijing. Celltrion's Truxima has led US rituximab prescriptions for nine months, Philips will bring helium-free MRI to the US and Korea in 2027, Dyadic began a strategic review, and Xi'an Jiaotong-Liverpool University opened an AI drug discovery centre.",
+    "text": "Industrial biotech lost a flagship: German spider-silk protein maker AMSilk filed for insolvency after a funding round failed, despite more than $130M raised, a scale-up deal with Ajinomoto and interest from brands like Adidas and Airbus, while never-used bioreactors from Eat Just's unopened GOOD Meat plant in Singapore go to auction on 15 December. Roche activated its incident response after a potential cyberattack, the latest in a run of pharma and medtech incidents this year. Google released MedGemma 2, an open clinical AI model for reading health records, and Lunit and Microsoft launched AI chest X-ray report drafts. BioSpace counted at least 1,519 job cuts at 32 Massachusetts biotechs this year. Also: BMS opened a $530M cancer R&D campus in San Diego, Novo a $250M AI-focused site in Waltham, J&J put $850M into US sites, and Verily's CEO stepped down.",
     "ids": [
-     "71a185974d96",
+     "87db4a5ca324",
      "1cc4037de185",
-     "7f0b92d9d481",
-     "7c12107ed13d",
-     "332b51159a85",
-     "832b8f4d78e1"
+     "44c1082cc17f",
+     "46759961e42f",
+     "71a185974d96",
+     "82bc0f511b1e"
     ]
    },
    {
     "sec": "biodef",
-    "text": "Five human H5N1 avian flu cases were reported in Oregon and Washington, with the virus also found in wastewater in Washington's Yakima Valley, after weeks of rising activity in North American poultry and dairy herds. The Democratic Republic of Congo's Ebola outbreak remains the most serious event, with deaths at 6,000 and attacks on health workers. An IHME analysis in The Lancet put dengue at 37.5M symptomatic infections and 52,700 deaths in 2023, the only major infectious disease whose burden is higher than in 2000. More than seven years after Wolbachia mosquito releases in Yogyakarta, dengue seroprevalence there is about half its former level, a Nature Medicine study found. England recorded a record 15,287 hepatitis B diagnoses in 2025, driven by opt-out testing. UKHSA is also tracking a MenB cluster in south-east London, the EU gathered cyber and biosafety experts in Nairobi to harden African laboratories, and Valneva won a US defence contract worth up to $75M for its Japanese encephalitis vaccine.",
+    "text": "Five human H5N1 avian flu cases were reported in Oregon and Washington, all dairy farm workers, with the virus also found in wastewater in Washington's Yakima Valley after weeks of rising activity in North American poultry and herds. The Democratic Republic of Congo's Ebola outbreak remains the most serious event, with deaths at 6,000 and attacks on health workers. An IHME analysis in The Lancet put dengue at 37.5M symptomatic infections and 52,700 deaths in 2023, the only major infectious disease whose burden is higher than in 2000, while a Nature Medicine study found dengue seroprevalence in Yogyakarta roughly halved seven years after Wolbachia mosquito releases. England recorded a record 15,287 hepatitis B diagnoses in 2025, driven by opt-out testing. Also: a MenB cluster in south-east London, an EU push to harden African laboratories against cyber and biosafety threats, and a US defence contract worth up to $75M for Valneva's Japanese encephalitis vaccine.",
     "ids": [
      "a83e113b51f5",
      "24e8fc41a170",
      "433eff3d29c3",
      "6a1d7595d05c",
-     "578d9fdd0984",
+     "5b8fdff81f57",
      "885559be8163"
     ]
    }
@@ -38053,203 +38056,29 @@
   "1eafb6f9c5b1": {
    "drop": true
   },
-  "163bdf0eecf1": {
-   "drop": true
-  },
-  "30cf77f223ad": {
-   "drop": true
-  },
-  "03bf17746476": {
-   "drop": true
-  },
-  "a3877e162470": {
-   "drop": true
-  },
-  "fb4bcd1d4f3d": {
-   "drop": true
-  },
-  "e57b51cae33a": {
-   "drop": true
-  },
-  "41a9c0c6e1ff": {
-   "drop": true
-  },
-  "de2c5f70893a": {
-   "drop": true
-  },
-  "11216c113eaf": {
-   "drop": true
-  },
-  "0ef2e07e159c": {
-   "drop": true
-  },
-  "567e9575d6d4": {
-   "drop": true
-  },
-  "2aaa6dd4b18d": {
-   "drop": true
-  },
-  "575b611a7c3d": {
-   "drop": true
-  },
-  "d22e0706afb2": {
-   "drop": true
-  },
-  "8265a9be4198": {
-   "drop": true
-  },
-  "4dc2c3f35004": {
-   "drop": true
-  },
-  "60c26bfa2a0e": {
-   "drop": true
-  },
-  "d173496f09b1": {
-   "drop": true
-  },
-  "e4e89d85060d": {
-   "drop": true
-  },
-  "87f1d389d0f2": {
-   "drop": true
-  },
-  "6ac01ec74803": {
-   "drop": true
-  },
-  "45020340255a": {
-   "drop": true
-  },
-  "26f5690151d8": {
-   "drop": true
-  },
-  "a5f72754cf7a": {
-   "drop": true
-  },
-  "29c73684f9ce": {
-   "drop": true
-  },
-  "cf6a9f35352f": {
-   "drop": true
-  },
-  "2c5ba606df12": {
-   "drop": true
-  },
-  "cfe1d1eba086": {
-   "drop": true
-  },
-  "e117ffb7fc63": {
-   "drop": true
-  },
-  "e345d4b42ad9": {
-   "drop": true
-  },
-  "7d5b5ba4e343": {
-   "drop": true
-  },
-  "00bede295483": {
-   "drop": true
-  },
-  "bcb03d6c1f0a": {
-   "drop": true
-  },
-  "d287a1b194fe": {
-   "drop": true
-  },
-  "8cd633f3159b": {
-   "drop": true
-  },
-  "7dbd389ab304": {
-   "drop": true
-  },
-  "80f9f56d9d77": {
-   "drop": true
-  },
-  "86e451c690fe": {
-   "drop": true
-  },
-  "d450a24de4f0": {
-   "drop": true
-  },
-  "1323a457473f": {
-   "drop": true
-  },
-  "e982a7738f41": {
-   "drop": true
-  },
-  "e27c625bdb1e": {
-   "drop": true
-  },
-  "ee49641c10f7": {
-   "drop": true
-  },
-  "069d69b2edd4": {
-   "drop": true
-  },
-  "524d5d9d273b": {
-   "drop": true
-  },
-  "fb867d963c3e": {
-   "drop": true
-  },
-  "24ac542879fb": {
-   "drop": true
-  },
   "19613e3b1ac6": {
    "drop": true
   },
   "2bb885681679": {
    "drop": true
   },
-  "5814c129c348": {
-   "drop": true
-  },
   "641ff9c6a8db": {
-   "dup": "2026-12-02-argenx-empasiprubart-empassion-mmn"
-  },
-  "b55477a4a57b": {
-   "dup": "2026-12-02-argenx-empasiprubart-empassion-mmn"
-  },
-  "2a3a6b135894": {
-   "dup": "2026-12-02-argenx-empasiprubart-empassion-mmn"
-  },
-  "a7e8fcaa67e9": {
    "dup": "2026-12-02-argenx-empasiprubart-empassion-mmn"
   },
   "e3222edd4abb": {
    "dup": "3973ea781646"
   },
-  "c684e731ed5f": {
-   "dup": "3973ea781646"
-  },
-  "a057c8b1d44b": {
-   "dup": "3973ea781646"
-  },
-  "da157a947cfe": {
-   "dup": "3973ea781646"
-  },
   "0be0c17ce0cc": {
-   "dup": "8a0a9b4270a2"
-  },
-  "037b5834e5ca": {
    "dup": "8a0a9b4270a2"
   },
   "3bb5f9e5d4c7": {
    "dup": "f866a4c01e98"
-  },
-  "c44b6414aedc": {
-   "dup": "332b51159a85"
-  },
-  "741a8f44a6b1": {
-   "dup": "68944e7cd280"
   },
   "aa39542a1eec": {
    "dup": "c86e10501c41"
   },
   "33e57ebc8ddb": {
    "dup": "57d2f91438dc"
-  },
-  "defa5c09c836": {
-   "dup": "ffb658f9fa3b"
   },
   "e634e67e79fb": {
    "dup": "49a9b3ba5f85"
@@ -38259,9 +38088,6 @@
   },
   "15ae842d805d": {
    "dup": "46b1e76ebef9"
-  },
-  "aa4c20956930": {
-   "drop": true
   },
   "8a0a9b4270a2": {
    "cat": "funding",
@@ -38380,15 +38206,7 @@
    }
   },
   "a75097475818": {
-   "cat": "regulatory",
-   "imp": 4,
-   "summary": "Boston Scientific received FDA approval for its SEISMIQ 4CE coronary intravascular lithotripsy catheter, which uses acoustic pressure waves to crack calcium in severely calcified coronary arteries before stenting. It enters a market led by Shockwave, now part of Johnson & Johnson.",
-   "rel": {
-    "meddevices": {
-     "score": 7,
-     "why": "New entrant in coronary lithotripsy."
-    }
-   }
+   "dup": "b19d63c2ce8c"
   },
   "11ad06b59030": {
    "cat": "regulatory",
@@ -39332,12 +39150,6 @@
     }
    }
   },
-  "1a3931999cdc": {
-   "drop": true
-  },
-  "4fd2cd0b533c": {
-   "drop": true
-  },
   "75247b023e57": {
    "cat": "science",
    "imp": 5,
@@ -39480,159 +39292,6 @@
      "why": "One of the larger European private biotech rounds this year."
     }
    }
-  },
-  "ad88135028b5": {
-   "dup": "d1701179da91"
-  },
-  "55a529c8debd": {
-   "drop": true
-  },
-  "e910fbabe5fe": {
-   "drop": true
-  },
-  "ea35fa7a8875": {
-   "drop": true
-  },
-  "eea154332fbd": {
-   "drop": true
-  },
-  "eea168cfe74d": {
-   "drop": true
-  },
-  "8922e5e772fd": {
-   "drop": true
-  },
-  "80ab4134b69e": {
-   "drop": true
-  },
-  "c2e1dc460646": {
-   "drop": true
-  },
-  "0e2139f14b1d": {
-   "drop": true
-  },
-  "3ca14a80cabe": {
-   "drop": true
-  },
-  "c5d17f34c980": {
-   "dup": "204fb832dfac"
-  },
-  "39d646e1f805": {
-   "drop": true
-  },
-  "9b8bb6fca945": {
-   "dup": "7033247a9022"
-  },
-  "90ae09a68dbe": {
-   "drop": true
-  },
-  "032da4bcd98e": {
-   "drop": true
-  },
-  "ab4857cda25f": {
-   "drop": true
-  },
-  "063432e61894": {
-   "drop": true
-  },
-  "666e986c74ad": {
-   "dup": "e686b4e44a33"
-  },
-  "794342d38870": {
-   "dup": "84cd714b0375"
-  },
-  "ac581d0dc72e": {
-   "drop": true
-  },
-  "b4faeccc0a3b": {
-   "drop": true
-  },
-  "900db8730271": {
-   "drop": true
-  },
-  "63393d4f2933": {
-   "drop": true
-  },
-  "b19e0202ed57": {
-   "dup": "fe769e0b20e3"
-  },
-  "ec064b182e6e": {
-   "drop": true
-  },
-  "28554c4e7055": {
-   "drop": true
-  },
-  "400f043d0868": {
-   "drop": true
-  },
-  "8ebbfe45f993": {
-   "drop": true
-  },
-  "1565972466be": {
-   "dup": "45ad23b987b3"
-  },
-  "3684ffb14ec9": {
-   "dup": "7a394850a89e"
-  },
-  "3396725c476e": {
-   "drop": true
-  },
-  "9f08f6730569": {
-   "drop": true
-  },
-  "ed965bb933d9": {
-   "drop": true
-  },
-  "3e99ca189776": {
-   "drop": true
-  },
-  "4c79422f8ae6": {
-   "drop": true
-  },
-  "764f5abc985e": {
-   "dup": "f4d0b5b79193"
-  },
-  "f0d12dba6473": {
-   "drop": true
-  },
-  "6eb5dc587fb3": {
-   "drop": true
-  },
-  "ce33162dc67e": {
-   "drop": true
-  },
-  "bc097550e2c2": {
-   "drop": true
-  },
-  "357b7d6248da": {
-   "drop": true
-  },
-  "19550b7c7178": {
-   "drop": true
-  },
-  "62cad9daf74d": {
-   "drop": true
-  },
-  "7aae8bef5c7f": {
-   "drop": true
-  },
-  "da9d6f1ed031": {
-   "drop": true
-  },
-  "19896f903658": {
-   "drop": true
-  },
-  "a211127c7ab3": {
-   "drop": true
-  },
-  "e46864666531": {
-   "drop": true
-  },
-  "65dce8834fee": {
-   "drop": true
-  },
-  "5af55c74e93f": {
-   "drop": true
   },
   "3ce6013f6e77": {
    "cat": "clinical",
@@ -40076,81 +39735,6 @@
    "drop": true
   },
   "87171da23638": {
-   "drop": true
-  },
-  "7127b667c0f3": {
-   "drop": true
-  },
-  "ff243770bbb3": {
-   "drop": true
-  },
-  "9eaeac513451": {
-   "drop": true
-  },
-  "140e1251ac3c": {
-   "drop": true
-  },
-  "d96419ba680f": {
-   "drop": true
-  },
-  "7863dfeb0668": {
-   "drop": true
-  },
-  "a0f9ee94494f": {
-   "drop": true
-  },
-  "cc29ae029b11": {
-   "drop": true
-  },
-  "7be934628b97": {
-   "drop": true
-  },
-  "c385adeaee17": {
-   "drop": true
-  },
-  "b65681ef1f23": {
-   "drop": true
-  },
-  "ce2755023f36": {
-   "drop": true
-  },
-  "76b4caa66a67": {
-   "drop": true
-  },
-  "0af852b1e106": {
-   "drop": true
-  },
-  "685d35f7639f": {
-   "drop": true
-  },
-  "8859b2fa892e": {
-   "drop": true
-  },
-  "729c60f21e2d": {
-   "drop": true
-  },
-  "49b0ea4af98b": {
-   "drop": true
-  },
-  "1ac4c5271a12": {
-   "drop": true
-  },
-  "b400102310cb": {
-   "drop": true
-  },
-  "cfc8cabf77e7": {
-   "drop": true
-  },
-  "21d18ebd9950": {
-   "drop": true
-  },
-  "3b177fa0f83c": {
-   "drop": true
-  },
-  "ce6e78b92e1c": {
-   "drop": true
-  },
-  "bed1a32e87c9": {
    "drop": true
   },
   "9ff31e3a3bb7": {
@@ -41175,6 +40759,901 @@
   },
   "f1d0be4b3316": {
    "dup": "f4d0b5b79193"
+  },
+  "0824280d3925": {
+   "drop": true
+  },
+  "b566279f4148": {
+   "dup": "e9ba90b6268a"
+  },
+  "585f2f964569": {
+   "dup": "2026-11-25-alkem-fda-warning-letter"
+  },
+  "0ff3eabed9ae": {
+   "dup": "89707a469f2f"
+  },
+  "f954e0e2b744": {
+   "drop": true
+  },
+  "a55dbc0fea09": {
+   "dup": "eeece3668fba"
+  },
+  "879e3f298126": {
+   "drop": true
+  },
+  "7850d3e5e6ee": {
+   "dup": "9400424a23a4"
+  },
+  "263a3f3caf04": {
+   "drop": true
+  },
+  "79a8c3abc1ca": {
+   "drop": true
+  },
+  "86adca26189b": {
+   "drop": true
+  },
+  "b3d2183a283a": {
+   "drop": true
+  },
+  "02e0a53099de": {
+   "drop": true
+  },
+  "188a3e402d25": {
+   "drop": true
+  },
+  "c1c7fece500b": {
+   "drop": true
+  },
+  "62f20b038054": {
+   "dup": "6c1e104f6dda"
+  },
+  "05e55df37f9c": {
+   "drop": true
+  },
+  "73ab5868d1b1": {
+   "drop": true
+  },
+  "0a6654fe0ad0": {
+   "drop": true
+  },
+  "09e5a048e7fd": {
+   "dup": "12d9a839d9d2"
+  },
+  "dbed980c10e2": {
+   "dup": "947515fe3dae"
+  },
+  "b12653a67605": {
+   "drop": true
+  },
+  "fbde47965bd3": {
+   "drop": true
+  },
+  "33f2550ed120": {
+   "drop": true
+  },
+  "3d8203a92abe": {
+   "drop": true
+  },
+  "230b48610a1f": {
+   "drop": true
+  },
+  "d052ad1990ec": {
+   "drop": true
+  },
+  "a51b5955b66f": {
+   "drop": true
+  },
+  "08b4eaa823a6": {
+   "drop": true
+  },
+  "d8553671f908": {
+   "dup": "433eff3d29c3"
+  },
+  "80f1bc01bbf1": {
+   "dup": "2829b580c11a"
+  },
+  "ee1a0032f506": {
+   "dup": "45e35f94238d"
+  },
+  "f1c3679c2e9e": {
+   "dup": "11d1beff6e91"
+  },
+  "b98195a94ebf": {
+   "drop": true
+  },
+  "e6c748e61d83": {
+   "drop": true
+  },
+  "f706c67adfcc": {
+   "drop": true
+  },
+  "fca67a207924": {
+   "drop": true
+  },
+  "428bc466317b": {
+   "drop": true
+  },
+  "01af16abed49": {
+   "drop": true
+  },
+  "e6814c29af02": {
+   "drop": true
+  },
+  "6932ecfcbe5d": {
+   "drop": true
+  },
+  "e20719f09e0e": {
+   "drop": true
+  },
+  "1a27b5205766": {
+   "drop": true
+  },
+  "29e719a2f5fa": {
+   "drop": true
+  },
+  "cd10dbf6af32": {
+   "drop": true
+  },
+  "e13a8a540909": {
+   "drop": true
+  },
+  "067bb6a11c04": {
+   "drop": true
+  },
+  "824e9731d9a1": {
+   "drop": true
+  },
+  "6cdc1f8ac469": {
+   "drop": true
+  },
+  "7b13de7b1621": {
+   "drop": true
+  },
+  "ce7cb4f1e147": {
+   "drop": true
+  },
+  "b61d5ea24c8c": {
+   "drop": true
+  },
+  "8e354608f759": {
+   "drop": true
+  },
+  "b7fb788e78f6": {
+   "drop": true
+  },
+  "1930d0b8e467": {
+   "drop": true
+  },
+  "3c323838fb52": {
+   "drop": true
+  },
+  "f61badbdec72": {
+   "drop": true
+  },
+  "a5862299bcd8": {
+   "drop": true
+  },
+  "4deb1dd68e7e": {
+   "drop": true
+  },
+  "578d3636ef7b": {
+   "drop": true
+  },
+  "dad9456f6797": {
+   "drop": true
+  },
+  "7c01cc5d0472": {
+   "drop": true
+  },
+  "28e0e26326b1": {
+   "drop": true
+  },
+  "45c93f1dee67": {
+   "drop": true
+  },
+  "981c7c90c221": {
+   "drop": true
+  },
+  "e37916fda8d0": {
+   "drop": true
+  },
+  "6c2bb066b670": {
+   "drop": true
+  },
+  "2e2c933b14c8": {
+   "drop": true
+  },
+  "6e68bd1726f7": {
+   "drop": true
+  },
+  "7ec92d611012": {
+   "drop": true
+  },
+  "991d87d42486": {
+   "drop": true
+  },
+  "af2f4604b99d": {
+   "drop": true
+  },
+  "a06fab34070d": {
+   "drop": true
+  },
+  "23f0b596cd84": {
+   "drop": true
+  },
+  "fbf8dc0e0dde": {
+   "drop": true
+  },
+  "aa0a9e600a1a": {
+   "drop": true
+  },
+  "4661f3eb0926": {
+   "drop": true
+  },
+  "6f92fe692a4d": {
+   "drop": true
+  },
+  "86f87e88f05c": {
+   "drop": true
+  },
+  "46a6797f6bfa": {
+   "drop": true
+  },
+  "22b79200f379": {
+   "drop": true
+  },
+  "1760c2b4c536": {
+   "drop": true
+  },
+  "23962af317e9": {
+   "drop": true
+  },
+  "d92732623480": {
+   "drop": true
+  },
+  "08f1e8b3b1ff": {
+   "drop": true
+  },
+  "994037f8ecc1": {
+   "drop": true
+  },
+  "08e388ace6c1": {
+   "drop": true
+  },
+  "d0c14d72b649": {
+   "drop": true
+  },
+  "86fe1929ed59": {
+   "drop": true
+  },
+  "a290c76847d0": {
+   "drop": true
+  },
+  "582c4b42a62c": {
+   "drop": true
+  },
+  "1ab2c43a6b47": {
+   "drop": true
+  },
+  "1633b968151b": {
+   "drop": true
+  },
+  "4a2703eec34a": {
+   "drop": true
+  },
+  "75316831c8f6": {
+   "drop": true
+  },
+  "d10c0507d002": {
+   "drop": true
+  },
+  "18ab270c2686": {
+   "drop": true
+  },
+  "1efeeb81b415": {
+   "drop": true
+  },
+  "6b4a9931476a": {
+   "drop": true
+  },
+  "e1887a871187": {
+   "drop": true
+  },
+  "092d1c2070ab": {
+   "drop": true
+  },
+  "905382932bef": {
+   "drop": true
+  },
+  "5435d82b1f62": {
+   "drop": true
+  },
+  "36e35cf1d138": {
+   "drop": true
+  },
+  "216b1cce6680": {
+   "drop": true
+  },
+  "e2efdfa5532b": {
+   "drop": true
+  },
+  "2535c97132bf": {
+   "drop": true
+  },
+  "b4e2da744358": {
+   "drop": true
+  },
+  "a07f70a67cd1": {
+   "drop": true
+  },
+  "fe0a3ace3b45": {
+   "drop": true
+  },
+  "3ee8389392f8": {
+   "drop": true
+  },
+  "16dca8e14763": {
+   "drop": true
+  },
+  "f434ead58b0c": {
+   "drop": true
+  },
+  "722514534472": {
+   "drop": true
+  },
+  "1fc62ab1b005": {
+   "drop": true
+  },
+  "b53266c9f5cd": {
+   "drop": true
+  },
+  "6992a529be80": {
+   "drop": true
+  },
+  "11663c9b5b04": {
+   "drop": true
+  },
+  "a84f63fb9f66": {
+   "drop": true
+  },
+  "1badd7e17ba3": {
+   "drop": true
+  },
+  "d3018653137a": {
+   "drop": true
+  },
+  "dace14697be7": {
+   "drop": true
+  },
+  "169f7f753d23": {
+   "drop": true
+  },
+  "c6e5c2f4082a": {
+   "drop": true
+  },
+  "0bdcf3b02322": {
+   "drop": true
+  },
+  "fabbbc8ee270": {
+   "dup": "877aed71c605"
+  },
+  "75a00b5f4cd3": {
+   "dup": "3ccb0d0e7913"
+  },
+  "1f8c980a9d78": {
+   "dup": "3ccb0d0e7913"
+  },
+  "bb00b97eb52d": {
+   "dup": "a0b2196141a4"
+  },
+  "f076008c356c": {
+   "dup": "a0b2196141a4"
+  },
+  "4be11e4baf1a": {
+   "dup": "4c275e1570e9"
+  },
+  "2fc6a79b35ff": {
+   "dup": "11d1beff6e91"
+  },
+  "de77f5278cf5": {
+   "dup": "11d1beff6e91"
+  },
+  "aa9043a1b39f": {
+   "dup": "b19d63c2ce8c"
+  },
+  "30ec2d2d51a2": {
+   "dup": "1dc816ac4f33"
+  },
+  "38aae5f7efe0": {
+   "dup": "44c1082cc17f"
+  },
+  "76647ccbc3c3": {
+   "dup": "4eff83d3f5a1"
+  },
+  "ffb528d559fb": {
+   "dup": "466add150e6f"
+  },
+  "b71c618b38c7": {
+   "dup": "3ccb0d0e7913"
+  },
+  "a0b2196141a4": {
+   "cat": "regulatory",
+   "imp": 8,
+   "summary": "The FDA approved Roche's Gazyva (obinutuzumab) for adults with moderate-to-severe systemic lupus erythematosus on standard therapy, its second lupus approval after lupus nephritis in 2025. In the Phase III ALLEGORY trial of about 300 patients, 76.7% on Gazyva reached an SRI-4 response at week 52 versus 53.5% on placebo, and more patients cut steroids to 7.5 mg/day or less. Serious adverse events were 16% versus 12%. It is the first anti-CD20 B-cell therapy cleared for SLE, a field several big pharmas are now targeting.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "New B-cell-depleting option in a large autoimmune market with many rivals in development."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "First anti-CD20 option for the most common form of lupus."
+    }
+   }
+  },
+  "44c1082cc17f": {
+   "cat": "other",
+   "imp": 6,
+   "summary": "Roche activated its incident-response procedures after a potential cyberattack, joining a run of security incidents at pharma and medtech companies this year. Details of what systems were affected and whether data was taken were not disclosed in the visible reports. The incident adds to pressure on life-science companies to harden IT and manufacturing systems.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "A top-five drugmaker hit by a possible cyberattack, part of a wider pattern in the sector."
+    },
+    "biosecurity": {
+     "score": 3,
+     "why": "Cyber risk to drug supply and sensitive R&D data."
+    }
+   }
+  },
+  "877aed71c605": {
+   "cat": "regulatory",
+   "imp": 6,
+   "summary": "AbbVie and Genmab say they will delay the US filing for epcoritamab plus R-CHOP in newly diagnosed diffuse large B-cell lymphoma. After a pre-submission meeting, the FDA asked for an additional independent assessment of the existing Phase 3 EPCORE DLBCL-2 data to confirm the topline progression-free survival result. No new submission date was given; the companies say they will file as soon as possible.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Pushes back a key first-line label expansion for a leading bispecific antibody."
+    }
+   }
+  },
+  "31bf8f1d0803": {
+   "cat": "regulatory",
+   "imp": 5,
+   "summary": "The FDA approved Alvotech's AVT03 as a biosimilar to Amgen's denosumab brands Prolia and Xgeva, completing a run of three US approvals for the Icelandic biosimilar maker on 4 December alongside its Simponi and Eylea copies. Denosumab is already facing several biosimilar competitors in the US.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Adds another denosumab biosimilar to a crowded US market."
+    },
+    "bioprocessing": {
+     "score": 3,
+     "why": "Alvotech's integrated biologics manufacturing is the basis of its model."
+    }
+   }
+  },
+  "4374e6449549": {
+   "cat": "regulatory",
+   "imp": 5,
+   "summary": "Alvotech won FDA approval for AVT05, its biosimilar to J&J's Simponi and Simponi Aria (golimumab), one of three US approvals for the company on 4 December. Alvotech is separately appealing a US preliminary injunction related to AVT05, so the timing of launch remains unclear.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "First golimumab biosimilar approval in the US, though launch is tied up in litigation."
+    }
+   }
+  },
+  "00696486aee0": {
+   "cat": "regulatory",
+   "imp": 6,
+   "summary": "The FDA approved Alvotech's AVT06 as Jyelei (aflibercept-cyyn), an interchangeable biosimilar to Regeneron's Eylea 2 mg, the third approval in its US partnership with Teva. A settlement with Regeneron allows US entry in the fourth quarter of 2026, and the partners are planning the launch.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Interchangeable Eylea biosimilar with a settled launch date adds pressure on a major ophthalmology franchise."
+    }
+   }
+  },
+  "72289633ce53": {
+   "cat": "policy",
+   "imp": 7,
+   "summary": "The FDA said this week it plans to strengthen oversight and quality-control standards for mRNA vaccines and other new technologies. The statement comes amid wider scrutiny of mRNA vaccines under the current HHS leadership. Details of the new standards and their timing were not given in the visible report.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Tighter standards could raise costs and timelines for mRNA vaccine makers."
+    },
+    "cellgene": {
+     "score": 6,
+     "why": "mRNA medicines platforms face more regulatory scrutiny."
+    },
+    "bioprocessing": {
+     "score": 4,
+     "why": "Quality-control requirements affect mRNA manufacturing."
+    }
+   }
+  },
+  "b039feaa3cc1": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "The US Supreme Court refused an emergency appeal from Maine parents seeking a religious exemption from the state's school vaccination requirements. The decision leaves Maine's mandate in place for now while the wider legal fight over vaccine exemptions continues.",
+   "rel": {
+    "healthcare": {
+     "score": 5,
+     "why": "Upholds a state school vaccine mandate at a time of falling coverage."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Relevant to childhood vaccine demand."
+    }
+   }
+  },
+  "d119c9eace7c": {
+   "cat": "funding",
+   "imp": 3,
+   "summary": "Cirius Therapeutics says it has more funding to advance CIR-0602K for women after gestational diabetes, starting a study of drug exposure in breast milk and planning a Phase 2 trial on long-term health effects. The company did not give the amount in the visible release.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Small company opening a new metabolic indication in women's health."
+    }
+   }
+  },
+  "59680a1aae08": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "BioPharma Dive's weekly charts look at the unusual level of turnover at the top of the FDA, which has now had several commissioners and centre heads in a short time. The piece also covers PD-1xVEGF biotech stocks.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Leadership churn at the FDA adds regulatory uncertainty for drug developers."
+    },
+    "investment": {
+     "score": 3,
+     "why": "Tracks stock moves in the PD-1xVEGF class."
+    }
+   }
+  },
+  "4c275e1570e9": {
+   "cat": "clinical",
+   "imp": 6,
+   "summary": "Jazz Pharmaceuticals reported early data for the experimental pill it gained through its $820 million Actio buyout in KCNT1-related epilepsy, an ultra-rare and potentially fatal childhood disorder. In 11 patients, mostly children with 6 to 126 seizures a week at baseline, total seizures fell 96.9%, every patient had at least a 50% reduction and two became seizure-free. Jazz calls the data early and promising.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Strong early signal for a costly rare-epilepsy acquisition."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "No approved disease-specific treatment exists for KCNT1 epilepsy."
+    }
+   }
+  },
+  "4094fa78c218": {
+   "cat": "clinical",
+   "imp": 4,
+   "summary": "Stoke Therapeutics and Biogen presented long-term clinical data on zorevunersen, an antisense medicine for Dravet syndrome, at the American Epilepsy Society meeting. The companies say the results support its potential to modify the disease rather than only control seizures. Zorevunersen is in Phase 3 testing.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Longer follow-up for a leading genetic-epilepsy antisense drug."
+    },
+    "cellgene": {
+     "score": 4,
+     "why": "RNA-targeting medicine aimed at the genetic cause of Dravet syndrome."
+    }
+   }
+  },
+  "613f0532e625": {
+   "cat": "other",
+   "imp": 3,
+   "summary": "Novartis is reshuffling roles at the top of its cancer R&D organisation, Fierce reports, with its oncology development chief moving again after about 14 months in the role.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Leadership change in one of the largest oncology pipelines."
+    }
+   }
+  },
+  "65e3e66197a5": {
+   "cat": "funding",
+   "imp": 5,
+   "summary": "Fierce profiles Blackstone Life Sciences, which has been funding late-stage trials for big pharma partners in exchange for future royalties and milestones. Its leaders say partners need help as R&D budgets are stretched, making such risk-sharing deals a growing source of clinical-development money.",
+   "rel": {
+    "investment": {
+     "score": 6,
+     "why": "Shows the growth of private-equity R&D funding as an alternative to licensing."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "Big pharmas are offloading trial costs to financial partners."
+    }
+   }
+  },
+  "a735d191f78e": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "A Nature Cancer study from the University of Southern Denmark found that cancer cells unable to make the DNA building block dTMP take it from surrounding cells to keep growing. The work challenges a long-held view of how tumours supply their own nucleotides and could affect how drugs targeting this pathway are used.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Relevant to nucleotide-synthesis cancer drugs such as thymidylate synthase inhibitors."
+    }
+   }
+  },
+  "c02ff0ce0ee7": {
+   "cat": "other",
+   "imp": 4,
+   "summary": "Verily Health chief executive Stephen Gillett is stepping down for another opportunity, and chief technology officer Scott Burke is taking over. The Alphabet health unit has been restructuring around AI and data services.",
+   "rel": {
+    "ai": {
+     "score": 4,
+     "why": "Leadership change at Alphabet's health-data and AI unit."
+    },
+    "meddevices": {
+     "score": 3,
+     "why": "Verily builds health devices and platforms."
+    }
+   }
+  },
+  "82bc0f511b1e": {
+   "cat": "other",
+   "imp": 4,
+   "summary": "Bristol Myers Squibb opened a new $530 million R&D campus in San Diego that will be its flagship site for cancer research. The investment comes as large drugmakers expand US research and manufacturing footprints.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Major oncology R&D investment by a top drugmaker."
+    }
+   }
+  },
+  "b5714556380d": {
+   "cat": "science",
+   "imp": 6,
+   "summary": "Endpoints reports new details on the death of a young child last year after treatment with a Capsida Biotherapeutics gene therapy that used an engineered capsid to deliver genes to the brain through a simple blood infusion. The report raises questions about the safety of this brain-targeting approach, which many companies are pursuing.",
+   "rel": {
+    "cellgene": {
+     "score": 8,
+     "why": "Safety questions for intravenous brain-targeting AAV capsids, a hot area of gene therapy."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "Could affect several CNS gene therapy programmes."
+    }
+   }
+  },
+  "de9b35972c39": {
+   "cat": "regulatory",
+   "imp": 3,
+   "summary": "A former councillor was sentenced to three years and 10 months in prison after an MHRA investigation found serious failings at a Covid-19 testing laboratory he ran. The MHRA says the case shows its enforcement reach over fraudulent diagnostic services.",
+   "rel": {
+    "diagnostics": {
+     "score": 4,
+     "why": "Enforcement against a fraudulent Covid testing lab."
+    }
+   }
+  },
+  "46759961e42f": {
+   "cat": "other",
+   "imp": 5,
+   "summary": "Google released MedGemma 2, an open health AI model trained on a broader body of clinical data to read electronic health records and medical literature and compute risk or severity scores. Developers can host it on their own hardware. Earlier MedGemma models have been downloaded more than 10 million times, with over 1,000 derivative models.",
+   "rel": {
+    "ai": {
+     "score": 7,
+     "why": "A widely used open medical AI model gets a major update."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Aimed at clinical tools that parse patient records."
+    }
+   }
+  },
+  "15fc969909b6": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Insilico Medicine says it has nominated ISM3167, an oral biased APJ agonist found with its AI platform, as a preclinical candidate for age-related diseases. The company has not yet started human trials.",
+   "rel": {
+    "ai": {
+     "score": 4,
+     "why": "Another AI-discovered candidate from Insilico's pipeline."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Early-stage candidate targeting the apelin pathway."
+    }
+   }
+  },
+  "a93275cfb359": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Researchers at Chonnam National University in Korea say they have identified an enzyme from a newly discovered bacterium that can partially oxidise polyethylene, the most common plastic. The work is early, but polyethylene has been far harder to break down biologically than PET, so a working enzyme could eventually support biological plastic-waste treatment.",
+   "rel": {
+    "industrial": {
+     "score": 6,
+     "why": "Enzymatic attack on polyethylene is a long-standing goal of plastic biorecycling."
+    },
+    "synbio": {
+     "score": 3,
+     "why": "Enzyme discovery that could feed engineered recycling strains."
+    }
+   }
+  },
+  "ba1eaf8218eb": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Caris Life Sciences says its AI model HEDGE-M3T outperformed the measured 21-gene recurrence score at predicting distant recurrence risk in samples from the TAILORx breast cancer trial. The data will be presented at the San Antonio Breast Cancer Symposium.",
+   "rel": {
+    "diagnostics": {
+     "score": 6,
+     "why": "AI-based test claiming to beat the established Oncotype-style recurrence score."
+    },
+    "ai": {
+     "score": 5,
+     "why": "Machine-learning model applied to molecular profiling."
+    }
+   }
+  },
+  "cf665eb3909a": {
+   "cat": "clinical",
+   "imp": 5,
+   "summary": "Vaxcyte shares fell nearly 20% this week after Phase 2 infant data for its pneumococcal vaccine VAX-31 fell short against four strains, while Pfizer's experimental shot did better against three of them in a separate trial. Vaxcyte still plans a pivotal infant programme and has a Phase 3 adult win. The roundup also notes positive Phase 3 results for Incyte's povorcitinib in prurigo nodularis, a higher-dose oral Ozempic approval and a GSK Shingrix heart trial.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Sets back the challenger in the pneumococcal vaccine race against Pfizer."
+    },
+    "investment": {
+     "score": 4,
+     "why": "Large share drop for a high-profile vaccine biotech."
+    }
+   }
+  },
+  "cae0863799dd": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Researchers built DiSCoTME, an AI method that combines histology images with spatial transcriptomics to reveal tumour microenvironment features that neither data type shows alone. GEN reports it could help researchers study tumours from standard pathology slides.",
+   "rel": {
+    "ai": {
+     "score": 5,
+     "why": "Multimodal AI joining pathology images and spatial gene expression."
+    },
+    "tools": {
+     "score": 5,
+     "why": "Adds value to spatial transcriptomics data."
+    }
+   }
+  },
+  "b3110c700809": {
+   "cat": "regulatory",
+   "imp": 5,
+   "summary": "EMA's veterinary committee recommended EU-wide authorisation for EovaxIL-5, a therapeutic vaccine for insect bite hypersensitivity (summer eczema) in horses, which has no authorised treatment. It pairs equine IL-5 with virus-like particles so the horse makes antibodies against its own IL-5, lowering allergic inflammation. It is the first veterinary therapeutic vaccine and the first recommended under the limited-market route.",
+   "rel": {
+    "agrifood": {
+     "score": 5,
+     "why": "New biologic for animal health with no existing treatment."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Virus-like-particle vaccine targeting a self-cytokine, a novel modality."
+    }
+   }
+  },
+  "87db4a5ca324": {
+   "cat": "other",
+   "imp": 7,
+   "summary": "German spider-silk protein maker AMSilk has filed for insolvency after a planned funding round failed; a Munich court appointed a provisional administrator and operations continue. The fermentation company had raised more than $130 million, including a €52 million round last year, and signed a deal in July with Ajinomoto Foods Europe to scale up production. Insolvency payments cover its 67 staff for three months while it looks for a new financial partner.",
+   "rel": {
+    "industrial": {
+     "score": 8,
+     "why": "A leading bio-based materials company fails to raise money despite big-brand partners."
+    },
+    "fermentation": {
+     "score": 7,
+     "why": "Highlights the funding squeeze on precision-fermentation scale-up."
+    },
+    "synbio": {
+     "score": 6,
+     "why": "One of Europe's best-known synbio materials firms."
+    },
+    "investment": {
+     "score": 5,
+     "why": "Another sign of tight funding for industrial biotech."
+    }
+   }
+  },
+  "b19d63c2ce8c": {
+   "cat": "regulatory",
+   "imp": 5,
+   "summary": "Boston Scientific won FDA approval for its Seismiq 4CE coronary intravascular lithotripsy catheter for severely calcified coronary artery disease. The pivotal trial showed 93.3% freedom from major adverse cardiac events at 30 days and 93.7% procedural success. It challenges J&J's Shockwave, bought for $13.1 billion in 2024, in a roughly $1 billion market; launch is planned early next year.",
+   "rel": {
+    "meddevices": {
+     "score": 7,
+     "why": "First major competitor to Shockwave in coronary lithotripsy."
+    }
+   }
+  },
+  "68b06898e3cc": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "STAT examines what could happen to the US health system once the FDA approves the first psychedelic treatments, which are delivered in supervised sessions. The piece looks at open questions over infrastructure, staffing and insurance coverage.",
+   "rel": {
+    "healthcare": {
+     "score": 5,
+     "why": "Delivery and reimbursement hurdles for psychedelic therapies."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Affects the commercial outlook of psychedelic drug developers."
+    }
+   }
+  },
+  "9c4fe2d475a1": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Researchers combined a target-agnostic RNA-seq screen run in tiny picowells with a VHL-recruiting compound library to find a molecular glue degrader of GEMIN3. The approach shows how unbiased transcriptomic screening can find new degrader targets.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "New screening route to molecular glue degraders."
+    },
+    "tools": {
+     "score": 4,
+     "why": "Miniaturised RNA-seq screening platform."
+    }
+   }
+  },
+  "c4e6b620c0df": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Researchers built a chemically induced degradation method to rapidly remove individual ribosomal proteins and used it to work out what each protein does on the ribosome.",
+   "rel": {
+    "tools": {
+     "score": 4,
+     "why": "New method for rapid targeted protein removal in basic research."
+    }
+   }
+  },
+  "d12dc2060ff6": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "A Nature Medicine editorial argues that public health officials need institutional support when political decisions conflict with scientific advice, rather than being left isolated and exposed.",
+   "rel": {
+    "healthcare": {
+     "score": 5,
+     "why": "Concerns the independence of public health leadership."
+    }
+   }
+  },
+  "b175ac31fa80": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Nature Medicine discusses enterocolitis after treatment with the CAR-T therapy ciltacabtagene autoleucel (Carvykti), using it to highlight the late and unexpected risks of living cell drugs. The piece argues for long-term safety monitoring of CAR-T patients.",
+   "rel": {
+    "cellgene": {
+     "score": 7,
+     "why": "Late gut toxicity is a new safety signal for CAR-T therapy."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Affects J&J and Legend's Carvykti."
+    }
+   }
+  },
+  "09b524f7b0af": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "CDRH director Michelle Tarver told an FDA workshop that the agency must keep pace with autonomous and remotely operated surgical robots, which could bring surgical expertise to rural and underserved US communities.",
+   "rel": {
+    "meddevices": {
+     "score": 6,
+     "why": "Signals FDA thinking on regulating autonomous and remote surgical robots."
+    },
+    "ai": {
+     "score": 3,
+     "why": "Autonomy in surgical robotics."
+    }
+   }
   }
  },
  "extra": [
@@ -42923,6 +43402,44 @@
     "pharma": {
      "score": 3,
      "why": "Mid-sized Korean drugmaker's digital investment."
+    }
+   }
+  },
+  {
+   "id": "2026-12-05-ge-healthcare-spectral-ct-korea",
+   "title": "[RSNA 2026] GE HealthCare plans mid-2027 global launch of spectral imaging on compact CT scanner",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34102",
+   "source": "Korea Biomedical Review",
+   "kind": "news",
+   "published": "2026-12-04T21:38:00Z",
+   "cat": "other",
+   "imp": 3,
+   "summary": "GE HealthCare expects to launch Spectral.Core, a spectral-imaging upgrade for its compact Revolution Ascend CT scanner, around mid-2027, with Korea in the global rollout; it is 510(k) pending in the US. The company also plans Korean launches of Omni PET/CT, StarGuide SPECT/CT and photon-counting CT in early 2027, and says its Sonic DL MRI software cuts scan times by up to 73% for 2D imaging.",
+   "rel": {
+    "meddevices": {
+     "score": 5,
+     "why": "Imaging product roadmap from a leading scanner maker, with Korea as an early market."
+    },
+    "ai": {
+     "score": 3,
+     "why": "Deep-learning MRI reconstruction shortens scans."
+    }
+   }
+  },
+  {
+   "id": "2026-12-04-hugel-across-export-award",
+   "title": "Hugel affiliate Across wins $50 million export award",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34100",
+   "source": "Korea Biomedical Review",
+   "kind": "news",
+   "published": "2026-12-04T07:31:00Z",
+   "cat": "other",
+   "imp": 3,
+   "summary": "Across, a Hugel affiliate that makes hyaluronic acid fillers sold abroad as Revolax, Dermalax and Persnica, received a $50 million Export Tower award at Korea's 63rd Trade Day after annual exports topped $60 million. Exports made up 87% of its sales in the first half of 2026.",
+   "rel": {
+    "meddevices": {
+     "score": 4,
+     "why": "Shows the export strength of Korea's aesthetic filler makers."
     }
    }
   }
