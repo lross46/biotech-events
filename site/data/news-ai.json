@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T06:40:30Z",
+ "updated": "2026-12-06T13:39:16.257Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
   "date": "2026-12-06T06:40:30Z",
@@ -41485,6 +41485,537 @@
      "why": "A possible regenerative option in heart failure, a very large market."
     }
    }
+  },
+  "7b298fb1635a": {
+   "drop": true
+  },
+  "f21f3afc6942": {
+   "drop": true
+  },
+  "5ddf9132d8c6": {
+   "drop": true
+  },
+  "5141d55ecabb": {
+   "drop": true
+  },
+  "aa39542a1eec": {
+   "dup": "c86e10501c41"
+  },
+  "82692fc9b08e": {
+   "drop": true
+  },
+  "641ff9c6a8db": {
+   "dup": "2026-12-02-argenx-empasiprubart-empassion-mmn"
+  },
+  "0be0c17ce0cc": {
+   "dup": "8a0a9b4270a2"
+  },
+  "e3222edd4abb": {
+   "dup": "3973ea781646"
+  },
+  "e634e67e79fb": {
+   "dup": "49a9b3ba5f85"
+  },
+  "5acc421dca2c": {
+   "drop": true
+  },
+  "a604237fd63e": {
+   "drop": true
+  },
+  "a1cb5b82f9fe": {
+   "dup": "3ccb0d0e7913"
+  },
+  "d41f8b8acefe": {
+   "drop": true
+  },
+  "a453826ae6c3": {
+   "drop": true
+  },
+  "46f55daa8562": {
+   "drop": true
+  },
+  "945b90b37708": {
+   "drop": true
+  },
+  "15a7a8d2921e": {
+   "drop": true
+  },
+  "d7a835df28a9": {
+   "dup": "d9d2ae0f9f8c"
+  },
+  "e62880a14466": {
+   "drop": true
+  },
+  "064cf8558524": {
+   "drop": true
+  },
+  "b7c4afc867f4": {
+   "dup": "f866a4c01e98"
+  },
+  "69524d375179": {
+   "drop": true
+  },
+  "649e24f28e3d": {
+   "drop": true
+  },
+  "d791fc254d24": {
+   "drop": true
+  },
+  "53220ff09781": {
+   "dup": "3ce6013f6e77"
+  },
+  "5acec490d426": {
+   "drop": true
+  },
+  "c3c043031e49": {
+   "drop": true
+  },
+  "061eed4610ca": {
+   "dup": "f6876bfae138"
+  },
+  "6f535ec0e011": {
+   "drop": true
+  },
+  "9ff31e3a3bb7": {
+   "drop": true
+  },
+  "a7b36491d3c2": {
+   "drop": true
+  },
+  "2bb885681679": {
+   "drop": true
+  },
+  "33e57ebc8ddb": {
+   "dup": "57d2f91438dc"
+  },
+  "19613e3b1ac6": {
+   "drop": true
+  },
+  "661e5c90cd45": {
+   "drop": true
+  },
+  "cee9abefbeb4": {
+   "drop": true
+  },
+  "a1024ca3222a": {
+   "drop": true
+  },
+  "440c1cd475b6": {
+   "dup": "6a1d7595d05c"
+  },
+  "f2a2ca651db6": {
+   "drop": true
+  },
+  "f1d0be4b3316": {
+   "dup": "f4d0b5b79193"
+  },
+  "9f1c34657637": {
+   "drop": true
+  },
+  "15ae842d805d": {
+   "dup": "46b1e76ebef9"
+  },
+  "c44b6414aedc": {
+   "dup": "332b51159a85"
+  },
+  "30cf77f223ad": {
+   "drop": true
+  },
+  "03bf17746476": {
+   "drop": true
+  },
+  "5814c129c348": {
+   "drop": true
+  },
+  "a0f9ee94494f": {
+   "drop": true
+  },
+  "a3877e162470": {
+   "drop": true
+  },
+  "defa5c09c836": {
+   "dup": "ffb658f9fa3b"
+  },
+  "fb4bcd1d4f3d": {
+   "drop": true
+  },
+  "b55477a4a57b": {
+   "dup": "2026-12-02-argenx-empasiprubart-empassion-mmn"
+  },
+  "e117ffb7fc63": {
+   "drop": true
+  },
+  "7d5b5ba4e343": {
+   "drop": true
+  },
+  "00bede295483": {
+   "drop": true
+  },
+  "c684e731ed5f": {
+   "dup": "3973ea781646"
+  },
+  "aa4c20956930": {
+   "drop": true
+  },
+  "86e451c690fe": {
+   "drop": true
+  },
+  "741a8f44a6b1": {
+   "dup": "68944e7cd280"
+  },
+  "a057c8b1d44b": {
+   "dup": "3973ea781646"
+  },
+  "037b5834e5ca": {
+   "dup": "8a0a9b4270a2"
+  },
+  "2a3a6b135894": {
+   "dup": "2026-12-02-argenx-empasiprubart-empassion-mmn"
+  },
+  "ee49641c10f7": {
+   "drop": true
+  },
+  "7be934628b97": {
+   "drop": true
+  },
+  "c385adeaee17": {
+   "drop": true
+  },
+  "b65681ef1f23": {
+   "drop": true
+  },
+  "ce2755023f36": {
+   "drop": true
+  },
+  "76b4caa66a67": {
+   "drop": true
+  },
+  "0af852b1e106": {
+   "drop": true
+  },
+  "685d35f7639f": {
+   "drop": true
+  },
+  "8859b2fa892e": {
+   "drop": true
+  },
+  "729c60f21e2d": {
+   "drop": true
+  },
+  "49b0ea4af98b": {
+   "drop": true
+  },
+  "1ac4c5271a12": {
+   "drop": true
+  },
+  "4fd2cd0b533c": {
+   "drop": true
+  },
+  "fb867d963c3e": {
+   "drop": true
+  },
+  "24ac542879fb": {
+   "drop": true
+  },
+  "b3d2183a283a": {
+   "drop": true
+  },
+  "79a8c3abc1ca": {
+   "drop": true
+  },
+  "86adca26189b": {
+   "drop": true
+  },
+  "02e0a53099de": {
+   "drop": true
+  },
+  "188a3e402d25": {
+   "drop": true
+  },
+  "c1c7fece500b": {
+   "drop": true
+  },
+  "62f20b038054": {
+   "dup": "6c1e104f6dda"
+  },
+  "05e55df37f9c": {
+   "drop": true
+  },
+  "73ab5868d1b1": {
+   "drop": true
+  },
+  "0a6654fe0ad0": {
+   "drop": true
+  },
+  "09e5a048e7fd": {
+   "dup": "12d9a839d9d2"
+  },
+  "dbed980c10e2": {
+   "dup": "947515fe3dae"
+  },
+  "b12653a67605": {
+   "drop": true
+  },
+  "fbde47965bd3": {
+   "drop": true
+  },
+  "d8553671f908": {
+   "dup": "433eff3d29c3"
+  },
+  "80f1bc01bbf1": {
+   "dup": "2829b580c11a"
+  },
+  "ee1a0032f506": {
+   "dup": "45e35f94238d"
+  },
+  "f1c3679c2e9e": {
+   "dup": "11d1beff6e91"
+  },
+  "b98195a94ebf": {
+   "drop": true
+  },
+  "e6c748e61d83": {
+   "drop": true
+  },
+  "f706c67adfcc": {
+   "drop": true
+  },
+  "de77f5278cf5": {
+   "dup": "11d1beff6e91"
+  },
+  "01af16abed49": {
+   "drop": true
+  },
+  "e6814c29af02": {
+   "drop": true
+  },
+  "6932ecfcbe5d": {
+   "drop": true
+  },
+  "e20719f09e0e": {
+   "drop": true
+  },
+  "1a27b5205766": {
+   "drop": true
+  },
+  "29e719a2f5fa": {
+   "drop": true
+  },
+  "da9d6f1ed031": {
+   "drop": true
+  },
+  "19896f903658": {
+   "drop": true
+  },
+  "a211127c7ab3": {
+   "drop": true
+  },
+  "7aae8bef5c7f": {
+   "drop": true
+  },
+  "19550b7c7178": {
+   "drop": true
+  },
+  "62cad9daf74d": {
+   "drop": true
+  },
+  "e46864666531": {
+   "drop": true
+  },
+  "65dce8834fee": {
+   "drop": true
+  },
+  "e910fbabe5fe": {
+   "drop": true
+  },
+  "5af55c74e93f": {
+   "drop": true
+  },
+  "ea35fa7a8875": {
+   "drop": true
+  },
+  "eea154332fbd": {
+   "drop": true
+  },
+  "eea168cfe74d": {
+   "drop": true
+  },
+  "c5d17f34c980": {
+   "dup": "204fb832dfac"
+  },
+  "3ca14a80cabe": {
+   "drop": true
+  },
+  "80ab4134b69e": {
+   "drop": true
+  },
+  "c2e1dc460646": {
+   "drop": true
+  },
+  "ad88135028b5": {
+   "dup": "d1701179da91"
+  },
+  "55a529c8debd": {
+   "drop": true
+  },
+  "3396725c476e": {
+   "drop": true
+  },
+  "ed965bb933d9": {
+   "drop": true
+  },
+  "9f08f6730569": {
+   "drop": true
+  },
+  "357b7d6248da": {
+   "drop": true
+  },
+  "28554c4e7055": {
+   "drop": true
+  },
+  "8ebbfe45f993": {
+   "drop": true
+  },
+  "b400102310cb": {
+   "drop": true
+  },
+  "63393d4f2933": {
+   "drop": true
+  },
+  "3e99ca189776": {
+   "drop": true
+  },
+  "4c79422f8ae6": {
+   "drop": true
+  },
+  "764f5abc985e": {
+   "dup": "f4d0b5b79193"
+  },
+  "f0d12dba6473": {
+   "drop": true
+  },
+  "ce33162dc67e": {
+   "drop": true
+  },
+  "6eb5dc587fb3": {
+   "drop": true
+  },
+  "bc097550e2c2": {
+   "drop": true
+  },
+  "cfc8cabf77e7": {
+   "drop": true
+  },
+  "21d18ebd9950": {
+   "drop": true
+  },
+  "3b177fa0f83c": {
+   "drop": true
+  },
+  "ce6e78b92e1c": {
+   "drop": true
+  },
+  "bed1a32e87c9": {
+   "drop": true
+  },
+  "666e986c74ad": {
+   "dup": "e686b4e44a33"
+  },
+  "063432e61894": {
+   "drop": true
+  },
+  "ab4857cda25f": {
+   "drop": true
+  },
+  "032da4bcd98e": {
+   "drop": true
+  },
+  "39d646e1f805": {
+   "drop": true
+  },
+  "ec064b182e6e": {
+   "drop": true
+  },
+  "4e52e8a200ab": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "The Scientist reports that an investigation into a highly cited liver cancer paper found the work used a misidentified cell line that was in fact a cervical cancer line. The probe also found duplicated western blot images and other signs of a paper mill. The case adds to concerns about cell-line contamination and image manipulation in the cancer literature that drug discovery teams build on.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Unreliable preclinical cancer papers can send target discovery and early drug programmes down false leads."
+    },
+    "tools": {
+     "score": 5,
+     "why": "Highlights the need for cell-line authentication and image-integrity checks in lab workflows."
+    }
+   }
+  },
+  "4e705c9f9dc7": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "A bioRxiv preprint reports that training on more data consistently improves zero-shot prediction of how amino-acid changes affect antibody binding. The authors frame this as a way to refine weak de novo antibody designs in silico, in a single round, rather than through repeated lab optimisation. Not yet peer-reviewed.",
+   "rel": {
+    "ai": {
+     "score": 7,
+     "why": "Shows data scaling gains for machine-learning models that predict antibody variant effects."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "Could shorten affinity maturation of antibody drug candidates."
+    }
+   }
+  },
+  "806adb5f43f0": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "A bioRxiv preprint links the glass transition of structural proteins to the topology of their molecular contact networks, giving a way to predict from a protein's architecture when it becomes mobile and how this depends on crystallinity. Until now this property has mostly been measured experimentally. The work targets the design of protein-based materials. Not yet peer-reviewed.",
+   "rel": {
+    "industrial": {
+     "score": 6,
+     "why": "Gives a predictive design rule for protein-based structural materials."
+    },
+    "synbio": {
+     "score": 4,
+     "why": "Useful for engineering designer structural proteins such as silks."
+    }
+   }
+  },
+  "9863aaea1197": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "A bioRxiv preprint introduces AutoScreen, an AI co-scientist system meant to speed up target discovery in functional genomics. It helps design perturbation screens before they run and generates gene-level hypotheses from the results, replacing steps that the authors say are still largely manual. Not yet peer-reviewed.",
+   "rel": {
+    "ai": {
+     "score": 6,
+     "why": "An AI agent system applied to functional genomics target discovery."
+    },
+    "tools": {
+     "score": 5,
+     "why": "Aims to automate design and analysis of genetic perturbation screens."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Target discovery tooling for drug research."
+    }
+   }
+  },
+  "43b4d8ce57f9": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A bioRxiv preprint reports that bacteria pay high and variable fitness costs for carrying immune defence systems against plasmids, which helps explain why these systems are so diverse yet patchily distributed. The work tests the pan-immunity model of how bacterial defences spread. Not yet peer-reviewed.",
+   "rel": {
+    "synbio": {
+     "score": 4,
+     "why": "Defence-system costs matter for plasmid-based engineering of bacterial hosts."
+    }
+   }
+  },
+  "c9384d874e1b": {
+   "drop": true
+  },
+  "e8b72dda9d93": {
+   "drop": true
   }
  },
  "extra": [
