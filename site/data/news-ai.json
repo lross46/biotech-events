@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-05T13:40:53Z",
+ "updated": "2026-12-06T06:40:30Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
-  "date": "2026-12-05T06:45:36Z",
+  "date": "2026-12-06T06:40:30Z",
   "points": [
    {
     "sec": "results",
@@ -42,7 +42,7 @@
    },
    {
     "sec": "policy",
-    "text": "The EU published its new pharmaceutical legislation, the biggest reform of EU medicines law in two decades: it enters into force on 23 December, mostly applies from December 2028, shortens EMA assessments from 210 to 180 days and adds a transferable exclusivity voucher for priority antimicrobials. In the US, the FDA said it will tighten oversight and quality standards for mRNA vaccines, a fresh signal of scrutiny for the platform, and CMS proposed Medicare coverage of glucose monitors for non-insulin type 2 diabetes, narrower than hoped. China issued its first five-year biomanufacturing plan, aiming to double output by 2030 and speed approval of cultivated meat and microbial protein. Also: Sara Brenner returns as acting FDA commissioner amid record leadership turnover, the Supreme Court left Maine's school vaccine mandate in place, bipartisan bills target biosimilar competition, proposed US curbs are forcing a rethink of China biotech deals, and STAT examined how the US would deliver the first psychedelic therapies.",
+    "text": "The EU published its new pharmaceutical legislation, the biggest reform of EU medicines law in two decades: it enters into force on 23 December, mostly applies from December 2028, shortens EMA assessments from 210 to 180 days and adds a transferable exclusivity voucher for priority antimicrobials. In the US, the FDA said it will tighten oversight and quality standards for mRNA vaccines, a fresh signal of scrutiny for the platform, and CMS proposed Medicare coverage of glucose monitors for non-insulin type 2 diabetes, narrower than hoped. China issued its first five-year biomanufacturing plan, aiming to double output by 2030 and speed approval of cultivated meat and microbial protein. Also: Sara Brenner returns as acting FDA commissioner amid record leadership turnover, the Supreme Court left Maine's school vaccine mandate in place, bipartisan bills target biosimilar competition, small biotechs and big pharma split publicly over proposed US screening of China drug deals before the 7 December comment deadline, a judge refused to block HHS's 340B rebate pilot, and a new analysis linked NIH-funded research to more than 99% of FDA drug approvals since 2010 as the White House seeks a $5 billion NIH cut, and STAT examined how the US would deliver the first psychedelic therapies.",
     "ids": [
      "466add150e6f",
      "72289633ce53",
@@ -38008,87 +38008,6 @@
     }
    }
   },
-  "064cf8558524": {
-   "drop": true
-  },
-  "69524d375179": {
-   "drop": true
-  },
-  "649e24f28e3d": {
-   "drop": true
-  },
-  "82692fc9b08e": {
-   "drop": true
-  },
-  "7b298fb1635a": {
-   "drop": true
-  },
-  "f21f3afc6942": {
-   "drop": true
-  },
-  "5141d55ecabb": {
-   "drop": true
-  },
-  "5ddf9132d8c6": {
-   "drop": true
-  },
-  "5acc421dca2c": {
-   "drop": true
-  },
-  "42ecfee5b8e2": {
-   "drop": true
-  },
-  "ac531bb1f4f5": {
-   "drop": true
-  },
-  "1fa81f75c743": {
-   "drop": true
-  },
-  "2f131199ea02": {
-   "drop": true
-  },
-  "1297fbc3f439": {
-   "drop": true
-  },
-  "1dd27bb182ce": {
-   "drop": true
-  },
-  "1eafb6f9c5b1": {
-   "drop": true
-  },
-  "19613e3b1ac6": {
-   "drop": true
-  },
-  "2bb885681679": {
-   "drop": true
-  },
-  "641ff9c6a8db": {
-   "dup": "2026-12-02-argenx-empasiprubart-empassion-mmn"
-  },
-  "e3222edd4abb": {
-   "dup": "3973ea781646"
-  },
-  "0be0c17ce0cc": {
-   "dup": "8a0a9b4270a2"
-  },
-  "3bb5f9e5d4c7": {
-   "dup": "f866a4c01e98"
-  },
-  "aa39542a1eec": {
-   "dup": "c86e10501c41"
-  },
-  "33e57ebc8ddb": {
-   "dup": "57d2f91438dc"
-  },
-  "e634e67e79fb": {
-   "dup": "49a9b3ba5f85"
-  },
-  "900691a1c8a3": {
-   "dup": "947515fe3dae"
-  },
-  "15ae842d805d": {
-   "dup": "46b1e76ebef9"
-  },
   "8a0a9b4270a2": {
    "cat": "funding",
    "imp": 6,
@@ -38172,9 +38091,6 @@
     }
    }
   },
-  "75b88158daa3": {
-   "dup": "70df04ae6aec"
-  },
   "a07c1da83de6": {
    "cat": "deals",
    "imp": 5,
@@ -38204,9 +38120,6 @@
      "why": "Could protect donor kidney function during surgery."
     }
    }
-  },
-  "a75097475818": {
-   "dup": "b19d63c2ce8c"
   },
   "11ad06b59030": {
    "cat": "regulatory",
@@ -39542,210 +39455,6 @@
   "fc3cef971b97": {
    "drop": true
   },
-  "c29b2aec1509": {
-   "drop": true
-  },
-  "2ffbbd672acc": {
-   "drop": true
-  },
-  "a604237fd63e": {
-   "drop": true
-  },
-  "d41f8b8acefe": {
-   "drop": true
-  },
-  "a453826ae6c3": {
-   "drop": true
-  },
-  "671b1d0eedf3": {
-   "drop": true
-  },
-  "46f55daa8562": {
-   "drop": true
-  },
-  "14ca94d157dd": {
-   "drop": true
-  },
-  "e38c5f3e32cd": {
-   "drop": true
-  },
-  "945b90b37708": {
-   "drop": true
-  },
-  "15a7a8d2921e": {
-   "drop": true
-  },
-  "e20b80f8259b": {
-   "drop": true
-  },
-  "64cd9a72af77": {
-   "drop": true
-  },
-  "02a2b48ac5f4": {
-   "drop": true
-  },
-  "fd546853fbf1": {
-   "drop": true
-  },
-  "f39a884cca1e": {
-   "drop": true
-  },
-  "34d1f0f56e3e": {
-   "drop": true
-  },
-  "a3cd352ddefc": {
-   "drop": true
-  },
-  "c9a40f0c982d": {
-   "drop": true
-  },
-  "34f268d48346": {
-   "drop": true
-  },
-  "a88825f23ba0": {
-   "drop": true
-  },
-  "b7264a70dd46": {
-   "drop": true
-  },
-  "42aa3cef84d5": {
-   "drop": true
-  },
-  "4d258c3e4b06": {
-   "drop": true
-  },
-  "d37467f8389a": {
-   "drop": true
-  },
-  "e62880a14466": {
-   "drop": true
-  },
-  "f11e92639fca": {
-   "drop": true
-  },
-  "e007f9391fd9": {
-   "drop": true
-  },
-  "21fecaabc58e": {
-   "drop": true
-  },
-  "6364eae8071c": {
-   "drop": true
-  },
-  "7dbd1946c66d": {
-   "drop": true
-  },
-  "aafcff6ccfe3": {
-   "drop": true
-  },
-  "d791fc254d24": {
-   "drop": true
-  },
-  "6af190b7dfbc": {
-   "drop": true
-  },
-  "3018be2fc7b5": {
-   "drop": true
-  },
-  "5b14de87727b": {
-   "drop": true
-  },
-  "2476bc358c3a": {
-   "drop": true
-  },
-  "309a0b2fd95a": {
-   "drop": true
-  },
-  "5acec490d426": {
-   "drop": true
-  },
-  "c3c043031e49": {
-   "drop": true
-  },
-  "127955769b4b": {
-   "drop": true
-  },
-  "642efb54ee82": {
-   "drop": true
-  },
-  "bbced4e23cc7": {
-   "drop": true
-  },
-  "3009a9033388": {
-   "drop": true
-  },
-  "a7622de8692b": {
-   "drop": true
-  },
-  "6f535ec0e011": {
-   "drop": true
-  },
-  "661e5c90cd45": {
-   "drop": true
-  },
-  "cee9abefbeb4": {
-   "drop": true
-  },
-  "a1024ca3222a": {
-   "drop": true
-  },
-  "f2a2ca651db6": {
-   "drop": true
-  },
-  "9f1c34657637": {
-   "drop": true
-  },
-  "ca1532190870": {
-   "drop": true
-  },
-  "44cbb47a0d3a": {
-   "drop": true
-  },
-  "0c8dcd091d5e": {
-   "drop": true
-  },
-  "69bfc326f90b": {
-   "drop": true
-  },
-  "d64122c145b3": {
-   "drop": true
-  },
-  "ed2b0596a5a3": {
-   "drop": true
-  },
-  "5da55a3d2ee9": {
-   "drop": true
-  },
-  "4dbb084db389": {
-   "drop": true
-  },
-  "feba85d43949": {
-   "drop": true
-  },
-  "8e5c3b4d239b": {
-   "drop": true
-  },
-  "4f26c93926d1": {
-   "drop": true
-  },
-  "cbceca940583": {
-   "drop": true
-  },
-  "62fb37dfdf12": {
-   "drop": true
-  },
-  "87171da23638": {
-   "drop": true
-  },
-  "9ff31e3a3bb7": {
-   "drop": true
-  },
-  "a7b36491d3c2": {
-   "drop": true
-  },
-  "99a2af070309": {
-   "drop": true
-  },
   "70df04ae6aec": {
    "cat": "regulatory",
    "imp": 6,
@@ -40724,41 +40433,11 @@
     }
    }
   },
-  "20ae9f0a6600": {
-   "dup": "d9d2ae0f9f8c"
-  },
-  "d7a835df28a9": {
-   "dup": "d9d2ae0f9f8c"
-  },
   "7c497fc85305": {
-   "dup": "3ce6013f6e77"
-  },
-  "53220ff09781": {
-   "dup": "3ce6013f6e77"
-  },
-  "04e3ace0029f": {
-   "dup": "3ce6013f6e77"
-  },
-  "f541d0fcd4e0": {
    "dup": "3ce6013f6e77"
   },
   "4f09c67e4c75": {
    "dup": "1cc4037de185"
-  },
-  "061eed4610ca": {
-   "dup": "f6876bfae138"
-  },
-  "a1cb5b82f9fe": {
-   "dup": "3ccb0d0e7913"
-  },
-  "440c1cd475b6": {
-   "dup": "6a1d7595d05c"
-  },
-  "b7c4afc867f4": {
-   "dup": "f866a4c01e98"
-  },
-  "f1d0be4b3316": {
-   "dup": "f4d0b5b79193"
   },
   "0824280d3925": {
    "drop": true
@@ -40785,111 +40464,6 @@
    "dup": "9400424a23a4"
   },
   "263a3f3caf04": {
-   "drop": true
-  },
-  "79a8c3abc1ca": {
-   "drop": true
-  },
-  "86adca26189b": {
-   "drop": true
-  },
-  "b3d2183a283a": {
-   "drop": true
-  },
-  "02e0a53099de": {
-   "drop": true
-  },
-  "188a3e402d25": {
-   "drop": true
-  },
-  "c1c7fece500b": {
-   "drop": true
-  },
-  "62f20b038054": {
-   "dup": "6c1e104f6dda"
-  },
-  "05e55df37f9c": {
-   "drop": true
-  },
-  "73ab5868d1b1": {
-   "drop": true
-  },
-  "0a6654fe0ad0": {
-   "drop": true
-  },
-  "09e5a048e7fd": {
-   "dup": "12d9a839d9d2"
-  },
-  "dbed980c10e2": {
-   "dup": "947515fe3dae"
-  },
-  "b12653a67605": {
-   "drop": true
-  },
-  "fbde47965bd3": {
-   "drop": true
-  },
-  "33f2550ed120": {
-   "drop": true
-  },
-  "3d8203a92abe": {
-   "drop": true
-  },
-  "230b48610a1f": {
-   "drop": true
-  },
-  "d052ad1990ec": {
-   "drop": true
-  },
-  "a51b5955b66f": {
-   "drop": true
-  },
-  "08b4eaa823a6": {
-   "drop": true
-  },
-  "d8553671f908": {
-   "dup": "433eff3d29c3"
-  },
-  "80f1bc01bbf1": {
-   "dup": "2829b580c11a"
-  },
-  "ee1a0032f506": {
-   "dup": "45e35f94238d"
-  },
-  "f1c3679c2e9e": {
-   "dup": "11d1beff6e91"
-  },
-  "b98195a94ebf": {
-   "drop": true
-  },
-  "e6c748e61d83": {
-   "drop": true
-  },
-  "f706c67adfcc": {
-   "drop": true
-  },
-  "fca67a207924": {
-   "drop": true
-  },
-  "428bc466317b": {
-   "drop": true
-  },
-  "01af16abed49": {
-   "drop": true
-  },
-  "e6814c29af02": {
-   "drop": true
-  },
-  "6932ecfcbe5d": {
-   "drop": true
-  },
-  "e20719f09e0e": {
-   "drop": true
-  },
-  "1a27b5205766": {
-   "drop": true
-  },
-  "29e719a2f5fa": {
    "drop": true
   },
   "cd10dbf6af32": {
@@ -41154,9 +40728,6 @@
    "dup": "4c275e1570e9"
   },
   "2fc6a79b35ff": {
-   "dup": "11d1beff6e91"
-  },
-  "de77f5278cf5": {
    "dup": "11d1beff6e91"
   },
   "aa9043a1b39f": {
@@ -41655,246 +41226,6 @@
     }
    }
   },
-  "c44b6414aedc": {
-   "dup": "332b51159a85"
-  },
-  "30cf77f223ad": {
-   "drop": true
-  },
-  "03bf17746476": {
-   "drop": true
-  },
-  "5814c129c348": {
-   "drop": true
-  },
-  "a0f9ee94494f": {
-   "drop": true
-  },
-  "a3877e162470": {
-   "drop": true
-  },
-  "defa5c09c836": {
-   "dup": "ffb658f9fa3b"
-  },
-  "fb4bcd1d4f3d": {
-   "drop": true
-  },
-  "b55477a4a57b": {
-   "dup": "2026-12-02-argenx-empasiprubart-empassion-mmn"
-  },
-  "e117ffb7fc63": {
-   "drop": true
-  },
-  "7d5b5ba4e343": {
-   "drop": true
-  },
-  "00bede295483": {
-   "drop": true
-  },
-  "c684e731ed5f": {
-   "dup": "3973ea781646"
-  },
-  "aa4c20956930": {
-   "drop": true
-  },
-  "86e451c690fe": {
-   "drop": true
-  },
-  "741a8f44a6b1": {
-   "dup": "68944e7cd280"
-  },
-  "a057c8b1d44b": {
-   "dup": "3973ea781646"
-  },
-  "037b5834e5ca": {
-   "dup": "8a0a9b4270a2"
-  },
-  "2a3a6b135894": {
-   "dup": "2026-12-02-argenx-empasiprubart-empassion-mmn"
-  },
-  "ee49641c10f7": {
-   "drop": true
-  },
-  "7be934628b97": {
-   "drop": true
-  },
-  "c385adeaee17": {
-   "drop": true
-  },
-  "b65681ef1f23": {
-   "drop": true
-  },
-  "ce2755023f36": {
-   "drop": true
-  },
-  "76b4caa66a67": {
-   "drop": true
-  },
-  "0af852b1e106": {
-   "drop": true
-  },
-  "685d35f7639f": {
-   "drop": true
-  },
-  "8859b2fa892e": {
-   "drop": true
-  },
-  "729c60f21e2d": {
-   "drop": true
-  },
-  "49b0ea4af98b": {
-   "drop": true
-  },
-  "1ac4c5271a12": {
-   "drop": true
-  },
-  "4fd2cd0b533c": {
-   "drop": true
-  },
-  "fb867d963c3e": {
-   "drop": true
-  },
-  "24ac542879fb": {
-   "drop": true
-  },
-  "19550b7c7178": {
-   "drop": true
-  },
-  "62cad9daf74d": {
-   "drop": true
-  },
-  "da9d6f1ed031": {
-   "drop": true
-  },
-  "19896f903658": {
-   "drop": true
-  },
-  "a211127c7ab3": {
-   "drop": true
-  },
-  "7aae8bef5c7f": {
-   "drop": true
-  },
-  "e46864666531": {
-   "drop": true
-  },
-  "65dce8834fee": {
-   "drop": true
-  },
-  "e910fbabe5fe": {
-   "drop": true
-  },
-  "5af55c74e93f": {
-   "drop": true
-  },
-  "ea35fa7a8875": {
-   "drop": true
-  },
-  "eea154332fbd": {
-   "drop": true
-  },
-  "eea168cfe74d": {
-   "drop": true
-  },
-  "c5d17f34c980": {
-   "dup": "204fb832dfac"
-  },
-  "3ca14a80cabe": {
-   "drop": true
-  },
-  "80ab4134b69e": {
-   "drop": true
-  },
-  "c2e1dc460646": {
-   "drop": true
-  },
-  "ad88135028b5": {
-   "dup": "d1701179da91"
-  },
-  "55a529c8debd": {
-   "drop": true
-  },
-  "3396725c476e": {
-   "drop": true
-  },
-  "ed965bb933d9": {
-   "drop": true
-  },
-  "9f08f6730569": {
-   "drop": true
-  },
-  "357b7d6248da": {
-   "drop": true
-  },
-  "28554c4e7055": {
-   "drop": true
-  },
-  "8ebbfe45f993": {
-   "drop": true
-  },
-  "b400102310cb": {
-   "drop": true
-  },
-  "63393d4f2933": {
-   "drop": true
-  },
-  "3e99ca189776": {
-   "drop": true
-  },
-  "4c79422f8ae6": {
-   "drop": true
-  },
-  "764f5abc985e": {
-   "dup": "f4d0b5b79193"
-  },
-  "f0d12dba6473": {
-   "drop": true
-  },
-  "ce33162dc67e": {
-   "drop": true
-  },
-  "6eb5dc587fb3": {
-   "drop": true
-  },
-  "bc097550e2c2": {
-   "drop": true
-  },
-  "cfc8cabf77e7": {
-   "drop": true
-  },
-  "21d18ebd9950": {
-   "drop": true
-  },
-  "3b177fa0f83c": {
-   "drop": true
-  },
-  "ce6e78b92e1c": {
-   "drop": true
-  },
-  "bed1a32e87c9": {
-   "drop": true
-  },
-  "666e986c74ad": {
-   "dup": "e686b4e44a33"
-  },
-  "063432e61894": {
-   "drop": true
-  },
-  "ab4857cda25f": {
-   "drop": true
-  },
-  "032da4bcd98e": {
-   "drop": true
-  },
-  "39d646e1f805": {
-   "drop": true
-  },
-  "ec064b182e6e": {
-   "drop": true
-  },
-  "794342d38870": {
-   "dup": "84cd714b0375"
-  },
   "ec815396d5e5": {
    "dup": "2026-12-05-ge-healthcare-spectral-ct-korea"
   },
@@ -41925,28 +41256,10 @@
   "e3e09134d170": {
    "drop": true
   },
-  "080dfbbcf31c": {
-   "drop": true
-  },
-  "86ed882d28c9": {
-   "drop": true
-  },
   "94d3baa22705": {
    "drop": true
   },
   "1dd08a384353": {
-   "drop": true
-  },
-  "eace311d8296": {
-   "drop": true
-  },
-  "4d25f9e1b125": {
-   "drop": true
-  },
-  "af7cbb033471": {
-   "drop": true
-  },
-  "d405a315b759": {
    "drop": true
   },
   "11f6d98ecdc0": {
@@ -42097,11 +41410,81 @@
     }
    }
   },
-  "7f51e6ebfcfc": {
-   "drop": true
-  },
   "6fb0bc7532ac": {
    "drop": true
+  },
+  "d1b18d02ddcd": {
+   "drop": true
+  },
+  "9320fa6db759": {
+   "drop": true
+  },
+  "ce26859c53b4": {
+   "dup": "a0b2196141a4"
+  },
+  "0c0795c038a9": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "A University of Notre Dame team led by Katrina Adams compared the two main mouse models of myelin loss, cuprizone and lysophosphatidylcholine, against single-cell RNA data from human MS tissue, publishing in Nature Communications. Cuprizone causes slow, widespread loss and suits work on myelin-making cells; the lysolecithin lesion forms in days with a stronger immune response and suits immune studies. The authors say matching each model to human disease features should help target remyelination drug research; whether the gene changes help or hinder repair is not yet known.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Guides which preclinical model to use when testing remyelination drugs for MS."
+    },
+    "tools": {
+     "score": 4,
+     "why": "A single-cell benchmark of two widely used disease models against human tissue."
+    }
+   }
+  },
+  "08373ac688b3": {
+   "cat": "policy",
+   "imp": 6,
+   "summary": "A federal judge denied the American Hospital Association and other hospital groups' request to block HHS's upcoming 340B rebate pilot, saying their legal arguments are unlikely to succeed. The pilot lets drugmakers pay 340B discounts as after-the-fact rebates rather than upfront price cuts, which manufacturers have long sought and hospitals say will strain their cash flow. A court halted an earlier version of the pilot a year ago; the hospital groups say they will appeal.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Drugmakers gain more control over 340B discounts if the rebate pilot goes ahead."
+    },
+    "healthcare": {
+     "score": 6,
+     "why": "Safety-net hospitals face cash-flow pressure from rebates replacing upfront discounts."
+    }
+   }
+  },
+  "ed36210d05f1": {
+   "cat": "policy",
+   "imp": 6,
+   "summary": "Axios reports a widening split over US policy on China before the 7 December comment deadline on a Trump administration plan to screen, and in some cases bar, drug development deals with Chinese life-science companies. Small biotechs, through the new Cures for America group co-founded by Ginkgo Bioworks CEO Jason Kelly, back the rule and want in-licensing deals covered too; big drugmakers and PhRMA, which rely on cheap Chinese assets to refill pipelines, call such curbs pointless or self-defeating.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Could restrict the China in-licensing deals big pharma uses to restock pipelines."
+    },
+    "investment": {
+     "score": 6,
+     "why": "Deal screening would change how US capital flows into Chinese biotech assets."
+    },
+    "synbio": {
+     "score": 3,
+     "why": "Ginkgo's CEO is a leading voice for the protectionist side."
+    }
+   }
+  },
+  "c3b7c97de346": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "A Nature news feature says the race to develop stem-cell treatments and engineered tissue for hearts damaged by heart failure is heating up, with researchers calling it \"exciting times\" as the approaches show promise. Only the headline and standfirst are visible outside the paywall, so the specific trials and results it covers are not summarised here.",
+   "rel": {
+    "cellgene": {
+     "score": 7,
+     "why": "About stem-cell-derived cardiac cell and tissue therapies."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "A possible regenerative option in heart failure, a very large market."
+    }
+   }
   }
  },
  "extra": [
@@ -43888,6 +43271,31 @@
     "meddevices": {
      "score": 4,
      "why": "Shows the export strength of Korea's aesthetic filler makers."
+    }
+   }
+  },
+  {
+   "id": "2026-12-04-nih-funding-behind-new-drug-approvals",
+   "title": "Almost every new drug approved from 2010-24 had NIH backing: Report",
+   "url": "https://www.biospace.com/policy/almost-every-new-drug-approved-from-2010-24-had-nih-backing-report",
+   "source": "BioSpace",
+   "kind": "news",
+   "published": "2026-12-04T12:00:00Z",
+   "cat": "policy",
+   "imp": 6,
+   "summary": "A working paper from the Institute for New Economic Thinking found NIH-funded research was linked to more than 99% of the 619 new molecular entities the FDA approved from 2010 to 2024. That work cost $254.8 billion, about 40% of NIH research spending: $46.8 billion of applied research on the drugs themselves and $208 billion of basic research on their targets. The authors present it as a rebuttal to arguments that NIH spending is wasted, as the White House again proposes cutting $5 billion from the agency's $47.5 billion budget for 2027.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Shows how much of the industry's approved pipeline rests on NIH-funded science."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Evidence in the fight over NIH budget cuts proposed for 2027."
+    },
+    "investment": {
+     "score": 3,
+     "why": "Cuts to public basic research would thin the early science biotech investors rely on."
     }
    }
   }
