@@ -1,19 +1,20 @@
 {
- "updated": "2026-12-07T06:40:36Z",
+ "updated": "2026-12-07T13:40:38Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
   "date": "2026-12-07T06:40:36Z",
   "points": [
    {
     "sec": "results",
-    "text": "Biogen's litifilimab missed in two phase 3 systemic lupus trials of more than 1,100 people but met its goal in cutaneous lupus, giving Biogen what it calls the first filing-ready study in that disease. J&J said an intravesical, device-released version of Balversa beat chemotherapy in phase 3 in intermediate-risk non-muscle-invasive bladder cancer. In rare epilepsy, the pill Jazz gained in its $820M Actio buyout cut total seizures by 96.9% in 11 patients with KCNT1-related epilepsy, all with at least a 50% reduction, and Lundbeck's bexicaserin cut motor seizures by 47% against 4% on placebo in phase 3. Vaxcyte shares fell nearly 20% after infant data for its pneumococcal vaccine VAX-31 fell short against four strains where Pfizer's rival shot did better. Arrowhead's RNAi drug ARO-ALK7 roughly doubled weight loss on low-dose tirzepatide in an early trial. Also: Incyte's povorcitinib won two phase 3 prurigo nodularis trials, Ono is taking an Alzheimer's pill into phase 3 despite a phase 2 miss, GSK started a phase 3 on whether Shingrix prevents heart attacks and strokes, and Celltrion's subcutaneous Herceptin biosimilar matched the original on drug exposure in a 200-person phase 1 shown at ESMO Asia.",
+    "text": "Biogen's litifilimab missed in two phase 3 systemic lupus trials of more than 1,100 people but met its goal in cutaneous lupus, giving Biogen what it calls the first filing-ready study in that disease. J&J said an intravesical, device-released version of Balversa beat chemotherapy in phase 3 in intermediate-risk non-muscle-invasive bladder cancer. In rare epilepsy, the pill Jazz gained in its $820M Actio buyout cut total seizures by 96.9% in 11 patients with KCNT1-related epilepsy, all with at least a 50% reduction, and Lundbeck's bexicaserin cut motor seizures by 47% against 4% on placebo in phase 3. Vaxcyte shares fell nearly 20% after infant data for its pneumococcal vaccine VAX-31 fell short against four strains where Pfizer's rival shot did better. Arrowhead's RNAi drug ARO-ALK7 roughly doubled weight loss on low-dose tirzepatide in an early trial. Also: Incyte's povorcitinib won two phase 3 prurigo nodularis trials, Ono is taking an Alzheimer's pill into phase 3 despite a phase 2 miss, GSK started a phase 3 on whether Shingrix prevents heart attacks and strokes, and Celltrion's subcutaneous Herceptin biosimilar matched the original on drug exposure in a 200-person phase 1 shown at ESMO Asia. Late in the day, China's Mabwell said its Nectin-4 ADC 9MW2821 met its primary survival endpoints at interim analysis in two phase 3 trials, in previously treated urothelial and cervical cancer, and is preparing pre-BLA talks.",
     "ids": [
      "3ce6013f6e77",
      "32c64d60a465",
      "4c275e1570e9",
      "cf665eb3909a",
      "0d837444e6d9",
-     "45e35f94238d"
+     "45e35f94238d",
+     "14a91c0c1988"
     ]
    },
    {
@@ -35,7 +36,7 @@
      "a0b2196141a4",
      "3ccb0d0e7913",
      "00696486aee0",
-     "877aed71c605",
+     "2427cdb71dc9",
      "b19d63c2ce8c",
      "b3110c700809"
     ]
@@ -40401,15 +40402,7 @@
    }
   },
   "877aed71c605": {
-   "cat": "regulatory",
-   "imp": 6,
-   "summary": "AbbVie and Genmab say they will delay the US filing for epcoritamab plus R-CHOP in newly diagnosed diffuse large B-cell lymphoma. After a pre-submission meeting, the FDA asked for an additional independent assessment of the existing Phase 3 EPCORE DLBCL-2 data to confirm the topline progression-free survival result. No new submission date was given; the companies say they will file as soon as possible.",
-   "rel": {
-    "pharma": {
-     "score": 7,
-     "why": "Pushes back a key first-line label expansion for a leading bispecific antibody."
-    }
-   }
+   "dup": "2427cdb71dc9"
   },
   "31bf8f1d0803": {
    "cat": "regulatory",
@@ -41325,6 +41318,868 @@
     "pharma": {
      "score": 3,
      "why": "Supports development of live biotherapeutics for urinary infections."
+    }
+   }
+  },
+  "0824280d3925": {
+   "drop": true
+  },
+  "a55dbc0fea09": {
+   "dup": "eeece3668fba"
+  },
+  "18ab270c2686": {
+   "drop": true
+  },
+  "aa9043a1b39f": {
+   "dup": "b19d63c2ce8c"
+  },
+  "30ec2d2d51a2": {
+   "dup": "1dc816ac4f33"
+  },
+  "7c497fc85305": {
+   "dup": "3ce6013f6e77"
+  },
+  "915eaac4d4a6": {
+   "drop": true
+  },
+  "d10c0507d002": {
+   "drop": true
+  },
+  "08e388ace6c1": {
+   "drop": true
+  },
+  "1ab2c43a6b47": {
+   "drop": true
+  },
+  "fabbbc8ee270": {
+   "dup": "2427cdb71dc9"
+  },
+  "4a2703eec34a": {
+   "drop": true
+  },
+  "1f8c980a9d78": {
+   "dup": "3ccb0d0e7913"
+  },
+  "067bb6a11c04": {
+   "drop": true
+  },
+  "d0c14d72b649": {
+   "drop": true
+  },
+  "824e9731d9a1": {
+   "drop": true
+  },
+  "6cdc1f8ac469": {
+   "drop": true
+  },
+  "7b13de7b1621": {
+   "drop": true
+  },
+  "ce7cb4f1e147": {
+   "drop": true
+  },
+  "b61d5ea24c8c": {
+   "drop": true
+  },
+  "8e354608f759": {
+   "drop": true
+  },
+  "b7fb788e78f6": {
+   "drop": true
+  },
+  "1930d0b8e467": {
+   "drop": true
+  },
+  "3c323838fb52": {
+   "drop": true
+  },
+  "f61badbdec72": {
+   "drop": true
+  },
+  "a5862299bcd8": {
+   "drop": true
+  },
+  "4deb1dd68e7e": {
+   "drop": true
+  },
+  "578d3636ef7b": {
+   "drop": true
+  },
+  "dad9456f6797": {
+   "drop": true
+  },
+  "7c01cc5d0472": {
+   "drop": true
+  },
+  "4be11e4baf1a": {
+   "dup": "4c275e1570e9"
+  },
+  "55dffc432bef": {
+   "drop": true
+  },
+  "8c49801745ee": {
+   "drop": true
+  },
+  "ef743464e587": {
+   "drop": true
+  },
+  "75316831c8f6": {
+   "drop": true
+  },
+  "626acb1584ec": {
+   "drop": true
+  },
+  "6b4a9931476a": {
+   "drop": true
+  },
+  "38aae5f7efe0": {
+   "dup": "44c1082cc17f"
+  },
+  "cd10dbf6af32": {
+   "drop": true
+  },
+  "e13a8a540909": {
+   "drop": true
+  },
+  "1b06a681f68f": {
+   "drop": true
+  },
+  "e1887a871187": {
+   "drop": true
+  },
+  "092d1c2070ab": {
+   "drop": true
+  },
+  "e840a6a1b8bd": {
+   "drop": true
+  },
+  "36e35cf1d138": {
+   "drop": true
+  },
+  "e2efdfa5532b": {
+   "drop": true
+  },
+  "2535c97132bf": {
+   "drop": true
+  },
+  "fe0a3ace3b45": {
+   "drop": true
+  },
+  "1badd7e17ba3": {
+   "drop": true
+  },
+  "3ee8389392f8": {
+   "drop": true
+  },
+  "16dca8e14763": {
+   "drop": true
+  },
+  "f434ead58b0c": {
+   "drop": true
+  },
+  "722514534472": {
+   "drop": true
+  },
+  "1fc62ab1b005": {
+   "drop": true
+  },
+  "b53266c9f5cd": {
+   "drop": true
+  },
+  "1efeeb81b415": {
+   "drop": true
+  },
+  "11663c9b5b04": {
+   "drop": true
+  },
+  "167146ce7f8a": {
+   "drop": true
+  },
+  "6992a529be80": {
+   "drop": true
+  },
+  "263a3f3caf04": {
+   "drop": true
+  },
+  "0bdcf3b02322": {
+   "drop": true
+  },
+  "995be0d801cd": {
+   "drop": true
+  },
+  "4f09c67e4c75": {
+   "dup": "1cc4037de185"
+  },
+  "2203eb06f6d0": {
+   "drop": true
+  },
+  "fc3cef971b97": {
+   "drop": true
+  },
+  "a604237fd63e": {
+   "drop": true
+  },
+  "a1cb5b82f9fe": {
+   "dup": "3ccb0d0e7913"
+  },
+  "d41f8b8acefe": {
+   "drop": true
+  },
+  "a453826ae6c3": {
+   "drop": true
+  },
+  "46f55daa8562": {
+   "drop": true
+  },
+  "945b90b37708": {
+   "drop": true
+  },
+  "15a7a8d2921e": {
+   "drop": true
+  },
+  "d7a835df28a9": {
+   "dup": "d9d2ae0f9f8c"
+  },
+  "e62880a14466": {
+   "drop": true
+  },
+  "064cf8558524": {
+   "drop": true
+  },
+  "b7c4afc867f4": {
+   "dup": "f866a4c01e98"
+  },
+  "69524d375179": {
+   "drop": true
+  },
+  "649e24f28e3d": {
+   "drop": true
+  },
+  "d791fc254d24": {
+   "drop": true
+  },
+  "53220ff09781": {
+   "dup": "3ce6013f6e77"
+  },
+  "5acec490d426": {
+   "drop": true
+  },
+  "c3c043031e49": {
+   "drop": true
+  },
+  "061eed4610ca": {
+   "dup": "f6876bfae138"
+  },
+  "6f535ec0e011": {
+   "drop": true
+  },
+  "9ff31e3a3bb7": {
+   "drop": true
+  },
+  "a7b36491d3c2": {
+   "drop": true
+  },
+  "2bb885681679": {
+   "drop": true
+  },
+  "33e57ebc8ddb": {
+   "dup": "57d2f91438dc"
+  },
+  "19613e3b1ac6": {
+   "drop": true
+  },
+  "661e5c90cd45": {
+   "drop": true
+  },
+  "cee9abefbeb4": {
+   "drop": true
+  },
+  "a1024ca3222a": {
+   "drop": true
+  },
+  "440c1cd475b6": {
+   "dup": "6a1d7595d05c"
+  },
+  "f2a2ca651db6": {
+   "drop": true
+  },
+  "f1d0be4b3316": {
+   "dup": "f4d0b5b79193"
+  },
+  "9f1c34657637": {
+   "drop": true
+  },
+  "15ae842d805d": {
+   "dup": "46b1e76ebef9"
+  },
+  "c44b6414aedc": {
+   "dup": "332b51159a85"
+  },
+  "30cf77f223ad": {
+   "drop": true
+  },
+  "03bf17746476": {
+   "drop": true
+  },
+  "5814c129c348": {
+   "drop": true
+  },
+  "a0f9ee94494f": {
+   "drop": true
+  },
+  "defa5c09c836": {
+   "dup": "ffb658f9fa3b"
+  },
+  "b55477a4a57b": {
+   "dup": "2026-12-02-argenx-empasiprubart-empassion-mmn"
+  },
+  "e117ffb7fc63": {
+   "drop": true
+  },
+  "7d5b5ba4e343": {
+   "drop": true
+  },
+  "00bede295483": {
+   "drop": true
+  },
+  "c684e731ed5f": {
+   "dup": "3973ea781646"
+  },
+  "aa4c20956930": {
+   "drop": true
+  },
+  "86e451c690fe": {
+   "drop": true
+  },
+  "741a8f44a6b1": {
+   "dup": "68944e7cd280"
+  },
+  "a057c8b1d44b": {
+   "dup": "3973ea781646"
+  },
+  "037b5834e5ca": {
+   "dup": "8a0a9b4270a2"
+  },
+  "2a3a6b135894": {
+   "dup": "2026-12-02-argenx-empasiprubart-empassion-mmn"
+  },
+  "ee49641c10f7": {
+   "drop": true
+  },
+  "7be934628b97": {
+   "drop": true
+  },
+  "c385adeaee17": {
+   "drop": true
+  },
+  "b65681ef1f23": {
+   "drop": true
+  },
+  "ce2755023f36": {
+   "drop": true
+  },
+  "76b4caa66a67": {
+   "drop": true
+  },
+  "0af852b1e106": {
+   "drop": true
+  },
+  "685d35f7639f": {
+   "drop": true
+  },
+  "8859b2fa892e": {
+   "drop": true
+  },
+  "729c60f21e2d": {
+   "drop": true
+  },
+  "49b0ea4af98b": {
+   "drop": true
+  },
+  "1ac4c5271a12": {
+   "drop": true
+  },
+  "4fd2cd0b533c": {
+   "drop": true
+  },
+  "fb867d963c3e": {
+   "drop": true
+  },
+  "24ac542879fb": {
+   "drop": true
+  },
+  "79a8c3abc1ca": {
+   "drop": true
+  },
+  "86adca26189b": {
+   "drop": true
+  },
+  "b3d2183a283a": {
+   "drop": true
+  },
+  "02e0a53099de": {
+   "drop": true
+  },
+  "188a3e402d25": {
+   "drop": true
+  },
+  "c1c7fece500b": {
+   "drop": true
+  },
+  "62f20b038054": {
+   "dup": "6c1e104f6dda"
+  },
+  "05e55df37f9c": {
+   "drop": true
+  },
+  "73ab5868d1b1": {
+   "drop": true
+  },
+  "0a6654fe0ad0": {
+   "drop": true
+  },
+  "09e5a048e7fd": {
+   "dup": "12d9a839d9d2"
+  },
+  "dbed980c10e2": {
+   "dup": "947515fe3dae"
+  },
+  "b12653a67605": {
+   "drop": true
+  },
+  "fbde47965bd3": {
+   "drop": true
+  },
+  "d8553671f908": {
+   "dup": "433eff3d29c3"
+  },
+  "80f1bc01bbf1": {
+   "dup": "2829b580c11a"
+  },
+  "ee1a0032f506": {
+   "dup": "45e35f94238d"
+  },
+  "f1c3679c2e9e": {
+   "dup": "11d1beff6e91"
+  },
+  "b98195a94ebf": {
+   "drop": true
+  },
+  "e6c748e61d83": {
+   "drop": true
+  },
+  "f706c67adfcc": {
+   "drop": true
+  },
+  "de77f5278cf5": {
+   "dup": "11d1beff6e91"
+  },
+  "01af16abed49": {
+   "drop": true
+  },
+  "e6814c29af02": {
+   "drop": true
+  },
+  "6932ecfcbe5d": {
+   "drop": true
+  },
+  "e20719f09e0e": {
+   "drop": true
+  },
+  "1a27b5205766": {
+   "drop": true
+  },
+  "29e719a2f5fa": {
+   "drop": true
+  },
+  "da9d6f1ed031": {
+   "drop": true
+  },
+  "19896f903658": {
+   "drop": true
+  },
+  "a211127c7ab3": {
+   "drop": true
+  },
+  "7aae8bef5c7f": {
+   "drop": true
+  },
+  "19550b7c7178": {
+   "drop": true
+  },
+  "62cad9daf74d": {
+   "drop": true
+  },
+  "e46864666531": {
+   "drop": true
+  },
+  "65dce8834fee": {
+   "drop": true
+  },
+  "e910fbabe5fe": {
+   "drop": true
+  },
+  "5af55c74e93f": {
+   "drop": true
+  },
+  "ea35fa7a8875": {
+   "drop": true
+  },
+  "eea154332fbd": {
+   "drop": true
+  },
+  "eea168cfe74d": {
+   "drop": true
+  },
+  "c5d17f34c980": {
+   "dup": "204fb832dfac"
+  },
+  "3ca14a80cabe": {
+   "drop": true
+  },
+  "80ab4134b69e": {
+   "drop": true
+  },
+  "c2e1dc460646": {
+   "drop": true
+  },
+  "ad88135028b5": {
+   "dup": "d1701179da91"
+  },
+  "55a529c8debd": {
+   "drop": true
+  },
+  "3396725c476e": {
+   "drop": true
+  },
+  "ed965bb933d9": {
+   "drop": true
+  },
+  "9f08f6730569": {
+   "drop": true
+  },
+  "357b7d6248da": {
+   "drop": true
+  },
+  "28554c4e7055": {
+   "drop": true
+  },
+  "8ebbfe45f993": {
+   "drop": true
+  },
+  "b400102310cb": {
+   "drop": true
+  },
+  "63393d4f2933": {
+   "drop": true
+  },
+  "3e99ca189776": {
+   "drop": true
+  },
+  "4c79422f8ae6": {
+   "drop": true
+  },
+  "764f5abc985e": {
+   "dup": "f4d0b5b79193"
+  },
+  "f0d12dba6473": {
+   "drop": true
+  },
+  "ce33162dc67e": {
+   "drop": true
+  },
+  "bc097550e2c2": {
+   "drop": true
+  },
+  "6eb5dc587fb3": {
+   "drop": true
+  },
+  "cfc8cabf77e7": {
+   "drop": true
+  },
+  "21d18ebd9950": {
+   "drop": true
+  },
+  "3b177fa0f83c": {
+   "drop": true
+  },
+  "ce6e78b92e1c": {
+   "drop": true
+  },
+  "bed1a32e87c9": {
+   "drop": true
+  },
+  "666e986c74ad": {
+   "dup": "e686b4e44a33"
+  },
+  "063432e61894": {
+   "drop": true
+  },
+  "ab4857cda25f": {
+   "drop": true
+  },
+  "032da4bcd98e": {
+   "drop": true
+  },
+  "b78fb9376729": {
+   "drop": true
+  },
+  "41e3fd96f9c7": {
+   "drop": true
+  },
+  "974e7fe0f173": {
+   "drop": true
+  },
+  "051dba757a3e": {
+   "drop": true
+  },
+  "37008ab72ef3": {
+   "drop": true
+  },
+  "c5cb206e42c3": {
+   "drop": true
+  },
+  "2e418922a429": {
+   "drop": true
+  },
+  "fb50db7b0e35": {
+   "drop": true
+  },
+  "acd034364080": {
+   "drop": true
+  },
+  "9b5ae76a6699": {
+   "drop": true
+  },
+  "72939264d490": {
+   "drop": true
+  },
+  "de3d837c5726": {
+   "drop": true
+  },
+  "85f9adb235f9": {
+   "drop": true
+  },
+  "5cd8c5499c9e": {
+   "drop": true
+  },
+  "e6497b358876": {
+   "drop": true
+  },
+  "a5e7fce51607": {
+   "drop": true
+  },
+  "1359d46eaf33": {
+   "drop": true
+  },
+  "dfaeb02d4ddb": {
+   "drop": true
+  },
+  "33a965e5829a": {
+   "drop": true
+  },
+  "fe1798ccf2c0": {
+   "dup": "2026-12-07-gc-genome-ai-cancer-blood-test-15-types"
+  },
+  "13607add2bb8": {
+   "dup": "2026-12-07-celltrion-ct-p6-sc-phase1-pk"
+  },
+  "c9ed2491ae1d": {
+   "dup": "2026-12-07-binex-merck-cdmo-bioreliance-partnership"
+  },
+  "053e02151a03": {
+   "dup": "b96fe8455be2"
+  },
+  "2427cdb71dc9": {
+   "cat": "regulatory",
+   "imp": 6,
+   "summary": "AbbVie and Genmab have delayed the US filing for Epkinly (epcoritamab) plus R-CHOP in newly diagnosed diffuse large B-cell lymphoma, despite a positive phase 3 readout this autumn. The companies said that after a pre-submission meeting the FDA asked for an additional independent assessment of the EPCORE DLBCL-2 data to confirm the progression-free survival result. No new filing date was given.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Pushes back a key first-line label expansion for a leading bispecific T-cell engager."
+    }
+   }
+  },
+  "14a91c0c1988": {
+   "cat": "clinical",
+   "imp": 7,
+   "summary": "Mabwell says its Nectin-4 antibody-drug conjugate 9MW2821 (bulumtatug fuvedotin) met its primary endpoints at interim analysis in two phase 3 trials against investigator's-choice chemotherapy: progression-free and overall survival in previously treated urothelial cancer, and overall survival in recurrent or metastatic cervical cancer. No efficacy numbers were released. Mabwell says it is preparing pre-BLA meetings; a third phase 3, in first-line urothelial cancer with toripalimab, has not yet reached its interim analysis.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Two positive phase 3 survival readouts for a Chinese ADC challenging Padcev's Nectin-4 franchise."
+    }
+   }
+  },
+  "2b24c14b4d94": {
+   "cat": "clinical",
+   "imp": 4,
+   "summary": "Mabwell presented updated phase 2 data at ESMO Asia 2026 for its Nectin-4 ADC 9MW2821 combined with other therapy as first-line treatment for cervical cancer. The release headline does not carry the response figures; the same drug has just met its phase 3 endpoints in second-line cervical and urothelial cancer.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Supports moving the ADC into earlier-line cervical cancer."
+    }
+   }
+  },
+  "0e71b3b7747e": {
+   "cat": "regulatory",
+   "imp": 5,
+   "summary": "XellSmart says the FDA granted RMAT designation to XS411, an off-the-shelf iPSC-derived dopaminergic progenitor cell therapy for Parkinson's disease injected into the putamen, after Fast Track in July. In a 9-patient phase 1 in China the company reports no related serious adverse events and an average off-state MDS-UPDRS Part III improvement of more than 30 points. A 30-patient randomised registrational trial in China is fully enrolled and in follow-up.",
+   "rel": {
+    "cellgene": {
+     "score": 8,
+     "why": "Another iPSC-derived cell replacement therapy for Parkinson's gains an expedited US pathway."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "Adds to the regenerative pipeline in Parkinson's disease."
+    }
+   }
+  },
+  "f7574ba65305": {
+   "cat": "science",
+   "imp": 6,
+   "summary": "The US National Cancer Institute has launched a repository of more than 2,000 patient-derived cancer models that closely mimic human tumours, for researchers to test experimental therapies before clinical trials. Fierce Biotech's report was not accessible, so access terms are not covered here.",
+   "rel": {
+    "tools": {
+     "score": 7,
+     "why": "A large public collection of patient-derived tumour models for preclinical testing."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "Gives oncology drug developers better preclinical models to test candidates."
+    }
+   }
+  },
+  "07c8e74da5e2": {
+   "cat": "deals",
+   "imp": 3,
+   "summary": "Basilea says US sales of its antifungal Cresemba (isavuconazole), marketed by Astellas, have triggered a CHF 30 million milestone payment. It follows a USD 37.5 million milestone from European sales announced earlier.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Royalty and milestone income for a mid-sized antifungal company."
+    }
+   }
+  },
+  "c15e3d23da8e": {
+   "cat": "other",
+   "imp": 3,
+   "summary": "SomnoMed has launched Virtus worldwide, a new oral appliance for obstructive sleep apnoea designed in response to dentists' feedback, the company says.",
+   "rel": {
+    "meddevices": {
+     "score": 5,
+     "why": "A new product in the oral appliance segment of sleep apnoea devices."
+    }
+   }
+  },
+  "dee77f74a3ad": {
+   "cat": "other",
+   "imp": 4,
+   "summary": "Canada's Phytokana Ingredients has begun building a $47M dry fractionation plant in Strathmore, Alberta, able to turn 30,000 tonnes of fava beans a year into protein ingredients. Construction starts four months after it secured C$25M in funding.",
+   "rel": {
+    "agrifood": {
+     "score": 6,
+     "why": "Adds North American capacity for plant protein ingredients."
+    }
+   }
+  },
+  "7e7a55a4b954": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "The Scientist reports on stabilising compounds that keep vaginal probiotics for bacterial vaginosis viable without refrigeration, which could make them easier to distribute.",
+   "rel": {
+    "healthcare": {
+     "score": 4,
+     "why": "Could widen access to live biotherapeutics in low-resource settings."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Formulation advance for live biotherapeutic products."
+    }
+   }
+  },
+  "a993e6e72349": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "The Scientist looks at researchers trying to make raw milk safer, noting that its risks still outweigh its claimed benefits, while interest in its nutritional qualities drives the work.",
+   "rel": {
+    "agrifood": {
+     "score": 4,
+     "why": "Food-safety research on pathogen control in dairy."
+    }
+   }
+  },
+  "51a4e0c5ca24": {
+   "cat": "deals",
+   "imp": 3,
+   "summary": "GlycoNex says it has reached the first milestone in its research collaboration with Nippon Kayaku on the antibody-drug conjugate GNX201-ADC, and the two are discussing further collaboration.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Small ADC partnership progress in Taiwan and Japan."
+    }
+   }
+  },
+  "b96fe8455be2": {
+   "cat": "other",
+   "imp": 3,
+   "summary": "A Green Queen analysis of three years of coverage finds national media attention on cultivated meat fell by about two-thirds since 2023: Upside Foods' launch, now at more than 1 million pounds of cultivated chicken a year, drew only two national stories.",
+   "rel": {
+    "agrifood": {
+     "score": 5,
+     "why": "Shows the shrinking public profile of cultivated meat as it starts selling."
+    }
+   }
+  },
+  "ec446aa56508": {
+   "cat": "science",
+   "imp": 6,
+   "summary": "Researchers engineered TIGR-ParTasR, a compact, PAM-independent DNA-targeting system based on TIGR-Tas proteins, using rational design and machine learning, and adapted it for genome editing and gene regulation. Its small size could ease delivery and its lack of a PAM requirement widens the sites it can target. Not yet peer-reviewed.",
+   "rel": {
+    "cellgene": {
+     "score": 6,
+     "why": "A new compact editor class that could fit size-limited delivery vectors."
+    },
+    "synbio": {
+     "score": 6,
+     "why": "Expands the programmable DNA-targeting toolkit beyond CRISPR."
+    },
+    "tools": {
+     "score": 5,
+     "why": "New genome engineering reagent."
+    }
+   }
+  },
+  "a6590681edca": {
+   "cat": "science",
+   "imp": 6,
+   "summary": "Researchers shrank a 20-megabase region of a human chromosome 360-fold in cultured human cells through systematic deletions, testing how much of the human genome is dispensable. They present it as a route to understanding genetic redundancy and to rational engineering of human cells. Not yet peer-reviewed.",
+   "rel": {
+    "synbio": {
+     "score": 8,
+     "why": "A step towards large-scale rewriting of human genomes."
+    },
+    "tools": {
+     "score": 4,
+     "why": "Methods for large-scale genome engineering in human cells."
+    }
+   }
+  },
+  "8c15bb49b592": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Researchers tested nano-sized metal-based supramolecular complexes designed to bind structural motifs in viral RNA regulatory regions and report broad-spectrum antiviral activity. Not yet peer-reviewed.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "An unconventional broad-spectrum antiviral approach at an early stage."
+    },
+    "biosecurity": {
+     "score": 3,
+     "why": "Broad-spectrum antivirals matter for pandemic preparedness."
     }
    }
   }
