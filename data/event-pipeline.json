@@ -29,7 +29,44 @@
    "added": "2026-12-02"
   }
  ],
- "candidates": [],
+ "candidates": [
+  {
+   "name": "Illuminate 100: 17,112 Immune Traits to Make Better Drugs",
+   "start": "2026-12-08",
+   "end": "2026-12-08",
+   "url": "https://www.labroots.com/webinar/illuminate-100-17-112-immune-traits-drugs",
+   "city": "",
+   "country": "",
+   "online": false,
+   "guessed": true,
+   "source": "Labroots virtual events",
+   "seen": "2026-12-07"
+  },
+  {
+   "name": "Cutting Hands-On Sample Prep Time by 50%: A High-Dimensional Immunophenotyping Study from Dana-Farber",
+   "start": "2026-12-10",
+   "end": "2026-12-10",
+   "url": "https://www.labroots.com/webinar/cutting-hands-on-sample-prep-time-50-high-dimensional-immunophenotyping-study-dana-farber",
+   "city": "",
+   "country": "",
+   "online": false,
+   "guessed": true,
+   "source": "Labroots virtual events",
+   "seen": "2026-12-07"
+  },
+  {
+   "name": "From Evidence to Action at Breakfast: Science, Innovation and Europe’s Health Agenda",
+   "start": "2027-02-02",
+   "end": "2027-02-02",
+   "url": "https://www.eurosciencejobs.com/conferences/2859/from_evidence_to_action_at_breakfast_science_innovation_and_europes_health_agenda",
+   "city": "",
+   "country": "",
+   "online": false,
+   "guessed": true,
+   "source": "EuroScienceJobs conferences",
+   "seen": "2026-12-07"
+  }
+ ],
  "dismissed": [
   {
    "name": "Novel Mechanism of Wound Healing Helps Tumors Evade Immunity",
@@ -2714,19 +2751,19 @@
    "lastStart": "2026-11-04"
   }
  ],
- "lastListingScan": "2026-11-29",
+ "lastListingScan": "2026-12-07",
  "listingScanReport": [
-  "EuroScienceJobs conferences: HTTP 200, 14 events on page",
+  "EuroScienceJobs conferences: HTTP 200, 13 events on page",
   "Labroots virtual events: HTTP 200, 26 events on page",
   "Showsbee Basel: HTTP 200, 0 events on page",
   "Tradefairdates Basel: HTTP 200, 0 events on page",
   "Messe Basel calendar: HTTP 200, 0 events on page",
   "ExCeL London calendar: HTTP 200, 1 events on page",
   "Olympia London calendar: HTTP 200, 1 events on page",
-  "NEC Birmingham calendar: HTTP 200, 5 events on page",
+  "NEC Birmingham calendar: HTTP 200, 6 events on page",
   "Moscone Center calendar: HTTP 200, 0 events on page",
   "Marina Bay Sands Expo calendar: HTTP timeout, 0 events on page",
-  "Terrapinn events: HTTP 200, 1 events on page",
+  "Terrapinn events: HTTP 200, 0 events on page",
   "Kisaco Research events: HTTP 200, 0 events on page",
   "Cambridge Healthtech events: HTTP 200, 3 events on page",
   "Fleming events: HTTP 200, 1 events on page",
