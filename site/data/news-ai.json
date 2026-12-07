@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-06T13:39:16.257Z",
+ "updated": "2026-12-07T06:40:36Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
-  "date": "2026-12-06T06:40:30Z",
+  "date": "2026-12-07T06:40:36Z",
   "points": [
    {
     "sec": "results",
-    "text": "Biogen's litifilimab missed in two phase 3 systemic lupus trials of more than 1,100 people but met its goal in cutaneous lupus, giving Biogen what it calls the first filing-ready study in that disease. J&J said an intravesical, device-released version of Balversa beat chemotherapy in phase 3 in intermediate-risk non-muscle-invasive bladder cancer. In rare epilepsy, the pill Jazz gained in its $820M Actio buyout cut total seizures by 96.9% in 11 patients with KCNT1-related epilepsy, all with at least a 50% reduction, and Lundbeck's bexicaserin cut motor seizures by 47% against 4% on placebo in phase 3. Vaxcyte shares fell nearly 20% after infant data for its pneumococcal vaccine VAX-31 fell short against four strains where Pfizer's rival shot did better. Arrowhead's RNAi drug ARO-ALK7 roughly doubled weight loss on low-dose tirzepatide in an early trial. Also: Incyte's povorcitinib won two phase 3 prurigo nodularis trials, Ono is taking an Alzheimer's pill into phase 3 despite a phase 2 miss, and GSK started a phase 3 on whether Shingrix prevents heart attacks and strokes.",
+    "text": "Biogen's litifilimab missed in two phase 3 systemic lupus trials of more than 1,100 people but met its goal in cutaneous lupus, giving Biogen what it calls the first filing-ready study in that disease. J&J said an intravesical, device-released version of Balversa beat chemotherapy in phase 3 in intermediate-risk non-muscle-invasive bladder cancer. In rare epilepsy, the pill Jazz gained in its $820M Actio buyout cut total seizures by 96.9% in 11 patients with KCNT1-related epilepsy, all with at least a 50% reduction, and Lundbeck's bexicaserin cut motor seizures by 47% against 4% on placebo in phase 3. Vaxcyte shares fell nearly 20% after infant data for its pneumococcal vaccine VAX-31 fell short against four strains where Pfizer's rival shot did better. Arrowhead's RNAi drug ARO-ALK7 roughly doubled weight loss on low-dose tirzepatide in an early trial. Also: Incyte's povorcitinib won two phase 3 prurigo nodularis trials, Ono is taking an Alzheimer's pill into phase 3 despite a phase 2 miss, GSK started a phase 3 on whether Shingrix prevents heart attacks and strokes, and Celltrion's subcutaneous Herceptin biosimilar matched the original on drug exposure in a 200-person phase 1 shown at ESMO Asia.",
     "ids": [
      "3ce6013f6e77",
      "32c64d60a465",
@@ -18,14 +18,14 @@
    },
    {
     "sec": "science",
-    "text": "Gene and cell therapy safety came under scrutiny: new details on a child's death after Capsida's gene therapy, which used an engineered capsid to reach the brain from a blood infusion, raised questions about this intravenous brain-targeting approach that many companies are pursuing, and Nature Medicine used cases of enterocolitis after the CAR-T therapy Carvykti to argue for long-term monitoring of living drugs. On the positive side, a Nature team made Cas9 gene insertion accurate in non-dividing liver cells by recruiting the repair protein CtIP, restoring clotting in haemophilia B mice. In industrial biology, Korean researchers found a bacterial enzyme that partially oxidises polyethylene, a plastic far harder to break down than PET, and other teams kept hydrogen-producing hydrogenases working in oxygen and used AI to improve the taste of plant-based meat and dairy. Also: a picowell RNA-seq screen found a VHL molecular glue degrader of GEMIN3, a Nature Cancer study showed tumour cells take DNA building blocks from neighbours, and a gene interaction map pointed to new tuberculosis drug targets.",
+    "text": "Gene and cell therapy safety came under scrutiny: new details on a child's death after Capsida's gene therapy, which used an engineered capsid to reach the brain from a blood infusion, raised questions about this intravenous brain-targeting approach that many companies are pursuing, and Nature Medicine used cases of enterocolitis after the CAR-T therapy Carvykti to argue for long-term monitoring of living drugs. On the positive side, a Nature team made Cas9 gene insertion accurate in non-dividing liver cells by recruiting the repair protein CtIP, restoring clotting in haemophilia B mice. In industrial biology, Korean researchers found a bacterial enzyme that partially oxidises polyethylene, a plastic far harder to break down than PET, and other teams kept hydrogen-producing hydrogenases working in oxygen and used AI to improve the taste of plant-based meat and dairy. Weekend papers added a Nature study showing that BAF-complex mutations, found in about one in five cancers, let the protein CTCF rewire 3D genome folding (removing CTCF reversed it in animals), a Cell Metabolism report that a gut strain engineered to make a bile-acid enzyme enriched in centenarians improved metabolic health in aged mice, and an A*STAR skin metatranscriptomics method in Nature Biotechnology. Also: a Nature review on de novo protein design for synthetic biology, a picowell RNA-seq screen found a VHL molecular glue degrader of GEMIN3, a Nature Cancer study showed tumour cells take DNA building blocks from neighbours, and a gene interaction map pointed to new tuberculosis drug targets.",
     "ids": [
+     "6c8d8f380d5e",
      "b5714556380d",
      "b175ac31fa80",
      "8e5e9312cd1e",
-     "a93275cfb359",
-     "f4cfab393604",
-     "7ba95b25a59b"
+     "a915a1fd4f0e",
+     "a93275cfb359"
     ]
    },
    {
@@ -54,19 +54,19 @@
    },
    {
     "sec": "money",
-    "text": "Shionogi agreed to buy F2G for $800M upfront and up to $1.55B, taking the oral antifungal olorofim towards a filing by year-end. CatalYm raised a $153M series E for late-stage trials of its GDF-15 antibody visugromab in cancer and cachexia, and Shanghai's JeYou raised $255M, its second round this year, for a 40-drug pipeline. Devices and AI drew money too: VDyne raised $167M for a head-to-head tricuspid valve trial, and Gilead added two targets to a Genesis Molecular AI alliance now worth up to $1.3B. Fierce detailed how Blackstone Life Sciences is funding big pharmas' late-stage trials for royalties as R&D budgets tighten. Also: SK Biopharmaceuticals closed its up-to-$795M Biohaven epilepsy licence despite an FDA partial hold, and Planted won a €20M EIB loan to quintuple fermented-protein capacity in Germany.",
+    "text": "Shionogi agreed to buy F2G for $800M upfront and up to $1.55B, taking the oral antifungal olorofim towards a filing by year-end. CatalYm raised a $153M series E for late-stage trials of its GDF-15 antibody visugromab in cancer and cachexia, and Shanghai's JeYou raised $255M, its second round this year, for a 40-drug pipeline. Devices and AI drew money too: VDyne raised $167M for a head-to-head tricuspid valve trial, and Gilead added two targets to a Genesis Molecular AI alliance now worth up to $1.3B. Fierce detailed how Blackstone Life Sciences is funding big pharmas' late-stage trials for royalties as R&D budgets tighten. Over the weekend Insilico Medicine agreed to design therapeutic enzymes with Hansa Biopharma for autoimmune disease, and Korean CDMO Binex teamed up with Merck to pair its biologics manufacturing with BioReliance biosafety testing. Also: SK Biopharmaceuticals closed its up-to-$795M Biohaven epilepsy licence despite an FDA partial hold, and Planted won a €20M EIB loan to quintuple fermented-protein capacity in Germany.",
     "ids": [
      "c2cae1b14aa1",
      "3973ea781646",
      "1dc816ac4f33",
      "42493b893705",
-     "65e3e66197a5",
-     "f6876bfae138"
+     "2026-12-07-binex-merck-cdmo-bioreliance-partnership",
+     "2026-12-06-insilico-hansa-ai-enzyme-collaboration"
     ]
    },
    {
     "sec": "companies",
-    "text": "Industrial biotech lost a flagship: German spider-silk protein maker AMSilk filed for insolvency after a funding round failed, despite more than $130M raised, a scale-up deal with Ajinomoto and interest from brands like Adidas and Airbus, while never-used bioreactors from Eat Just's unopened GOOD Meat plant in Singapore go to auction on 15 December. Roche activated its incident response after a potential cyberattack, the latest in a run of pharma and medtech incidents this year. Google released MedGemma 2, an open clinical AI model for reading health records, and Lunit and Microsoft launched AI chest X-ray report drafts. BioSpace counted at least 1,519 job cuts at 32 Massachusetts biotechs this year. Also: BMS opened a $530M cancer R&D campus in San Diego, Novo a $250M AI-focused site in Waltham, J&J put $850M into US sites, and Verily's CEO stepped down.",
+    "text": "Industrial biotech lost a flagship: German spider-silk protein maker AMSilk filed for insolvency after a funding round failed, despite more than $130M raised, a scale-up deal with Ajinomoto and interest from brands like Adidas and Airbus, while never-used bioreactors from Eat Just's unopened GOOD Meat plant in Singapore go to auction on 15 December. Roche activated its incident response after a potential cyberattack, the latest in a run of pharma and medtech incidents this year. Google released MedGemma 2, an open clinical AI model for reading health records, and Lunit and Microsoft launched AI chest X-ray report drafts. BioSpace counted at least 1,519 job cuts at 32 Massachusetts biotechs this year. Also: BMS opened a $530M cancer R&D campus in San Diego, Novo a $250M AI-focused site in Waltham, J&J put $850M into US sites, Verily's CEO stepped down, and GC Genome said it will extend its AI multi-cancer blood test from 10 to 15 cancer types in January.",
     "ids": [
      "87db4a5ca324",
      "1cc4037de185",
@@ -39380,81 +39380,6 @@
   "34e0b205d2dc": {
    "drop": true
   },
-  "55dffc432bef": {
-   "drop": true
-  },
-  "8c49801745ee": {
-   "drop": true
-  },
-  "ef743464e587": {
-   "drop": true
-  },
-  "626acb1584ec": {
-   "drop": true
-  },
-  "1b06a681f68f": {
-   "drop": true
-  },
-  "e840a6a1b8bd": {
-   "drop": true
-  },
-  "167146ce7f8a": {
-   "drop": true
-  },
-  "915eaac4d4a6": {
-   "drop": true
-  },
-  "7a886207f067": {
-   "drop": true
-  },
-  "6c9cb062e33b": {
-   "drop": true
-  },
-  "1c7278abc6d5": {
-   "drop": true
-  },
-  "573c7b3b9746": {
-   "drop": true
-  },
-  "995be0d801cd": {
-   "drop": true
-  },
-  "e66266c07edb": {
-   "drop": true
-  },
-  "5dfd3987eaa2": {
-   "drop": true
-  },
-  "5db89425cc85": {
-   "drop": true
-  },
-  "b7efb9d6f621": {
-   "drop": true
-  },
-  "cf441dfcec29": {
-   "drop": true
-  },
-  "1c7dca662a53": {
-   "drop": true
-  },
-  "618d3a5242c5": {
-   "drop": true
-  },
-  "a6054997472c": {
-   "drop": true
-  },
-  "ccc91ce4b841": {
-   "drop": true
-  },
-  "3b562fd9a3da": {
-   "drop": true
-  },
-  "2203eb06f6d0": {
-   "drop": true
-  },
-  "fc3cef971b97": {
-   "drop": true
-  },
   "70df04ae6aec": {
    "cat": "regulatory",
    "imp": 6,
@@ -40433,311 +40358,8 @@
     }
    }
   },
-  "7c497fc85305": {
-   "dup": "3ce6013f6e77"
-  },
-  "4f09c67e4c75": {
-   "dup": "1cc4037de185"
-  },
-  "0824280d3925": {
-   "drop": true
-  },
-  "b566279f4148": {
-   "dup": "e9ba90b6268a"
-  },
-  "585f2f964569": {
-   "dup": "2026-11-25-alkem-fda-warning-letter"
-  },
-  "0ff3eabed9ae": {
-   "dup": "89707a469f2f"
-  },
-  "f954e0e2b744": {
-   "drop": true
-  },
-  "a55dbc0fea09": {
-   "dup": "eeece3668fba"
-  },
-  "879e3f298126": {
-   "drop": true
-  },
-  "7850d3e5e6ee": {
-   "dup": "9400424a23a4"
-  },
-  "263a3f3caf04": {
-   "drop": true
-  },
-  "cd10dbf6af32": {
-   "drop": true
-  },
-  "e13a8a540909": {
-   "drop": true
-  },
-  "067bb6a11c04": {
-   "drop": true
-  },
-  "824e9731d9a1": {
-   "drop": true
-  },
-  "6cdc1f8ac469": {
-   "drop": true
-  },
-  "7b13de7b1621": {
-   "drop": true
-  },
-  "ce7cb4f1e147": {
-   "drop": true
-  },
-  "b61d5ea24c8c": {
-   "drop": true
-  },
-  "8e354608f759": {
-   "drop": true
-  },
-  "b7fb788e78f6": {
-   "drop": true
-  },
-  "1930d0b8e467": {
-   "drop": true
-  },
-  "3c323838fb52": {
-   "drop": true
-  },
-  "f61badbdec72": {
-   "drop": true
-  },
-  "a5862299bcd8": {
-   "drop": true
-  },
-  "4deb1dd68e7e": {
-   "drop": true
-  },
-  "578d3636ef7b": {
-   "drop": true
-  },
-  "dad9456f6797": {
-   "drop": true
-  },
-  "7c01cc5d0472": {
-   "drop": true
-  },
-  "28e0e26326b1": {
-   "drop": true
-  },
-  "45c93f1dee67": {
-   "drop": true
-  },
-  "981c7c90c221": {
-   "drop": true
-  },
-  "e37916fda8d0": {
-   "drop": true
-  },
-  "6c2bb066b670": {
-   "drop": true
-  },
-  "2e2c933b14c8": {
-   "drop": true
-  },
-  "6e68bd1726f7": {
-   "drop": true
-  },
-  "7ec92d611012": {
-   "drop": true
-  },
-  "991d87d42486": {
-   "drop": true
-  },
-  "af2f4604b99d": {
-   "drop": true
-  },
-  "a06fab34070d": {
-   "drop": true
-  },
-  "23f0b596cd84": {
-   "drop": true
-  },
-  "fbf8dc0e0dde": {
-   "drop": true
-  },
-  "aa0a9e600a1a": {
-   "drop": true
-  },
-  "4661f3eb0926": {
-   "drop": true
-  },
-  "6f92fe692a4d": {
-   "drop": true
-  },
-  "86f87e88f05c": {
-   "drop": true
-  },
-  "46a6797f6bfa": {
-   "drop": true
-  },
-  "22b79200f379": {
-   "drop": true
-  },
-  "1760c2b4c536": {
-   "drop": true
-  },
-  "23962af317e9": {
-   "drop": true
-  },
-  "d92732623480": {
-   "drop": true
-  },
-  "08f1e8b3b1ff": {
-   "drop": true
-  },
   "994037f8ecc1": {
    "drop": true
-  },
-  "08e388ace6c1": {
-   "drop": true
-  },
-  "d0c14d72b649": {
-   "drop": true
-  },
-  "86fe1929ed59": {
-   "drop": true
-  },
-  "a290c76847d0": {
-   "drop": true
-  },
-  "582c4b42a62c": {
-   "drop": true
-  },
-  "1ab2c43a6b47": {
-   "drop": true
-  },
-  "1633b968151b": {
-   "drop": true
-  },
-  "4a2703eec34a": {
-   "drop": true
-  },
-  "75316831c8f6": {
-   "drop": true
-  },
-  "d10c0507d002": {
-   "drop": true
-  },
-  "18ab270c2686": {
-   "drop": true
-  },
-  "1efeeb81b415": {
-   "drop": true
-  },
-  "6b4a9931476a": {
-   "drop": true
-  },
-  "e1887a871187": {
-   "drop": true
-  },
-  "092d1c2070ab": {
-   "drop": true
-  },
-  "905382932bef": {
-   "drop": true
-  },
-  "5435d82b1f62": {
-   "drop": true
-  },
-  "36e35cf1d138": {
-   "drop": true
-  },
-  "216b1cce6680": {
-   "drop": true
-  },
-  "e2efdfa5532b": {
-   "drop": true
-  },
-  "2535c97132bf": {
-   "drop": true
-  },
-  "b4e2da744358": {
-   "drop": true
-  },
-  "a07f70a67cd1": {
-   "drop": true
-  },
-  "fe0a3ace3b45": {
-   "drop": true
-  },
-  "3ee8389392f8": {
-   "drop": true
-  },
-  "16dca8e14763": {
-   "drop": true
-  },
-  "f434ead58b0c": {
-   "drop": true
-  },
-  "722514534472": {
-   "drop": true
-  },
-  "1fc62ab1b005": {
-   "drop": true
-  },
-  "b53266c9f5cd": {
-   "drop": true
-  },
-  "6992a529be80": {
-   "drop": true
-  },
-  "11663c9b5b04": {
-   "drop": true
-  },
-  "a84f63fb9f66": {
-   "drop": true
-  },
-  "1badd7e17ba3": {
-   "drop": true
-  },
-  "d3018653137a": {
-   "drop": true
-  },
-  "dace14697be7": {
-   "drop": true
-  },
-  "169f7f753d23": {
-   "drop": true
-  },
-  "c6e5c2f4082a": {
-   "drop": true
-  },
-  "0bdcf3b02322": {
-   "drop": true
-  },
-  "fabbbc8ee270": {
-   "dup": "877aed71c605"
-  },
-  "75a00b5f4cd3": {
-   "dup": "3ccb0d0e7913"
-  },
-  "1f8c980a9d78": {
-   "dup": "3ccb0d0e7913"
-  },
-  "bb00b97eb52d": {
-   "dup": "a0b2196141a4"
-  },
-  "f076008c356c": {
-   "dup": "a0b2196141a4"
-  },
-  "4be11e4baf1a": {
-   "dup": "4c275e1570e9"
-  },
-  "2fc6a79b35ff": {
-   "dup": "11d1beff6e91"
-  },
-  "aa9043a1b39f": {
-   "dup": "b19d63c2ce8c"
-  },
-  "30ec2d2d51a2": {
-   "dup": "1dc816ac4f33"
-  },
-  "38aae5f7efe0": {
-   "dup": "44c1082cc17f"
   },
   "76647ccbc3c3": {
    "dup": "4eff83d3f5a1"
@@ -41253,21 +40875,6 @@
   "bf0dca659d07": {
    "drop": true
   },
-  "e3e09134d170": {
-   "drop": true
-  },
-  "94d3baa22705": {
-   "drop": true
-  },
-  "1dd08a384353": {
-   "drop": true
-  },
-  "11f6d98ecdc0": {
-   "drop": true
-  },
-  "34f2f25f1e4e": {
-   "drop": true
-  },
   "c668a22cac07": {
    "cat": "clinical",
    "imp": 6,
@@ -41410,9 +41017,6 @@
     }
    }
   },
-  "6fb0bc7532ac": {
-   "drop": true
-  },
   "d1b18d02ddcd": {
    "drop": true
   },
@@ -41519,423 +41123,6 @@
   "5acc421dca2c": {
    "drop": true
   },
-  "a604237fd63e": {
-   "drop": true
-  },
-  "a1cb5b82f9fe": {
-   "dup": "3ccb0d0e7913"
-  },
-  "d41f8b8acefe": {
-   "drop": true
-  },
-  "a453826ae6c3": {
-   "drop": true
-  },
-  "46f55daa8562": {
-   "drop": true
-  },
-  "945b90b37708": {
-   "drop": true
-  },
-  "15a7a8d2921e": {
-   "drop": true
-  },
-  "d7a835df28a9": {
-   "dup": "d9d2ae0f9f8c"
-  },
-  "e62880a14466": {
-   "drop": true
-  },
-  "064cf8558524": {
-   "drop": true
-  },
-  "b7c4afc867f4": {
-   "dup": "f866a4c01e98"
-  },
-  "69524d375179": {
-   "drop": true
-  },
-  "649e24f28e3d": {
-   "drop": true
-  },
-  "d791fc254d24": {
-   "drop": true
-  },
-  "53220ff09781": {
-   "dup": "3ce6013f6e77"
-  },
-  "5acec490d426": {
-   "drop": true
-  },
-  "c3c043031e49": {
-   "drop": true
-  },
-  "061eed4610ca": {
-   "dup": "f6876bfae138"
-  },
-  "6f535ec0e011": {
-   "drop": true
-  },
-  "9ff31e3a3bb7": {
-   "drop": true
-  },
-  "a7b36491d3c2": {
-   "drop": true
-  },
-  "2bb885681679": {
-   "drop": true
-  },
-  "33e57ebc8ddb": {
-   "dup": "57d2f91438dc"
-  },
-  "19613e3b1ac6": {
-   "drop": true
-  },
-  "661e5c90cd45": {
-   "drop": true
-  },
-  "cee9abefbeb4": {
-   "drop": true
-  },
-  "a1024ca3222a": {
-   "drop": true
-  },
-  "440c1cd475b6": {
-   "dup": "6a1d7595d05c"
-  },
-  "f2a2ca651db6": {
-   "drop": true
-  },
-  "f1d0be4b3316": {
-   "dup": "f4d0b5b79193"
-  },
-  "9f1c34657637": {
-   "drop": true
-  },
-  "15ae842d805d": {
-   "dup": "46b1e76ebef9"
-  },
-  "c44b6414aedc": {
-   "dup": "332b51159a85"
-  },
-  "30cf77f223ad": {
-   "drop": true
-  },
-  "03bf17746476": {
-   "drop": true
-  },
-  "5814c129c348": {
-   "drop": true
-  },
-  "a0f9ee94494f": {
-   "drop": true
-  },
-  "a3877e162470": {
-   "drop": true
-  },
-  "defa5c09c836": {
-   "dup": "ffb658f9fa3b"
-  },
-  "fb4bcd1d4f3d": {
-   "drop": true
-  },
-  "b55477a4a57b": {
-   "dup": "2026-12-02-argenx-empasiprubart-empassion-mmn"
-  },
-  "e117ffb7fc63": {
-   "drop": true
-  },
-  "7d5b5ba4e343": {
-   "drop": true
-  },
-  "00bede295483": {
-   "drop": true
-  },
-  "c684e731ed5f": {
-   "dup": "3973ea781646"
-  },
-  "aa4c20956930": {
-   "drop": true
-  },
-  "86e451c690fe": {
-   "drop": true
-  },
-  "741a8f44a6b1": {
-   "dup": "68944e7cd280"
-  },
-  "a057c8b1d44b": {
-   "dup": "3973ea781646"
-  },
-  "037b5834e5ca": {
-   "dup": "8a0a9b4270a2"
-  },
-  "2a3a6b135894": {
-   "dup": "2026-12-02-argenx-empasiprubart-empassion-mmn"
-  },
-  "ee49641c10f7": {
-   "drop": true
-  },
-  "7be934628b97": {
-   "drop": true
-  },
-  "c385adeaee17": {
-   "drop": true
-  },
-  "b65681ef1f23": {
-   "drop": true
-  },
-  "ce2755023f36": {
-   "drop": true
-  },
-  "76b4caa66a67": {
-   "drop": true
-  },
-  "0af852b1e106": {
-   "drop": true
-  },
-  "685d35f7639f": {
-   "drop": true
-  },
-  "8859b2fa892e": {
-   "drop": true
-  },
-  "729c60f21e2d": {
-   "drop": true
-  },
-  "49b0ea4af98b": {
-   "drop": true
-  },
-  "1ac4c5271a12": {
-   "drop": true
-  },
-  "4fd2cd0b533c": {
-   "drop": true
-  },
-  "fb867d963c3e": {
-   "drop": true
-  },
-  "24ac542879fb": {
-   "drop": true
-  },
-  "b3d2183a283a": {
-   "drop": true
-  },
-  "79a8c3abc1ca": {
-   "drop": true
-  },
-  "86adca26189b": {
-   "drop": true
-  },
-  "02e0a53099de": {
-   "drop": true
-  },
-  "188a3e402d25": {
-   "drop": true
-  },
-  "c1c7fece500b": {
-   "drop": true
-  },
-  "62f20b038054": {
-   "dup": "6c1e104f6dda"
-  },
-  "05e55df37f9c": {
-   "drop": true
-  },
-  "73ab5868d1b1": {
-   "drop": true
-  },
-  "0a6654fe0ad0": {
-   "drop": true
-  },
-  "09e5a048e7fd": {
-   "dup": "12d9a839d9d2"
-  },
-  "dbed980c10e2": {
-   "dup": "947515fe3dae"
-  },
-  "b12653a67605": {
-   "drop": true
-  },
-  "fbde47965bd3": {
-   "drop": true
-  },
-  "d8553671f908": {
-   "dup": "433eff3d29c3"
-  },
-  "80f1bc01bbf1": {
-   "dup": "2829b580c11a"
-  },
-  "ee1a0032f506": {
-   "dup": "45e35f94238d"
-  },
-  "f1c3679c2e9e": {
-   "dup": "11d1beff6e91"
-  },
-  "b98195a94ebf": {
-   "drop": true
-  },
-  "e6c748e61d83": {
-   "drop": true
-  },
-  "f706c67adfcc": {
-   "drop": true
-  },
-  "de77f5278cf5": {
-   "dup": "11d1beff6e91"
-  },
-  "01af16abed49": {
-   "drop": true
-  },
-  "e6814c29af02": {
-   "drop": true
-  },
-  "6932ecfcbe5d": {
-   "drop": true
-  },
-  "e20719f09e0e": {
-   "drop": true
-  },
-  "1a27b5205766": {
-   "drop": true
-  },
-  "29e719a2f5fa": {
-   "drop": true
-  },
-  "da9d6f1ed031": {
-   "drop": true
-  },
-  "19896f903658": {
-   "drop": true
-  },
-  "a211127c7ab3": {
-   "drop": true
-  },
-  "7aae8bef5c7f": {
-   "drop": true
-  },
-  "19550b7c7178": {
-   "drop": true
-  },
-  "62cad9daf74d": {
-   "drop": true
-  },
-  "e46864666531": {
-   "drop": true
-  },
-  "65dce8834fee": {
-   "drop": true
-  },
-  "e910fbabe5fe": {
-   "drop": true
-  },
-  "5af55c74e93f": {
-   "drop": true
-  },
-  "ea35fa7a8875": {
-   "drop": true
-  },
-  "eea154332fbd": {
-   "drop": true
-  },
-  "eea168cfe74d": {
-   "drop": true
-  },
-  "c5d17f34c980": {
-   "dup": "204fb832dfac"
-  },
-  "3ca14a80cabe": {
-   "drop": true
-  },
-  "80ab4134b69e": {
-   "drop": true
-  },
-  "c2e1dc460646": {
-   "drop": true
-  },
-  "ad88135028b5": {
-   "dup": "d1701179da91"
-  },
-  "55a529c8debd": {
-   "drop": true
-  },
-  "3396725c476e": {
-   "drop": true
-  },
-  "ed965bb933d9": {
-   "drop": true
-  },
-  "9f08f6730569": {
-   "drop": true
-  },
-  "357b7d6248da": {
-   "drop": true
-  },
-  "28554c4e7055": {
-   "drop": true
-  },
-  "8ebbfe45f993": {
-   "drop": true
-  },
-  "b400102310cb": {
-   "drop": true
-  },
-  "63393d4f2933": {
-   "drop": true
-  },
-  "3e99ca189776": {
-   "drop": true
-  },
-  "4c79422f8ae6": {
-   "drop": true
-  },
-  "764f5abc985e": {
-   "dup": "f4d0b5b79193"
-  },
-  "f0d12dba6473": {
-   "drop": true
-  },
-  "ce33162dc67e": {
-   "drop": true
-  },
-  "6eb5dc587fb3": {
-   "drop": true
-  },
-  "bc097550e2c2": {
-   "drop": true
-  },
-  "cfc8cabf77e7": {
-   "drop": true
-  },
-  "21d18ebd9950": {
-   "drop": true
-  },
-  "3b177fa0f83c": {
-   "drop": true
-  },
-  "ce6e78b92e1c": {
-   "drop": true
-  },
-  "bed1a32e87c9": {
-   "drop": true
-  },
-  "666e986c74ad": {
-   "dup": "e686b4e44a33"
-  },
-  "063432e61894": {
-   "drop": true
-  },
-  "ab4857cda25f": {
-   "drop": true
-  },
-  "032da4bcd98e": {
-   "drop": true
-  },
-  "39d646e1f805": {
-   "drop": true
-  },
-  "ec064b182e6e": {
-   "drop": true
-  },
   "4e52e8a200ab": {
    "cat": "science",
    "imp": 5,
@@ -42011,11 +41198,135 @@
     }
    }
   },
-  "c9384d874e1b": {
+  "992bb155de49": {
    "drop": true
   },
-  "e8b72dda9d93": {
+  "c045f9b02d99": {
    "drop": true
+  },
+  "6e289bd8f959": {
+   "drop": true
+  },
+  "75c2a5e1591d": {
+   "drop": true
+  },
+  "17aa953efd6f": {
+   "drop": true
+  },
+  "f90905db25bd": {
+   "dup": "ae483b93b427"
+  },
+  "a868e62eb59e": {
+   "dup": "00696486aee0"
+  },
+  "6c8d8f380d5e": {
+   "cat": "science",
+   "imp": 6,
+   "summary": "A Weill Cornell-led team reports in Nature that when the BAF chromatin-remodelling complex is mutated, as in about 20% of human cancers (including lymphoma, breast, ovarian and liver), DNA opens up and the protein CTCF binds thousands of extra sites, rewiring 3D genome loops and speeding cell division. Removing CTCF, or the PBAF or ISWI complexes it depends on, reversed the effects in an animal model. The authors propose all three as drug targets; the work is preclinical.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Names CTCF, PBAF and ISWI as candidate targets for a large group of BAF-mutant cancers."
+    },
+    "tools": {
+     "score": 3,
+     "why": "Uses 3D chromatin-architecture mapping to explain a cancer mechanism."
+    }
+   }
+  },
+  "a915a1fd4f0e": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "UC San Diego researchers report in Cell Metabolism that centenarians carry more gut-bacterial genes for bile salt hydrolase (BSH), which modifies bile acids, than other older adults (data from 125 centenarians, 107 older and 48 young adults). A gut strain engineered to make BSH continuously, given once to aged mice, colonised the gut and improved insulin sensitivity, then cut body fat and raised lean mass by 32 weeks. The study does not show the bacteria extend lifespan.",
+   "rel": {
+    "synbio": {
+     "score": 5,
+     "why": "Engineered a gut-native bacterium to produce an enzyme continuously as a live therapeutic."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Points to engineered live biotherapeutics for age-related metabolic decline."
+    }
+   }
+  },
+  "db6630f1deb5": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "A*STAR researchers in Singapore report in Nature Biotechnology a method that reads RNA from microbes living on human skin, combining metagenomics with metatranscriptomics. Sampling five body sites on 27 healthy adults, they found that how abundant a microbe is does not predict how active it is (Malassezia and Staphylococcus were often highly active), that gene activity shifts by body site, and that skin microbes carry genes for previously uncharacterised antimicrobial compounds.",
+   "rel": {
+    "tools": {
+     "score": 6,
+     "why": "A new metatranscriptomics workflow for low-biomass skin microbiome samples."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Uncharacterised skin-microbe antimicrobials are possible leads for dermatology products."
+    }
+   }
+  },
+  "966f005354a9": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "A Nature review article surveys how de novo protein design, increasingly driven by AI models, is becoming a core engine for synthetic biology, supplying designed binders, enzymes, switches and other parts that natural proteins do not provide. Only the title and listing were readable, so details of the review are not summarised here.",
+   "rel": {
+    "synbio": {
+     "score": 7,
+     "why": "Reviews designed proteins as building blocks for engineered organisms and circuits."
+    },
+    "ai": {
+     "score": 5,
+     "why": "AI-driven protein design is the method under review."
+    },
+    "tools": {
+     "score": 4,
+     "why": "Covers protein design as a research platform."
+    }
+   }
+  },
+  "f5b66225a202": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "An NEJM Perspective examines proposed limits on which clinical trial costs insurers and payers must cover for patients enrolled in trials, and argues against narrowing that coverage. Only the title and listing were readable, so specific proposals are not detailed here.",
+   "rel": {
+    "healthcare": {
+     "score": 5,
+     "why": "Concerns who pays routine care costs for trial participants."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Coverage rules affect trial enrolment and cost for sponsors."
+    }
+   }
+  },
+  "495190e6a5e4": {
+   "cat": "other",
+   "imp": 4,
+   "summary": "The Wall Street Journal profiles a biotech that used AI to design a new pain drug, and its chief executive's decision to take the drug personally. The article is paywalled, so the company, compound and trial stage are not detailed here.",
+   "rel": {
+    "ai": {
+     "score": 5,
+     "why": "Example of an AI-designed drug candidate reaching people."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Non-opioid pain drug development using AI."
+    }
+   }
+  },
+  "20cf10dfcf35": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Researchers built organoids from human vaginal epithelium to test biotherapeutics, such as Lactobacillus-based products, against uropathogenic E. coli, the leading cause of urinary tract infections. The model is meant to fill the gap between promising probiotic products and the lack of human tissue models for testing them. Not yet peer-reviewed.",
+   "rel": {
+    "tools": {
+     "score": 4,
+     "why": "New organoid model for testing microbial biotherapeutics."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Supports development of live biotherapeutics for urinary infections."
+    }
+   }
   }
  },
  "extra": [
@@ -43827,6 +43138,102 @@
     "investment": {
      "score": 3,
      "why": "Cuts to public basic research would thin the early science biotech investors rely on."
+    }
+   }
+  },
+  {
+   "id": "2026-12-06-insilico-hansa-ai-enzyme-collaboration",
+   "title": "Insilico Medicine and Hansa Biopharma announce AI-driven enzyme discovery collaboration",
+   "url": "https://www.biospectrumasia.com/news/25/28758/insilico-medicine-and-hansa-biopharma-announce-ai-driven-enzyme-discovery-collaboration.html",
+   "source": "BioSpectrum Asia",
+   "kind": "news",
+   "published": "2026-12-06T00:00:00Z",
+   "cat": "deals",
+   "imp": 5,
+   "summary": "Generative-AI drug discovery company Insilico Medicine and Sweden's Hansa Biopharma, which makes IgG-cleaving enzyme treatments for rare immune conditions, agreed to design new classes of therapeutic enzymes together. Insilico's AI design tools will support Hansa's internal R&D, aiming at enzymes optimised for autoimmune diseases. No financial terms or specific targets were disclosed.",
+   "rel": {
+    "ai": {
+     "score": 6,
+     "why": "Applies generative AI design to therapeutic enzymes rather than small molecules."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "Feeds Hansa's autoimmune enzyme pipeline."
+    },
+    "synbio": {
+     "score": 3,
+     "why": "AI-guided protein engineering of enzymes."
+    }
+   }
+  },
+  {
+   "id": "2026-12-07-binex-merck-cdmo-bioreliance-partnership",
+   "title": "Binex, Merck partner to integrate biologics development, manufacturing and BioReliance testing",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34067",
+   "source": "Korea Biomedical Review",
+   "kind": "news",
+   "published": "2026-12-07T01:00:00Z",
+   "cat": "deals",
+   "imp": 5,
+   "summary": "Korean biologics CDMO Binex and Germany's Merck formed a partnership pairing Binex's development and manufacturing at Songdo and Osong (mammalian and microbial production, fill-finish) with Merck's BioReliance testing: cell line characterisation, adventitious agent testing, viral clearance and lot release, backed by its Singapore lab. The single workflow targets sponsors of cell and gene therapies, recombinant proteins and antibodies. Binex says it has made more than 1,300 GMP batches and passed US, EU and Japanese inspections.",
+   "rel": {
+    "bioprocessing": {
+     "score": 7,
+     "why": "Combines contract manufacturing with biosafety and viral-clearance testing in one service."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Offers biologics developers a single outsourced route from process development to release."
+    },
+    "cellgene": {
+     "score": 3,
+     "why": "Cell and gene therapy sponsors are a named target market."
+    }
+   }
+  },
+  {
+   "id": "2026-12-07-gc-genome-ai-cancer-blood-test-15-types",
+   "title": "GC Genome expands AI blood test to cover 15 cancer types",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34107",
+   "source": "Korea Biomedical Review",
+   "kind": "news",
+   "published": "2026-12-07T04:54:00Z",
+   "cat": "other",
+   "imp": 4,
+   "summary": "GC Genome will launch ai-CANCERCH 15 Plus in January 2027, expanding its AI-based multi-cancer blood screening test from 10 to 15 cancers by adding kidney, bladder, prostate, uterine cancers and lymphoma, and adding a prediction of where a detected signal originates. The company says the 15 types cover about 76% of new Korean cancer cases, up from 59%, and that more than 10,000 tests had been run by Q3 2026. No accuracy figures were given.",
+   "rel": {
+    "diagnostics": {
+     "score": 7,
+     "why": "Expands a commercial multi-cancer early detection blood test."
+    },
+    "ai": {
+     "score": 4,
+     "why": "Uses AI to detect cancer signals and predict tissue of origin."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Broader cancer screening option for Korean patients."
+    }
+   }
+  },
+  {
+   "id": "2026-12-07-celltrion-ct-p6-sc-phase1-pk",
+   "title": "Celltrion's subcutaneous Herzuma meets pharmacokinetic equivalence criteria in phase 1 trial",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34103",
+   "source": "Korea Biomedical Review",
+   "kind": "news",
+   "published": "2026-12-07T02:03:00Z",
+   "cat": "clinical",
+   "imp": 4,
+   "summary": "Celltrion said its subcutaneous trastuzumab biosimilar CT-P6 SC met equivalence criteria for both Cmax and AUC against the reference subcutaneous Herceptin in a phase 1 trial of 200 healthy men, with no serious adverse events, results presented at ESMO Asia in Singapore. Celltrion filed for approval in Europe and Korea in the first half of 2026 and plans to apply its hyaluronidase platform to other biosimilars and offer reformulation as a CDMO service.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "First subcutaneous trastuzumab biosimilar data from a major biosimilar maker."
+    },
+    "bioprocessing": {
+     "score": 3,
+     "why": "Celltrion plans reformulation contract services on its hyaluronidase platform."
     }
    }
   }
