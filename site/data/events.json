@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T05:47:24Z",
+ "updated": "2026-12-07T05:48:47Z",
  "horizon": "Events from now to about 18 months ahead",
  "events": [
   {
@@ -1382,7 +1382,7 @@
     }
    },
    "added": "2026-11-06",
-   "checked": "2026-11-30"
+   "checked": "2026-12-07"
   },
   {
    "free": null,
@@ -6816,7 +6816,7 @@
     "neuroscience"
    ],
    "added": "2026-11-06",
-   "checked": "2026-11-06"
+   "checked": "2026-12-07"
   },
   {
    "id": "og-formulation-delivery-europe-2027",
@@ -6847,7 +6847,7 @@
     "formulation"
    ],
    "added": "2026-11-09",
-   "checked": "2026-11-09"
+   "checked": "2026-12-07"
   },
   {
    "id": "dia-2027",
@@ -8243,7 +8243,7 @@
     "formulation"
    ],
    "added": "2026-11-16",
-   "checked": "2026-11-16"
+   "checked": "2026-12-07"
   },
   {
    "id": "labroots-cgt-2027",
@@ -10372,6 +10372,649 @@
    ],
    "added": "2026-11-30",
    "checked": "2026-11-30"
+  },
+  {
+   "id": "ifib-2027",
+   "name": "IFIB 2027 – International Forum on Industrial Biotechnology and Bioeconomy",
+   "start": "2027-09-30",
+   "end": "2027-10-01",
+   "type": "conference",
+   "format": "inperson",
+   "region": "europe",
+   "city": "Ravenna",
+   "country": "Italy",
+   "organiser": "IFIB",
+   "url": "https://www.ifib.bio/",
+   "free": null,
+   "summary": "Italy's international forum on industrial biotechnology and the bioeconomy, bringing together companies, researchers and policymakers working on bio-based products and processes.",
+   "rel": {
+    "industrial": {
+     "score": 9,
+     "why": "Industrial biotechnology and the bioeconomy are the core topic."
+    },
+    "synbio": {
+     "score": 5,
+     "why": "Engineered organisms for bio-based production feature in the programme."
+    },
+    "fermentation": {
+     "score": 5,
+     "why": "Fermentation-based manufacturing of chemicals and materials."
+    },
+    "agrifood": {
+     "score": 4,
+     "why": "Agri-food side-streams and biomass feedstocks."
+    },
+    "investment": {
+     "score": 3,
+     "why": "Policy and funding for bioeconomy companies."
+    }
+   },
+   "keywords": [
+    "bioeconomy",
+    "bio-based"
+   ],
+   "added": "2026-12-07",
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "ctad-2027",
+   "name": "Clinical Trials on Alzheimer's Disease (CTAD) 2027",
+   "start": "2027-12-07",
+   "end": "2027-12-10",
+   "type": "conference",
+   "format": "inperson",
+   "region": "europe",
+   "city": "Barcelona",
+   "country": "Spain",
+   "organiser": "CTAD",
+   "url": "https://www.ctad-alzheimer.com/",
+   "free": false,
+   "summary": "The 20th CTAD conference, the main meeting for Alzheimer's clinical trial results. Clinical researchers, drug developers and regulators attend.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Late-stage Alzheimer's drug trial readouts are presented here."
+    },
+    "healthcare": {
+     "score": 6,
+     "why": "Clinicians and trial investigators in dementia care."
+    },
+    "diagnostics": {
+     "score": 5,
+     "why": "Blood and imaging biomarkers for trial enrolment and diagnosis."
+    }
+   },
+   "keywords": [
+    "Alzheimer's",
+    "dementia",
+    "neurology",
+    "CTAD27"
+   ],
+   "added": "2026-12-07",
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "cellicon-valley-2027",
+   "name": "Cellicon Valley '27: The Future of Cell and Gene Therapies",
+   "start": "2027-03-31",
+   "end": "2027-04-02",
+   "type": "conference",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "Philadelphia",
+   "country": "USA",
+   "organiser": "Penn Medicine and Children's Hospital of Philadelphia",
+   "url": "https://www.med.upenn.edu/cellicon2027/",
+   "free": null,
+   "summary": "Penn Medicine and CHOP's cell and gene therapy conference at Irvine Auditorium, for clinicians, researchers, industry, policy professionals and patient advocates.",
+   "rel": {
+    "cellgene": {
+     "score": 10,
+     "why": "Cell and gene therapy is the sole focus."
+    },
+    "healthcare": {
+     "score": 6,
+     "why": "Clinical delivery of CAR-T and gene therapies."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Industry developers attend."
+    }
+   },
+   "keywords": [
+    "CAR-T",
+    "gene therapy",
+    "Penn",
+    "CHOP"
+   ],
+   "added": "2026-12-07",
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "aaos-2027",
+   "name": "AAOS 2027 Annual Meeting",
+   "start": "2027-03-03",
+   "end": "2027-03-06",
+   "type": "conference",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "Las Vegas",
+   "country": "USA",
+   "organiser": "American Academy of Orthopaedic Surgeons",
+   "url": "https://www.aaos.org/annual/attend/future-meetings",
+   "free": false,
+   "summary": "The American Academy of Orthopaedic Surgeons' annual meeting at the Venetian Convention & Expo Center, with a large exhibition of orthopaedic implants and devices.",
+   "rel": {
+    "meddevices": {
+     "score": 8,
+     "why": "Major showcase for orthopaedic implants, robotics and devices."
+    },
+    "healthcare": {
+     "score": 6,
+     "why": "Orthopaedic surgeons and clinical practice."
+    },
+    "cellgene": {
+     "score": 3,
+     "why": "Some regenerative and biologic treatments for musculoskeletal repair."
+    }
+   },
+   "keywords": [
+    "orthopaedics",
+    "orthopedics",
+    "implants"
+   ],
+   "added": "2026-12-07",
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "tct-2027",
+   "name": "TCT 2027 (Transcatheter Cardiovascular Therapeutics)",
+   "start": "2027-10-18",
+   "end": "2027-10-21",
+   "type": "conference",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "San Francisco",
+   "country": "USA",
+   "organiser": "Cardiovascular Research Foundation",
+   "url": "https://www.tctconference.com/",
+   "free": false,
+   "summary": "The leading interventional cardiology meeting, held at Moscone Center, where device trial results for stents, valves and structural heart therapies are presented.",
+   "rel": {
+    "meddevices": {
+     "score": 9,
+     "why": "Cardiovascular device trials and launches are the focus."
+    },
+    "healthcare": {
+     "score": 6,
+     "why": "Interventional cardiologists and practice change."
+    },
+    "investment": {
+     "score": 3,
+     "why": "Medtech investors follow device readouts here."
+    }
+   },
+   "keywords": [
+    "interventional cardiology",
+    "TAVR",
+    "structural heart"
+   ],
+   "added": "2026-12-07",
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "cgt-international-boston-2027",
+   "name": "Cell & Gene Therapy International 2027 (Biotech Week Boston)",
+   "start": "2027-09-20",
+   "end": "2027-09-23",
+   "type": "conference",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "Boston",
+   "country": "USA",
+   "organiser": "Informa Connect",
+   "url": "https://informaconnect.com/cell-therapy-bioprocessing/",
+   "free": false,
+   "summary": "Informa's cell and gene therapy development and manufacturing conference (formerly Cell Therapy Bioprocessing) at the Hynes Convention Center, part of Biotech Week Boston.",
+   "rel": {
+    "cellgene": {
+     "score": 9,
+     "why": "Cell and gene therapy development is the focus."
+    },
+    "bioprocessing": {
+     "score": 8,
+     "why": "Manufacturing, analytics and scale-up of CGT products."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Biotech and pharma developers attend."
+    }
+   },
+   "keywords": [
+    "cell therapy bioprocessing",
+    "CGT manufacturing",
+    "Biotech Week Boston"
+   ],
+   "added": "2026-12-07",
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "gulfood-2027",
+   "name": "Gulfood 2027",
+   "start": "2027-03-15",
+   "end": "2027-03-19",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "mena",
+   "city": "Dubai",
+   "country": "UAE",
+   "organiser": "Dubai World Trade Centre",
+   "url": "https://www.gulfood.com/",
+   "free": false,
+   "summary": "One of the world's largest food and beverage trade shows, at Dubai World Trade Centre and Dubai Exhibition Centre, with a Future Food programme covering alternative proteins and precision fermentation.",
+   "rel": {
+    "agrifood": {
+     "score": 8,
+     "why": "Major global food industry trade show."
+    },
+    "fermentation": {
+     "score": 4,
+     "why": "Future Food sessions on precision fermentation and bioreactor capacity."
+    },
+    "investment": {
+     "score": 3,
+     "why": "Food-tech investors and buyers attend."
+    }
+   },
+   "keywords": [
+    "food",
+    "alternative protein",
+    "Future Food"
+   ],
+   "added": "2026-12-07",
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "crisprmed-2027",
+   "name": "CRISPRMED27 – 4th CRISPR Medicine Conference",
+   "start": "2027-04-19",
+   "end": "2027-04-22",
+   "type": "conference",
+   "format": "hybrid",
+   "region": "europe",
+   "city": "Copenhagen",
+   "country": "Denmark",
+   "organiser": "CRISPR Medicine News",
+   "url": "https://event.fourwaves.com/aeae5fdf-66be-4be1-9386-d1940064809d/pages",
+   "free": false,
+   "summary": "Conference on gene editing-based therapies for researchers, clinicians, industry and regulators, with workshops, patient perspectives and poster sessions; 400+ participants expected.",
+   "rel": {
+    "cellgene": {
+     "score": 9,
+     "why": "CRISPR and gene editing therapies are the focus."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "Industry developers of gene editing medicines."
+    },
+    "synbio": {
+     "score": 4,
+     "why": "Genome engineering tools and delivery."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Clinical translation and patient access."
+    }
+   },
+   "keywords": [
+    "CRISPR",
+    "gene editing",
+    "base editing"
+   ],
+   "added": "2026-12-07",
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "swat4hcls-2027",
+   "name": "SWAT4HCLS 2027 (Semantic Web Applications and Tools for Health Care and Life Sciences)",
+   "start": "2027-02-01",
+   "end": "2027-02-04",
+   "type": "conference",
+   "format": "inperson",
+   "region": "europe",
+   "city": "Basel",
+   "country": "Switzerland",
+   "organiser": "SWAT4HCLS",
+   "url": "https://swat4ls.org/",
+   "free": false,
+   "summary": "Conference on semantic web, linked data and knowledge graph tools for life sciences and healthcare, with a tutorial day and biohackathon.",
+   "rel": {
+    "ai": {
+     "score": 8,
+     "why": "Knowledge graphs, ontologies and data tools for life sciences."
+    },
+    "tools": {
+     "score": 5,
+     "why": "Research data infrastructure and FAIR data."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Pharma data science teams attend."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Health data interoperability."
+    }
+   },
+   "keywords": [
+    "FAIR data",
+    "knowledge graphs",
+    "ontologies",
+    "linked data"
+   ],
+   "added": "2026-12-07",
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "ace-drug-discovery-london-2027",
+   "name": "8th ACE Drug Discovery Summit London 2027",
+   "start": "2027-04-14",
+   "end": "2027-04-15",
+   "type": "conference",
+   "format": "inperson",
+   "region": "uk",
+   "city": "London",
+   "country": "UK",
+   "organiser": "ACE Expo",
+   "url": "https://acxpo.com/8th-ace-drug-discovery-summit-london-2027/",
+   "free": false,
+   "summary": "Two-day drug discovery summit at the Leonardo Hotel London covering AI-enabled discovery, protein design, ADCs, gene therapy and predictive toxicology, for pharma and biotech R&D leaders.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Drug discovery R&D leaders are the audience."
+    },
+    "ai": {
+     "score": 6,
+     "why": "AI-driven target and small-molecule discovery sessions."
+    },
+    "cellgene": {
+     "score": 4,
+     "why": "Gene therapy and mRNA sessions on day two."
+    }
+   },
+   "keywords": [
+    "drug discovery",
+    "ACE summit"
+   ],
+   "added": "2026-12-07",
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "hlth-europe-2027",
+   "name": "HLTH Europe 2027",
+   "start": "2027-06-21",
+   "end": "2027-06-24",
+   "type": "conference",
+   "format": "inperson",
+   "region": "europe",
+   "city": "Amsterdam",
+   "country": "Netherlands",
+   "organiser": "HLTH",
+   "url": "https://hlth.com/events/europe/europe-homepage-v2/",
+   "free": false,
+   "summary": "Europe's largest health innovation event at RAI Amsterdam, bringing together health system leaders, payers, ministries, start-ups and investors, with one-to-one partnering programmes.",
+   "rel": {
+    "healthcare": {
+     "score": 9,
+     "why": "Health systems and care delivery innovation are the core."
+    },
+    "ai": {
+     "score": 6,
+     "why": "AI and digital health implementation is a major theme."
+    },
+    "investment": {
+     "score": 6,
+     "why": "Investor Connect meetings with health start-ups."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Pharma attends on access and partnerships."
+    },
+    "meddevices": {
+     "score": 4,
+     "why": "Digital and connected medical technology."
+    }
+   },
+   "keywords": [
+    "digital health",
+    "health innovation"
+   ],
+   "added": "2026-12-07",
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "gas-fermentation-2027",
+   "name": "Gas Fermentation Conference 2027",
+   "start": "2027-05-24",
+   "end": "2027-05-28",
+   "type": "conference",
+   "format": "inperson",
+   "region": "europe",
+   "city": "Ponta Delgada",
+   "country": "Portugal",
+   "organiser": "Gas Fermentation Conference",
+   "url": "https://gasfermentation.org/",
+   "free": false,
+   "summary": "Second international conference on gas fermentation, held in the Azores, where every participant gives a short talk on turning CO2, CO, H2 and methane into products with microbes.",
+   "rel": {
+    "fermentation": {
+     "score": 9,
+     "why": "Gas fermentation is the topic."
+    },
+    "industrial": {
+     "score": 8,
+     "why": "Bio-based chemicals and fuels from gas feedstocks."
+    },
+    "synbio": {
+     "score": 5,
+     "why": "Engineering of acetogens and other gas-fixing microbes."
+    },
+    "bioprocessing": {
+     "score": 4,
+     "why": "Gas-fed bioreactor design and scale-up."
+    }
+   },
+   "keywords": [
+    "CO2",
+    "syngas",
+    "acetogens",
+    "C1"
+   ],
+   "added": "2026-12-07",
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "og-cgt-analytics-mar-2027",
+   "name": "Analytical Development & QC Strategies for Advanced CGTs (Oxford Global online)",
+   "start": "2027-03-04",
+   "end": "2027-03-04",
+   "type": "webinar",
+   "format": "online",
+   "region": "global",
+   "organiser": "Oxford Global",
+   "url": "https://oxfordglobal.com/calendar/",
+   "free": null,
+   "summary": "Oxford Global online event on analytical development and quality control for advanced cell and gene therapies.",
+   "rel": {
+    "cellgene": {
+     "score": 8,
+     "why": "Analytics and QC for cell and gene therapies."
+    },
+    "bioprocessing": {
+     "score": 6,
+     "why": "Release testing and quality control in CGT manufacturing."
+    }
+   },
+   "added": "2026-12-07",
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "og-nasal-inhaled-mar-2027",
+   "name": "Nasal & Inhaled Biotherapeutics (Oxford Global online)",
+   "start": "2027-03-16",
+   "end": "2027-03-16",
+   "type": "webinar",
+   "format": "online",
+   "region": "global",
+   "organiser": "Oxford Global",
+   "url": "https://oxfordglobal.com/calendar/",
+   "free": null,
+   "summary": "Oxford Global online event on developing biologics for nasal and inhaled delivery.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Formulation and delivery of biologics by nasal and pulmonary routes."
+    },
+    "bioprocessing": {
+     "score": 3,
+     "why": "Drug product development considerations."
+    }
+   },
+   "added": "2026-12-07",
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "og-neuroscience-europe-2027",
+   "name": "Neuroscience Drug Development Europe 2027",
+   "start": "2027-06-22",
+   "end": "2027-06-23",
+   "type": "conference",
+   "format": "inperson",
+   "region": "europe",
+   "city": "Basel",
+   "country": "Switzerland",
+   "organiser": "Oxford Global",
+   "url": "https://oxfordglobal.com/calendar/",
+   "free": false,
+   "summary": "Oxford Global meeting on CNS drug discovery and development, co-located with Drug Discovery Europe and Formulation & Delivery Europe at Basel Messe Congress Centre.",
+   "rel": {
+    "pharma": {
+     "score": 9,
+     "why": "Neuroscience drug development is the focus."
+    },
+    "diagnostics": {
+     "score": 4,
+     "why": "Biomarkers and patient stratification in CNS trials."
+    },
+    "ai": {
+     "score": 3,
+     "why": "Computational approaches in neuroscience discovery."
+    }
+   },
+   "keywords": [
+    "CNS",
+    "neurodegeneration"
+   ],
+   "added": "2026-12-07",
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "og-neuroscience-us-2027",
+   "name": "Neuroscience Drug Development US 2027",
+   "start": "2027-10-13",
+   "end": "2027-10-14",
+   "type": "conference",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "San Diego",
+   "country": "USA",
+   "organiser": "Oxford Global",
+   "url": "https://oxfordglobal.com/calendar/",
+   "free": false,
+   "summary": "Oxford Global meeting on CNS drug discovery and development, co-located with Drug Discovery US in San Diego.",
+   "rel": {
+    "pharma": {
+     "score": 9,
+     "why": "Neuroscience drug development is the focus."
+    },
+    "diagnostics": {
+     "score": 4,
+     "why": "Biomarkers and patient stratification in CNS trials."
+    },
+    "ai": {
+     "score": 3,
+     "why": "Computational approaches in neuroscience discovery."
+    }
+   },
+   "keywords": [
+    "CNS",
+    "neurodegeneration"
+   ],
+   "added": "2026-12-07",
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "og-formulation-delivery-us-2027",
+   "name": "Formulation & Drug Delivery US 2027",
+   "start": "2027-10-13",
+   "end": "2027-10-14",
+   "type": "conference",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "San Diego",
+   "country": "USA",
+   "organiser": "Oxford Global",
+   "url": "https://oxfordglobal.com/calendar/",
+   "free": false,
+   "summary": "Oxford Global conference on drug formulation and delivery technologies, co-located with Drug Discovery US in San Diego.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Formulation and drug delivery for developers."
+    },
+    "bioprocessing": {
+     "score": 5,
+     "why": "Drug product development."
+    }
+   },
+   "keywords": [
+    "drug delivery",
+    "formulation"
+   ],
+   "added": "2026-12-07",
+   "checked": "2026-12-07"
+  },
+  {
+   "id": "og-formulation-delivery-uk-2027",
+   "name": "Formulation & Delivery UK 2027",
+   "start": "2027-05-13",
+   "end": "2027-05-14",
+   "type": "conference",
+   "format": "inperson",
+   "region": "uk",
+   "city": "London",
+   "country": "UK",
+   "organiser": "Oxford Global",
+   "url": "https://oxfordglobal.com/calendar/",
+   "free": false,
+   "summary": "Oxford Global's London conference on drug formulation and delivery technologies, separate from the Basel edition in June.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Formulation and drug delivery for developers."
+    },
+    "bioprocessing": {
+     "score": 5,
+     "why": "Drug product development."
+    }
+   },
+   "keywords": [
+    "drug delivery",
+    "formulation"
+   ],
+   "added": "2026-12-07",
+   "checked": "2026-12-07"
   }
  ]
 }

@@ -1,72 +1,10 @@
 {
  "about": "Working file for the weekly event update (see UPDATING.md). Not shown in the app.",
- "updated": "2026-12-02T06:48:01Z",
+ "updated": "2026-12-07",
  "lastGapCheck": "2026-11-16",
  "lastOrganiserCheck": "2026-11-30",
- "leads": [
-  {
-   "name": "HITLAB Fall Innovators Summit",
-   "dates": "2026-12-03",
-   "city": "New York",
-   "url": "https://www.prnewswire.com/news-releases/colorectal-cancer-is-rising-again-faex-health-ceo-says-better-tests-alone-will-not-fix-it-302953031.html",
-   "source": "PR Newswire",
-   "added": "2026-12-01"
-  },
-  {
-   "name": "FLORetina ICOOR Meeting 2026",
-   "dates": null,
-   "city": null,
-   "url": "https://www.globenewswire.com/news-release/2026/11/30/3411882/0/en/belite-bio-announces-oral-presentations-at-the-floretina-icoor-meeting-2026-and-the-eyenovate-retina-futura-clinical-trials-conference.html",
-   "source": "GlobeNewswire",
-   "added": "2026-12-01"
-  },
-  {
-   "name": "Healthcare+ Expo Taiwan 2026",
-   "dates": null,
-   "city": "Taipei",
-   "url": "https://www.globenewswire.com/news-release/2026/12/01/3413459/0/en/sl-science-to-showcase-preclinical-gdt-cell-therapy-programs-for-glioblastoma-and-pancreatic-cancer-at-healthcare-expo-taiwan-2026.html",
-   "source": "GlobeNewswire",
-   "added": "2026-12-02"
-  }
- ],
- "candidates": [
-  {
-   "name": "Illuminate 100: 17,112 Immune Traits to Make Better Drugs",
-   "start": "2026-12-08",
-   "end": "2026-12-08",
-   "url": "https://www.labroots.com/webinar/illuminate-100-17-112-immune-traits-drugs",
-   "city": "",
-   "country": "",
-   "online": false,
-   "guessed": true,
-   "source": "Labroots virtual events",
-   "seen": "2026-12-07"
-  },
-  {
-   "name": "Cutting Hands-On Sample Prep Time by 50%: A High-Dimensional Immunophenotyping Study from Dana-Farber",
-   "start": "2026-12-10",
-   "end": "2026-12-10",
-   "url": "https://www.labroots.com/webinar/cutting-hands-on-sample-prep-time-50-high-dimensional-immunophenotyping-study-dana-farber",
-   "city": "",
-   "country": "",
-   "online": false,
-   "guessed": true,
-   "source": "Labroots virtual events",
-   "seen": "2026-12-07"
-  },
-  {
-   "name": "From Evidence to Action at Breakfast: Science, Innovation and Europe’s Health Agenda",
-   "start": "2027-02-02",
-   "end": "2027-02-02",
-   "url": "https://www.eurosciencejobs.com/conferences/2859/from_evidence_to_action_at_breakfast_science_innovation_and_europes_health_agenda",
-   "city": "",
-   "country": "",
-   "online": false,
-   "guessed": true,
-   "source": "EuroScienceJobs conferences",
-   "seen": "2026-12-07"
-  }
- ],
+ "leads": [],
+ "candidates": [],
  "dismissed": [
   {
    "name": "Novel Mechanism of Wound Healing Helps Tumors Evade Immunity",
@@ -267,6 +205,18 @@
   {
    "name": "Bisnow Boston Biotech Summit",
    "reason": "commercial real-estate breakfast, not biotech"
+  },
+  {
+   "name": "Illuminate 100: 17,112 Immune Traits to Make Better Drugs",
+   "reason": "too small (single sponsored webinar)"
+  },
+  {
+   "name": "Cutting Hands-On Sample Prep Time by 50%: A High-Dimensional Immunophenotyping Study from Dana-Farber",
+   "reason": "too small (single sponsored webinar)"
+  },
+  {
+   "name": "From Evidence to Action at Breakfast: Science, Innovation and Europe’s Health Agenda",
+   "reason": "too small (breakfast policy briefing)"
   }
  ],
  "organisers": [
@@ -750,7 +700,7 @@
    "lastId": "bio-europe-2026",
    "url": "https://informaconnect.com/bioeurope/",
    "nextKnown": false,
-   "note": "2027 edition moves to Stockholmsmässan, Stockholm, late October 2027 (exact dates not yet announced, checked 2026-11-09)."
+   "note": "2027 edition at Stockholmsmässan, Stockholm, late October 2027; exact dates not yet announced (checked 2026-12-07)."
   },
   {
    "series": "BIO-Europe Spring",
@@ -2009,9 +1959,9 @@
   },
   {
    "series": "Clinical Trials on Alzheimer's Disease (CTAD)",
-   "lastYear": 2026,
-   "lastStart": "2026-11-16",
-   "lastId": "ctad-2026",
+   "lastYear": 2027,
+   "lastStart": "2027-12-07",
+   "lastId": "ctad-2027",
    "url": "https://www.ctad-alzheimer.com/",
    "nextKnown": false
   },
@@ -2021,7 +1971,8 @@
    "lastStart": "2026-11-16",
    "lastId": "pegs-europe-2026",
    "url": "https://www.pegsummiteurope.com/",
-   "nextKnown": false
+   "nextKnown": false,
+   "note": "2027: 8-11 Nov 2027, city not yet stated (checked 2026-12-07)"
   },
   {
    "series": "VEITHsymposium",
@@ -2033,9 +1984,9 @@
   },
   {
    "series": "Society for Neuro-Oncology Annual Meeting",
-   "lastYear": 2026,
-   "lastStart": "2026-11-12",
-   "lastId": null,
+   "lastYear": 2027,
+   "lastStart": "2027-11-18",
+   "lastId": "sno-2027",
    "url": "https://www.soc-neuro-onc.org/meetings-education/sno-conferences",
    "nextKnown": false
   },
@@ -2054,7 +2005,7 @@
    "lastId": null,
    "url": "https://car-tcr-summit.com/",
    "nextKnown": false,
-   "note": "returning 8-9 Sep 2027, city not yet stated"
+   "note": "returning 8-9 Sep 2027, city not yet stated (checked 2026-12-07)"
   },
   {
    "series": "World Bispecific Summit US",
@@ -2736,7 +2687,9 @@
    "series": "IFIB International Forum on Industrial Biotechnology and Bioeconomy",
    "url": "https://www.ifib.bio/",
    "nextKnown": false,
-   "lastStart": "2026-10-01"
+   "lastStart": "2027-09-30",
+   "lastYear": 2027,
+   "lastId": "ifib-2027"
   },
   {
    "series": "CRISPR AgBio Congress",
@@ -2748,7 +2701,144 @@
    "series": "Applied Synthetic Biology in Europe (ASBE)",
    "url": "https://synbioeurope.efbiotechnology.org/",
    "nextKnown": false,
-   "lastStart": "2026-11-04"
+   "lastStart": "2026-11-04",
+   "note": "Next edition ASBE9 in Gothenburg, 2028; dates not yet announced (checked 2026-12-07)."
+  },
+  {
+   "series": "Healthcare+ Expo Taiwan",
+   "lastYear": 2026,
+   "lastStart": "2026-12-03",
+   "lastId": null,
+   "url": "https://expo.taiwan-healthcare.org/en",
+   "nextKnown": false
+  },
+  {
+   "series": "Riyadh Global Medical Biotechnology Summit (RGMBS)",
+   "lastYear": 2026,
+   "lastStart": "2026-09-14",
+   "lastId": null,
+   "url": "https://rgmbs.org/",
+   "nextKnown": false
+  },
+  {
+   "series": "FLORetina ICOOR",
+   "lastYear": 2026,
+   "lastStart": "2026-12-03",
+   "lastId": null,
+   "url": "https://www.ophthalmologytimes.com/view/floretina-icoor-2026-opens-in-florence-where-capital-clinical-trials-and-the-operating-room-share-the-stage",
+   "nextKnown": false
+  },
+  {
+   "series": "Cellicon Valley (Penn/CHOP)",
+   "lastYear": 2027,
+   "lastStart": "2027-03-31",
+   "lastId": "cellicon-valley-2027",
+   "url": "https://www.med.upenn.edu/cellicon2027/",
+   "nextKnown": false
+  },
+  {
+   "series": "AAOS Annual Meeting",
+   "lastYear": 2027,
+   "lastStart": "2027-03-03",
+   "lastId": "aaos-2027",
+   "url": "https://www.aaos.org/annual/attend/future-meetings",
+   "nextKnown": false
+  },
+  {
+   "series": "TCT (Transcatheter Cardiovascular Therapeutics)",
+   "lastYear": 2027,
+   "lastStart": "2027-10-18",
+   "lastId": "tct-2027",
+   "url": "https://www.tctconference.com/",
+   "nextKnown": false
+  },
+  {
+   "series": "Cell & Gene Therapy International (Boston)",
+   "lastYear": 2027,
+   "lastStart": "2027-09-20",
+   "lastId": "cgt-international-boston-2027",
+   "url": "https://informaconnect.com/cell-therapy-bioprocessing/",
+   "nextKnown": false
+  },
+  {
+   "series": "Gulfood",
+   "lastYear": 2027,
+   "lastStart": "2027-03-15",
+   "lastId": "gulfood-2027",
+   "url": "https://www.gulfood.com/",
+   "nextKnown": false
+  },
+  {
+   "series": "CRISPR Medicine Conference",
+   "lastYear": 2027,
+   "lastStart": "2027-04-19",
+   "lastId": "crisprmed-2027",
+   "url": "https://event.fourwaves.com/aeae5fdf-66be-4be1-9386-d1940064809d/pages",
+   "nextKnown": false
+  },
+  {
+   "series": "SWAT4HCLS",
+   "lastYear": 2027,
+   "lastStart": "2027-02-01",
+   "lastId": "swat4hcls-2027",
+   "url": "https://swat4ls.org/",
+   "nextKnown": false
+  },
+  {
+   "series": "ACE Drug Discovery Summit London",
+   "lastYear": 2027,
+   "lastStart": "2027-04-14",
+   "lastId": "ace-drug-discovery-london-2027",
+   "url": "https://acxpo.com/8th-ace-drug-discovery-summit-london-2027/",
+   "nextKnown": false
+  },
+  {
+   "series": "HLTH Europe",
+   "lastYear": 2027,
+   "lastStart": "2027-06-21",
+   "lastId": "hlth-europe-2027",
+   "url": "https://hlth.com/events/europe/europe-homepage-v2/",
+   "nextKnown": false
+  },
+  {
+   "series": "Gas Fermentation Conference",
+   "lastYear": 2027,
+   "lastStart": "2027-05-24",
+   "lastId": "gas-fermentation-2027",
+   "url": "https://gasfermentation.org/",
+   "nextKnown": false
+  },
+  {
+   "series": "Neuroscience Drug Development Europe",
+   "lastYear": 2027,
+   "lastStart": "2027-06-22",
+   "lastId": "og-neuroscience-europe-2027",
+   "url": "https://oxfordglobal.com/calendar/",
+   "nextKnown": false
+  },
+  {
+   "series": "Neuroscience Drug Development US",
+   "lastYear": 2027,
+   "lastStart": "2027-10-13",
+   "lastId": "og-neuroscience-us-2027",
+   "url": "https://oxfordglobal.com/calendar/",
+   "nextKnown": false
+  },
+  {
+   "series": "Formulation & Drug Delivery US",
+   "lastYear": 2027,
+   "lastStart": "2027-10-13",
+   "lastId": "og-formulation-delivery-us-2027",
+   "url": "https://oxfordglobal.com/calendar/",
+   "nextKnown": false
+  },
+  {
+   "series": "Formulation & Delivery UK",
+   "lastYear": 2027,
+   "lastStart": "2027-05-13",
+   "lastId": "og-formulation-delivery-uk-2027",
+   "url": "https://oxfordglobal.com/calendar/",
+   "nextKnown": false
   }
  ],
  "lastListingScan": "2026-12-07",
