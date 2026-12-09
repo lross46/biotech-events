@@ -3,7 +3,16 @@
  "updated": "2026-12-07",
  "lastGapCheck": "2026-11-16",
  "lastOrganiserCheck": "2026-11-30",
- "leads": [],
+ "leads": [
+  {
+   "name": "A4M LongevityFest",
+   "dates": null,
+   "city": null,
+   "url": "https://www.prnewswire.com/news-releases/bioscopeai-to-preview-forecast-and-launch-physician-evaluation-program-at-a4m-longevityfest-302961086.html",
+   "source": "PR Newswire",
+   "added": "2026-12-09"
+  }
+ ],
  "candidates": [],
  "dismissed": [
   {
