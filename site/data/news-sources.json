@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-24T06:43:45Z",
+ "updated": "2026-12-11T06:45:13.176Z",
  "note": "Feeds read by scripts/fetch-news.mjs 4 times a day. kind sets the evidence badge. filter=true keeps only items that mention biotech terms (for broad feeds). status 'trial' = added by Claude, reviewed when trialEnds passes. See NEWS-UPDATING.md.",
  "sources": [
   {
@@ -504,7 +504,8 @@
    "\"industrial biotech\" OR \"industrial biotechnology\" OR biorefinery OR \"bio-based materials\" OR biomaterials startup",
    "\"engineered microbes\" OR \"metabolic engineering\" OR biofoundry OR \"cell-free\" biomanufacturing",
    "\"sustainable aviation fuel\" microbes OR \"biological carbon capture\" OR \"enzymatic recycling\" OR \"plastic-eating enzyme\"",
-   "\"precision fermentation\" funding OR plant OR scale-up OR approval"
+   "\"precision fermentation\" funding OR plant OR scale-up OR approval",
+   "site:fiercebiotech.com OR site:fiercepharma.com"
   ],
   "trustedOutlets": [
    "reuters.com",
@@ -617,6 +618,10 @@
   {
    "date": "2026-11-24",
    "text": "Kept the CDC newsroom (trial ended): low volume (1 item in two weeks) but it was the official statement on the US losing measles elimination status, scored 8."
+  },
+  {
+   "date": "2026-12-11",
+   "text": "Fierce Biotech and Fierce Pharma feeds return HTTP 403 to the fetcher since 8 Dec although the feed URLs still work in a browser (bot blocking). Added a Google News query for both sites as a fallback; direct feeds kept in case they recover."
   }
  ]
 }
