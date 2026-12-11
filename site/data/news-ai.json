@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T06:45:13.176Z",
+ "updated": "2026-12-11T13:41:49.244Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
   "date": "2026-12-11T06:45:13.176Z",
@@ -12,7 +12,7 @@
      "d9b620eea7ce",
      "1bb7444e090c",
      "ea114bfbd6a6",
-     "2026-12-11-verismo-synkir-310-ash"
+     "50391cb6880c"
     ]
    },
    {
@@ -33,7 +33,7 @@
     "ids": [
      "865aae64c2cd",
      "216adec8f28d",
-     "2026-12-11-jnj-icotyde-korea-approval",
+     "4c6f44457cac",
      "2573a91ab232"
     ]
    },
@@ -46700,6 +46700,544 @@
      "why": "Risk to poultry and wildlife in New Zealand."
     }
    }
+  },
+  "8bc130437db7": {
+   "drop": true
+  },
+  "cdf77d95fb70": {
+   "drop": true
+  },
+  "263a3f3caf04": {
+   "drop": true
+  },
+  "cde845c4d019": {
+   "drop": true
+  },
+  "83c6bede59fe": {
+   "drop": true
+  },
+  "a828fe881e21": {
+   "drop": true
+  },
+  "d233b0560de6": {
+   "drop": true
+  },
+  "41f42e4ffbfc": {
+   "drop": true
+  },
+  "855f248e3fc2": {
+   "drop": true
+  },
+  "779c350a8866": {
+   "drop": true
+  },
+  "0109543f532c": {
+   "dup": "272b24f97dd1"
+  },
+  "7dba0686242a": {
+   "dup": "272b24f97dd1"
+  },
+  "2f23f6626631": {
+   "drop": true
+  },
+  "74b326855663": {
+   "drop": true
+  },
+  "c61da180827a": {
+   "drop": true
+  },
+  "c8f3463b262c": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "A Lancet editorial says the November 2026 US midterm elections offered a moment of hope amid a crisis in US science and health. It argues that Trump administration policies, including mass federal layoffs and funding cuts, are interrupting care, aid and research around the world.",
+   "rel": {
+    "healthcare": {
+     "score": 5,
+     "why": "Sets out how US federal cuts are affecting health systems and research."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "US research funding and agency staffing shape the drug pipeline."
+    }
+   }
+  },
+  "d457e58f34bf": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "A Lancet comment on Boehringer Ingelheim's survodutide cardiovascular outcomes trial says the obesity drug's cardiovascular safety is now established but a reduction in major adverse cardiovascular events (MACE) is unproven. It contrasts this with SELECT, where semaglutide cut MACE by 20%, as outcome trials for obesity drugs now aim to show benefit, not just safety.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Frames how survodutide compares with semaglutide ahead of a planned 2027 filing."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Cardiovascular benefit drives payer and prescriber choice among obesity drugs."
+    }
+   }
+  },
+  "e1c795168ee5": {
+   "drop": true
+  },
+  "48605013692d": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "A Lancet World Report says US Democrats plan to use their new majorities in Congress, won in last month's midterms, to reverse Republican cuts to health care. Susan Jaffe reports from Washington on the agenda.",
+   "rel": {
+    "healthcare": {
+     "score": 5,
+     "why": "Possible reversal of US health-care cuts after the midterms."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Congressional health policy affects drug coverage and pricing."
+    }
+   }
+  },
+  "90ea3f40c60f": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A Lancet World Report says deaths from Rocky Mountain spotted fever, a tick-borne bacterial infection, are preventable, yet treatment, diagnostics and even basic epidemiological data on the disease remain lacking.",
+   "rel": {
+    "diagnostics": {
+     "score": 4,
+     "why": "Highlights the lack of good diagnostics for a neglected tick-borne infection."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Preventable deaths from a neglected infection."
+    }
+   }
+  },
+  "04a05b2d1eeb": {
+   "drop": true
+  },
+  "61be61a2f1d2": {
+   "drop": true
+  },
+  "821c58ee0990": {
+   "drop": true
+  },
+  "83d7f3d5c4c8": {
+   "drop": true
+  },
+  "73eed76524d9": {
+   "drop": true
+  },
+  "6e1d12a46874": {
+   "drop": true
+  },
+  "be7ca3f0c7f8": {
+   "drop": true
+  },
+  "a12571444181": {
+   "drop": true
+  },
+  "662619dd1332": {
+   "drop": true
+  },
+  "9f8dcfb7c226": {
+   "drop": true
+  },
+  "00a132e23c14": {
+   "drop": true
+  },
+  "339486b82bc4": {
+   "drop": true
+  },
+  "277e7637609a": {
+   "drop": true
+  },
+  "b4d11f8ef727": {
+   "drop": true
+  },
+  "d554d8063984": {
+   "drop": true
+  },
+  "e55801c8fdb2": {
+   "cat": "clinical",
+   "imp": 4,
+   "summary": "Seoul National University Hospital says a surgical technique developed by its researchers let nearly 80% of mastectomy cases in early breast cancer avoid unnecessary lymph node surgery. Sparing the lymph nodes reduces complications such as arm swelling.",
+   "rel": {
+    "healthcare": {
+     "score": 5,
+     "why": "Could spare most early breast cancer patients an extra operation."
+    },
+    "meddevices": {
+     "score": 3,
+     "why": "A change in surgical practice rather than a new device."
+    }
+   }
+  },
+  "c682c29c4375": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "Legal and medical experts in Korea called for legislation to allow medical research involving brain-dead individuals, which could open a route for drug development and xenotransplantation research. They also raised questions about consent and ethics that a law would need to settle.",
+   "rel": {
+    "healthcare": {
+     "score": 4,
+     "why": "Would create a new, ethically sensitive research route in Korea."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Possible use in drug development research."
+    },
+    "cellgene": {
+     "score": 3,
+     "why": "Relevant to xenotransplantation research."
+    }
+   }
+  },
+  "aa30197edb82": {
+   "cat": "policy",
+   "imp": 5,
+   "summary": "The European Commission designated three new EU Reference Laboratories for Public Health, for Clostridioides difficile, mycobacteria including drug-resistant tuberculosis, and invasive bacteria that cause sepsis and meningitis, ECDC says. They will support harmonised diagnostics, molecular typing and outbreak surveillance across member states and should be operational in 2028, joining labs that started in 2025, 2026 and 2027.",
+   "rel": {
+    "biosecurity": {
+     "score": 6,
+     "why": "Strengthens EU lab capacity to detect and respond to cross-border bacterial threats."
+    },
+    "diagnostics": {
+     "score": 5,
+     "why": "Harmonised diagnostics and typing for resistant bacteria."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Better surveillance of hospital and drug-resistant infections."
+    }
+   }
+  },
+  "e2892bdb1f0a": {
+   "cat": "other",
+   "imp": 6,
+   "summary": "AgFunderNews profiles Lithuanian startup Pentasweet's roughly $70 million bet on brazzein, a sweet protein it makes by precision fermentation, as the sweet-protein field moves to scale-up. Trade press reports the Vilnius plant is due to start operating in the first half of 2027. It follows US regulatory clearances for brazzein and other sweet proteins this month.",
+   "rel": {
+    "fermentation": {
+     "score": 8,
+     "why": "A large precision-fermentation plant for a new food ingredient."
+    },
+    "agrifood": {
+     "score": 7,
+     "why": "Sweet proteins are a new route to cutting sugar."
+    },
+    "bioprocessing": {
+     "score": 5,
+     "why": "Scale-up of a recombinant protein process."
+    },
+    "synbio": {
+     "score": 4,
+     "why": "Relies on engineered production strains."
+    }
+   }
+  },
+  "cf87972be41f": {
+   "cat": "funding",
+   "imp": 5,
+   "summary": "Dublin-based Priothera raised another $90 million to advance a blood cancer drug that Novartis had shelved, Endpoints reports. The company launched about six years ago with $35.5 million to develop the drug, mocravimod, to prevent leukaemia relapse after stem cell transplant.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Funds a late-stage leukaemia drug rescued from big pharma."
+    },
+    "investment": {
+     "score": 6,
+     "why": "A sizeable round for a single-asset European biotech."
+    }
+   }
+  },
+  "446970679170": {
+   "cat": "regulatory",
+   "imp": 4,
+   "summary": "Health Canada accepted Henlius' new drug submission for its PD-1 antibody serplulimab in four first-line indications with chemotherapy: non-squamous and squamous non-small cell lung cancer, extensive-stage small cell lung cancer and oesophageal squamous cell carcinoma, Henlius says. The drug is approved in more than 50 countries, and Henlius plans its own commercial team in Canada.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "A Chinese PD-1 antibody expands into another Western market."
+    }
+   }
+  },
+  "8537fc35c70e": {
+   "drop": true
+  },
+  "f190188fa518": {
+   "cat": "regulatory",
+   "imp": 6,
+   "summary": "Health Canada issued a letter of no objection for Dutch startup Vivici's precision-fermented beta-lactoglobulin, the main whey protein, clearing it for food use in Canada. Vivici is the second company cleared there after Remilk in 2024 and already has a US FDA 'no questions' letter. It cites lifecycle savings of 66% in emissions versus conventional whey and plans to launch lactoferrin next year.",
+   "rel": {
+    "fermentation": {
+     "score": 8,
+     "why": "Another market opens for precision-fermented dairy protein."
+    },
+    "agrifood": {
+     "score": 8,
+     "why": "Animal-free whey cleared in Canada as whey prices soar."
+    },
+    "synbio": {
+     "score": 4,
+     "why": "Made with engineered microbes."
+    }
+   }
+  },
+  "ab3e13eb5e58": {
+   "drop": true
+  },
+  "5d24c023abaa": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Researchers engineered a polymer to replace the gooey gel used to couple ultrasound probes to skin, The Scientist reports. The material withstands sweat and physical activity, which could help bring wearable ultrasound into everyday health monitoring.",
+   "rel": {
+    "meddevices": {
+     "score": 6,
+     "why": "Removes a practical barrier to wearable ultrasound devices."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Could enable continuous monitoring outside the clinic."
+    }
+   }
+  },
+  "b1557633a0d2": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Researchers found that clonal haematopoiesis, a common age-related condition in which blood stem cells carry mutations, drives the production of hyper-inflammatory neutrophils, The Scientist reports. The finding links the condition to its known higher risk of cancer and heart disease and points to a possible target to reduce that risk.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Suggests a new target for reducing cancer and cardiovascular risk."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Clonal haematopoiesis is common in older adults."
+    }
+   }
+  },
+  "49570f26ecdf": {
+   "drop": true
+  },
+  "22d864c8380f": {
+   "dup": "2753a2d9f800"
+  },
+  "62bfda5f49c7": {
+   "dup": "b0b39e1c59ef"
+  },
+  "948deef4d40b": {
+   "cat": "policy",
+   "imp": 5,
+   "summary": "South Korea's trade ministry presented the results of the Alchemist Project, a seven-year, 20 billion won (about $15 million) cultivated meat research programme, and plans to help companies scale up and commercialise. Results include a food-grade serum-free medium from Daesang tested at 1,000 litres, an edible plant-based scaffold from Lotte Fine Chemical, and a GLP safety test of cultivated pork by Space F. Next come shared demonstration facilities and support for certification and investment.",
+   "rel": {
+    "agrifood": {
+     "score": 7,
+     "why": "Government backing for cultivated meat while the US moves to restrict it."
+    },
+    "bioprocessing": {
+     "score": 5,
+     "why": "Serum-free media and scaffold scale-up are key cost hurdles."
+    },
+    "fermentation": {
+     "score": 3,
+     "why": "Related cell-culture food production."
+    }
+   }
+  },
+  "c7ecb674d98b": {
+   "cat": "funding",
+   "imp": 3,
+   "summary": "Exicure plans to raise up to $10 million in equity, with three warrants attached to each common share, to support its strategy and strengthen its finances, the company says.",
+   "rel": {
+    "investment": {
+     "score": 3,
+     "why": "Small, heavily warranted microcap financing."
+    }
+   }
+  },
+  "6646d5d5dac5": {
+   "cat": "deals",
+   "imp": 6,
+   "summary": "Innovent licensed global rights outside Greater China for an oral version of its IL-23p19 antibody picankibart, approved in China for psoriasis, to Rani Therapeutics, which will deliver it in its swallowable RaniPill device, the companies say. Innovent also took an option to use RaniPill for up to eight more targets, each worth up to $180 million plus mid-single-digit royalties to Rani. Endpoints put the total deal at up to $1.4 billion.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Tests oral delivery of an antibody, a long-sought goal."
+    },
+    "meddevices": {
+     "score": 5,
+     "why": "Validates Rani's ingestible injection device."
+    },
+    "investment": {
+     "score": 4,
+     "why": "A further China-sourced licensing deal."
+    }
+   }
+  },
+  "4fccf0272f4c": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Researchers developed human infection models to study how the malaria parasite Plasmodium vivax spreads, persists in the liver and causes recurrent malaria, The Scientist reports. Relapse from dormant liver forms is the main obstacle to eliminating vivax malaria.",
+   "rel": {
+    "healthcare": {
+     "score": 4,
+     "why": "Tools to tackle relapsing malaria."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Can be used to test drugs and vaccines against relapse."
+    }
+   }
+  },
+  "51c3fc1747cb": {
+   "drop": true
+  },
+  "a09c9bc96e1d": {
+   "cat": "regulatory",
+   "imp": 6,
+   "summary": "The FDA approved Johnson & Johnson's BCMA bispecific Tecvayli as monotherapy for earlier-line multiple myeloma, Fierce Pharma reports. The EU approved monotherapy from first relapse in October on the phase 3 MajesTEC-9 data, which showed better progression-free and overall survival than standard care. Fierce says J&J is aiming for $15 billion with its trispecific.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Moves a T-cell engager further into earlier myeloma treatment."
+    },
+    "cellgene": {
+     "score": 3,
+     "why": "Competes with CAR-T in relapsed myeloma."
+    }
+   }
+  },
+  "9d89e7577b2e": {
+   "dup": "d9b620eea7ce"
+  },
+  "5c14022c00a8": {
+   "cat": "clinical",
+   "imp": 6,
+   "summary": "Novartis reported longer follow-up from the NATALEE trial showing Kisqali's overall survival benefit in early breast cancer has deepened, Fierce Pharma reports. The data support Novartis' goal of $10 billion in peak sales for the CDK4/6 inhibitor, which is approved for a broad group of patients at high risk of recurrence.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Strengthens the case for a drug Novartis expects to reach $10 billion."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Survival benefit in a common cancer setting."
+    }
+   }
+  },
+  "54bae9d744d7": {
+   "drop": true
+  },
+  "062cdfaec5d3": {
+   "cat": "regulatory",
+   "imp": 5,
+   "summary": "The FDA placed a full clinical hold on ImageneBio's anti-OX40 antibody olevaprubart on 7 December, pausing dosing in a phase 2b eczema trial and a phase 2 alopecia areata trial. The company believes the concern is safety across the OX40 class rather than its drug, and says a monitoring committee had reported no Kaposi sarcoma cases or treatment-related serious adverse events. A formal letter is due within 30 days.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "A class-wide safety question would hit several OX40 programmes."
+    }
+   }
+  },
+  "62f2b16bdee7": {
+   "drop": true
+  },
+  "1bed2c6d9d76": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Researchers describe an optical method that estimates the nutritional content of eggs from carotenoid spectroscopy under green light, as a non-destructive quality check. Not yet peer-reviewed.",
+   "rel": {
+    "agrifood": {
+     "score": 4,
+     "why": "A possible quick quality test for egg producers."
+    }
+   }
+  },
+  "4610794915f3": {
+   "drop": true
+  },
+  "08d27db64469": {
+   "drop": true
+  },
+  "2f175e731109": {
+   "dup": "42ecc706681c"
+  },
+  "c0d9f58d464e": {
+   "drop": true
+  },
+  "e51fc0401165": {
+   "cat": "deals",
+   "imp": 4,
+   "summary": "Light-Hope Diagnostics signed a research agreement with Mayo Clinic to develop blood tests for early liver cancer detection based on small non-coding RNA biomarkers. Mayo will supply samples and clinical data; Light-Hope brings technology that avoids ultra-cold shipping and storage, which could help testing reach resource-limited settings.",
+   "rel": {
+    "diagnostics": {
+     "score": 6,
+     "why": "Liquid biopsy for a cancer usually caught late."
+    },
+    "ai": {
+     "score": 3,
+     "why": "Light-Hope uses machine learning on biomarker data."
+    }
+   }
+  },
+  "c69eb3f63aec": {
+   "cat": "other",
+   "imp": 5,
+   "summary": "Sanofi will look at strategic options for its multiple myeloma antibody Sarclisa as part of its pull-back from oncology and neurology, a company executive said. Sarclisa earned €196 million in the third quarter, gained FDA approval for an on-body injector version in July and has phase 3 studies ongoing.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "An approved cancer drug may be sold or partnered as Sanofi reshapes its pipeline."
+    }
+   }
+  },
+  "42f27cdd5e57": {
+   "dup": "ba13ff69581d"
+  },
+  "818b5244b559": {
+   "dup": "26f0ef8260cf"
+  },
+  "137132af3921": {
+   "dup": "1b486e93dc59"
+  },
+  "50cf68066ad3": {
+   "dup": "345689bcb889"
+  },
+  "9858e61c7a23": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Researchers in Denmark report finding the bacterium Rickettsia aeschlimannii in adult Hyalomma rufipes ticks, a species not native to northern Europe. Not yet peer-reviewed.",
+   "rel": {
+    "healthcare": {
+     "score": 3,
+     "why": "Adds to signs that southern tick species are reaching northern Europe."
+    }
+   }
+  },
+  "4c6f44457cac": {
+   "cat": "regulatory",
+   "imp": 5,
+   "summary": "Korea approved Johnson & Johnson's Icotyde (icotrokinra), a once-daily oral peptide that blocks the IL-23 receptor, for moderate to severe plaque psoriasis in patients aged 12 and over who weigh at least 40 kg. The approval, granted on 30 November, rests on the roughly 2,500-patient phase 3 ICONIC programme, where 50% of patients on the drug reached PASI 90 at week 16 versus 4% on placebo in ICONIC-LEAD. It is the first oral IL-23 receptor peptide approved in Korea.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Expands the first oral IL-23 pathway drug into Asian markets."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Oral alternative to injected biologics for psoriasis."
+    }
+   }
+  },
+  "50391cb6880c": {
+   "cat": "clinical",
+   "imp": 4,
+   "summary": "Verismo Therapeutics, the US subsidiary of Korea's HLB Innovation, reported that four of five efficacy-evaluable patients responded to its KIR-CAR-T therapy SynKIR-310 in a phase 1 study in relapsed B-cell non-Hodgkin lymphoma. None of the six treated patients had cytokine release syndrome or neurotoxicity at the data cutoff. The data are preliminary and small, and updated results will be presented orally at ASH.",
+   "rel": {
+    "cellgene": {
+     "score": 5,
+     "why": "Early data for a novel KIR-based CAR-T design."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Small phase 1 lymphoma study."
+    }
+   }
   }
  },
  "extra": [
@@ -48712,48 +49250,6 @@
     "cellgene": {
      "score": 5,
      "why": "Key raw material for cell therapies."
-    }
-   }
-  },
-  {
-   "id": "2026-12-11-jnj-icotyde-korea-approval",
-   "title": "J&J wins Korean approval for 1st oral IL-23 receptor-targeting drug for psoriasis",
-   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34166",
-   "source": "Korea Biomedical Review",
-   "kind": "news",
-   "published": "2026-12-11T04:29:00Z",
-   "cat": "regulatory",
-   "imp": 5,
-   "summary": "Korea approved Johnson & Johnson's Icotyde (icotrokinra), a once-daily oral peptide that blocks the IL-23 receptor, for moderate to severe plaque psoriasis in patients aged 12 and over who weigh at least 40 kg. The approval, granted on 30 November, rests on the roughly 2,500-patient phase 3 ICONIC programme, where 50% of patients on the drug reached PASI 90 at week 16 versus 4% on placebo in ICONIC-LEAD. It is the first oral IL-23 receptor peptide approved in Korea.",
-   "rel": {
-    "pharma": {
-     "score": 6,
-     "why": "Expands the first oral IL-23 pathway drug into Asian markets."
-    },
-    "healthcare": {
-     "score": 3,
-     "why": "Oral alternative to injected biologics for psoriasis."
-    }
-   }
-  },
-  {
-   "id": "2026-12-11-verismo-synkir-310-ash",
-   "title": "HLB Innovation's CAR-T therapy shows early promise in lymphoma ahead of ASH",
-   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34168",
-   "source": "Korea Biomedical Review",
-   "kind": "news",
-   "published": "2026-12-11T04:53:00Z",
-   "cat": "clinical",
-   "imp": 4,
-   "summary": "Verismo Therapeutics, the US subsidiary of Korea's HLB Innovation, reported that four of five efficacy-evaluable patients responded to its KIR-CAR-T therapy SynKIR-310 in a phase 1 study in relapsed B-cell non-Hodgkin lymphoma. None of the six treated patients had cytokine release syndrome or neurotoxicity at the data cutoff. The data are preliminary and small, and updated results will be presented orally at ASH.",
-   "rel": {
-    "cellgene": {
-     "score": 5,
-     "why": "Early data for a novel KIR-based CAR-T design."
-    },
-    "pharma": {
-     "score": 3,
-     "why": "Small phase 1 lymphoma study."
     }
    }
   },
