@@ -1,83 +1,86 @@
 {
- "updated": "2026-12-11T13:41:49.244Z",
+ "updated": "2026-12-12T06:43:24.586Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
-  "date": "2026-12-11T06:45:13.176Z",
+  "date": "2026-12-12T06:43:24.586Z",
   "points": [
    {
     "sec": "results",
-    "text": "NEJM published Merck and Kelun's phase 3 trial of the TROP2 ADC sac-TMT in untreated advanced triple-negative breast cancer, another first-line win for the drug. Voyager dropped its tau antibody VY7523 after it failed to slow tau spread in Alzheimer's patients, shifting to a tau gene-silencing therapy, a further blow to anti-tau antibodies after Biogen's mixed data. An NEJM trial showed a single dose of azithromycin protects children living with a cholera patient, a cheap outbreak tool, and interim phase 2 data in Nature Medicine found canakinumab well tolerated for intercepting lung precancers. San Antonio breast cancer updates (Totus, Puma) and a run of first-patient-dosed notices filled out the day, along with early SynKIR-310 CAR-T lymphoma responses ahead of ASH.",
+    "text": "A quiet day for trial readouts. Bavarian Nordic said a pivotal study met its goal, showing its mpox and smallpox vaccine made in a continuous quail cell line works as well as the approved egg-cell version, a manufacturing switch it plans to file with the FDA in 2028. HLB Innovation's US unit Verismo reported four responses in five evaluable lymphoma patients for its KIR-CAR-T ahead of ASH, and NIH will test semaglutide in long Covid. Lexicon is now aiming sotagliflozin at a heart muscle disorder, and Seoul National University Hospital reported a technique that spared nearly 80% of early breast cancer patients lymph node surgery.",
     "ids": [
-     "ba13ff69581d",
-     "d9b620eea7ce",
-     "1bb7444e090c",
-     "ea114bfbd6a6",
-     "50391cb6880c"
+     "60d171462941",
+     "50391cb6880c",
+     "25e9eaa4f2c0",
+     "0e26717a84df",
+     "e55801c8fdb2"
     ]
    },
    {
     "sec": "science",
-    "text": "Google DeepMind's new AlphaFold model predicts kinase activity, turning structure prediction towards cell signalling and a future virtual cell. Cell explained how the 'immortal' jellyfish reverses its life cycle through genome reprogramming, Science traced a tumour-to-brainstem circuit that drives cancer-promoting immune cells, and Nature Medicine mapped 3.7 million skin cells into 26 niches tied to psoriasis and eczema relapse. In engineering biology, evolved Cas1-Cas2 enzymes made better DNA recorders for gut bacteria, a toolkit turned salt-tolerant yeast Debaryomyces hansenii into a production chassis, and light tuning made spirulina a source of active vitamin B12. Science also corrected the death toll of the 1977 Russian flu, a suspected lab-origin pandemic.",
+    "text": "Nature Medicine published a multiomic analysis of more than 3,000 monarchE patients on who benefits from adjuvant abemaciclib in early breast cancer, and a multi-country study of cheap near-patient blood tests to predict tuberculosis in exposed contacts. The Scientist reported that inflammatory neutrophils link age-related blood stem cell mutations to cancer and heart risk. On the industrial side, preprints showed an extremophile archaeon turning biodiesel waste glycerol into products, a biosensor for screening microbes that make oleochemicals, and synthetic 3' UTRs that boost protein output in mammalian cells, while another found DNA language models still miss bacterial regulatory grammar.",
     "ids": [
-     "b4361f16ec2d",
-     "c3bb075b98e0",
-     "402ac0caab07",
-     "5259de56ee0c",
-     "6bd06ef058f8",
-     "e039efa3e332"
+     "dc204406b829",
+     "cc338cafe3ce",
+     "b1557633a0d2",
+     "4ab8ae2f3e91",
+     "c392dbce4376",
+     "e4986fe8eff4"
     ]
    },
    {
     "sec": "approvals",
-    "text": "The FDA approved J&J's Talvey plus Darzalex Faspro, and Tecvayli plus Darzalex Faspro, as early as second-line multiple myeloma, moving both bispecifics into earlier treatment. The UK MHRA approved taletrectinib for ROS1-positive lung cancer, with responses in about 90% of untreated patients, and Korea approved J&J's oral IL-23 receptor peptide Icotyde for psoriasis. Annexon expects an EU opinion on its Guillain-Barré antibody tanruprubart in January and plans a US filing in early 2027. Smaller items included a 510(k) for a fibula nail and Korean clearance for in-house 3D printing of a spinal implant.",
+    "text": "The FDA approved Lilly's Foundayo (orforglipron) for type 2 diabetes, the oral GLP-1 having beaten Novo's Rybelsus head to head, and J&J won earlier-line US approvals for its myeloma bispecifics Talvey and Tecvayli. Saol's Kindosys became the first drug for pyruvate dehydrogenase complex deficiency, while Vanda got a rejection for imsidolimab over third-party manufacturing problems and Corcept's relacorilant review was pushed back 90 days. In Europe, the CHMP recommended 10 medicines, including sonrotoclax, Merck's oral PCSK9 drug enlicitide, an mRNA flu vaccine and Yorlivi for primary sclerosing cholangitis, but rejected Merck KGaA's pimicotinib. Vivici won Canadian approval for its precision-fermented whey protein, and Stryker got US clearance for a peripheral lithotripsy catheter.",
     "ids": [
+     "ff00e5e124e0",
      "865aae64c2cd",
-     "216adec8f28d",
-     "4c6f44457cac",
-     "2573a91ab232"
+     "264d9c20281c",
+     "a81b7c9729ac",
+     "5c7940d76a2c",
+     "f190188fa518"
     ]
    },
    {
     "sec": "policy",
-    "text": "US Agriculture Secretary Brooke Rollins asked states to ban cultivated meat and promised tighter federal oversight with HHS, a serious threat to a market where eight states already ban sales and five companies are cleared to sell. The FDA's technology chief said the agency is weighing stronger postmarket monitoring of generative AI medical devices. US medical societies rewrote heart-disease prevention guidelines to span the whole lifespan, and GEN found nearly half of the top 50 NIH-funded institutions lost funding again in 2026. A Republican lawmaker warned China biotech curbs could hurt US patients, and Korea widened rare-disease subsidies for 2027.",
+    "text": "US pressure on drug prices is spreading through Europe, with the UK weighing a rebate overhaul in return for industry investment and Switzerland considering reform. AI device regulation moved on both sides of the Atlantic: the MHRA opened consultation on change control plans for AI and software devices, and the FDA's tech chief said generative AI devices may get more postmarket monitoring. South Korea set out plans to bring cultivated meat to market after a seven-year research programme, US guidelines shifted heart disease prevention to cover the whole lifespan, and the EMA's board adopted a 657 million euro budget as the new EU pharma law takes effect.",
     "ids": [
-     "cdf579ebd702",
+     "674bec7f79fc",
+     "ad0ca744535f",
      "f1e268380cf4",
+     "948deef4d40b",
      "1934e65a9132",
-     "8a072e0420eb",
-     "36a33837b5b3"
+     "919810d757fb"
     ]
    },
    {
     "sec": "money",
-    "text": "Bristol Myers Squibb agreed to buy Halia Therapeutics for $1.8 billion for ofirnoflast, an NLRP3-pathway drug for anaemia in myelodysplastic syndromes, and on the same day Kiniksa licensed AC Immune's oral NLRP3 inhibitors for CHF 48 million upfront and up to about $750 million more, underlining pharma's appetite for inflammasome drugs. Bausch Health's bid for Vanda was rebuffed as too low, Rani offered up to $1.4 billion for an Innovent antibody, and Epicrispr is going public via SPAC. In devices and agri-food, Kaon raised $265 million for an AI speech-decoding brain implant, Nosh raised money to make koji mycoprotein in a converted German brewery, and Asimov won a Massachusetts grant for biomanufacturing space.",
+    "text": "Niroda launched with $195 million to take on Vertex's Journavx with non-opioid pain drugs, and Pinnacle Medicines is going public by reverse merger with Artiva backed by a $190 million placement, adding to a record year for such deals. BioNTech dropped its planned mRNA rights deal with its founders' new company Arife. Innovent licensed an oral version of its psoriasis antibody to Rani in a deal worth up to $1.4 billion, and Priothera raised $90 million for a leukaemia drug Novartis shelved. Outside drugs, Neion Bio raised $25 million for its egg-based protein production platform and MatHolding agreed to buy 70% of irrigation firm Netafim at a $1.2 billion valuation.",
     "ids": [
-     "fae6cd8c1734",
-     "b50bbb5d7dd6",
-     "0dbeeddb2a98",
-     "09ad7e23513b",
-     "e7551fe45770"
+     "d340f8766efa",
+     "2ea880126373",
+     "a2a3ba300e93",
+     "6646d5d5dac5",
+     "f6b2d6efd48d",
+     "2026-12-10-agrifood-signals-netafim-entobel"
     ]
    },
    {
     "sec": "companies",
-    "text": "Restructuring continued: Neumora is cutting 66% of staff to focus on an NLRP3 drug, Aligos and Alumis also scaled back, and sequencing firm Element Biosciences cut jobs. Year-end pieces found the XBI up 31% in a volatile year, executives cautiously upbeat on 2027 and investors backing Lilly's buying spree. Quest Diagnostics linked patients' lab results to ChatGPT Health, while AI scribe makers are struggling to stand out. In Asia, IntegriCulture opened a Tokyo cellular agriculture R&D site, the Good Food Institute launched in South Korea, and Shukra MedTech and EOFlow formed an Indian joint venture to build insulin patch pumps.",
+    "text": "Labcorp joined Quest in letting patients link lab results to ChatGPT, and single-cell tools maker Mission Bio is moving into clinical blood cancer diagnostics. Pentasweet is betting about $70 million on scaling up fermented brazzein sweet protein in Lithuania. BioPharma Dive's year-end charts show biotech M&A spending at a seven-year high, and Takeda said early demand for its orexin narcolepsy drug Orzeyful is strong.",
     "ids": [
-     "1d1db1aee463",
-     "9ed54f305c34",
-     "7a49d0261b27",
-     "584d4dd209f6",
-     "d9900a724cad"
+     "20852f0c8083",
+     "db463721e6a8",
+     "e2892bdb1f0a",
+     "e2329afe0559",
+     "6732847e9630"
     ]
    },
    {
     "sec": "biodef",
-    "text": "A preprint reports the first detections of H5N1 bird flu clade 2.3.4.4b in New Zealand wildlife, one of the last regions it had not reached. UKHSA published early flu vaccine effectiveness estimates for an English season dominated by H1N1 subclades, and ECDC and EFSA reported that eggs remain the leading cause of EU foodborne outbreaks. Roche's cyberattack escalated, with hackers claiming up to 169GB of data stolen.",
+    "text": "Gavi approved another 50 million dollars for Ebola vaccine access in DR Congo, a UK estimate put this season's flu vaccine at 44-47% effective against hospital admission in children but about a quarter in over-65s, and Los Angeles County issued a bird flu advisory with no human cases. The EU named three new public health reference laboratories, and Science questioned the long-cited death toll of the 1977 Russian flu.",
     "ids": [
-     "8470f4a15b81",
-     "05d3c7a0fef4",
-     "ea2a8cc75070",
-     "59f6eda36f25"
+     "235760bef9e4",
+     "aa30197edb82",
+     "5c3fb7801ebf"
     ]
    }
   ]
@@ -42082,15 +42085,6 @@
     }
    }
   },
-  "e6c19ac33686": {
-   "drop": true
-  },
-  "da216ca19069": {
-   "drop": true
-  },
-  "30ba0bb1ec1a": {
-   "drop": true
-  },
   "6f7615b6cbe2": {
    "cat": "clinical",
    "imp": 7,
@@ -43271,225 +43265,6 @@
      "why": "Local commercial rights deal in Korea."
     }
    }
-  },
-  "e6593a954f93": {
-   "drop": true
-  },
-  "9b5c881d90f2": {
-   "drop": true
-  },
-  "5a4bf56cb7ef": {
-   "drop": true
-  },
-  "54d2448fa2e6": {
-   "drop": true
-  },
-  "e0df94b88d79": {
-   "drop": true
-  },
-  "d1cd30d2b5b5": {
-   "drop": true
-  },
-  "77bef615cf4b": {
-   "drop": true
-  },
-  "e3b16bb9445d": {
-   "drop": true
-  },
-  "a2ea0d9749dc": {
-   "drop": true
-  },
-  "2eb893c9a449": {
-   "drop": true
-  },
-  "70c73a62eb29": {
-   "drop": true
-  },
-  "83c15cfa9f61": {
-   "drop": true
-  },
-  "4ec6691cb849": {
-   "drop": true
-  },
-  "506d222eef11": {
-   "drop": true
-  },
-  "b7e205ae6a80": {
-   "drop": true
-  },
-  "7615c9fc884b": {
-   "drop": true
-  },
-  "afef7cb3ad61": {
-   "drop": true
-  },
-  "2d5bbdbe70ea": {
-   "drop": true
-  },
-  "876181186748": {
-   "drop": true
-  },
-  "06b49b20e8f6": {
-   "drop": true
-  },
-  "539c0bb8be83": {
-   "drop": true
-  },
-  "a6e2ee408ec8": {
-   "drop": true
-  },
-  "709d336b8f24": {
-   "drop": true
-  },
-  "118239aa0761": {
-   "drop": true
-  },
-  "a3277227aaa6": {
-   "drop": true
-  },
-  "e0f96d8956e9": {
-   "drop": true
-  },
-  "35619e34fb24": {
-   "drop": true
-  },
-  "8e8170fc59e0": {
-   "drop": true
-  },
-  "3e5d73df6df4": {
-   "drop": true
-  },
-  "4bf587985a7e": {
-   "drop": true
-  },
-  "e74efb20a7a5": {
-   "drop": true
-  },
-  "5c4adb7e6ea2": {
-   "drop": true
-  },
-  "936bd79f4a37": {
-   "drop": true
-  },
-  "07533e8109ea": {
-   "drop": true
-  },
-  "adba9c3674a5": {
-   "drop": true
-  },
-  "25afe933b0e8": {
-   "drop": true
-  },
-  "5716cfb6cc6f": {
-   "drop": true
-  },
-  "6f38f32c502a": {
-   "drop": true
-  },
-  "dbd5e0948d7e": {
-   "drop": true
-  },
-  "6941a928c53f": {
-   "drop": true
-  },
-  "1e7855bc4581": {
-   "drop": true
-  },
-  "ad25ab028b3e": {
-   "drop": true
-  },
-  "fbd045ca2efd": {
-   "drop": true
-  },
-  "68a5d48f9e38": {
-   "drop": true
-  },
-  "4c8d29d35064": {
-   "drop": true
-  },
-  "23f34dde7067": {
-   "drop": true
-  },
-  "5d4d69325dfc": {
-   "drop": true
-  },
-  "b24967b2eb81": {
-   "drop": true
-  },
-  "bfb2e6934d29": {
-   "dup": "6f7615b6cbe2"
-  },
-  "d933fc7f2184": {
-   "dup": "6f7615b6cbe2"
-  },
-  "68a05dd62c30": {
-   "dup": "6f7615b6cbe2"
-  },
-  "9fd8d2d864ef": {
-   "dup": "6f7615b6cbe2"
-  },
-  "815ab58ffb0d": {
-   "dup": "6f7615b6cbe2"
-  },
-  "6c3d689557f0": {
-   "dup": "45dd750adad4"
-  },
-  "6bc04ebd8e76": {
-   "dup": "45dd750adad4"
-  },
-  "96456899c0de": {
-   "dup": "45dd750adad4"
-  },
-  "fd10371e21e2": {
-   "dup": "a8e8742c097e"
-  },
-  "b0a435234003": {
-   "dup": "a8e8742c097e"
-  },
-  "de787c754ec3": {
-   "dup": "a8e8742c097e"
-  },
-  "fdf3b3faab54": {
-   "dup": "21ac2165d726"
-  },
-  "8c815ff216e2": {
-   "dup": "345689bcb889"
-  },
-  "ff3969eb07ae": {
-   "dup": "345689bcb889"
-  },
-  "859fad84a107": {
-   "dup": "1c61ddea5358"
-  },
-  "1a464c5ae9d0": {
-   "dup": "9f3b7245e43b"
-  },
-  "a1fda9072b8d": {
-   "dup": "9f3b7245e43b"
-  },
-  "c0ebac16e69a": {
-   "dup": "90aeca98035a"
-  },
-  "386c70459af9": {
-   "dup": "2e20b989713e"
-  },
-  "35c6d2864ff7": {
-   "dup": "2edbbfd9093f"
-  },
-  "de812e39760f": {
-   "dup": "cf3c350cfb69"
-  },
-  "51fca2e331de": {
-   "dup": "64b88d82b5c4"
-  },
-  "4dae8559de1b": {
-   "dup": "60a0176e32ea"
-  },
-  "ab835a1e484d": {
-   "dup": "60a0176e32ea"
-  },
-  "be49065b35a2": {
-   "dup": "98be0e3a98ea"
   },
   "45dd750adad4": {
    "cat": "deals",
@@ -44761,279 +44536,6 @@
     }
    }
   },
-  "0824280d3925": {
-   "drop": true
-  },
-  "61f998e56de4": {
-   "drop": true
-  },
-  "8303cc050d93": {
-   "drop": true
-  },
-  "b78fb9376729": {
-   "drop": true
-  },
-  "6992a529be80": {
-   "drop": true
-  },
-  "e9109445cc6e": {
-   "dup": "1c137fb03d08"
-  },
-  "85ab5b945d87": {
-   "drop": true
-  },
-  "de0413ab8d02": {
-   "drop": true
-  },
-  "53fd02e53f20": {
-   "drop": true
-  },
-  "8f28e64cb27c": {
-   "drop": true
-  },
-  "b7b07fb984aa": {
-   "drop": true
-  },
-  "5df14a121285": {
-   "drop": true
-  },
-  "9b5ae76a6699": {
-   "drop": true
-  },
-  "c6418e50c6e6": {
-   "drop": true
-  },
-  "17aa953efd6f": {
-   "drop": true
-  },
-  "6e289bd8f959": {
-   "drop": true
-  },
-  "75c2a5e1591d": {
-   "drop": true
-  },
-  "1ff791f76a82": {
-   "drop": true
-  },
-  "80bb7dd750ac": {
-   "drop": true
-  },
-  "6b1c0ea20db5": {
-   "drop": true
-  },
-  "609bb179de7e": {
-   "drop": true
-  },
-  "619f9ddd2435": {
-   "drop": true
-  },
-  "f29eab96e141": {
-   "drop": true
-  },
-  "b629feb2ef80": {
-   "drop": true
-  },
-  "d02568a8eeb4": {
-   "drop": true
-  },
-  "fcb93f314b74": {
-   "drop": true
-  },
-  "34e0b205d2dc": {
-   "drop": true
-  },
-  "3870e2d2e9de": {
-   "drop": true
-  },
-  "0c52d440ae34": {
-   "drop": true
-  },
-  "532e012321b6": {
-   "drop": true
-  },
-  "fdbd466156a7": {
-   "drop": true
-  },
-  "f465bc1244b4": {
-   "drop": true
-  },
-  "4a2703eec34a": {
-   "drop": true
-  },
-  "75316831c8f6": {
-   "drop": true
-  },
-  "cd10dbf6af32": {
-   "drop": true
-  },
-  "e13a8a540909": {
-   "drop": true
-  },
-  "36e35cf1d138": {
-   "drop": true
-  },
-  "0bdcf3b02322": {
-   "drop": true
-  },
-  "995be0d801cd": {
-   "drop": true
-  },
-  "4f09c67e4c75": {
-   "dup": "1cc4037de185"
-  },
-  "2203eb06f6d0": {
-   "drop": true
-  },
-  "fc3cef971b97": {
-   "drop": true
-  },
-  "a604237fd63e": {
-   "drop": true
-  },
-  "a453826ae6c3": {
-   "drop": true
-  },
-  "6f535ec0e011": {
-   "drop": true
-  },
-  "9ff31e3a3bb7": {
-   "drop": true
-  },
-  "a7b36491d3c2": {
-   "drop": true
-  },
-  "2bb885681679": {
-   "drop": true
-  },
-  "33e57ebc8ddb": {
-   "dup": "57d2f91438dc"
-  },
-  "19613e3b1ac6": {
-   "drop": true
-  },
-  "cee9abefbeb4": {
-   "drop": true
-  },
-  "a0f9ee94494f": {
-   "drop": true
-  },
-  "e117ffb7fc63": {
-   "drop": true
-  },
-  "7d5b5ba4e343": {
-   "drop": true
-  },
-  "00bede295483": {
-   "drop": true
-  },
-  "86e451c690fe": {
-   "drop": true
-  },
-  "fb867d963c3e": {
-   "drop": true
-  },
-  "79a8c3abc1ca": {
-   "drop": true
-  },
-  "86adca26189b": {
-   "drop": true
-  },
-  "b3d2183a283a": {
-   "drop": true
-  },
-  "d8553671f908": {
-   "dup": "433eff3d29c3"
-  },
-  "f1c3679c2e9e": {
-   "dup": "11d1beff6e91"
-  },
-  "b98195a94ebf": {
-   "drop": true
-  },
-  "e6c748e61d83": {
-   "drop": true
-  },
-  "f706c67adfcc": {
-   "drop": true
-  },
-  "01af16abed49": {
-   "drop": true
-  },
-  "e6814c29af02": {
-   "drop": true
-  },
-  "e20719f09e0e": {
-   "drop": true
-  },
-  "1a27b5205766": {
-   "drop": true
-  },
-  "6932ecfcbe5d": {
-   "drop": true
-  },
-  "7aae8bef5c7f": {
-   "drop": true
-  },
-  "da9d6f1ed031": {
-   "drop": true
-  },
-  "19896f903658": {
-   "drop": true
-  },
-  "a211127c7ab3": {
-   "drop": true
-  },
-  "e46864666531": {
-   "drop": true
-  },
-  "65dce8834fee": {
-   "drop": true
-  },
-  "19550b7c7178": {
-   "drop": true
-  },
-  "62cad9daf74d": {
-   "drop": true
-  },
-  "e910fbabe5fe": {
-   "drop": true
-  },
-  "ea35fa7a8875": {
-   "drop": true
-  },
-  "eea154332fbd": {
-   "drop": true
-  },
-  "eea168cfe74d": {
-   "drop": true
-  },
-  "c5d17f34c980": {
-   "dup": "204fb832dfac"
-  },
-  "3ca14a80cabe": {
-   "drop": true
-  },
-  "80ab4134b69e": {
-   "drop": true
-  },
-  "c2e1dc460646": {
-   "drop": true
-  },
-  "ad88135028b5": {
-   "dup": "d1701179da91"
-  },
-  "55a529c8debd": {
-   "drop": true
-  },
-  "357b7d6248da": {
-   "drop": true
-  },
-  "28554c4e7055": {
-   "drop": true
-  },
-  "b400102310cb": {
-   "drop": true
-  },
   "a7622de8692b": {
    "drop": true
   },
@@ -45362,9 +44864,6 @@
   "37f66ef610f5": {
    "dup": "43466dd55fdf"
   },
-  "21975d19692c": {
-   "dup": "67ca7a08d974"
-  },
   "6dc7cde76300": {
    "cat": "clinical",
    "imp": 5,
@@ -45427,9 +44926,6 @@
     }
    }
   },
-  "f78c4b194613": {
-   "dup": "ea114bfbd6a6"
-  },
   "dcc89850cb3d": {
    "dup": "ea114bfbd6a6"
   },
@@ -45466,12 +44962,6 @@
     }
    }
   },
-  "d9f68bdbc84b": {
-   "dup": "c3bb075b98e0"
-  },
-  "de543acdcaf4": {
-   "dup": "c3bb075b98e0"
-  },
   "402ac0caab07": {
    "cat": "science",
    "imp": 6,
@@ -45484,9 +44974,6 @@
    }
   },
   "a0f3a47472ba": {
-   "dup": "402ac0caab07"
-  },
-  "c9baec36220f": {
    "dup": "402ac0caab07"
   },
   "b4361f16ec2d": {
@@ -46590,101 +46077,8 @@
   "c7eee275596e": {
    "drop": true
   },
-  "26c7d05ba61d": {
-   "drop": true
-  },
-  "fb902873630e": {
-   "drop": true
-  },
-  "106dae019d33": {
-   "drop": true
-  },
-  "658616ff9791": {
-   "drop": true
-  },
-  "959b3b6ef9b9": {
-   "drop": true
-  },
-  "ebd8bb790572": {
-   "drop": true
-  },
-  "e67c7d231226": {
-   "drop": true
-  },
-  "08ca6b64d384": {
-   "drop": true
-  },
-  "f4a01197e0b4": {
-   "drop": true
-  },
-  "63abe1a25f46": {
-   "drop": true
-  },
-  "76f44347c8f5": {
-   "drop": true
-  },
   "b785589443b6": {
    "drop": true
-  },
-  "ec22c7c3ae1f": {
-   "drop": true
-  },
-  "c588666f588a": {
-   "drop": true
-  },
-  "ed69138b0cb9": {
-   "drop": true
-  },
-  "eed98eba196c": {
-   "drop": true
-  },
-  "429f0aa20e3b": {
-   "drop": true
-  },
-  "1b2e404b71cb": {
-   "drop": true
-  },
-  "807e6a9b8687": {
-   "drop": true
-  },
-  "e38d15b8b745": {
-   "drop": true
-  },
-  "504cc99390c3": {
-   "drop": true
-  },
-  "2a57764b84a6": {
-   "drop": true
-  },
-  "cf52233b7420": {
-   "drop": true
-  },
-  "830605d475b6": {
-   "drop": true
-  },
-  "a3e173a2d906": {
-   "drop": true
-  },
-  "6f87ec69ff72": {
-   "drop": true
-  },
-  "dbf2046e89c9": {
-   "drop": true
-  },
-  "756d16e86aa5": {
-   "drop": true
-  },
-  "b3c926c63e82": {
-   "drop": true
-  },
-  "5585f23c3eec": {
-   "drop": true
-  },
-  "3048e3cf1a5c": {
-   "drop": true
-  },
-  "b8af36bba84c": {
-   "dup": "40d3febf9753"
   },
   "8470f4a15b81": {
    "cat": "science",
@@ -46700,51 +46094,6 @@
      "why": "Risk to poultry and wildlife in New Zealand."
     }
    }
-  },
-  "8bc130437db7": {
-   "drop": true
-  },
-  "cdf77d95fb70": {
-   "drop": true
-  },
-  "263a3f3caf04": {
-   "drop": true
-  },
-  "cde845c4d019": {
-   "drop": true
-  },
-  "83c6bede59fe": {
-   "drop": true
-  },
-  "a828fe881e21": {
-   "drop": true
-  },
-  "d233b0560de6": {
-   "drop": true
-  },
-  "41f42e4ffbfc": {
-   "drop": true
-  },
-  "855f248e3fc2": {
-   "drop": true
-  },
-  "779c350a8866": {
-   "drop": true
-  },
-  "0109543f532c": {
-   "dup": "272b24f97dd1"
-  },
-  "7dba0686242a": {
-   "dup": "272b24f97dd1"
-  },
-  "2f23f6626631": {
-   "drop": true
-  },
-  "74b326855663": {
-   "drop": true
-  },
-  "c61da180827a": {
-   "drop": true
   },
   "c8f3463b262c": {
    "cat": "policy",
@@ -46840,9 +46189,6 @@
    "drop": true
   },
   "00a132e23c14": {
-   "drop": true
-  },
-  "339486b82bc4": {
    "drop": true
   },
   "277e7637609a": {
@@ -47134,9 +46480,6 @@
     }
    }
   },
-  "62f2b16bdee7": {
-   "drop": true
-  },
   "1bed2c6d9d76": {
    "cat": "science",
    "imp": 3,
@@ -47147,18 +46490,6 @@
      "why": "A possible quick quality test for egg producers."
     }
    }
-  },
-  "4610794915f3": {
-   "drop": true
-  },
-  "08d27db64469": {
-   "drop": true
-  },
-  "2f175e731109": {
-   "dup": "42ecc706681c"
-  },
-  "c0d9f58d464e": {
-   "drop": true
   },
   "e51fc0401165": {
    "cat": "deals",
@@ -47185,18 +46516,6 @@
      "why": "An approved cancer drug may be sold or partnered as Sanofi reshapes its pipeline."
     }
    }
-  },
-  "42f27cdd5e57": {
-   "dup": "ba13ff69581d"
-  },
-  "818b5244b559": {
-   "dup": "26f0ef8260cf"
-  },
-  "137132af3921": {
-   "dup": "1b486e93dc59"
-  },
-  "50cf68066ad3": {
-   "dup": "345689bcb889"
   },
   "9858e61c7a23": {
    "cat": "science",
@@ -47238,6 +46557,995 @@
      "why": "Small phase 1 lymphoma study."
     }
    }
+  },
+  "909cab0c4ff1": {
+   "drop": true
+  },
+  "5f56ad9f3e95": {
+   "drop": true
+  },
+  "fa91a2b11a83": {
+   "drop": true
+  },
+  "413678e7d31d": {
+   "drop": true
+  },
+  "fa838f144455": {
+   "drop": true
+  },
+  "3fd27dc2119f": {
+   "drop": true
+  },
+  "5fcdc1a77a73": {
+   "drop": true
+  },
+  "80560e9167a3": {
+   "drop": true
+  },
+  "fcc62e7152c4": {
+   "drop": true
+  },
+  "685f3a197b92": {
+   "drop": true
+  },
+  "f5f452cf310d": {
+   "drop": true
+  },
+  "9ec56b6824a4": {
+   "drop": true
+  },
+  "71f314b39ee0": {
+   "drop": true
+  },
+  "8c874bd31f51": {
+   "drop": true
+  },
+  "0a889d8a5218": {
+   "drop": true
+  },
+  "d2cac5906397": {
+   "drop": true
+  },
+  "9f8d79bff435": {
+   "drop": true
+  },
+  "5df511ab8cb2": {
+   "drop": true
+  },
+  "5d5ad71b448c": {
+   "drop": true
+  },
+  "35922501868d": {
+   "drop": true
+  },
+  "706820686315": {
+   "drop": true
+  },
+  "5a311363d8c4": {
+   "drop": true
+  },
+  "721e4956ae6f": {
+   "drop": true
+  },
+  "3190bbfc8c58": {
+   "drop": true
+  },
+  "d9e68666f156": {
+   "drop": true
+  },
+  "209abac3eb46": {
+   "drop": true
+  },
+  "df8bc3576e51": {
+   "drop": true
+  },
+  "e5c342f459c1": {
+   "drop": true
+  },
+  "c15f53f24421": {
+   "drop": true
+  },
+  "72b234ec9f2f": {
+   "drop": true
+  },
+  "501a5006b2d5": {
+   "drop": true
+  },
+  "1afbd5de779b": {
+   "drop": true
+  },
+  "bee77a4c5530": {
+   "drop": true
+  },
+  "b97041a46333": {
+   "drop": true
+  },
+  "d0cc98e816e5": {
+   "drop": true
+  },
+  "458ff3176f81": {
+   "drop": true
+  },
+  "055b43898123": {
+   "drop": true
+  },
+  "3882d8dcc704": {
+   "drop": true
+  },
+  "1065cbffd077": {
+   "drop": true
+  },
+  "c480cc36ad1b": {
+   "drop": true
+  },
+  "ed2af9e1f25f": {
+   "drop": true
+  },
+  "3c967bb9e88c": {
+   "drop": true
+  },
+  "96c96d34cc37": {
+   "drop": true
+  },
+  "9680c724458d": {
+   "drop": true
+  },
+  "6e9fed3791b9": {
+   "drop": true
+  },
+  "0c4a2e2b6eab": {
+   "drop": true
+  },
+  "6af1f7a91116": {
+   "drop": true
+  },
+  "18daa3a48cb9": {
+   "drop": true
+  },
+  "99d50de192ee": {
+   "drop": true
+  },
+  "f448747f29a4": {
+   "drop": true
+  },
+  "59bbe71e448e": {
+   "drop": true
+  },
+  "a0da884ef3a4": {
+   "drop": true
+  },
+  "db18111c9326": {
+   "drop": true
+  },
+  "f94fc0cec417": {
+   "drop": true
+  },
+  "1848661b9e0a": {
+   "drop": true
+  },
+  "324ebc5b8903": {
+   "drop": true
+  },
+  "cdfbcb900f54": {
+   "drop": true
+  },
+  "1576a7ae9564": {
+   "drop": true
+  },
+  "c94d11c440a9": {
+   "drop": true
+  },
+  "a38b96b41517": {
+   "drop": true
+  },
+  "a2a810b7b9cc": {
+   "drop": true
+  },
+  "ef204fd31b2b": {
+   "drop": true
+  },
+  "f3971f8b1966": {
+   "drop": true
+  },
+  "18593c902813": {
+   "drop": true
+  },
+  "50dfa18b26b9": {
+   "drop": true
+  },
+  "b10e56f17167": {
+   "drop": true
+  },
+  "ce64b2d13572": {
+   "drop": true
+  },
+  "6a5aaf665c2a": {
+   "drop": true
+  },
+  "361cdcf38e71": {
+   "drop": true
+  },
+  "340a3ec49e20": {
+   "drop": true
+  },
+  "df48559eed3b": {
+   "drop": true
+  },
+  "3353c6a1e949": {
+   "drop": true
+  },
+  "4d0c162fc639": {
+   "drop": true
+  },
+  "1b15fb327d19": {
+   "dup": "ad0ca744535f"
+  },
+  "1de4c127d290": {
+   "dup": "0439b9b288dc"
+  },
+  "dad3493f5a14": {
+   "dup": "0439b9b288dc"
+  },
+  "01ce6606006d": {
+   "dup": "0439b9b288dc"
+  },
+  "f8963d0e1f41": {
+   "dup": "f190188fa518"
+  },
+  "edcd198680cc": {
+   "dup": "141ddc159a14"
+  },
+  "aa3da6ee3acb": {
+   "dup": "a2a3ba300e93"
+  },
+  "a381cbd95663": {
+   "dup": "a2a3ba300e93"
+  },
+  "12d55b9b1371": {
+   "dup": "d340f8766efa"
+  },
+  "5ac25b49878f": {
+   "dup": "d340f8766efa"
+  },
+  "e0c844375b9c": {
+   "dup": "2ea880126373"
+  },
+  "5feefe6bb121": {
+   "dup": "2ea880126373"
+  },
+  "0f126bd69039": {
+   "dup": "2ea880126373"
+  },
+  "ff00e5e124e0": {
+   "cat": "regulatory",
+   "imp": 8,
+   "summary": "The FDA approved Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill, for adults with type 2 diabetes, adding to its April approval for weight management. Lilly says in head-to-head phase 3 trials the 17.2 mg dose cut A1C by 1.9 points versus 1.5 for oral semaglutide (Rybelsus) with 8.2% versus 5.3% weight loss, and beat dapagliflozin. Lilly says two of the three biggest US PBMs will cover it for diabetes and insured patients may pay $25 a month.",
+   "rel": {
+    "pharma": {
+     "score": 9,
+     "why": "First small-molecule oral GLP-1 cleared for diabetes, taking on Novo's Rybelsus."
+    },
+    "healthcare": {
+     "score": 6,
+     "why": "Cheaper, needle-free option for a very large diabetes population."
+    },
+    "investment": {
+     "score": 5,
+     "why": "Widens Lilly's lead in the incretin market."
+    }
+   }
+  },
+  "a81b7c9729ac": {
+   "cat": "regulatory",
+   "imp": 6,
+   "summary": "Vanda received an FDA complete response letter for Quimilza (imsidolimab), an antibody for the rare skin disease generalized pustular psoriasis. Vanda says the letter cites only manufacturing problems, an inspection of a third-party plant and vial capping validation, with no efficacy or safety issues and labelling already agreed. No resubmission date was given; the letter comes a day after Vanda rejected Bausch Health's takeover bid.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Biologic approval blocked by contract manufacturing deficiencies."
+    },
+    "bioprocessing": {
+     "score": 6,
+     "why": "Third-party fill-finish and plant inspection findings drove the rejection."
+    }
+   }
+  },
+  "264d9c20281c": {
+   "cat": "regulatory",
+   "imp": 6,
+   "summary": "The FDA approved Saol Therapeutics' Kindosys (sodium dichloroacetate) as the first treatment for primary pyruvate dehydrogenase complex deficiency, a rare inherited metabolic disease that starts in infancy. The FDA says treated patients had about 83% lower risk of death over 3.5 years than matched untreated patients, based on a placebo-controlled trial, natural-history data and expanded access. It had orphan, fast track, rare pediatric and priority review status.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "First approved drug for an ultra-rare paediatric metabolic disease."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Patients need genetic testing before treatment."
+    }
+   }
+  },
+  "6cfd9fcade3a": {
+   "cat": "regulatory",
+   "imp": 4,
+   "summary": "BioMarin says the FDA expanded approval of Pombiliti plus Opfolda, an enzyme replacement combination for late-onset Pompe disease, to adolescents aged 12 and over. The label extension rests on pharmacokinetic and safety data from adolescents in the phase 3 ZIP study, building on the adult efficacy data.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Label expansion for a rare-disease enzyme therapy."
+    }
+   }
+  },
+  "f88d5237a379": {
+   "cat": "regulatory",
+   "imp": 6,
+   "summary": "The EMA's CHMP recommended against approving Merck KGaA's pimicotinib (Pimjetmi) for tenosynovial giant cell tumour, a rare non-cancerous joint tumour, in adults and adolescents. The negative opinion is a setback for the German drugmaker, whose drug won FDA approval in November and was licensed from China's Abbisko. Merck can ask for a re-examination.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Rare EU rejection for a drug already approved in the US and China."
+    }
+   }
+  },
+  "5c7940d76a2c": {
+   "cat": "regulatory",
+   "imp": 7,
+   "summary": "The EMA's CHMP recommended 10 new medicines at its December meeting, including BeOne's sonrotoclax (Beqalzi) for mantle cell lymphoma, Merck's oral PCSK9 drug enlicitide, the mRNA flu vaccine mFlusiva for over-50s, Regeneron's garetosmab for FOP, taletrectinib for ROS1 lung cancer and etripamil nasal spray for heart rhythm attacks. It gave a negative opinion on pimicotinib and backed nine label extensions, including Gazyvaro in membranous nephropathy.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Monthly EU approval batch with several first EU nods."
+    },
+    "cellgene": {
+     "score": 4,
+     "why": "First mRNA flu vaccine recommended in the EU."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "New EU treatment options across lipid, cancer and rare disease."
+    }
+   }
+  },
+  "6e7c88f56fe0": {
+   "cat": "regulatory",
+   "imp": 6,
+   "summary": "The EMA recommended conditional approval of Yorlivi (norucholic acid) for adults with large-duct primary sclerosing cholangitis, a rare progressive bile duct disease with no approved drug. It would be the first medicine for the disease in the EU; conditional approval means more data must follow.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "First EU drug recommendation for primary sclerosing cholangitis."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Unmet need in rare liver disease."
+    }
+   }
+  },
+  "141ddc159a14": {
+   "cat": "regulatory",
+   "imp": 5,
+   "summary": "The FDA extended its review of Corcept's relacorilant for hypercortisolism (Cushing's syndrome) by 90 days, pushing back the decision date. Corcept resubmitted after a December 2025 rejection. The same Endpoints roundup reports AstraZeneca detailing a phase 3 miss in breast cancer.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Delay for a resubmitted drug after an earlier FDA rejection."
+    }
+   }
+  },
+  "8904e779f5eb": {
+   "cat": "regulatory",
+   "imp": 5,
+   "summary": "Disc Medicine says it agreed a registrational path with the FDA for selcodebart, an anti-hemojuvelin antibody that raises iron, in anaemia of myelofibrosis. It plans two placebo-controlled phase 3 trials, about 350 non-transfused patients (haemoglobin endpoint) and about 200 transfusion-dependent patients (transfusion independence), both starting by mid-2027.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Phase 3 plan set after end-of-phase 2 FDA meeting."
+    }
+   }
+  },
+  "8063c8ad1fa1": {
+   "cat": "regulatory",
+   "imp": 5,
+   "summary": "Stryker won FDA 510(k) clearance for its Amplified IVL balloon system, which uses hydraulic pressure to break up calcified lesions in peripheral arteries. The device came from Stryker's 2026 purchase of Amplitude Vascular, and it enters a market led by J&J's Shockwave, with Boston Scientific also cleared.",
+   "rel": {
+    "meddevices": {
+     "score": 7,
+     "why": "New entrant in intravascular lithotripsy, a fast-growing device market."
+    }
+   }
+  },
+  "2ea880126373": {
+   "cat": "deals",
+   "imp": 6,
+   "summary": "OrbiMed-backed Pinnacle Medicines is going public by reverse merger with cell therapy developer Artiva, backed by a $190 million private placement led by RA Capital and General Atlantic; Artiva holders get dividends from about $240 million of excess cash. The combined Pinnacle will develop oral macrocyclic peptides, led by a TSLP drug for asthma and COPD. The roundup also covers MBX's monthly obesity drug (up to 10.6% weight loss at 12 weeks in phase 1), Alumis cutting research before a psoriasis launch, and Flemming Konradsen becoming Novo Nordisk Foundation CEO.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Another reverse merger in a record year, plus obesity and autoimmune updates."
+    },
+    "investment": {
+     "score": 7,
+     "why": "$190M PIPE and cash-shell merger show how biotechs reach public markets."
+    }
+   }
+  },
+  "d340f8766efa": {
+   "cat": "funding",
+   "imp": 6,
+   "summary": "Niroda Therapeutics launched with $195 million from investors including F-Prime, NEA and Tencent to develop non-opioid pain drugs to rival Vertex's Journavx. Its lead NaV1.8 inhibitor NR-2501 (oral and IV) heads into phase 2 in acute pain, with a NaV1.7 drug behind it; both finished phase 1. It was formed by Population Health Partners, the group behind Metsera, and Endpoints says its assets come from Korea and China.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Large launch round in the competitive non-opioid pain field."
+    },
+    "investment": {
+     "score": 7,
+     "why": "$195M Series A/B for an in-licensed Asian pipeline."
+    }
+   }
+  },
+  "a2a3ba300e93": {
+   "cat": "deals",
+   "imp": 6,
+   "summary": "BioNTech has dropped its plan to swap some mRNA technology rights for a minority stake in Arife, the new company of its co-founders Uğur Şahin and Özlem Türeci. BioNTech said both sides mutually agreed not to proceed, without giving reasons. The deal was announced in March and expected to close before July, and its collapse raises questions about Arife's funding and direction.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Split between BioNTech and its founders' next venture."
+    },
+    "cellgene": {
+     "score": 6,
+     "why": "mRNA platform rights no longer shared with the founders' startup."
+    }
+   }
+  },
+  "f6b2d6efd48d": {
+   "cat": "funding",
+   "imp": 5,
+   "summary": "New York-based Neion Bio raised $25 million led by Addition, bringing its total to about $60 million. Its Raptor platform genetically engineers chickens so their eggs produce complex therapeutic proteins, and the money will push it from manufacturing services into its own biologics development and partnerships.",
+   "rel": {
+    "bioprocessing": {
+     "score": 7,
+     "why": "Egg-based expression system as an alternative to cell culture production."
+    },
+    "synbio": {
+     "score": 5,
+     "why": "Engineered animal hosts as protein factories."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Plans its own biologics pipeline."
+    }
+   }
+  },
+  "54eed9ad9045": {
+   "cat": "deals",
+   "imp": 4,
+   "summary": "Labcorp and First Genomic Insights are collaborating on a next-generation prenatal genetic screening test, according to Fierce Biotech. Labcorp has been building out its prenatal business, including buying Myriad's prenatal testing unit in October.",
+   "rel": {
+    "diagnostics": {
+     "score": 6,
+     "why": "Expansion of prenatal genetic screening."
+    }
+   }
+  },
+  "e2329afe0559": {
+   "cat": "other",
+   "imp": 5,
+   "summary": "BioPharma Dive's year-end charts show biotech M&A spending hit a seven-year high in 2026 despite a second-half slowdown, and that startups which waited out the downturn were rewarded in the IPO market.",
+   "rel": {
+    "investment": {
+     "score": 7,
+     "why": "Annual picture of biotech deal and IPO activity."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "M&A appetite of large drugmakers."
+    }
+   }
+  },
+  "674bec7f79fc": {
+   "cat": "policy",
+   "imp": 6,
+   "summary": "Fierce Pharma reports that the Trump administration's drug pricing push is spreading through Europe: the UK is weighing an overhaul of its VPAG rebate scheme, with lower rebates in return for more industry investment, and Switzerland is considering pricing reform. Both follow US pressure on other rich countries to pay more for medicines.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "European pricing rules shifting under US pressure."
+    },
+    "healthcare": {
+     "score": 6,
+     "why": "NHS and Swiss drug budgets affected."
+    }
+   }
+  },
+  "17467069d497": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "A BioWorld analysis argues Europe's medtech and biotech sectors are being sidelined as China's industry rises. The full article is paywalled.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Competitiveness of European biotech versus China."
+    },
+    "meddevices": {
+     "score": 4,
+     "why": "European medtech position."
+    }
+   }
+  },
+  "60d171462941": {
+   "cat": "clinical",
+   "imp": 5,
+   "summary": "Bavarian Nordic says a pivotal trial met its primary endpoint, showing its MVA-BN mpox and smallpox vaccine made in a continuous quail cell line gives immune responses comparable to the approved version made in chicken embryo cells, with no serious vaccine-related side effects. The new process is meant to make production more efficient; final data are due in 2027 and an FDA filing in 2028, with the EMA to follow.",
+   "rel": {
+    "bioprocessing": {
+     "score": 7,
+     "why": "Switch to a continuous cell line for a stockpiled vaccine."
+    },
+    "biosecurity": {
+     "score": 5,
+     "why": "Supply of the main mpox and smallpox vaccine."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "Manufacturing change backed by a pivotal trial."
+    }
+   }
+  },
+  "6732847e9630": {
+   "cat": "other",
+   "imp": 4,
+   "summary": "Takeda said early demand for its narcolepsy type 1 drug Orzeyful (oveporexton), the first orexin agonist, is strong, and set out plans to keep its lead as rivals develop orexin drugs.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Launch of a first-in-class neurology drug facing competition."
+    }
+   }
+  },
+  "25e9eaa4f2c0": {
+   "cat": "clinical",
+   "imp": 4,
+   "summary": "NIH will test Novo Nordisk's semaglutide (Ozempic) as a long Covid treatment, aiming at inflammation, STAT reports.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "New indication test for a GLP-1 drug."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Publicly funded long Covid trial."
+    }
+   }
+  },
+  "0e26717a84df": {
+   "cat": "clinical",
+   "imp": 4,
+   "summary": "Lexicon is testing sotagliflozin in a heart muscle disorder after the FDA twice rejected it for type 1 diabetes; the drug is already approved in heart failure.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "New indication for a drug with a mixed regulatory history."
+    }
+   }
+  },
+  "5257bb63a0e3": {
+   "cat": "clinical",
+   "imp": 3,
+   "summary": "Evaxion says target validation data for EVX-04, its off-the-shelf AML vaccine, are still being evaluated, so they will not be shown at ASH and the phase 1 application will not be filed in 2026. It says cash lasts to the end of 2027.",
+   "rel": {
+    "pharma": {
+     "score": 3,
+     "why": "Delay to an early cancer vaccine programme."
+    },
+    "ai": {
+     "score": 3,
+     "why": "Targets come from its AI-Immunology platform."
+    }
+   }
+  },
+  "cd976e509b68": {
+   "cat": "other",
+   "imp": 3,
+   "summary": "Fierce Biotech profiles Flagship-backed Alltrna and its approach of using engineered tRNAs to treat genetic diseases.",
+   "rel": {
+    "cellgene": {
+     "score": 5,
+     "why": "tRNA medicines as a genetic medicine platform."
+    }
+   }
+  },
+  "db463721e6a8": {
+   "cat": "other",
+   "imp": 5,
+   "summary": "Single-cell sequencing company Mission Bio is moving into clinical diagnostics, starting with blood cancer, according to Fierce Biotech; trade press describe a single-cell measurable residual disease test for AML.",
+   "rel": {
+    "diagnostics": {
+     "score": 6,
+     "why": "Research-tool maker entering clinical cancer testing."
+    },
+    "tools": {
+     "score": 5,
+     "why": "Single-cell platform moving into the clinic."
+    }
+   }
+  },
+  "20852f0c8083": {
+   "cat": "other",
+   "imp": 5,
+   "summary": "Labcorp customers can now link their lab results to ChatGPT Health, OpenAI's US health service, to ask about results, draft questions for doctors and order tests. Access is by permission and can be revoked, and OpenAI says the data are not used to train models or target ads. Quest launched a Gemini-based lab results chat in March.",
+   "rel": {
+    "diagnostics": {
+     "score": 6,
+     "why": "Big lab company putting test results into a consumer AI."
+    },
+    "ai": {
+     "score": 6,
+     "why": "Consumer health use of large language models."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Patients interpreting results with AI."
+    }
+   }
+  },
+  "ad0ca744535f": {
+   "cat": "policy",
+   "imp": 5,
+   "summary": "The UK MHRA opened consultation on draft guidance for predetermined change control plans, which let makers of AI and software medical devices pre-agree future updates instead of seeking new approval each time. Comments close on 12 February 2027. It is the first delivered recommendation of the National Commission on regulating AI in healthcare, whose 44 recommendations the government accepted.",
+   "rel": {
+    "meddevices": {
+     "score": 7,
+     "why": "Changes how AI device updates are approved in the UK."
+    },
+    "ai": {
+     "score": 6,
+     "why": "Regulation of adaptive AI medical software."
+    },
+    "diagnostics": {
+     "score": 4,
+     "why": "Also covers in vitro diagnostic software."
+    }
+   }
+  },
+  "919810d757fb": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "The EMA management board adopted a 2027 budget of 657 million euros, up 5%, and welcomed publication of the new EU pharmaceutical legislation on 3 December; the Critical Medicines Act is expected to take effect in January 2027. A meeting on 16 December will nominate the next executive director.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "EU regulator's budget and leadership change as new pharma law begins."
+    }
+   }
+  },
+  "5eb92735acbc": {
+   "cat": "other",
+   "imp": 3,
+   "summary": "Rezon Bio completed a second FDA inspection at its biologics manufacturing site in Poland, according to Contract Pharma.",
+   "rel": {
+    "bioprocessing": {
+     "score": 5,
+     "why": "European biosimilar manufacturing site cleared by FDA inspection."
+    }
+   }
+  },
+  "f26e7bb68e2f": {
+   "cat": "other",
+   "imp": 3,
+   "summary": "Emil Kakkis, Ultragenyx's founding CEO, left his executive posts and board seat on 4 December after 16 years, while Zealand Pharma's and Alumis's chief medical officers are stepping down.",
+   "rel": {
+    "pharma": {
+     "score": 3,
+     "why": "Leadership changes at rare-disease and obesity biotechs."
+    }
+   }
+  },
+  "7ad0c3bb1c2b": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "A Nature Medicine editorial says recent personalised neoantigen mRNA vaccine trial results are reviving cancer immunotherapy, but argues wider use needs work on delivery, cost and scale.",
+   "rel": {
+    "cellgene": {
+     "score": 5,
+     "why": "Outlook for personalised mRNA cancer vaccines."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Cancer vaccine development."
+    }
+   }
+  },
+  "dc204406b829": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "A Nature Medicine study of more than 3,000 patients in the phase 3 monarchE trial used multiomic analyses to look at which patients with high-risk HR+, HER2- early breast cancer benefit from adjuvant abemaciclib.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Biomarker analysis of a major breast cancer trial."
+    },
+    "diagnostics": {
+     "score": 4,
+     "why": "Molecular markers to guide adjuvant therapy."
+    }
+   }
+  },
+  "cc338cafe3ce": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "A multi-country Nature Medicine cohort study tested near-point-of-care blood tests (Xpert MTB Host Response, haemoglobin and C-reactive protein) for predicting which exposed contacts go on to develop tuberculosis in high-burden settings.",
+   "rel": {
+    "diagnostics": {
+     "score": 6,
+     "why": "Simple blood tests to target TB prevention."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "TB control in high-burden countries."
+    }
+   }
+  },
+  "bcb54bbbb1c7": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Nature interviews Anthropic chief scientist Jared Kaplan on the company's focus on biomedical research and his view that almost all important scientific discoveries will involve AI.",
+   "rel": {
+    "ai": {
+     "score": 6,
+     "why": "AI lab's plans for science and biomedicine."
+    },
+    "tools": {
+     "score": 3,
+     "why": "AI as a research tool."
+    }
+   }
+  },
+  "9acb63c7cdf7": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Science reports that researchers recovered DNA from a layered stalagmite, which could give a degradation-based clock for estimating the age of ancient genetic material.",
+   "rel": {
+    "tools": {
+     "score": 4,
+     "why": "Possible new dating method for ancient DNA."
+    }
+   }
+  },
+  "f2016b24b961": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "The Scientist reports that editing small protein loops on an enzyme changed its roles in cell signalling, suggesting a new way to tune enzyme function for cancer and other diseases.",
+   "rel": {
+    "pharma": {
+     "score": 3,
+     "why": "Early mechanism for regulating enzyme activity."
+    }
+   }
+  },
+  "8325cbf534e8": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "A preclinical study reported by GEN found Parkinson's disease may alter around 1,000 proteins involved in neuron firing in the cortex, linking these changes to early cognitive decline and pointing to possible drug targets.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Possible targets for cognitive symptoms in Parkinson's."
+    }
+   }
+  },
+  "b95f0c82877b": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "University of Michigan researchers report that intermittent fasting reversed diabetes in mice even on a high-fat diet, by giving stressed pancreatic cells time to recover. Mouse study only.",
+   "rel": {
+    "healthcare": {
+     "score": 3,
+     "why": "Diet research in an animal model."
+    }
+   }
+  },
+  "4ab8ae2f3e91": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Researchers show an acidic, glycerol-rich side stream from biodiesel production can feed an archaeon that thrives in heat and acid, used as a cell factory to turn low-value waste into products. Not yet peer-reviewed.",
+   "rel": {
+    "industrial": {
+     "score": 7,
+     "why": "Uses biodiesel waste glycerol as feedstock."
+    },
+    "fermentation": {
+     "score": 5,
+     "why": "Extremophile host for harsh feedstocks."
+    },
+    "synbio": {
+     "score": 5,
+     "why": "Archaeal cell factory engineering."
+    }
+   }
+  },
+  "f3506807cd76": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "A study maps how different dissolved metal ions slow the growth of Acidithiobacillus ferrooxidans, a microbe used in biomining, and links tolerance to the ions' chemical properties. Not yet peer-reviewed.",
+   "rel": {
+    "industrial": {
+     "score": 5,
+     "why": "Microbe used to extract metals from ore."
+    }
+   }
+  },
+  "e4986fe8eff4": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "A preprint finds that next-token DNA language models produce bacterial sequences with the right composition but miss the regulatory grammar of upstream regions, so they are not yet reliable for designing regulatory DNA. Not yet peer-reviewed.",
+   "rel": {
+    "synbio": {
+     "score": 6,
+     "why": "Limits of generative models for designing regulatory DNA."
+    },
+    "ai": {
+     "score": 6,
+     "why": "Benchmark of DNA language models."
+    }
+   }
+  },
+  "7ec21ab91eb3": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Researchers built synthetic 3' untranslated regions from natural mRNA motifs that raise protein output in mammalian cells, a new part for tuning expression. Not yet peer-reviewed.",
+   "rel": {
+    "synbio": {
+     "score": 6,
+     "why": "New engineered parts for gene expression."
+    },
+    "bioprocessing": {
+     "score": 5,
+     "why": "Could raise yields in mammalian cell production."
+    },
+    "cellgene": {
+     "score": 4,
+     "why": "Relevant to mRNA medicine design."
+    }
+   }
+  },
+  "235760bef9e4": {
+   "cat": "policy",
+   "imp": 6,
+   "summary": "CIDRAP news roundup. Gavi approved a further 50 million dollars for Ebola vaccine access in DR Congo if needed, plus 10 million for diagnostics. A UK Health Security Agency preprint estimates this season's flu vaccine effectiveness against hospital admission at 44-47% in children and 23-25% in people over 65. Los Angeles County issued a public advisory after bird flu was found at a poultry market and in a backyard flock; no human cases.",
+   "rel": {
+    "biosecurity": {
+     "score": 7,
+     "why": "Public health response to Ebola and bird flu."
+    },
+    "healthcare": {
+     "score": 6,
+     "why": "Flu vaccine performance this season."
+    }
+   }
+  },
+  "c392dbce4376": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Researchers engineered a general-purpose biosensor that detects medium-chain oleochemicals, used in lubricants, fuels and cosmetics, to speed up screening of microbial strains that make them with the right chain length. Not yet peer-reviewed.",
+   "rel": {
+    "synbio": {
+     "score": 7,
+     "why": "Biosensor for high-throughput strain engineering."
+    },
+    "industrial": {
+     "score": 6,
+     "why": "Bio-based routes to oleochemicals."
+    }
+   }
+  },
+  "313cc1ed956b": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "A proteome-wide analysis identifies sequence and structural features of mature proteins that predict how well bacteria secrete them, useful for producing industrial enzymes. Not yet peer-reviewed.",
+   "rel": {
+    "industrial": {
+     "score": 5,
+     "why": "Better secretion of industrial enzymes."
+    },
+    "bioprocessing": {
+     "score": 4,
+     "why": "Protein production yield."
+    }
+   }
+  },
+  "8d8f96ef5adb": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Researchers designed short RNA hexamer motifs that recruit the cell's own RNA-binding proteins to carry oligonucleotide drugs into the nucleus, improving delivery to nuclear RNA targets. Not yet peer-reviewed.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Delivery problem for oligonucleotide medicines."
+    },
+    "cellgene": {
+     "score": 5,
+     "why": "RNA-targeting therapeutics."
+    }
+   }
+  },
+  "57c373916003": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "A human bone marrow assembloid that combines stromal, vascular and matrix parts keeps blood stem and progenitor cells alive in a dynamic niche, giving a better lab model. Not yet peer-reviewed.",
+   "rel": {
+    "tools": {
+     "score": 5,
+     "why": "Organoid model of the bone marrow niche."
+    },
+    "cellgene": {
+     "score": 3,
+     "why": "Model for blood stem cell research."
+    }
+   }
+  },
+  "82512e37a0b1": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "QuickClade is a new tool for fast taxonomic classification of contigs and genome assemblies across all domains of life. Not yet peer-reviewed.",
+   "rel": {
+    "tools": {
+     "score": 4,
+     "why": "Metagenomics software."
+    }
+   }
+  },
+  "462ff4f10c4f": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A citizen-science study of sourdough starters finds both environment and human handling shape which microbes live in them and how the community works. Not yet peer-reviewed.",
+   "rel": {
+    "fermentation": {
+     "score": 4,
+     "why": "Microbial ecology of a food fermentation."
+    },
+    "agrifood": {
+     "score": 3,
+     "why": "Food microbiome."
+    }
+   }
+  },
+  "457a0549953a": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A screen of 670 pollutants shows bacteria living with marine microalgae change how resilient the algae are to chemical contamination. Not yet peer-reviewed.",
+   "rel": {
+    "industrial": {
+     "score": 3,
+     "why": "Relevant to algae cultivation and ocean health."
+    }
+   }
+  },
+  "3a54d562b1e0": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Cats and dogs have distinct gut microbiomes and culturable bacteria, the study finds, which challenges giving them the same probiotics. Not yet peer-reviewed.",
+   "rel": {
+    "agrifood": {
+     "score": 3,
+     "why": "Pet probiotics and nutrition."
+    }
+   }
+  },
+  "c77fae100f2e": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A normative model of brain shape detects anomalies in brain MRI scans without labelled training data. Not yet peer-reviewed.",
+   "rel": {
+    "ai": {
+     "score": 4,
+     "why": "Unsupervised AI for medical imaging."
+    }
+   }
+  },
+  "b659e45f3e88": {
+   "drop": true
   }
  },
  "extra": [
@@ -49271,6 +49579,48 @@
     "healthcare": {
      "score": 3,
      "why": "Could lower diabetes device costs in India."
+    }
+   }
+  },
+  {
+   "id": "2026-12-10-agrifood-signals-netafim-entobel",
+   "title": "AgriFood Signals: Entobel, AgXeed, Azaneo raise funds, Syngenta workforce reductions, Netafim acquired",
+   "url": "https://agfundernews.com/agrifood-signals-entobel-agxeed-azaneo-raise-funds-syngenta-workforce-reductions-netafim-acquired",
+   "source": "AgFunderNews",
+   "kind": "news",
+   "published": "2026-12-10T12:00:00Z",
+   "cat": "deals",
+   "imp": 5,
+   "summary": "AgFunderNews' weekly roundup reports that MatHolding signed a deal for 70% of drip-irrigation company Netafim at a $1.2 billion valuation. Vietnam-based insect protein maker Entobel got $25 million from Mekong Capital, and AgXeed raised $22.6 million to scale its autonomous farm robots, with more than 100 machines now in commercial use. Syngenta also announced workforce reductions, without figures.",
+   "rel": {
+    "agrifood": {
+     "score": 7,
+     "why": "Large agtech deal plus insect protein and farm robotics funding."
+    },
+    "investment": {
+     "score": 5,
+     "why": "Agrifood deal and funding activity."
+    }
+   }
+  },
+  {
+   "id": "2026-12-11-singapore-nuh-tap-healthtech",
+   "title": "Singapore introduces single gateway to test and validate health technologies in real-world healthcare settings",
+   "url": "https://www.biospectrumasia.com/news/30/28784/singapore-introduces-single-gateway-to-test-and-validate-health-technologies-in-real-world-healthcare-settings.html",
+   "source": "BioSpectrum Asia",
+   "kind": "news",
+   "published": "2026-12-11T06:00:00Z",
+   "cat": "policy",
+   "imp": 3,
+   "summary": "Singapore's National University Hospital launched a Technology Assessment and Adoption Platform, run by its Kent Ridge Office of Innovation, as a single route for health-tech developers to test products in its clinical settings. Submissions get safety and feasibility reviews, with a target of 16 weeks or less from submission to pilot.",
+   "rel": {
+    "meddevices": {
+     "score": 4,
+     "why": "Faster real-world pilots for health technology in Singapore."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Hospital adoption of new technology."
     }
    }
   }
