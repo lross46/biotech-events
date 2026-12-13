@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:41:38.098Z",
+ "updated": "2026-12-13T13:40:41.423Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
   "date": "2026-12-13T06:41:38.098Z",
@@ -12,7 +12,7 @@
      "0a87087a0588",
      "ada059350d49",
      "4e38bfca67fc",
-     "b384e51a46f5",
+     "87edda948b3a",
      "c045eb1570b5"
     ]
    },
@@ -47688,15 +47688,7 @@
    }
   },
   "ff77e46cd417": {
-   "cat": "clinical",
-   "imp": 6,
-   "summary": "BeOne Medicines presented details at ASH of the phase 3 MANGROVE trial, in which Brukinsa (zanubrutinib) plus rituximab beat bendamustine-rituximab chemotherapy on progression-free survival in first-line mantle cell lymphoma patients not eligible for a transplant. Endpoints reports the company is preparing for another potential approval in this group.",
-   "rel": {
-    "pharma": {
-     "score": 6,
-     "why": "Moves a leading BTK inhibitor into chemo-free first-line mantle cell lymphoma."
-    }
-   }
+   "dup": "94eb5a052123"
   },
   "0a87087a0588": {
    "cat": "clinical",
@@ -47713,19 +47705,7 @@
    "dup": "0a87087a0588"
   },
   "b384e51a46f5": {
-   "cat": "clinical",
-   "imp": 6,
-   "summary": "A phase 3 trial in NEJM (SCD-CARRE, 173 high-risk adults with sickle cell disease in the US, France and Brazil) found that monthly red blood cell exchange for a year cut unplanned sickle-related hospital visits and deaths by 34% versus standard care. Most patients had pulmonary hypertension or kidney disease. Heart and lung measures, fatigue and pain improved, but more patients developed antibodies to donor blood (10 vs 3), and the trial was too small to show a survival benefit, GEN reports.",
-   "rel": {
-    "healthcare": {
-     "score": 7,
-     "why": "Evidence for a widely available therapy in high-risk sickle cell adults."
-    },
-    "pharma": {
-     "score": 3,
-     "why": "Sets a stronger standard-care comparator for new sickle cell drugs."
-    }
-   }
+   "dup": "87edda948b3a"
   },
   "ada059350d49": {
    "cat": "clinical",
@@ -47814,6 +47794,475 @@
     "ai": {
      "score": 3,
      "why": "AI tools moving into breast cancer care."
+    }
+   }
+  },
+  "ae3e22bd8256": {
+   "dup": "93e68ed44580"
+  },
+  "da5cd349eb80": {
+   "dup": "fae6cd8c1734"
+  },
+  "e06135da6e85": {
+   "drop": true
+  },
+  "60bcc32f4626": {
+   "dup": "c4c1adbbbc71"
+  },
+  "56a51dfbe7b8": {
+   "drop": true
+  },
+  "f602bbb16061": {
+   "dup": "1b486e93dc59"
+  },
+  "34a98ac6881a": {
+   "drop": true
+  },
+  "1e895be09f72": {
+   "dup": "fae6cd8c1734"
+  },
+  "ebe691dc1f26": {
+   "dup": "59f6eda36f25"
+  },
+  "f527076d3597": {
+   "drop": true
+  },
+  "a7622de8692b": {
+   "drop": true
+  },
+  "27c429527603": {
+   "drop": true
+  },
+  "c7eee275596e": {
+   "drop": true
+  },
+  "b785589443b6": {
+   "drop": true
+  },
+  "a0f3a47472ba": {
+   "dup": "402ac0caab07"
+  },
+  "49f2d45f0e6c": {
+   "dup": "5c3fb7801ebf"
+  },
+  "43d9a2661a79": {
+   "dup": "b0a1d71d3b4d"
+  },
+  "41b5248342af": {
+   "dup": "57d2f91438dc"
+  },
+  "158c7e303459": {
+   "drop": true
+  },
+  "290a087c9f1a": {
+   "drop": true
+  },
+  "e78f1329c225": {
+   "drop": true
+  },
+  "b0a1d71d3b4d": {
+   "cat": "clinical",
+   "imp": 5,
+   "summary": "STAT's opening report from the ASH meeting says Beam's base-edited sickle cell therapy drew the most excitement, while multiple myeloma sessions debated whether some patients can now be considered cured with newer combinations and cell therapies. The piece also touches on BeOne in lymphoma and Gilead's myeloma work. Details beyond the summary are paywalled.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Snapshot of the main themes in blood cancer and sickle cell at ASH."
+    },
+    "cellgene": {
+     "score": 5,
+     "why": "Base editing and CAR-T among the meeting highlights."
+    }
+   }
+  },
+  "009762c48848": {
+   "cat": "clinical",
+   "imp": 6,
+   "summary": "A Fred Hutch trial presented at ASH found that stem cell transplant patients who took fecal microbiota capsules three times a day for a week were roughly half as likely as placebo patients to develop severe graft-versus-host disease, STAT reports. An outside expert said the result needs confirming in larger trials. No company product is named; further details are paywalled.",
+   "rel": {
+    "healthcare": {
+     "score": 6,
+     "why": "Possible low-cost way to prevent a major transplant complication."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Supports microbiome therapeutics in transplant care."
+    }
+   }
+  },
+  "1e897f298d19": {
+   "cat": "other",
+   "imp": 5,
+   "summary": "Elsevier's Biomedicine & Pharmacotherapy has retracted 136 papers this year after an integrity audit found image manipulation, fake references and suspicious authorship changes, The Scientist reports. The journal had previously been targeted by paper mills. It is one of the larger single-journal clean-ups in biomedicine.",
+   "rel": {
+    "tools": {
+     "score": 3,
+     "why": "Research integrity affects the evidence base for preclinical work."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Many retracted papers were pharmacology studies cited in drug research."
+    }
+   }
+  },
+  "14608a119159": {
+   "cat": "policy",
+   "imp": 5,
+   "summary": "An NEJM Perspective looks at why Australia has become a fast, popular place to start early-phase clinical trials, with notification rather than approval schemes and tax incentives, and draws lessons for US regulatory reform as US first-in-human studies move abroad.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Bears on where biotechs run first-in-human trials."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Trial regulation and access."
+    }
+   }
+  },
+  "ff20c310a8ef": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "An NEJM Perspective argues that new Medicaid work requirements create a catch-22 for people with cancer, who may be too sick to work yet lose the coverage they need for treatment.",
+   "rel": {
+    "healthcare": {
+     "score": 5,
+     "why": "US coverage policy affecting cancer patients' access to care."
+    }
+   }
+  },
+  "a3ba066ecd0e": {
+   "cat": "policy",
+   "imp": 3,
+   "summary": "An NEJM Perspective argues that care for fatty liver disease (MASLD) has outgrown hepatology, with new drugs and huge patient numbers pushing primary care and other specialties to take on more of it.",
+   "rel": {
+    "healthcare": {
+     "score": 4,
+     "why": "How care for a very common liver disease is organised."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Context for the growing MASH drug market."
+    }
+   }
+  },
+  "87edda948b3a": {
+   "cat": "clinical",
+   "imp": 6,
+   "summary": "The phase 3 SCD-CARRE trial, published in NEJM, enrolled 173 high-risk adults with sickle cell disease in the US, France and Brazil and found that monthly red blood cell exchange for a year cut unplanned sickle-related hospital visits and deaths by 34% versus standard care. Most patients had pulmonary hypertension or kidney disease. Heart and lung measures, fatigue and pain improved, but more patients developed antibodies to donor blood (10 vs 3), and the trial was too small to show a survival benefit.",
+   "rel": {
+    "healthcare": {
+     "score": 7,
+     "why": "Evidence for a widely available therapy in high-risk sickle cell adults."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Sets a stronger standard-care comparator for new sickle cell drugs."
+    }
+   }
+  },
+  "94eb5a052123": {
+   "cat": "clinical",
+   "imp": 6,
+   "summary": "NEJM published the phase 3 MANGROVE trial, in which BeOne's Brukinsa (zanubrutinib) plus rituximab beat bendamustine-rituximab chemotherapy on progression-free survival in previously untreated mantle cell lymphoma patients not eligible for a transplant. The data were also presented at ASH, and BeOne is preparing for another potential approval in this group.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Moves a leading BTK inhibitor into chemo-free first-line mantle cell lymphoma."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Possible chemotherapy-free standard for older patients."
+    }
+   }
+  },
+  "76622442d72c": {
+   "cat": "clinical",
+   "imp": 6,
+   "summary": "NEJM published results for anitocabtagene autoleucel (anito-cel), Kite and Arcellx's BCMA-targeted CAR-T therapy, in relapsed or refractory multiple myeloma. The abstract was not accessible; an earlier NEJM phase 1 report showed all 38 patients responded, nearly 80% completely, with few serious neurological side effects.",
+   "rel": {
+    "cellgene": {
+     "score": 7,
+     "why": "Peer-reviewed data for a likely next BCMA CAR-T."
+    },
+    "pharma": {
+     "score": 6,
+     "why": "Competition in the myeloma cell therapy market."
+    }
+   }
+  },
+  "e03f97c03d78": {
+   "cat": "clinical",
+   "imp": 4,
+   "summary": "Pierre Fabre says updated phase 3 ALLELE data at ASH for tabelecleucel, its off-the-shelf T-cell therapy for Epstein-Barr virus-positive post-transplant lymphoproliferative disease, were consistent with earlier efficacy and safety, with median overall survival not yet reached. The therapy is for patients after stem cell or organ transplants whose first treatment failed.",
+   "rel": {
+    "cellgene": {
+     "score": 5,
+     "why": "Allogeneic T-cell therapy for a rare transplant complication."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Supports a pending US filing for a rare-disease therapy."
+    }
+   }
+  },
+  "5d560cc7a67f": {
+   "cat": "clinical",
+   "imp": 3,
+   "summary": "Recordati Rare Diseases says it presented at ASH the first validated patient-reported symptom scale for idiopathic multicentric Castleman disease, plus a poster on blood biomarkers that may help tell the disease apart from similar inflammatory conditions.",
+   "rel": {
+    "pharma": {
+     "score": 3,
+     "why": "Rare-disease research tools from a company active in Castleman disease."
+    },
+    "diagnostics": {
+     "score": 3,
+     "why": "Candidate blood biomarkers for diagnosis."
+    }
+   }
+  },
+  "77e8ef2345df": {
+   "cat": "clinical",
+   "imp": 5,
+   "summary": "Ichnos Glenmark Innovation says updated phase 1 TRIgnite-1 data at ASH for ISB 2001 (ABBV-2001), its CD38xBCMAxCD3 trispecific T-cell engager partnered with AbbVie, showed overall response rates from 83% upward in heavily pretreated relapsed or refractory multiple myeloma. It is the first trispecific to hit both CD38 and BCMA.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Adds to the trispecific race in myeloma alongside J&J's ramantamig."
+    }
+   }
+  },
+  "4ab73114023f": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Researchers report that a long-overlooked ovarian structure helps form the support cells that protect and nurture developing eggs, ScienceDaily reports. The finding adds a previously unknown step to female reproductive biology with possible relevance to infertility and ovarian cancer.",
+   "rel": {
+    "healthcare": {
+     "score": 3,
+     "why": "Basic biology relevant to fertility research."
+    }
+   }
+  },
+  "f65e2f9c6d5c": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A preprint reports that exosomes from embryonic endothelial progenitor cells improved blood flow in a mouse model of hindlimb ischemia, a model of the limb-threatening stage of peripheral artery disease. Not yet peer-reviewed.",
+   "rel": {
+    "pharma": {
+     "score": 3,
+     "why": "Early cell-free regenerative approach for peripheral artery disease."
+    }
+   }
+  },
+  "b2e3da61231d": {
+   "cat": "science",
+   "imp": 2,
+   "summary": "A computational modelling preprint shows that different ex vivo mechanical testing setups load different parts of the artery wall, which helps explain conflicting arterial stiffness results between labs. Not yet peer-reviewed.",
+   "rel": {
+    "tools": {
+     "score": 3,
+     "why": "Guidance on comparing vascular biomechanics test methods."
+    }
+   }
+  },
+  "d3e6a5ab50f5": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A preprint describes a fully automated two-stage deep-learning pipeline that outlines the mouse left ventricle in 4D ultrasound, replacing a slow manual step in cardiac studies of dystrophic mice. Not yet peer-reviewed.",
+   "rel": {
+    "ai": {
+     "score": 4,
+     "why": "Deep learning automating preclinical imaging analysis."
+    },
+    "tools": {
+     "score": 4,
+     "why": "Speeds up longitudinal heart function studies in mice."
+    }
+   }
+  },
+  "d82fd4932d2a": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A preprint trains a deep-learning model on experimental data to correct the distortion the skull causes in transcranial ultrasound localization microscopy, improving imaging of small brain blood vessels. Not yet peer-reviewed.",
+   "rel": {
+    "meddevices": {
+     "score": 4,
+     "why": "Improves a non-invasive brain microvascular imaging method."
+    },
+    "ai": {
+     "score": 3,
+     "why": "Deep learning for ultrasound image correction."
+    }
+   }
+  },
+  "661df13cad5e": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A preprint gives an optimised protocol for making neuromesodermal progenitors from human pluripotent stem cells that match specific body regions along the spine and can form spinal cord, mesoderm and neural crest. Not yet peer-reviewed.",
+   "rel": {
+    "tools": {
+     "score": 3,
+     "why": "Stem cell protocol for spinal cord and muscle research."
+    },
+    "cellgene": {
+     "score": 3,
+     "why": "Possible source cells for regenerative therapies."
+    }
+   }
+  },
+  "85805c274dac": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A preprint shows that ordinary microbiology growth media can be used to make bacterial cellulose with different properties, widening options for this biodegradable hydrogel in living materials and medical uses. Not yet peer-reviewed.",
+   "rel": {
+    "industrial": {
+     "score": 4,
+     "why": "Cheaper routes to tunable bacterial cellulose materials."
+    },
+    "fermentation": {
+     "score": 3,
+     "why": "Microbial production of a biomaterial."
+    }
+   }
+  },
+  "ad197e9f2639": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A preprint combines label-free time-lapse holotomography with deep learning to track individual nuclei in colorectal cancer organoids, showing drug responses in nuclear volume that overall organoid growth can hide. Not yet peer-reviewed.",
+   "rel": {
+    "tools": {
+     "score": 4,
+     "why": "Label-free imaging readout for organoid drug screens."
+    },
+    "ai": {
+     "score": 3,
+     "why": "Deep-learning segmentation without labels."
+    }
+   }
+  },
+  "944b72e31c70": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A preprint compares antibody-targeted and cancer cell membrane-coated nanoparticles for delivering doxorubicin to triple-negative breast cancer in models, testing which carrier better reaches tumours and limits off-target toxicity. Not yet peer-reviewed.",
+   "rel": {
+    "pharma": {
+     "score": 3,
+     "why": "Head-to-head data on two drug delivery strategies."
+    }
+   }
+  },
+  "ba37feae9e40": {
+   "cat": "science",
+   "imp": 2,
+   "summary": "A preprint shows that the unit chosen for explaining AI models of physiological signals, such as windows or tokens, strongly changes how faithful the explanation is, and argues this choice should always be reported. Not yet peer-reviewed.",
+   "rel": {
+    "ai": {
+     "score": 4,
+     "why": "Method guidance for explainable AI on medical waveforms."
+    }
+   }
+  },
+  "a8a3fa6fac17": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A preprint describes FloV-SA1, a giant virus isolated from the open sea that carries an unusually large set of metabolic genes, extending what a single virus is known to encode. Not yet peer-reviewed.",
+   "rel": {
+    "synbio": {
+     "score": 3,
+     "why": "New source of metabolic genes from a marine giant virus."
+    }
+   }
+  },
+  "8bb11fb8c8ed": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A preprint finds that a working UFMylation system in the cell is needed for quality control and stability of the dengue virus NS1 protein while it is made, pointing to a host pathway the virus relies on. Not yet peer-reviewed.",
+   "rel": {
+    "pharma": {
+     "score": 3,
+     "why": "Possible host target for dengue antivirals."
+    }
+   }
+  },
+  "c603161b32e5": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "A preprint introduces liquid-flow laser capture microdissection, which collects cut tissue regions in a liquid stream instead of relying on gravity, enabling deeper proteomic analysis of archived tissue samples. Not yet peer-reviewed.",
+   "rel": {
+    "tools": {
+     "score": 6,
+     "why": "Improves spatial proteomics from archival pathology samples."
+    }
+   }
+  },
+  "ed7c5ad0058b": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A preprint presents HighBot, a camera-guided automated platform that runs and monitors disulfide cyclization of peptides, aimed at speeding up cyclic peptide drug discovery. Not yet peer-reviewed.",
+   "rel": {
+    "tools": {
+     "score": 4,
+     "why": "Lab automation for peptide chemistry."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Supports cyclic peptide drug discovery."
+    }
+   }
+  },
+  "399d39b4d3d1": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "A preprint presents AgenticCRE, a conversational multi-agent AI system that combines published biology, sequence-to-function models and computational tools to design cell-type-specific gene regulatory elements. Not yet peer-reviewed.",
+   "rel": {
+    "synbio": {
+     "score": 5,
+     "why": "AI agents for designing regulatory DNA."
+    },
+    "ai": {
+     "score": 5,
+     "why": "Agentic AI applied to sequence design."
+    },
+    "cellgene": {
+     "score": 3,
+     "why": "Cell-specific promoters matter for gene therapy."
+    }
+   }
+  },
+  "aea259bb8ad1": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "A mouse preprint finds that diabetes weakens the gut's resistance to colonisation by Klebsiella pneumoniae, and that GLP-1 receptor agonist treatment restores it. Not yet peer-reviewed.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Possible infection-related benefit of GLP-1 drugs."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Links diabetes to hospital-pathogen risk."
+    }
+   }
+  },
+  "f18dc9cc3ead": {
+   "cat": "science",
+   "imp": 2,
+   "summary": "A preprint combines cultivation, comparative genomics and metagenomics to show sulfur oxidation and incomplete denitrification in bacteria of the genus Stappia, found in natural and engineered environments. Not yet peer-reviewed.",
+   "rel": {
+    "industrial": {
+     "score": 3,
+     "why": "Microbial metabolism relevant to wastewater and nutrient cycling."
+    }
+   }
+  },
+  "ced0c04acb23": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A preprint tests a library of coumarin-based and related compounds against wound-infecting microbes including Staphylococcus aureus, Pseudomonas aeruginosa and Candida albicans, with lab, computer and animal testing. Not yet peer-reviewed.",
+   "rel": {
+    "pharma": {
+     "score": 3,
+     "why": "Early antimicrobial candidates for chronic wounds."
     }
    }
   }
