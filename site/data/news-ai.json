@@ -1,86 +1,82 @@
 {
- "updated": "2026-12-12T06:43:24.586Z",
+ "updated": "2026-12-13T06:41:38.098Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
-  "date": "2026-12-12T06:43:24.586Z",
+  "date": "2026-12-13T06:41:38.098Z",
   "points": [
    {
     "sec": "results",
-    "text": "A quiet day for trial readouts. Bavarian Nordic said a pivotal study met its goal, showing its mpox and smallpox vaccine made in a continuous quail cell line works as well as the approved egg-cell version, a manufacturing switch it plans to file with the FDA in 2028. HLB Innovation's US unit Verismo reported four responses in five evaluable lymphoma patients for its KIR-CAR-T ahead of ASH, and NIH will test semaglutide in long Covid. Lexicon is now aiming sotagliflozin at a heart muscle disorder, and Seoul National University Hospital reported a technique that spared nearly 80% of early breast cancer patients lymph node surgery.",
+    "text": "ASH dominated the weekend with blood cancer and sickle cell data. J&J's Tecvayli plus Talvey cut the risk of myeloma progression or death by 89% in phase 3 MonumenTAL-6, and its first trispecific, ramantamig, gave a 100% response rate in 21 newly diagnosed patients. AbbVie and Genmab's Epkinly plus lenalidomide cut lymphoma progression by 60% against chemotherapy, though infection deaths were higher. Beam said its base-edited risto-cel ended severe pain crises in sickle cell disease ahead of an FDA filing this month, and an NEJM trial found monthly blood exchange cut sickle cell hospital visits and deaths by a third. BeOne's Brukinsa, Legend's Carvykti, Lilly's type II JAK2 pill and City Therapeutics' twice-yearly RNAi Factor XI drug also reported.",
     "ids": [
-     "60d171462941",
-     "50391cb6880c",
-     "25e9eaa4f2c0",
-     "0e26717a84df",
-     "e55801c8fdb2"
+     "bdbea8bffd24",
+     "0a87087a0588",
+     "ada059350d49",
+     "4e38bfca67fc",
+     "b384e51a46f5",
+     "c045eb1570b5"
     ]
    },
    {
     "sec": "science",
-    "text": "Nature Medicine published a multiomic analysis of more than 3,000 monarchE patients on who benefits from adjuvant abemaciclib in early breast cancer, and a multi-country study of cheap near-patient blood tests to predict tuberculosis in exposed contacts. The Scientist reported that inflammatory neutrophils link age-related blood stem cell mutations to cancer and heart risk. On the industrial side, preprints showed an extremophile archaeon turning biodiesel waste glycerol into products, a biosensor for screening microbes that make oleochemicals, and synthetic 3' UTRs that boost protein output in mammalian cells, while another found DNA language models still miss bacterial regulatory grammar.",
+    "text": "Nature Medicine published a multiomic analysis of more than 3,000 monarchE patients on who benefits from adjuvant abemaciclib, and a multi-country study of cheap near-patient blood tests to predict tuberculosis. The Scientist reported that inflammatory neutrophils link age-related blood stem cell mutations to cancer and heart risk, and a UC San Diego mouse study showed a nitric oxide-releasing compound rebuilding ageing bone. On the industrial side, preprints showed an extremophile archaeon turning biodiesel waste glycerol into products and synthetic 3' UTRs that boost protein output in mammalian cells, while another found DNA language models still miss bacterial regulatory grammar.",
     "ids": [
      "dc204406b829",
      "cc338cafe3ce",
      "b1557633a0d2",
      "4ab8ae2f3e91",
-     "c392dbce4376",
-     "e4986fe8eff4"
+     "b64be644ce41"
     ]
    },
    {
     "sec": "approvals",
-    "text": "The FDA approved Lilly's Foundayo (orforglipron) for type 2 diabetes, the oral GLP-1 having beaten Novo's Rybelsus head to head, and J&J won earlier-line US approvals for its myeloma bispecifics Talvey and Tecvayli. Saol's Kindosys became the first drug for pyruvate dehydrogenase complex deficiency, while Vanda got a rejection for imsidolimab over third-party manufacturing problems and Corcept's relacorilant review was pushed back 90 days. In Europe, the CHMP recommended 10 medicines, including sonrotoclax, Merck's oral PCSK9 drug enlicitide, an mRNA flu vaccine and Yorlivi for primary sclerosing cholangitis, but rejected Merck KGaA's pimicotinib. Vivici won Canadian approval for its precision-fermented whey protein, and Stryker got US clearance for a peripheral lithotripsy catheter.",
+    "text": "The FDA approved Lilly's Foundayo (orforglipron) for type 2 diabetes, the oral GLP-1 having beaten Novo's Rybelsus head to head, and J&J won earlier-line US approvals for its myeloma bispecifics Talvey and Tecvayli. Saol's Kindosys became the first drug for pyruvate dehydrogenase complex deficiency, while Vanda got a rejection over third-party manufacturing problems and Corcept's relacorilant review was pushed back 90 days. In Europe, the CHMP recommended 10 medicines, including sonrotoclax, Merck's oral PCSK9 drug enlicitide and an mRNA flu vaccine, but rejected Merck KGaA's pimicotinib. Vivici won Canadian approval for its precision-fermented whey protein, and Stryker got US clearance for a lithotripsy catheter.",
     "ids": [
      "ff00e5e124e0",
      "865aae64c2cd",
-     "264d9c20281c",
-     "a81b7c9729ac",
      "5c7940d76a2c",
+     "264d9c20281c",
      "f190188fa518"
     ]
    },
    {
     "sec": "policy",
-    "text": "US pressure on drug prices is spreading through Europe, with the UK weighing a rebate overhaul in return for industry investment and Switzerland considering reform. AI device regulation moved on both sides of the Atlantic: the MHRA opened consultation on change control plans for AI and software devices, and the FDA's tech chief said generative AI devices may get more postmarket monitoring. South Korea set out plans to bring cultivated meat to market after a seven-year research programme, US guidelines shifted heart disease prevention to cover the whole lifespan, and the EMA's board adopted a 657 million euro budget as the new EU pharma law takes effect.",
+    "text": "US pressure on drug prices is spreading through Europe, with the UK weighing a rebate overhaul in return for industry investment and Switzerland considering reform. The USDA asked states to ban cultivated meat, calling it a threat to ranchers, while South Korea set out plans to bring it to market. AI device rules moved on both sides of the Atlantic: the MHRA opened a consultation on change control for AI and software devices, and the FDA's tech chief said generative AI devices may face more postmarket monitoring. A Republican lawmaker warned that curbs on Chinese biotech could hurt US patients.",
     "ids": [
      "674bec7f79fc",
+     "cdf579ebd702",
      "ad0ca744535f",
      "f1e268380cf4",
-     "948deef4d40b",
-     "1934e65a9132",
-     "919810d757fb"
+     "948deef4d40b"
     ]
    },
    {
     "sec": "money",
-    "text": "Niroda launched with $195 million to take on Vertex's Journavx with non-opioid pain drugs, and Pinnacle Medicines is going public by reverse merger with Artiva backed by a $190 million placement, adding to a record year for such deals. BioNTech dropped its planned mRNA rights deal with its founders' new company Arife. Innovent licensed an oral version of its psoriasis antibody to Rani in a deal worth up to $1.4 billion, and Priothera raised $90 million for a leukaemia drug Novartis shelved. Outside drugs, Neion Bio raised $25 million for its egg-based protein production platform and MatHolding agreed to buy 70% of irrigation firm Netafim at a $1.2 billion valuation.",
+    "text": "Bristol Myers agreed to buy Halia for $1.8 billion for a blood disease drug, and Kaon raised $265 million for brain-computer interfaces to restore communication. Niroda launched with $195 million to take on Vertex's Journavx, Pinnacle Medicines is going public by reverse merger with Artiva, and Vanda rejected Bausch Health's unsolicited offer. BioNTech dropped its planned mRNA deal with its founders' new company, and Innovent licensed an oral version of its psoriasis antibody to Rani in a deal worth up to $1.4 billion. Outside drugs, Neion Bio raised $25 million for egg-based protein production and Nosh raised funds to scale biomass fermentation. A Goldman Sachs analyst said the biotech rally could run into 2027.",
     "ids": [
+     "fae6cd8c1734",
+     "09ad7e23513b",
      "d340f8766efa",
-     "2ea880126373",
      "a2a3ba300e93",
-     "6646d5d5dac5",
-     "f6b2d6efd48d",
-     "2026-12-10-agrifood-signals-netafim-entobel"
+     "e7551fe45770"
     ]
    },
    {
     "sec": "companies",
-    "text": "Labcorp joined Quest in letting patients link lab results to ChatGPT, and single-cell tools maker Mission Bio is moving into clinical blood cancer diagnostics. Pentasweet is betting about $70 million on scaling up fermented brazzein sweet protein in Lithuania. BioPharma Dive's year-end charts show biotech M&A spending at a seven-year high, and Takeda said early demand for its orexin narcolepsy drug Orzeyful is strong.",
+    "text": "Labcorp joined Quest in letting patients link lab results to ChatGPT, and single-cell tools maker Mission Bio is moving into clinical blood cancer diagnostics. Pentasweet is betting about $70 million on scaling up fermented brazzein sweet protein. BioPharma Dive's year-end charts show biotech M&A spending at a seven-year high, while Neumora, Aligos, Alumis and Voyager cut staff or programmes.",
     "ids": [
      "20852f0c8083",
      "db463721e6a8",
      "e2892bdb1f0a",
      "e2329afe0559",
-     "6732847e9630"
+     "1d1db1aee463"
     ]
    },
    {
     "sec": "biodef",
-    "text": "Gavi approved another 50 million dollars for Ebola vaccine access in DR Congo, a UK estimate put this season's flu vaccine at 44-47% effective against hospital admission in children but about a quarter in over-65s, and Los Angeles County issued a bird flu advisory with no human cases. The EU named three new public health reference laboratories, and Science questioned the long-cited death toll of the 1977 Russian flu.",
+    "text": "Gavi approved another $50 million for Ebola vaccine access in DR Congo, a UK estimate put this season's flu vaccine at 44-47% effective against hospital admission in children but about a quarter in over-65s, and Los Angeles County issued a bird flu advisory with no human cases. The EU named three new public health reference laboratories. Quiet over the weekend otherwise.",
     "ids": [
      "235760bef9e4",
-     "aa30197edb82",
-     "5c3fb7801ebf"
+     "aa30197edb82"
     ]
    }
   ]
@@ -44536,129 +44532,6 @@
     }
    }
   },
-  "a7622de8692b": {
-   "drop": true
-  },
-  "ba1e550b212e": {
-   "drop": true
-  },
-  "a7f3a90c346b": {
-   "drop": true
-  },
-  "186e859215a8": {
-   "drop": true
-  },
-  "ba7e2be2f6f1": {
-   "drop": true
-  },
-  "a4d580ad7734": {
-   "drop": true
-  },
-  "b2a313bb86eb": {
-   "drop": true
-  },
-  "da853c6f7b43": {
-   "drop": true
-  },
-  "d167f76088d4": {
-   "drop": true
-  },
-  "be29475ea163": {
-   "drop": true
-  },
-  "9e72c84becfb": {
-   "drop": true
-  },
-  "f1ca63b7ab2f": {
-   "drop": true
-  },
-  "e381beb49f76": {
-   "drop": true
-  },
-  "3a8303d0824f": {
-   "drop": true
-  },
-  "739f1fc402ec": {
-   "drop": true
-  },
-  "be8f0235041b": {
-   "drop": true
-  },
-  "1d4b8ad9850f": {
-   "drop": true
-  },
-  "dc0d38361d6f": {
-   "drop": true
-  },
-  "5b67dd90aaa6": {
-   "drop": true
-  },
-  "19aa0bce3754": {
-   "drop": true
-  },
-  "c8f95eed786d": {
-   "drop": true
-  },
-  "f42957fa87e5": {
-   "drop": true
-  },
-  "b3c090ce78b6": {
-   "drop": true
-  },
-  "3018920af711": {
-   "drop": true
-  },
-  "7f18424c3e25": {
-   "drop": true
-  },
-  "1bc6e2fbaf33": {
-   "drop": true
-  },
-  "dd621600aede": {
-   "drop": true
-  },
-  "0a66fae75419": {
-   "drop": true
-  },
-  "7a4dcf708203": {
-   "drop": true
-  },
-  "dac902a83667": {
-   "drop": true
-  },
-  "aa1ad30bfc2d": {
-   "drop": true
-  },
-  "e85a5432f67f": {
-   "drop": true
-  },
-  "b0d8fb96fea6": {
-   "drop": true
-  },
-  "a7befd3c1e02": {
-   "drop": true
-  },
-  "c465e981633b": {
-   "drop": true
-  },
-  "1d4dea23b03b": {
-   "drop": true
-  },
-  "9e35c59ae288": {
-   "drop": true
-  },
-  "0eadef3db116": {
-   "drop": true
-  },
-  "ebd6e4f1b6db": {
-   "drop": true
-  },
-  "e05715d98d32": {
-   "drop": true
-  },
-  "4cfa620ee75c": {
-   "drop": true
-  },
   "fae6cd8c1734": {
    "cat": "deals",
    "imp": 8,
@@ -44674,15 +44547,6 @@
     }
    }
   },
-  "da5cd349eb80": {
-   "dup": "fae6cd8c1734"
-  },
-  "1e895be09f72": {
-   "dup": "fae6cd8c1734"
-  },
-  "3561a712204b": {
-   "dup": "fae6cd8c1734"
-  },
   "d9b620eea7ce": {
    "cat": "clinical",
    "imp": 6,
@@ -44697,12 +44561,6 @@
      "why": "Voyager pivots to a gene-silencing approach for the same target."
     }
    }
-  },
-  "1168f082e02d": {
-   "dup": "d9b620eea7ce"
-  },
-  "f48ab1db29e4": {
-   "dup": "d9b620eea7ce"
   },
   "865aae64c2cd": {
    "cat": "regulatory",
@@ -44733,9 +44591,6 @@
      "why": "Adds a treatment for ROS1-positive NSCLC patients in the NHS setting."
     }
    }
-  },
-  "79614221d7db": {
-   "dup": "216adec8f28d"
   },
   "b50bbb5d7dd6": {
    "cat": "deals",
@@ -44801,12 +44656,6 @@
     }
    }
   },
-  "a8591f8f5aab": {
-   "dup": "cdf579ebd702"
-  },
-  "8650418be1dc": {
-   "dup": "cdf579ebd702"
-  },
   "6ee98ae50f37": {
    "cat": "deals",
    "imp": 6,
@@ -44852,18 +44701,6 @@
     }
    }
   },
-  "f602bbb16061": {
-   "dup": "1b486e93dc59"
-  },
-  "e78999e8a8df": {
-   "dup": "06900d2759b2"
-  },
-  "ebe691dc1f26": {
-   "dup": "59f6eda36f25"
-  },
-  "37f66ef610f5": {
-   "dup": "43466dd55fdf"
-  },
   "6dc7cde76300": {
    "cat": "clinical",
    "imp": 5,
@@ -44908,9 +44745,6 @@
     }
    }
   },
-  "49f2d45f0e6c": {
-   "dup": "5c3fb7801ebf"
-  },
   "ea114bfbd6a6": {
    "cat": "clinical",
    "imp": 6,
@@ -44944,9 +44778,6 @@
     }
    }
   },
-  "ae3e22bd8256": {
-   "dup": "93e68ed44580"
-  },
   "c3bb075b98e0": {
    "cat": "science",
    "imp": 6,
@@ -44972,9 +44803,6 @@
      "why": "Reveals a neural circuit that could be a cancer drug target."
     }
    }
-  },
-  "a0f3a47472ba": {
-   "dup": "402ac0caab07"
   },
   "b4361f16ec2d": {
    "cat": "science",
@@ -45156,9 +44984,6 @@
     }
    }
   },
-  "4ea126d66fba": {
-   "dup": "f1e268380cf4"
-  },
   "c4c1adbbbc71": {
    "cat": "other",
    "imp": 3,
@@ -45173,9 +44998,6 @@
      "why": "Clinical documentation tools."
     }
    }
-  },
-  "60bcc32f4626": {
-   "dup": "c4c1adbbbc71"
   },
   "584d4dd209f6": {
    "cat": "other",
@@ -45262,9 +45084,6 @@
      "why": "Outlook for 2027 trials and markets."
     }
    }
-  },
-  "121e63354829": {
-   "dup": "46049afad56d"
   },
   "f68fdbdfe6b5": {
    "cat": "other",
@@ -45556,9 +45375,6 @@
      "why": "Targets people at risk before symptoms."
     }
    }
-  },
-  "0d3e27beb445": {
-   "dup": "5a36e3e6fdca"
   },
   "0439b9b288dc": {
    "cat": "deals",
@@ -45993,93 +45809,6 @@
   "6d8e49d7c02d": {
    "drop": true
   },
-  "3c7cb92c7813": {
-   "drop": true
-  },
-  "75ab45102499": {
-   "drop": true
-  },
-  "fde046b63154": {
-   "drop": true
-  },
-  "14f9adbcfca4": {
-   "drop": true
-  },
-  "a1d2a92e1737": {
-   "drop": true
-  },
-  "e812f49e5b6f": {
-   "drop": true
-  },
-  "731916ae7beb": {
-   "drop": true
-  },
-  "e06135da6e85": {
-   "drop": true
-  },
-  "56a51dfbe7b8": {
-   "drop": true
-  },
-  "70512bd85e1a": {
-   "drop": true
-  },
-  "e270611a575f": {
-   "drop": true
-  },
-  "ebe122e7a8f9": {
-   "drop": true
-  },
-  "ca38c8852d55": {
-   "drop": true
-  },
-  "32629a281e65": {
-   "drop": true
-  },
-  "cf0ba1f9ec49": {
-   "drop": true
-  },
-  "50b2d5d962ec": {
-   "drop": true
-  },
-  "34a98ac6881a": {
-   "drop": true
-  },
-  "41b61dbef8c8": {
-   "drop": true
-  },
-  "d8727713cfe1": {
-   "drop": true
-  },
-  "8c217e40e1e3": {
-   "drop": true
-  },
-  "971355525e12": {
-   "drop": true
-  },
-  "e3645ca8bf69": {
-   "drop": true
-  },
-  "0a38ec1cbc0a": {
-   "drop": true
-  },
-  "66259bdd0e39": {
-   "drop": true
-  },
-  "a1cfcc8000fd": {
-   "drop": true
-  },
-  "f527076d3597": {
-   "drop": true
-  },
-  "27c429527603": {
-   "drop": true
-  },
-  "c7eee275596e": {
-   "drop": true
-  },
-  "b785589443b6": {
-   "drop": true
-  },
   "8470f4a15b81": {
    "cat": "science",
    "imp": 6,
@@ -46448,9 +46177,6 @@
     }
    }
   },
-  "9d89e7577b2e": {
-   "dup": "d9b620eea7ce"
-  },
   "5c14022c00a8": {
    "cat": "clinical",
    "imp": 6,
@@ -46465,9 +46191,6 @@
      "why": "Survival benefit in a common cancer setting."
     }
    }
-  },
-  "54bae9d744d7": {
-   "drop": true
   },
   "062cdfaec5d3": {
    "cat": "regulatory",
@@ -46699,12 +46422,6 @@
   "6af1f7a91116": {
    "drop": true
   },
-  "18daa3a48cb9": {
-   "drop": true
-  },
-  "99d50de192ee": {
-   "drop": true
-  },
   "f448747f29a4": {
    "drop": true
   },
@@ -46754,27 +46471,6 @@
    "drop": true
   },
   "b10e56f17167": {
-   "drop": true
-  },
-  "ce64b2d13572": {
-   "drop": true
-  },
-  "6a5aaf665c2a": {
-   "drop": true
-  },
-  "361cdcf38e71": {
-   "drop": true
-  },
-  "340a3ec49e20": {
-   "drop": true
-  },
-  "df48559eed3b": {
-   "drop": true
-  },
-  "3353c6a1e949": {
-   "drop": true
-  },
-  "4d0c162fc639": {
    "drop": true
   },
   "1b15fb327d19": {
@@ -47546,6 +47242,580 @@
   },
   "b659e45f3e88": {
    "drop": true
+  },
+  "26c7d05ba61d": {
+   "drop": true
+  },
+  "fb902873630e": {
+   "drop": true
+  },
+  "21975d19692c": {
+   "dup": "67ca7a08d974"
+  },
+  "c588666f588a": {
+   "drop": true
+  },
+  "f78c4b194613": {
+   "dup": "ea114bfbd6a6"
+  },
+  "d9f68bdbc84b": {
+   "dup": "c3bb075b98e0"
+  },
+  "c9baec36220f": {
+   "dup": "402ac0caab07"
+  },
+  "ed69138b0cb9": {
+   "drop": true
+  },
+  "eed98eba196c": {
+   "drop": true
+  },
+  "de543acdcaf4": {
+   "dup": "c3bb075b98e0"
+  },
+  "ec22c7c3ae1f": {
+   "drop": true
+  },
+  "ad25ab028b3e": {
+   "drop": true
+  },
+  "51fca2e331de": {
+   "dup": "64b88d82b5c4"
+  },
+  "106dae019d33": {
+   "drop": true
+  },
+  "0824280d3925": {
+   "drop": true
+  },
+  "4dae8559de1b": {
+   "dup": "60a0176e32ea"
+  },
+  "8e8170fc59e0": {
+   "drop": true
+  },
+  "3e5d73df6df4": {
+   "drop": true
+  },
+  "68a5d48f9e38": {
+   "drop": true
+  },
+  "08ca6b64d384": {
+   "drop": true
+  },
+  "658616ff9791": {
+   "drop": true
+  },
+  "959b3b6ef9b9": {
+   "drop": true
+  },
+  "ebd8bb790572": {
+   "drop": true
+  },
+  "e67c7d231226": {
+   "drop": true
+  },
+  "76f44347c8f5": {
+   "drop": true
+  },
+  "b8af36bba84c": {
+   "dup": "40d3febf9753"
+  },
+  "f4a01197e0b4": {
+   "drop": true
+  },
+  "63abe1a25f46": {
+   "drop": true
+  },
+  "30ba0bb1ec1a": {
+   "drop": true
+  },
+  "adba9c3674a5": {
+   "drop": true
+  },
+  "25afe933b0e8": {
+   "drop": true
+  },
+  "5d4d69325dfc": {
+   "drop": true
+  },
+  "386c70459af9": {
+   "dup": "2e20b989713e"
+  },
+  "5716cfb6cc6f": {
+   "drop": true
+  },
+  "35c6d2864ff7": {
+   "dup": "2edbbfd9093f"
+  },
+  "de812e39760f": {
+   "dup": "cf3c350cfb69"
+  },
+  "6f38f32c502a": {
+   "drop": true
+  },
+  "ab835a1e484d": {
+   "dup": "60a0176e32ea"
+  },
+  "dbd5e0948d7e": {
+   "drop": true
+  },
+  "6941a928c53f": {
+   "drop": true
+  },
+  "8bc130437db7": {
+   "drop": true
+  },
+  "cdf77d95fb70": {
+   "drop": true
+  },
+  "263a3f3caf04": {
+   "drop": true
+  },
+  "cde845c4d019": {
+   "drop": true
+  },
+  "83c6bede59fe": {
+   "drop": true
+  },
+  "a828fe881e21": {
+   "drop": true
+  },
+  "d233b0560de6": {
+   "drop": true
+  },
+  "41f42e4ffbfc": {
+   "drop": true
+  },
+  "855f248e3fc2": {
+   "drop": true
+  },
+  "779c350a8866": {
+   "drop": true
+  },
+  "0109543f532c": {
+   "dup": "272b24f97dd1"
+  },
+  "7dba0686242a": {
+   "dup": "272b24f97dd1"
+  },
+  "2f23f6626631": {
+   "drop": true
+  },
+  "74b326855663": {
+   "drop": true
+  },
+  "c61da180827a": {
+   "drop": true
+  },
+  "8303cc050d93": {
+   "drop": true
+  },
+  "6992a529be80": {
+   "drop": true
+  },
+  "e9109445cc6e": {
+   "dup": "1c137fb03d08"
+  },
+  "85ab5b945d87": {
+   "drop": true
+  },
+  "de0413ab8d02": {
+   "drop": true
+  },
+  "53fd02e53f20": {
+   "drop": true
+  },
+  "8f28e64cb27c": {
+   "drop": true
+  },
+  "b7b07fb984aa": {
+   "drop": true
+  },
+  "9b5ae76a6699": {
+   "drop": true
+  },
+  "c6418e50c6e6": {
+   "drop": true
+  },
+  "17aa953efd6f": {
+   "drop": true
+  },
+  "6e289bd8f959": {
+   "drop": true
+  },
+  "75c2a5e1591d": {
+   "drop": true
+  },
+  "4a2703eec34a": {
+   "drop": true
+  },
+  "75316831c8f6": {
+   "drop": true
+  },
+  "36e35cf1d138": {
+   "drop": true
+  },
+  "0bdcf3b02322": {
+   "drop": true
+  },
+  "995be0d801cd": {
+   "drop": true
+  },
+  "2203eb06f6d0": {
+   "drop": true
+  },
+  "fc3cef971b97": {
+   "drop": true
+  },
+  "a604237fd63e": {
+   "drop": true
+  },
+  "a453826ae6c3": {
+   "drop": true
+  },
+  "2bb885681679": {
+   "drop": true
+  },
+  "19613e3b1ac6": {
+   "drop": true
+  },
+  "33e57ebc8ddb": {
+   "dup": "57d2f91438dc"
+  },
+  "cee9abefbeb4": {
+   "drop": true
+  },
+  "a0f9ee94494f": {
+   "drop": true
+  },
+  "e117ffb7fc63": {
+   "drop": true
+  },
+  "7d5b5ba4e343": {
+   "drop": true
+  },
+  "00bede295483": {
+   "drop": true
+  },
+  "86e451c690fe": {
+   "drop": true
+  },
+  "fb867d963c3e": {
+   "drop": true
+  },
+  "79a8c3abc1ca": {
+   "drop": true
+  },
+  "86adca26189b": {
+   "drop": true
+  },
+  "b3d2183a283a": {
+   "drop": true
+  },
+  "339486b82bc4": {
+   "drop": true
+  },
+  "b98195a94ebf": {
+   "drop": true
+  },
+  "e6c748e61d83": {
+   "drop": true
+  },
+  "f706c67adfcc": {
+   "drop": true
+  },
+  "01af16abed49": {
+   "drop": true
+  },
+  "e6814c29af02": {
+   "drop": true
+  },
+  "6932ecfcbe5d": {
+   "drop": true
+  },
+  "e20719f09e0e": {
+   "drop": true
+  },
+  "1a27b5205766": {
+   "drop": true
+  },
+  "7aae8bef5c7f": {
+   "drop": true
+  },
+  "da9d6f1ed031": {
+   "drop": true
+  },
+  "19896f903658": {
+   "drop": true
+  },
+  "a211127c7ab3": {
+   "drop": true
+  },
+  "e46864666531": {
+   "drop": true
+  },
+  "65dce8834fee": {
+   "drop": true
+  },
+  "19550b7c7178": {
+   "drop": true
+  },
+  "62cad9daf74d": {
+   "drop": true
+  },
+  "e910fbabe5fe": {
+   "drop": true
+  },
+  "ea35fa7a8875": {
+   "drop": true
+  },
+  "eea154332fbd": {
+   "drop": true
+  },
+  "eea168cfe74d": {
+   "drop": true
+  },
+  "c5d17f34c980": {
+   "dup": "204fb832dfac"
+  },
+  "3ca14a80cabe": {
+   "drop": true
+  },
+  "ad88135028b5": {
+   "dup": "d1701179da91"
+  },
+  "3e3f17f5d4ee": {
+   "cat": "clinical",
+   "imp": 4,
+   "summary": "Disc Medicine presented updated phase 2 RALLY-MF data at ASH for selcodebart, its anti-hemojuvelin antibody that frees up iron for red blood cell production, in anaemia of myelofibrosis. The company says the drug produced robust haemoglobin responses across patient subgroups. The update follows Disc's FDA-agreed plan for two placebo-controlled phase 3 trials starting by mid-2027.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Supports a new mechanism for anaemia in myelofibrosis heading into phase 3."
+    }
+   }
+  },
+  "c045eb1570b5": {
+   "cat": "clinical",
+   "imp": 5,
+   "summary": "Lilly says its oral type II JAK2 inhibitor LY5830966 shrank the spleen by at least 35% in 74% of dose-escalation patients (17/23) and 63% at the 75 mg expansion dose (19/30) in previously treated myelofibrosis. The 74-patient phase 1 showed anaemia, taste changes, raised liver enzymes and diarrhoea as common side effects, with no discontinuations at 75 mg. Lilly picked 75 mg daily for phase 3, which it plans to start in 2027, and will also test polycythaemia vera and untreated myelofibrosis.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "First-in-class type II JAK2 inhibitor could address resistance to current JAK drugs."
+    }
+   }
+  },
+  "1de85c577b31": {
+   "cat": "clinical",
+   "imp": 3,
+   "summary": "Rigel presented updated phase 1b data at ASH for R289, its IRAK1/4 inhibitor, in older, heavily pretreated patients with lower-risk myelodysplastic syndromes. The company says the drug was generally well tolerated and that 32% (7/22) of patients at 500 mg twice daily became free of red blood cell transfusions for at least 8 weeks.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Early signal for a small-cap blood cancer programme."
+    }
+   }
+  },
+  "a57604bdfbfb": {
+   "cat": "clinical",
+   "imp": 4,
+   "summary": "City Therapeutics reported phase 1 data at ASH for CITY-FXI, an RNAi drug that silences clotting Factor XI for thrombosis prevention. A single injection cut Factor XI by 61%, 79% and 88% at 15, 50 and 150 mg in healthy volunteers (6 per dose) and by 95% at 300 mg in people with inherited clotting risk, with effects lasting about six months and no serious side effects, the company says. It also showed animal data for CITY-TFR2 in anaemia of chronic disease. The data are early and small.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Twice-yearly RNAi enters the crowded Factor XI anticoagulant race."
+    }
+   }
+  },
+  "e0e0420864ec": {
+   "cat": "clinical",
+   "imp": 5,
+   "summary": "Legend Biotech presented new Carvykti (cilta-cel) data at ASH. In CARTITUDE-4 patients already resistant to daratumumab (n=33), 57.6% were alive without progression at 30 months, with a 100% response rate. Patients treated with low tumour burden did much better and had less cytokine release syndrome (52% vs 92%) than those with high burden, the company says, supporting earlier CAR-T use. Real-world data from Europe and Brazil showed a 97.6% response rate after one to two prior lines.",
+   "rel": {
+    "cellgene": {
+     "score": 7,
+     "why": "Durability and timing data for a leading BCMA CAR-T."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "Shapes earlier-line myeloma treatment choices."
+    }
+   }
+  },
+  "19d05fbc06ad": {
+   "cat": "clinical",
+   "imp": 4,
+   "summary": "Johnson & Johnson says nearly seven years of follow-up from a phase 3 study of a Darzalex Faspro-based four-drug regimen in transplant-eligible newly diagnosed multiple myeloma show deep, lasting responses. It calls the trial the first phase 3 to test stopping or continuing treatment based on minimal residual disease, and says more than 73% of patients who entered maintenance stayed in deep remission. The data were presented at ASH.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Long-term evidence for MRD-guided treatment decisions in myeloma."
+    }
+   }
+  },
+  "bdbea8bffd24": {
+   "cat": "clinical",
+   "imp": 7,
+   "summary": "Johnson & Johnson presented full phase 3 MonumenTAL-6 data at ASH: its two bispecifics Tecvayli plus Talvey cut the risk of progression or death by 89% (hazard ratio 0.11) versus standard care in relapsed myeloma as early as second line. At one year, 89% of patients were progression-free and 91% alive, and 65% had a complete response or better, J&J says. Endpoints reports J&J also pushed the pairing in a second earlier-line group, days after the FDA approved both drugs with Darzalex in second line.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Record hazard ratio for a chemo-free bispecific combination in myeloma."
+    },
+    "cellgene": {
+     "score": 4,
+     "why": "Off-the-shelf bispecifics compete with BCMA CAR-T in early relapse."
+    }
+   }
+  },
+  "fff3a9dfade1": {
+   "dup": "bdbea8bffd24"
+  },
+  "167ea5b249bd": {
+   "drop": true
+  },
+  "4e38bfca67fc": {
+   "cat": "clinical",
+   "imp": 6,
+   "summary": "Johnson & Johnson reported the first data for a trispecific antibody in newly diagnosed myeloma: ramantamig, which hits BCMA and GPRC5D and engages T cells, plus daratumumab and lenalidomide gave a 100% response rate in 21 transplant-eligible patients in the phase 2 MajesTEC-5 arm. 90.5% reached complete response or better and all were MRD-negative by cycle 6. Grade 3-4 side effects hit 76%, mostly neutropenia; no nerve toxicity was seen. Early, company-reported data.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "First trispecific data in first-line myeloma, a large future market."
+    }
+   }
+  },
+  "ff77e46cd417": {
+   "cat": "clinical",
+   "imp": 6,
+   "summary": "BeOne Medicines presented details at ASH of the phase 3 MANGROVE trial, in which Brukinsa (zanubrutinib) plus rituximab beat bendamustine-rituximab chemotherapy on progression-free survival in first-line mantle cell lymphoma patients not eligible for a transplant. Endpoints reports the company is preparing for another potential approval in this group.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Moves a leading BTK inhibitor into chemo-free first-line mantle cell lymphoma."
+    }
+   }
+  },
+  "0a87087a0588": {
+   "cat": "clinical",
+   "imp": 7,
+   "summary": "AbbVie and Genmab say Epkinly (epcoritamab) plus lenalidomide cut the risk of progression or death by 60% (hazard ratio 0.40) versus R-GemOx chemotherapy in relapsed or refractory diffuse large B-cell lymphoma in the phase 3 EPCORE DLBCL-4 trial. Complete responses were 51% vs 28%. Overall survival is immature with no difference so far, and deaths from side effects, mostly infections, were higher (6.9% vs 2.5%). The firms plan more international filings.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Phase 3 win for a bispecific in second-line lymphoma, with a safety caveat."
+    }
+   }
+  },
+  "aeb85a80f9d4": {
+   "dup": "0a87087a0588"
+  },
+  "b384e51a46f5": {
+   "cat": "clinical",
+   "imp": 6,
+   "summary": "A phase 3 trial in NEJM (SCD-CARRE, 173 high-risk adults with sickle cell disease in the US, France and Brazil) found that monthly red blood cell exchange for a year cut unplanned sickle-related hospital visits and deaths by 34% versus standard care. Most patients had pulmonary hypertension or kidney disease. Heart and lung measures, fatigue and pain improved, but more patients developed antibodies to donor blood (10 vs 3), and the trial was too small to show a survival benefit, GEN reports.",
+   "rel": {
+    "healthcare": {
+     "score": 7,
+     "why": "Evidence for a widely available therapy in high-risk sickle cell adults."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Sets a stronger standard-care comparator for new sickle cell drugs."
+    }
+   }
+  },
+  "ada059350d49": {
+   "cat": "clinical",
+   "imp": 7,
+   "summary": "Beam Therapeutics presented full pivotal BEACON data at ASH showing its one-time base-edited cell therapy risto-cel eliminated severe pain crises in people with sickle cell disease, STAT reports. Beam expects to file with the FDA as early as the end of December; approval next year would make it the third gene-based sickle cell treatment after Vertex's Casgevy and Lyfgenia, and the first base-editing medicine. Details beyond this are paywalled.",
+   "rel": {
+    "cellgene": {
+     "score": 9,
+     "why": "Likely first base-editing medicine filing."
+    },
+    "pharma": {
+     "score": 6,
+     "why": "Adds a competitor in the sickle cell gene therapy market."
+    }
+   }
+  },
+  "2da354e882b4": {
+   "drop": true
+  },
+  "3b1c5fd8be48": {
+   "drop": true
+  },
+  "0ce211068428": {
+   "drop": true
+  },
+  "0e213a6f4305": {
+   "drop": true
+  },
+  "e9ffa7f304c6": {
+   "drop": true
+  },
+  "bc7bf0e1c6b0": {
+   "drop": true
+  },
+  "87f09d73924d": {
+   "drop": true
+  },
+  "f6a4f8ca5399": {
+   "drop": true
+  },
+  "fb0ed773ef3f": {
+   "drop": true
+  },
+  "b64be644ce41": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "UC San Diego researchers report in Bone Research that nitrosyl-cobinamide, a compound that releases nitric oxide, rebuilt bone in 22-month-old mice: after three months males had over 50% more spongy thigh bone and stronger bones, with less bone breakdown. Bone-forming cells showed less DNA damage and fewer signs of cellular ageing. It has not been tested in people.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Early mouse data for a new osteoporosis approach."
+    }
+   }
+  },
+  "ffddd72e8707": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A preprint finds that the gene SCO2835 is needed for Streptomyces coelicolor to secrete a cellulose-like surface glycan, shedding light on how Gram-positive bacteria organise polysaccharide export. Not yet peer-reviewed.",
+   "rel": {
+    "industrial": {
+     "score": 3,
+     "why": "Basic biology of polysaccharide secretion in an industrial antibiotic-producing genus."
+    }
+   }
+  },
+  "640b286cf6c4": {
+   "cat": "other",
+   "imp": 4,
+   "summary": "Goldman Sachs biotech analyst Salveen Richter told CNBC the biotech stock rally that has run through 2026 could extend into 2027.",
+   "rel": {
+    "investment": {
+     "score": 6,
+     "why": "Bank view on the outlook for biotech equities."
+    }
+   }
+  },
+  "9e757f4aa076": {
+   "cat": "clinical",
+   "imp": 4,
+   "summary": "Labiotech's round-up of the San Antonio Breast Cancer Symposium says the main themes were de-escalating treatment without losing efficacy and bringing AI and targeted therapies into the clinic.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Overview of breast cancer trends from the year's main meeting."
+    },
+    "ai": {
+     "score": 3,
+     "why": "AI tools moving into breast cancer care."
+    }
+   }
   }
  },
  "extra": [
