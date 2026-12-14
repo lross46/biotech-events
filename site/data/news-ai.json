@@ -1,20 +1,20 @@
 {
- "updated": "2026-12-13T13:40:41.423Z",
+ "updated": "2026-12-14T06:40:27.436Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
-  "date": "2026-12-13T06:41:38.098Z",
+  "date": "2026-12-14T06:40:27.432Z",
   "points": [
    {
     "sec": "results",
-    "text": "ASH dominated the weekend with blood cancer and sickle cell data. J&J's Tecvayli plus Talvey cut the risk of myeloma progression or death by 89% in phase 3 MonumenTAL-6, and its first trispecific, ramantamig, gave a 100% response rate in 21 newly diagnosed patients. AbbVie and Genmab's Epkinly plus lenalidomide cut lymphoma progression by 60% against chemotherapy, though infection deaths were higher. Beam said its base-edited risto-cel ended severe pain crises in sickle cell disease ahead of an FDA filing this month, and an NEJM trial found monthly blood exchange cut sickle cell hospital visits and deaths by a third. BeOne's Brukinsa, Legend's Carvykti, Lilly's type II JAK2 pill and City Therapeutics' twice-yearly RNAi Factor XI drug also reported.",
     "ids": [
      "bdbea8bffd24",
-     "0a87087a0588",
-     "ada059350d49",
-     "4e38bfca67fc",
-     "87edda948b3a",
-     "c045eb1570b5"
-    ]
+     "16035e71b649",
+     "2358cd20b86a",
+     "bf3dc39c0b01",
+     "fa3c55f5d3b7",
+     "ca607e635431"
+    ],
+    "text": "ASH dominated the weekend. J&J's Tecvayli plus Talvey cut the risk of myeloma progression or death by 89% in phase 3 MonumenTAL-6, while Pfizer showed phase 3 data to move its rival BCMA bispecific Elrexfio into earlier lines, though Tecvayli looks stronger across trials. T-cell engagers spread into autoimmunity: Lakefront's gamgertamig produced responses in 25 of 26 ITP and all 11 autoimmune hemolytic anemia patients after a short course. Legend expanded data for LB2501, an in vivo CAR-T made inside the body, and Cullinan's CLN-049 showed a 26% CR/CRh rate in relapsed AML, including TP53-mutant disease. Beam's base-edited risto-cel, AbbVie and Genmab's Epkinly, J&J's Imaavy in wAIHA and ABL Bio's 4-1BB bispecific at SABCS also reported."
    },
    {
     "sec": "science",
@@ -29,25 +29,25 @@
    },
    {
     "sec": "approvals",
-    "text": "The FDA approved Lilly's Foundayo (orforglipron) for type 2 diabetes, the oral GLP-1 having beaten Novo's Rybelsus head to head, and J&J won earlier-line US approvals for its myeloma bispecifics Talvey and Tecvayli. Saol's Kindosys became the first drug for pyruvate dehydrogenase complex deficiency, while Vanda got a rejection over third-party manufacturing problems and Corcept's relacorilant review was pushed back 90 days. In Europe, the CHMP recommended 10 medicines, including sonrotoclax, Merck's oral PCSK9 drug enlicitide and an mRNA flu vaccine, but rejected Merck KGaA's pimicotinib. Vivici won Canadian approval for its precision-fermented whey protein, and Stryker got US clearance for a lithotripsy catheter.",
     "ids": [
      "ff00e5e124e0",
      "865aae64c2cd",
+     "2026-12-14-celltrion-herzuma-sc-chmp",
      "5c7940d76a2c",
-     "264d9c20281c",
-     "f190188fa518"
-    ]
+     "264d9c20281c"
+    ],
+    "text": "The FDA approved Lilly's Foundayo (orforglipron) for type 2 diabetes, the oral GLP-1 having beaten Novo's Rybelsus head to head, and J&J won earlier-line US approvals for its myeloma bispecifics Talvey and Tecvayli. Saol's Kindosys became the first drug for pyruvate dehydrogenase complex deficiency, while Vanda got a rejection over third-party manufacturing problems. In Europe, the CHMP recommended 10 medicines, including sonrotoclax and Merck's oral PCSK9 drug enlicitide, and backed Celltrion's five-minute under-the-skin trastuzumab biosimilar, but rejected Merck KGaA's pimicotinib. Vivici won Canadian approval for its precision-fermented whey protein."
    },
    {
     "sec": "policy",
-    "text": "US pressure on drug prices is spreading through Europe, with the UK weighing a rebate overhaul in return for industry investment and Switzerland considering reform. The USDA asked states to ban cultivated meat, calling it a threat to ranchers, while South Korea set out plans to bring it to market. AI device rules moved on both sides of the Atlantic: the MHRA opened a consultation on change control for AI and software devices, and the FDA's tech chief said generative AI devices may face more postmarket monitoring. A Republican lawmaker warned that curbs on Chinese biotech could hurt US patients.",
     "ids": [
      "674bec7f79fc",
      "cdf579ebd702",
+     "2026-12-14-mfds-reviewer-shortfall",
      "ad0ca744535f",
-     "f1e268380cf4",
      "948deef4d40b"
-    ]
+    ],
+    "text": "US pressure on drug prices is spreading through Europe, with the UK weighing a rebate overhaul in return for industry investment. The USDA asked states to ban cultivated meat, calling it a threat to ranchers, while South Korea set out plans to bring it to market. Korea's drug regulator will end 2027 86 reviewers short of the 300 it planned to hire to cut approvals to 240 days. AI device rules moved on both sides of the Atlantic, with an MHRA consultation on change control for AI software and FDA signals of closer postmarket monitoring for generative AI devices."
    },
    {
     "sec": "money",
@@ -62,14 +62,14 @@
    },
    {
     "sec": "companies",
-    "text": "Labcorp joined Quest in letting patients link lab results to ChatGPT, and single-cell tools maker Mission Bio is moving into clinical blood cancer diagnostics. Pentasweet is betting about $70 million on scaling up fermented brazzein sweet protein. BioPharma Dive's year-end charts show biotech M&A spending at a seven-year high, while Neumora, Aligos, Alumis and Voyager cut staff or programmes.",
     "ids": [
      "20852f0c8083",
+     "1140daceb292",
      "db463721e6a8",
      "e2892bdb1f0a",
-     "e2329afe0559",
-     "1d1db1aee463"
-    ]
+     "e2329afe0559"
+    ],
+    "text": "Labcorp joined Quest in letting patients link lab results to ChatGPT, and single-cell tools maker Mission Bio is moving into clinical blood cancer diagnostics. Sobi named former Alnylam commercial chief Tolga Tanguler as CEO from January, a week after its $4.4 billion Ribo siRNA deal. Pentasweet is betting about $70 million on scaling up fermented brazzein sweet protein. BioPharma Dive's year-end charts show biotech M&A spending at a seven-year high, while Neumora, Aligos, Alumis and Voyager cut staff or programmes."
    },
    {
     "sec": "biodef",
@@ -44727,9 +44727,6 @@
     }
    }
   },
-  "8ac53598ab63": {
-   "dup": "1bb7444e090c"
-  },
   "5c3fb7801ebf": {
    "cat": "science",
    "imp": 5,
@@ -44759,9 +44756,6 @@
      "why": "Multi-omic tissue profiling of precancers."
     }
    }
-  },
-  "dcc89850cb3d": {
-   "dup": "ea114bfbd6a6"
   },
   "93e68ed44580": {
    "cat": "science",
@@ -45806,9 +45800,6 @@
     }
    }
   },
-  "6d8e49d7c02d": {
-   "drop": true
-  },
   "8470f4a15b81": {
    "cat": "science",
    "imp": 6,
@@ -45920,15 +45911,6 @@
   "00a132e23c14": {
    "drop": true
   },
-  "277e7637609a": {
-   "drop": true
-  },
-  "b4d11f8ef727": {
-   "drop": true
-  },
-  "d554d8063984": {
-   "drop": true
-  },
   "e55801c8fdb2": {
    "cat": "clinical",
    "imp": 4,
@@ -46031,9 +46013,6 @@
     }
    }
   },
-  "8537fc35c70e": {
-   "drop": true
-  },
   "f190188fa518": {
    "cat": "regulatory",
    "imp": 6,
@@ -46052,9 +46031,6 @@
      "why": "Made with engineered microbes."
     }
    }
-  },
-  "ab3e13eb5e58": {
-   "drop": true
   },
   "5d24c023abaa": {
    "cat": "science",
@@ -46085,15 +46061,6 @@
      "why": "Clonal haematopoiesis is common in older adults."
     }
    }
-  },
-  "49570f26ecdf": {
-   "drop": true
-  },
-  "22d864c8380f": {
-   "dup": "2753a2d9f800"
-  },
-  "62bfda5f49c7": {
-   "dup": "b0b39e1c59ef"
   },
   "948deef4d40b": {
    "cat": "policy",
@@ -46158,9 +46125,6 @@
      "why": "Can be used to test drugs and vaccines against relapse."
     }
    }
-  },
-  "51c3fc1747cb": {
-   "drop": true
   },
   "a09c9bc96e1d": {
    "cat": "regulatory",
@@ -46292,225 +46256,6 @@
   },
   "413678e7d31d": {
    "drop": true
-  },
-  "fa838f144455": {
-   "drop": true
-  },
-  "3fd27dc2119f": {
-   "drop": true
-  },
-  "5fcdc1a77a73": {
-   "drop": true
-  },
-  "80560e9167a3": {
-   "drop": true
-  },
-  "fcc62e7152c4": {
-   "drop": true
-  },
-  "685f3a197b92": {
-   "drop": true
-  },
-  "f5f452cf310d": {
-   "drop": true
-  },
-  "9ec56b6824a4": {
-   "drop": true
-  },
-  "71f314b39ee0": {
-   "drop": true
-  },
-  "8c874bd31f51": {
-   "drop": true
-  },
-  "0a889d8a5218": {
-   "drop": true
-  },
-  "d2cac5906397": {
-   "drop": true
-  },
-  "9f8d79bff435": {
-   "drop": true
-  },
-  "5df511ab8cb2": {
-   "drop": true
-  },
-  "5d5ad71b448c": {
-   "drop": true
-  },
-  "35922501868d": {
-   "drop": true
-  },
-  "706820686315": {
-   "drop": true
-  },
-  "5a311363d8c4": {
-   "drop": true
-  },
-  "721e4956ae6f": {
-   "drop": true
-  },
-  "3190bbfc8c58": {
-   "drop": true
-  },
-  "d9e68666f156": {
-   "drop": true
-  },
-  "209abac3eb46": {
-   "drop": true
-  },
-  "df8bc3576e51": {
-   "drop": true
-  },
-  "e5c342f459c1": {
-   "drop": true
-  },
-  "c15f53f24421": {
-   "drop": true
-  },
-  "72b234ec9f2f": {
-   "drop": true
-  },
-  "501a5006b2d5": {
-   "drop": true
-  },
-  "1afbd5de779b": {
-   "drop": true
-  },
-  "bee77a4c5530": {
-   "drop": true
-  },
-  "b97041a46333": {
-   "drop": true
-  },
-  "d0cc98e816e5": {
-   "drop": true
-  },
-  "458ff3176f81": {
-   "drop": true
-  },
-  "055b43898123": {
-   "drop": true
-  },
-  "3882d8dcc704": {
-   "drop": true
-  },
-  "1065cbffd077": {
-   "drop": true
-  },
-  "c480cc36ad1b": {
-   "drop": true
-  },
-  "ed2af9e1f25f": {
-   "drop": true
-  },
-  "3c967bb9e88c": {
-   "drop": true
-  },
-  "96c96d34cc37": {
-   "drop": true
-  },
-  "9680c724458d": {
-   "drop": true
-  },
-  "6e9fed3791b9": {
-   "drop": true
-  },
-  "0c4a2e2b6eab": {
-   "drop": true
-  },
-  "6af1f7a91116": {
-   "drop": true
-  },
-  "f448747f29a4": {
-   "drop": true
-  },
-  "59bbe71e448e": {
-   "drop": true
-  },
-  "a0da884ef3a4": {
-   "drop": true
-  },
-  "db18111c9326": {
-   "drop": true
-  },
-  "f94fc0cec417": {
-   "drop": true
-  },
-  "1848661b9e0a": {
-   "drop": true
-  },
-  "324ebc5b8903": {
-   "drop": true
-  },
-  "cdfbcb900f54": {
-   "drop": true
-  },
-  "1576a7ae9564": {
-   "drop": true
-  },
-  "c94d11c440a9": {
-   "drop": true
-  },
-  "a38b96b41517": {
-   "drop": true
-  },
-  "a2a810b7b9cc": {
-   "drop": true
-  },
-  "ef204fd31b2b": {
-   "drop": true
-  },
-  "f3971f8b1966": {
-   "drop": true
-  },
-  "18593c902813": {
-   "drop": true
-  },
-  "50dfa18b26b9": {
-   "drop": true
-  },
-  "b10e56f17167": {
-   "drop": true
-  },
-  "1b15fb327d19": {
-   "dup": "ad0ca744535f"
-  },
-  "1de4c127d290": {
-   "dup": "0439b9b288dc"
-  },
-  "dad3493f5a14": {
-   "dup": "0439b9b288dc"
-  },
-  "01ce6606006d": {
-   "dup": "0439b9b288dc"
-  },
-  "f8963d0e1f41": {
-   "dup": "f190188fa518"
-  },
-  "edcd198680cc": {
-   "dup": "141ddc159a14"
-  },
-  "aa3da6ee3acb": {
-   "dup": "a2a3ba300e93"
-  },
-  "a381cbd95663": {
-   "dup": "a2a3ba300e93"
-  },
-  "12d55b9b1371": {
-   "dup": "d340f8766efa"
-  },
-  "5ac25b49878f": {
-   "dup": "d340f8766efa"
-  },
-  "e0c844375b9c": {
-   "dup": "2ea880126373"
-  },
-  "5feefe6bb121": {
-   "dup": "2ea880126373"
-  },
-  "0f126bd69039": {
-   "dup": "2ea880126373"
   },
   "ff00e5e124e0": {
    "cat": "regulatory",
@@ -47240,351 +46985,6 @@
     }
    }
   },
-  "b659e45f3e88": {
-   "drop": true
-  },
-  "26c7d05ba61d": {
-   "drop": true
-  },
-  "fb902873630e": {
-   "drop": true
-  },
-  "21975d19692c": {
-   "dup": "67ca7a08d974"
-  },
-  "c588666f588a": {
-   "drop": true
-  },
-  "f78c4b194613": {
-   "dup": "ea114bfbd6a6"
-  },
-  "d9f68bdbc84b": {
-   "dup": "c3bb075b98e0"
-  },
-  "c9baec36220f": {
-   "dup": "402ac0caab07"
-  },
-  "ed69138b0cb9": {
-   "drop": true
-  },
-  "eed98eba196c": {
-   "drop": true
-  },
-  "de543acdcaf4": {
-   "dup": "c3bb075b98e0"
-  },
-  "ec22c7c3ae1f": {
-   "drop": true
-  },
-  "ad25ab028b3e": {
-   "drop": true
-  },
-  "51fca2e331de": {
-   "dup": "64b88d82b5c4"
-  },
-  "106dae019d33": {
-   "drop": true
-  },
-  "0824280d3925": {
-   "drop": true
-  },
-  "4dae8559de1b": {
-   "dup": "60a0176e32ea"
-  },
-  "8e8170fc59e0": {
-   "drop": true
-  },
-  "3e5d73df6df4": {
-   "drop": true
-  },
-  "68a5d48f9e38": {
-   "drop": true
-  },
-  "08ca6b64d384": {
-   "drop": true
-  },
-  "658616ff9791": {
-   "drop": true
-  },
-  "959b3b6ef9b9": {
-   "drop": true
-  },
-  "ebd8bb790572": {
-   "drop": true
-  },
-  "e67c7d231226": {
-   "drop": true
-  },
-  "76f44347c8f5": {
-   "drop": true
-  },
-  "b8af36bba84c": {
-   "dup": "40d3febf9753"
-  },
-  "f4a01197e0b4": {
-   "drop": true
-  },
-  "63abe1a25f46": {
-   "drop": true
-  },
-  "30ba0bb1ec1a": {
-   "drop": true
-  },
-  "adba9c3674a5": {
-   "drop": true
-  },
-  "25afe933b0e8": {
-   "drop": true
-  },
-  "5d4d69325dfc": {
-   "drop": true
-  },
-  "386c70459af9": {
-   "dup": "2e20b989713e"
-  },
-  "5716cfb6cc6f": {
-   "drop": true
-  },
-  "35c6d2864ff7": {
-   "dup": "2edbbfd9093f"
-  },
-  "de812e39760f": {
-   "dup": "cf3c350cfb69"
-  },
-  "6f38f32c502a": {
-   "drop": true
-  },
-  "ab835a1e484d": {
-   "dup": "60a0176e32ea"
-  },
-  "dbd5e0948d7e": {
-   "drop": true
-  },
-  "6941a928c53f": {
-   "drop": true
-  },
-  "8bc130437db7": {
-   "drop": true
-  },
-  "cdf77d95fb70": {
-   "drop": true
-  },
-  "263a3f3caf04": {
-   "drop": true
-  },
-  "cde845c4d019": {
-   "drop": true
-  },
-  "83c6bede59fe": {
-   "drop": true
-  },
-  "a828fe881e21": {
-   "drop": true
-  },
-  "d233b0560de6": {
-   "drop": true
-  },
-  "41f42e4ffbfc": {
-   "drop": true
-  },
-  "855f248e3fc2": {
-   "drop": true
-  },
-  "779c350a8866": {
-   "drop": true
-  },
-  "0109543f532c": {
-   "dup": "272b24f97dd1"
-  },
-  "7dba0686242a": {
-   "dup": "272b24f97dd1"
-  },
-  "2f23f6626631": {
-   "drop": true
-  },
-  "74b326855663": {
-   "drop": true
-  },
-  "c61da180827a": {
-   "drop": true
-  },
-  "8303cc050d93": {
-   "drop": true
-  },
-  "6992a529be80": {
-   "drop": true
-  },
-  "e9109445cc6e": {
-   "dup": "1c137fb03d08"
-  },
-  "85ab5b945d87": {
-   "drop": true
-  },
-  "de0413ab8d02": {
-   "drop": true
-  },
-  "53fd02e53f20": {
-   "drop": true
-  },
-  "8f28e64cb27c": {
-   "drop": true
-  },
-  "b7b07fb984aa": {
-   "drop": true
-  },
-  "9b5ae76a6699": {
-   "drop": true
-  },
-  "c6418e50c6e6": {
-   "drop": true
-  },
-  "17aa953efd6f": {
-   "drop": true
-  },
-  "6e289bd8f959": {
-   "drop": true
-  },
-  "75c2a5e1591d": {
-   "drop": true
-  },
-  "4a2703eec34a": {
-   "drop": true
-  },
-  "75316831c8f6": {
-   "drop": true
-  },
-  "36e35cf1d138": {
-   "drop": true
-  },
-  "0bdcf3b02322": {
-   "drop": true
-  },
-  "995be0d801cd": {
-   "drop": true
-  },
-  "2203eb06f6d0": {
-   "drop": true
-  },
-  "fc3cef971b97": {
-   "drop": true
-  },
-  "a604237fd63e": {
-   "drop": true
-  },
-  "a453826ae6c3": {
-   "drop": true
-  },
-  "2bb885681679": {
-   "drop": true
-  },
-  "19613e3b1ac6": {
-   "drop": true
-  },
-  "33e57ebc8ddb": {
-   "dup": "57d2f91438dc"
-  },
-  "cee9abefbeb4": {
-   "drop": true
-  },
-  "a0f9ee94494f": {
-   "drop": true
-  },
-  "e117ffb7fc63": {
-   "drop": true
-  },
-  "7d5b5ba4e343": {
-   "drop": true
-  },
-  "00bede295483": {
-   "drop": true
-  },
-  "86e451c690fe": {
-   "drop": true
-  },
-  "fb867d963c3e": {
-   "drop": true
-  },
-  "79a8c3abc1ca": {
-   "drop": true
-  },
-  "86adca26189b": {
-   "drop": true
-  },
-  "b3d2183a283a": {
-   "drop": true
-  },
-  "339486b82bc4": {
-   "drop": true
-  },
-  "b98195a94ebf": {
-   "drop": true
-  },
-  "e6c748e61d83": {
-   "drop": true
-  },
-  "f706c67adfcc": {
-   "drop": true
-  },
-  "01af16abed49": {
-   "drop": true
-  },
-  "e6814c29af02": {
-   "drop": true
-  },
-  "6932ecfcbe5d": {
-   "drop": true
-  },
-  "e20719f09e0e": {
-   "drop": true
-  },
-  "1a27b5205766": {
-   "drop": true
-  },
-  "7aae8bef5c7f": {
-   "drop": true
-  },
-  "da9d6f1ed031": {
-   "drop": true
-  },
-  "19896f903658": {
-   "drop": true
-  },
-  "a211127c7ab3": {
-   "drop": true
-  },
-  "e46864666531": {
-   "drop": true
-  },
-  "65dce8834fee": {
-   "drop": true
-  },
-  "19550b7c7178": {
-   "drop": true
-  },
-  "62cad9daf74d": {
-   "drop": true
-  },
-  "e910fbabe5fe": {
-   "drop": true
-  },
-  "ea35fa7a8875": {
-   "drop": true
-  },
-  "eea154332fbd": {
-   "drop": true
-  },
-  "eea168cfe74d": {
-   "drop": true
-  },
-  "c5d17f34c980": {
-   "dup": "204fb832dfac"
-  },
-  "3ca14a80cabe": {
-   "drop": true
-  },
-  "ad88135028b5": {
-   "dup": "d1701179da91"
-  },
   "3e3f17f5d4ee": {
    "cat": "clinical",
    "imp": 4,
@@ -47734,15 +47134,6 @@
   "0e213a6f4305": {
    "drop": true
   },
-  "e9ffa7f304c6": {
-   "drop": true
-  },
-  "bc7bf0e1c6b0": {
-   "drop": true
-  },
-  "87f09d73924d": {
-   "drop": true
-  },
   "f6a4f8ca5399": {
    "drop": true
   },
@@ -47797,54 +47188,6 @@
     }
    }
   },
-  "ae3e22bd8256": {
-   "dup": "93e68ed44580"
-  },
-  "da5cd349eb80": {
-   "dup": "fae6cd8c1734"
-  },
-  "e06135da6e85": {
-   "drop": true
-  },
-  "60bcc32f4626": {
-   "dup": "c4c1adbbbc71"
-  },
-  "56a51dfbe7b8": {
-   "drop": true
-  },
-  "f602bbb16061": {
-   "dup": "1b486e93dc59"
-  },
-  "34a98ac6881a": {
-   "drop": true
-  },
-  "1e895be09f72": {
-   "dup": "fae6cd8c1734"
-  },
-  "ebe691dc1f26": {
-   "dup": "59f6eda36f25"
-  },
-  "f527076d3597": {
-   "drop": true
-  },
-  "a7622de8692b": {
-   "drop": true
-  },
-  "27c429527603": {
-   "drop": true
-  },
-  "c7eee275596e": {
-   "drop": true
-  },
-  "b785589443b6": {
-   "drop": true
-  },
-  "a0f3a47472ba": {
-   "dup": "402ac0caab07"
-  },
-  "49f2d45f0e6c": {
-   "dup": "5c3fb7801ebf"
-  },
   "43d9a2661a79": {
    "dup": "b0a1d71d3b4d"
   },
@@ -47855,9 +47198,6 @@
    "drop": true
   },
   "290a087c9f1a": {
-   "drop": true
-  },
-  "e78f1329c225": {
    "drop": true
   },
   "b0a1d71d3b4d": {
@@ -48263,6 +47603,123 @@
     "pharma": {
      "score": 3,
      "why": "Early antimicrobial candidates for chronic wounds."
+    }
+   }
+  },
+  "afe2474dfbb3": {
+   "drop": true
+  },
+  "9bec91328005": {
+   "drop": true
+  },
+  "762faad51d41": {
+   "dup": "a2a3ba300e93"
+  },
+  "81a447804c3b": {
+   "dup": "6f7615b6cbe2"
+  },
+  "bf3dc39c0b01": {
+   "cat": "clinical",
+   "imp": 6,
+   "summary": "Pfizer presented phase 3 data at ASH 2026 supporting Elrexfio (elranatamab), its BCMAxCD3 bispecific, in earlier lines of multiple myeloma, building on the MagnetisMM-5 trial in 497 patients after at least one prior line, which beat daratumumab-pomalidomide-dexamethasone on progression-free survival. Endpoints notes that J&J's Tecvayli, which works the same way, appears to have an efficacy edge in cross-trial comparison. Pfizer took an earlier phase 3 win to the FDA in October.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Sets up a head-to-head commercial fight between two BCMA bispecifics in earlier-line myeloma."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Could widen off-the-shelf bispecific use in community myeloma care."
+    }
+   }
+  },
+  "1140daceb292": {
+   "cat": "other",
+   "imp": 5,
+   "summary": "Sobi named Tolga Tanguler, Alnylam's chief commercial officer until his November exit, as CEO from about 11 January 2027, succeeding Guido Oelkers, who has led the Swedish rare-disease company since 2017. Tanguler previously ran Alexion's US business and Pfizer's North American rare-disease unit. Sobi, with about 2,000 staff and 2025 revenue of SEK 28 billion, targets SEK 55 billion by 2030 and last week bet up to $4.4 billion on China's Ribo siRNA.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Leadership change at a mid-size European rare-disease company pursuing aggressive growth."
+    },
+    "investment": {
+     "score": 3,
+     "why": "CEO transition is relevant to Sobi's investors."
+    }
+   }
+  },
+  "ca607e635431": {
+   "cat": "clinical",
+   "imp": 5,
+   "summary": "J&J says long-term data from the phase 2/3 ENERGY trial, presented at ASH, show nipocalimab (Imaavy) kept working in warm autoimmune hemolytic anemia: 60% of patients on the approved dose held hemoglobin at or above 10 g/dL for at least 28 days, and mean steroid dose fell 60% over 48 weeks. 101 of 115 patients entered the open-label extension. Imaavy is the first FDA-approved treatment for wAIHA.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Durability data for an FcRn blocker defending a first-in-indication approval."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Steroid-sparing option for a rare autoimmune anemia."
+    }
+   }
+  },
+  "16035e71b649": {
+   "cat": "clinical",
+   "imp": 6,
+   "summary": "Lakefront Biotherapeutics says a short course of gamgertamig, a BCMAxCD3 T-cell engager, produced responses in 25 of 26 evaluable immune thrombocytopenia patients (24 complete) and all 11 evaluable autoimmune hemolytic anemia patients at ASH. 84% of ITP responders were still responding at last follow-up; CRS was grade 1 only (18%), with grade 3+ infections in 11%. The data are small and uncontrolled; registrational studies are planned for 2027.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Strong early evidence that T-cell engagers can 'reset' antibody-driven autoimmune disease."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Potential one-off course for chronic autoimmune blood disorders."
+    }
+   }
+  },
+  "2358cd20b86a": {
+   "cat": "clinical",
+   "imp": 6,
+   "summary": "Legend Biotech presented expanded first-in-human data at ASH for LB2501, an in vivo CAR-T that programs a patient's own T cells inside the body to hit CD19 and CD20, in relapsed or refractory B-cell non-Hodgkin lymphoma. The company reports early clinical activity, extending the proof of concept it first showed at EHA in June. In vivo CAR-T avoids cell manufacturing and is drawing heavy pharma dealmaking.",
+   "rel": {
+    "cellgene": {
+     "score": 8,
+     "why": "Clinical data for one of the few in vivo CAR-T programmes in patients."
+    },
+    "pharma": {
+     "score": 6,
+     "why": "Tests a cheaper, off-the-shelf route to CAR-T in lymphoma."
+    },
+    "bioprocessing": {
+     "score": 3,
+     "why": "In vivo CAR-T could remove ex vivo cell manufacturing."
+    }
+   }
+  },
+  "fa3c55f5d3b7": {
+   "cat": "clinical",
+   "imp": 5,
+   "summary": "Cullinan says its FLT3xCD3 T-cell engager CLN-049 produced a 26% CR/CRh rate and 53% overall response at the 12 µg/kg target dose (19 patients) in a phase 1 study of 87 relapsed AML or MDS patients, including responses in hard-to-treat TP53-altered disease. With a two-step-up dose, CRS fell to 26% and stayed grade 1-2. A potentially registrational phase 2 expansion and a frontline combination study follow.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "T-cell engagers have struggled in AML; this shows activity even in TP53-mutant disease."
+    }
+   }
+  },
+  "5ac4c000d8e6": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Researchers describe SAMO, a method that cycles radiofrequency pulse modes to even out the uneven transmit field that degrades diffusion MRI at 7 tesla. It is a pragmatic acquisition fix for ultra-high-field brain imaging. Not yet peer-reviewed.",
+   "rel": {
+    "meddevices": {
+     "score": 4,
+     "why": "Improves image quality on ultra-high-field MRI scanners."
+    },
+    "tools": {
+     "score": 3,
+     "why": "Imaging method for neuroscience research."
     }
    }
   }
@@ -50340,6 +49797,90 @@
     "healthcare": {
      "score": 4,
      "why": "Hospital adoption of new technology."
+    }
+   }
+  },
+  {
+   "id": "2026-12-14-celltrion-herzuma-sc-chmp",
+   "title": "Celltrion's 5-minute breast cancer injection clears key European regulatory hurdle",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34177",
+   "source": "Korea Biomedical Review",
+   "kind": "news",
+   "published": "2026-12-14T00:34:00Z",
+   "cat": "regulatory",
+   "imp": 6,
+   "summary": "The EMA's CHMP recommended approval of Celltrion's CT-P6 SC, an under-the-skin version of its trastuzumab biosimilar Herzuma, for all indications of Roche's subcutaneous Herceptin, including early and metastatic breast cancer. It takes five minutes or less versus up to 90 for IV infusion. Approval rests on a 200-person phase 1 showing pharmacokinetic equivalence; the European Commission decides next. It is Celltrion's first biosimilar using its own hyaluronidase platform, which it plans to offer as a CDMO service.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "First subcutaneous trastuzumab biosimilar recommended in Europe, challenging Roche's SC franchise."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Cuts chair time for a widely used breast cancer drug."
+    },
+    "bioprocessing": {
+     "score": 3,
+     "why": "Celltrion plans formulation-conversion CDMO services on the same platform."
+    }
+   }
+  },
+  {
+   "id": "2026-12-14-mfds-reviewer-shortfall",
+   "title": "Korea falls 86 reviewers short of staffing target for faster drug and device approvals",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34185",
+   "source": "Korea Biomedical Review",
+   "kind": "news",
+   "published": "2026-12-14T06:22:00Z",
+   "cat": "policy",
+   "imp": 5,
+   "summary": "Korea's drug regulator MFDS will add only 7 review posts in 2027, leaving it 86 short of the 300 reviewers it planned to hire to cut drug and device approval times to 240 days or less. It added 207 this year, so it will reach about 71% of the target, and the new posts are conditional for up to five years. The gap could slow reviews of novel drugs, biosimilars and new-technology devices.",
+   "rel": {
+    "healthcare": {
+     "score": 6,
+     "why": "Directly affects how fast Korea can approve medical products."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "Drug and biosimilar sponsors in Korea face slower reviews than promised."
+    },
+    "meddevices": {
+     "score": 4,
+     "why": "The device approval division gets just one new post."
+    }
+   }
+  },
+  {
+   "id": "2026-12-14-ligachem-lcb122a-cd33-adc",
+   "title": "[ASH 2026] LigaChem Bio's single-payload CD33 ADC shows potential to address toxicity in AML",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34180",
+   "source": "Korea Biomedical Review",
+   "kind": "news",
+   "published": "2026-12-14T04:08:00Z",
+   "cat": "science",
+   "imp": 4,
+   "summary": "LigaChem presented preclinical data at ASH for LCB122A, a CD33 antibody-drug conjugate carrying exactly one PBD payload per antibody, the first from its Closed DAR1 platform. It killed chemotherapy-resistant AML cells, beat Mylotarg in a disseminated leukemia model and showed less liver-cell toxicity than Mylotarg and SGN-CD33A, a known problem for CD33 drugs. A global phase 1 in relapsed or refractory AML is planned.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Tests whether precise one-payload ADC design fixes CD33's liver toxicity."
+    }
+   }
+  },
+  {
+   "id": "2026-12-14-abl-bio-abl103-sabcs",
+   "title": "ABL Bio's ABL103 combination shrinks tumors in 7 of 8 evaluable breast cancer patients",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34179",
+   "source": "Korea Biomedical Review",
+   "kind": "news",
+   "published": "2026-12-14T02:37:00Z",
+   "cat": "clinical",
+   "imp": 4,
+   "summary": "ABL Bio reported at SABCS that its B7-H4x4-1BB bispecific ABL103, given with Keytruda and taxane chemotherapy, produced partial responses in 6 of 8 evaluable heavily pretreated breast cancer patients (75%), including four who had already had ADCs such as Enhertu. No side effects led to stopping treatment. The phase 1b/2 safety lead-in had 15 patients, so the estimate is very uncertain.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Early sign that a 4-1BB bispecific can work after ADCs in breast cancer."
     }
    }
   }
