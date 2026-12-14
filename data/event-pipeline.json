@@ -4,7 +4,56 @@
  "lastGapCheck": "2026-12-14",
  "lastOrganiserCheck": "2026-11-30",
  "leads": [],
- "candidates": [],
+ "candidates": [
+  {
+   "name": "Dissecting Immunometabolism and Vaccine Response by Spectral Cytometry",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "url": "https://www.labroots.com/webinar/dissecting-immunometabolism-vaccine-response-spectral-cytometry-dec2026",
+   "city": "",
+   "country": "",
+   "online": false,
+   "guessed": true,
+   "source": "Labroots virtual events",
+   "seen": "2026-12-14"
+  },
+  {
+   "name": "Can You Scale Up BioLector XT Microbioreactor Results With Confidence to 20 L Scale?",
+   "start": "2026-12-15",
+   "end": "2026-12-15",
+   "url": "https://www.labroots.com/webinar/scale-biolector-xt-microbioreactor-results-confidence-20-scale",
+   "city": "",
+   "country": "",
+   "online": false,
+   "guessed": true,
+   "source": "Labroots virtual events",
+   "seen": "2026-12-14"
+  },
+  {
+   "name": "Overcoming Complex Protein Expression Challenges: Expi293 PRO Restores Yield for SARS-CoV-2 Omicron Spike",
+   "start": "2026-12-17",
+   "end": "2026-12-17",
+   "url": "https://www.labroots.com/webinar/overcoming-complex-protein-expression-challenges-expi293-pro-restores-yield-sars-cov-2-omicron-spike",
+   "city": "",
+   "country": "",
+   "online": false,
+   "guessed": true,
+   "source": "Labroots virtual events",
+   "seen": "2026-12-14"
+  },
+  {
+   "name": "Next Generation Flow™ in Action: Exploring PIDOT Data Analysis",
+   "start": "2027-01-19",
+   "end": "2027-01-19",
+   "url": "https://www.labroots.com/webinar/generation-flow-action-exploring-pidot-data-analysis",
+   "city": "",
+   "country": "",
+   "online": false,
+   "guessed": true,
+   "source": "Labroots virtual events",
+   "seen": "2026-12-14"
+  }
+ ],
  "dismissed": [
   {
    "name": "Novel Mechanism of Wound Healing Helps Tumors Evade Immunity",
@@ -3013,10 +3062,10 @@
    "nextKnown": false
   }
  ],
- "lastListingScan": "2026-12-07",
+ "lastListingScan": "2026-12-14",
  "listingScanReport": [
-  "EuroScienceJobs conferences: HTTP 200, 13 events on page",
-  "Labroots virtual events: HTTP 200, 26 events on page",
+  "EuroScienceJobs conferences: HTTP 200, 12 events on page",
+  "Labroots virtual events: HTTP 200, 25 events on page",
   "Showsbee Basel: HTTP 200, 0 events on page",
   "Tradefairdates Basel: HTTP 200, 0 events on page",
   "Messe Basel calendar: HTTP 200, 0 events on page",
@@ -3025,7 +3074,7 @@
   "NEC Birmingham calendar: HTTP 200, 6 events on page",
   "Moscone Center calendar: HTTP 200, 0 events on page",
   "Marina Bay Sands Expo calendar: HTTP timeout, 0 events on page",
-  "Terrapinn events: HTTP 200, 0 events on page",
+  "Terrapinn events: HTTP 200, 1 events on page",
   "Kisaco Research events: HTTP 200, 0 events on page",
   "Cambridge Healthtech events: HTTP 200, 3 events on page",
   "Fleming events: HTTP 200, 1 events on page",
