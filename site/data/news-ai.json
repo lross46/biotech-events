@@ -1,30 +1,30 @@
 {
- "updated": "2026-12-14T06:40:27.436Z",
+ "updated": "2026-12-14T13:41:28.018Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
-  "date": "2026-12-14T06:40:27.432Z",
+  "date": "2026-12-14T13:41:28.010Z",
   "points": [
    {
     "sec": "results",
     "ids": [
      "bdbea8bffd24",
+     "749283431540",
+     "ae4e5a342a9e",
      "16035e71b649",
-     "2358cd20b86a",
-     "bf3dc39c0b01",
-     "fa3c55f5d3b7",
-     "ca607e635431"
+     "56a0351477ca",
+     "2358cd20b86a"
     ],
-    "text": "ASH dominated the weekend. J&J's Tecvayli plus Talvey cut the risk of myeloma progression or death by 89% in phase 3 MonumenTAL-6, while Pfizer showed phase 3 data to move its rival BCMA bispecific Elrexfio into earlier lines, though Tecvayli looks stronger across trials. T-cell engagers spread into autoimmunity: Lakefront's gamgertamig produced responses in 25 of 26 ITP and all 11 autoimmune hemolytic anemia patients after a short course. Legend expanded data for LB2501, an in vivo CAR-T made inside the body, and Cullinan's CLN-049 showed a 26% CR/CRh rate in relapsed AML, including TP53-mutant disease. Beam's base-edited risto-cel, AbbVie and Genmab's Epkinly, J&J's Imaavy in wAIHA and ABL Bio's 4-1BB bispecific at SABCS also reported."
+    "text": "ASH dominated the weekend. J&J's Tecvayli plus Talvey cut the risk of myeloma progression or death by 89% in phase 3 MonumenTAL-6, while Pfizer showed phase 3 data to move its rival BCMA bispecific Elrexfio into earlier lines. Monday's releases pushed in vivo CAR-T forward: IASO Bio reported responses in 10 of 11 lymphoma patients, with five complete, after a single infusion needing neither cell collection nor lymphodepleting chemotherapy, and Verismo's KIR-CAR SynKIR-310 gave complete responses in all four patients at its upper doses, including two who had failed earlier CD19 CAR-T. Innovent's GPRC5D/BCMA trispecific IBI3003 reached an 84.6% response rate in heavily pretreated myeloma and is now in phase 3. T-cell engagers also spread into autoimmunity, and Legend added expanded LB2501 data."
    },
    {
     "sec": "science",
-    "text": "Nature Medicine published a multiomic analysis of more than 3,000 monarchE patients on who benefits from adjuvant abemaciclib, and a multi-country study of cheap near-patient blood tests to predict tuberculosis. The Scientist reported that inflammatory neutrophils link age-related blood stem cell mutations to cancer and heart risk, and a UC San Diego mouse study showed a nitric oxide-releasing compound rebuilding ageing bone. On the industrial side, preprints showed an extremophile archaeon turning biodiesel waste glycerol into products and synthetic 3' UTRs that boost protein output in mammalian cells, while another found DNA language models still miss bacterial regulatory grammar.",
+    "text": "Industrial biology supplied the day's most consequential finding: a Monash-led preprint found that three methane-eating bacteria all fixed added CO2 but none consumed hydrogen, because their hydrogenases stay repressed when methane and oxygen are plentiful, so running gas fermentation on biogas rather than purified methane will need engineering or wider bioprospecting. In diagnostics, NHS researchers' GramMorph model classified Gram stains of positive blood cultures at 95.3% accuracy in one lab but fell away on images from another until local examples were added, a useful caution for AI in microbiology. A USC group used focused ultrasound to switch on a synthetic CD19 tag inside solid tumours so synNotch CAR-T cells attack only there, and Michigan researchers built a calcium-triggered release mechanism for synthetic cells. Nature Medicine published a multiomic analysis of over 3,000 monarchE patients on who benefits from adjuvant abemaciclib.",
     "ids": [
-     "dc204406b829",
-     "cc338cafe3ce",
-     "b1557633a0d2",
-     "4ab8ae2f3e91",
-     "b64be644ce41"
+     "26422fd56b8d",
+     "4c8d03a984ac",
+     "c2d8c9b5bf21",
+     "a9595867056b",
+     "dc204406b829"
     ]
    },
    {
@@ -45845,9 +45845,6 @@
     }
    }
   },
-  "e1c795168ee5": {
-   "drop": true
-  },
   "48605013692d": {
    "cat": "policy",
    "imp": 4,
@@ -45877,39 +45874,6 @@
      "why": "Preventable deaths from a neglected infection."
     }
    }
-  },
-  "04a05b2d1eeb": {
-   "drop": true
-  },
-  "61be61a2f1d2": {
-   "drop": true
-  },
-  "821c58ee0990": {
-   "drop": true
-  },
-  "83d7f3d5c4c8": {
-   "drop": true
-  },
-  "73eed76524d9": {
-   "drop": true
-  },
-  "6e1d12a46874": {
-   "drop": true
-  },
-  "be7ca3f0c7f8": {
-   "drop": true
-  },
-  "a12571444181": {
-   "drop": true
-  },
-  "662619dd1332": {
-   "drop": true
-  },
-  "9f8dcfb7c226": {
-   "drop": true
-  },
-  "00a132e23c14": {
-   "drop": true
   },
   "e55801c8fdb2": {
    "cat": "clinical",
@@ -46244,18 +46208,6 @@
      "why": "Small phase 1 lymphoma study."
     }
    }
-  },
-  "909cab0c4ff1": {
-   "drop": true
-  },
-  "5f56ad9f3e95": {
-   "drop": true
-  },
-  "fa91a2b11a83": {
-   "drop": true
-  },
-  "413678e7d31d": {
-   "drop": true
   },
   "ff00e5e124e0": {
    "cat": "regulatory",
@@ -47134,12 +47086,6 @@
   "0e213a6f4305": {
    "drop": true
   },
-  "f6a4f8ca5399": {
-   "drop": true
-  },
-  "fb0ed773ef3f": {
-   "drop": true
-  },
   "b64be644ce41": {
    "cat": "science",
    "imp": 4,
@@ -47612,9 +47558,6 @@
   "9bec91328005": {
    "drop": true
   },
-  "762faad51d41": {
-   "dup": "a2a3ba300e93"
-  },
   "81a447804c3b": {
    "dup": "6f7615b6cbe2"
   },
@@ -47720,6 +47663,729 @@
     "tools": {
      "score": 3,
      "why": "Imaging method for neuroscience research."
+    }
+   }
+  },
+  "fa838f144455": {
+   "drop": true
+  },
+  "f5f452cf310d": {
+   "drop": true
+  },
+  "277e7637609a": {
+   "drop": true
+  },
+  "055b43898123": {
+   "drop": true
+  },
+  "1de4c127d290": {
+   "dup": "0439b9b288dc"
+  },
+  "f94fc0cec417": {
+   "drop": true
+  },
+  "b4d11f8ef727": {
+   "drop": true
+  },
+  "d554d8063984": {
+   "drop": true
+  },
+  "c480cc36ad1b": {
+   "drop": true
+  },
+  "ed2af9e1f25f": {
+   "drop": true
+  },
+  "3c967bb9e88c": {
+   "drop": true
+  },
+  "96c96d34cc37": {
+   "drop": true
+  },
+  "aa3da6ee3acb": {
+   "dup": "a2a3ba300e93"
+  },
+  "9680c724458d": {
+   "drop": true
+  },
+  "12d55b9b1371": {
+   "dup": "d340f8766efa"
+  },
+  "5ac25b49878f": {
+   "dup": "d340f8766efa"
+  },
+  "0f126bd69039": {
+   "dup": "2ea880126373"
+  },
+  "1b15fb327d19": {
+   "dup": "ad0ca744535f"
+  },
+  "a0da884ef3a4": {
+   "drop": true
+  },
+  "f448747f29a4": {
+   "drop": true
+  },
+  "49570f26ecdf": {
+   "drop": true
+  },
+  "dcc89850cb3d": {
+   "dup": "ea114bfbd6a6"
+  },
+  "ae3e22bd8256": {
+   "dup": "93e68ed44580"
+  },
+  "da5cd349eb80": {
+   "dup": "fae6cd8c1734"
+  },
+  "e06135da6e85": {
+   "drop": true
+  },
+  "60bcc32f4626": {
+   "dup": "c4c1adbbbc71"
+  },
+  "56a51dfbe7b8": {
+   "drop": true
+  },
+  "f602bbb16061": {
+   "dup": "1b486e93dc59"
+  },
+  "34a98ac6881a": {
+   "drop": true
+  },
+  "1e895be09f72": {
+   "dup": "fae6cd8c1734"
+  },
+  "ebe691dc1f26": {
+   "dup": "59f6eda36f25"
+  },
+  "f527076d3597": {
+   "drop": true
+  },
+  "a7622de8692b": {
+   "drop": true
+  },
+  "27c429527603": {
+   "drop": true
+  },
+  "c7eee275596e": {
+   "drop": true
+  },
+  "b785589443b6": {
+   "drop": true
+  },
+  "a0f3a47472ba": {
+   "dup": "402ac0caab07"
+  },
+  "49f2d45f0e6c": {
+   "dup": "5c3fb7801ebf"
+  },
+  "26c7d05ba61d": {
+   "drop": true
+  },
+  "fb902873630e": {
+   "drop": true
+  },
+  "c588666f588a": {
+   "drop": true
+  },
+  "d9f68bdbc84b": {
+   "dup": "c3bb075b98e0"
+  },
+  "c9baec36220f": {
+   "dup": "402ac0caab07"
+  },
+  "ed69138b0cb9": {
+   "drop": true
+  },
+  "eed98eba196c": {
+   "drop": true
+  },
+  "de543acdcaf4": {
+   "dup": "c3bb075b98e0"
+  },
+  "ec22c7c3ae1f": {
+   "drop": true
+  },
+  "ad25ab028b3e": {
+   "drop": true
+  },
+  "51fca2e331de": {
+   "dup": "64b88d82b5c4"
+  },
+  "106dae019d33": {
+   "drop": true
+  },
+  "0824280d3925": {
+   "drop": true
+  },
+  "4dae8559de1b": {
+   "dup": "60a0176e32ea"
+  },
+  "8e8170fc59e0": {
+   "drop": true
+  },
+  "3e5d73df6df4": {
+   "drop": true
+  },
+  "68a5d48f9e38": {
+   "drop": true
+  },
+  "08ca6b64d384": {
+   "drop": true
+  },
+  "658616ff9791": {
+   "drop": true
+  },
+  "959b3b6ef9b9": {
+   "drop": true
+  },
+  "ebd8bb790572": {
+   "drop": true
+  },
+  "e67c7d231226": {
+   "drop": true
+  },
+  "76f44347c8f5": {
+   "drop": true
+  },
+  "b8af36bba84c": {
+   "dup": "40d3febf9753"
+  },
+  "f4a01197e0b4": {
+   "drop": true
+  },
+  "63abe1a25f46": {
+   "drop": true
+  },
+  "30ba0bb1ec1a": {
+   "drop": true
+  },
+  "adba9c3674a5": {
+   "drop": true
+  },
+  "25afe933b0e8": {
+   "drop": true
+  },
+  "5d4d69325dfc": {
+   "drop": true
+  },
+  "386c70459af9": {
+   "dup": "2e20b989713e"
+  },
+  "5716cfb6cc6f": {
+   "drop": true
+  },
+  "35c6d2864ff7": {
+   "dup": "2edbbfd9093f"
+  },
+  "de812e39760f": {
+   "dup": "cf3c350cfb69"
+  },
+  "6f38f32c502a": {
+   "drop": true
+  },
+  "ab835a1e484d": {
+   "dup": "60a0176e32ea"
+  },
+  "dbd5e0948d7e": {
+   "drop": true
+  },
+  "6941a928c53f": {
+   "drop": true
+  },
+  "8bc130437db7": {
+   "drop": true
+  },
+  "263a3f3caf04": {
+   "drop": true
+  },
+  "cde845c4d019": {
+   "drop": true
+  },
+  "83c6bede59fe": {
+   "drop": true
+  },
+  "a828fe881e21": {
+   "drop": true
+  },
+  "d233b0560de6": {
+   "drop": true
+  },
+  "41f42e4ffbfc": {
+   "drop": true
+  },
+  "855f248e3fc2": {
+   "drop": true
+  },
+  "779c350a8866": {
+   "drop": true
+  },
+  "0109543f532c": {
+   "dup": "272b24f97dd1"
+  },
+  "7dba0686242a": {
+   "dup": "272b24f97dd1"
+  },
+  "2f23f6626631": {
+   "drop": true
+  },
+  "74b326855663": {
+   "drop": true
+  },
+  "c61da180827a": {
+   "drop": true
+  },
+  "8303cc050d93": {
+   "drop": true
+  },
+  "6992a529be80": {
+   "drop": true
+  },
+  "e9109445cc6e": {
+   "dup": "1c137fb03d08"
+  },
+  "85ab5b945d87": {
+   "drop": true
+  },
+  "de0413ab8d02": {
+   "drop": true
+  },
+  "53fd02e53f20": {
+   "drop": true
+  },
+  "8f28e64cb27c": {
+   "drop": true
+  },
+  "b7b07fb984aa": {
+   "drop": true
+  },
+  "9b5ae76a6699": {
+   "drop": true
+  },
+  "c6418e50c6e6": {
+   "drop": true
+  },
+  "bc7bf0e1c6b0": {
+   "drop": true
+  },
+  "17aa953efd6f": {
+   "drop": true
+  },
+  "6e289bd8f959": {
+   "drop": true
+  },
+  "75c2a5e1591d": {
+   "drop": true
+  },
+  "4a2703eec34a": {
+   "drop": true
+  },
+  "75316831c8f6": {
+   "drop": true
+  },
+  "36e35cf1d138": {
+   "drop": true
+  },
+  "0bdcf3b02322": {
+   "drop": true
+  },
+  "995be0d801cd": {
+   "drop": true
+  },
+  "2203eb06f6d0": {
+   "drop": true
+  },
+  "fc3cef971b97": {
+   "drop": true
+  },
+  "a604237fd63e": {
+   "drop": true
+  },
+  "a453826ae6c3": {
+   "drop": true
+  },
+  "2bb885681679": {
+   "drop": true
+  },
+  "33e57ebc8ddb": {
+   "dup": "57d2f91438dc"
+  },
+  "19613e3b1ac6": {
+   "drop": true
+  },
+  "cee9abefbeb4": {
+   "drop": true
+  },
+  "a0f9ee94494f": {
+   "drop": true
+  },
+  "e117ffb7fc63": {
+   "drop": true
+  },
+  "7d5b5ba4e343": {
+   "drop": true
+  },
+  "00bede295483": {
+   "drop": true
+  },
+  "86e451c690fe": {
+   "drop": true
+  },
+  "fb867d963c3e": {
+   "drop": true
+  },
+  "79a8c3abc1ca": {
+   "drop": true
+  },
+  "86adca26189b": {
+   "drop": true
+  },
+  "b3d2183a283a": {
+   "drop": true
+  },
+  "339486b82bc4": {
+   "drop": true
+  },
+  "b98195a94ebf": {
+   "drop": true
+  },
+  "e6c748e61d83": {
+   "drop": true
+  },
+  "f706c67adfcc": {
+   "drop": true
+  },
+  "01af16abed49": {
+   "drop": true
+  },
+  "e6814c29af02": {
+   "drop": true
+  },
+  "6932ecfcbe5d": {
+   "drop": true
+  },
+  "e20719f09e0e": {
+   "drop": true
+  },
+  "1a27b5205766": {
+   "drop": true
+  },
+  "7aae8bef5c7f": {
+   "drop": true
+  },
+  "da9d6f1ed031": {
+   "drop": true
+  },
+  "19896f903658": {
+   "drop": true
+  },
+  "a211127c7ab3": {
+   "drop": true
+  },
+  "e46864666531": {
+   "drop": true
+  },
+  "65dce8834fee": {
+   "drop": true
+  },
+  "19550b7c7178": {
+   "drop": true
+  },
+  "ea35fa7a8875": {
+   "drop": true
+  },
+  "eea154332fbd": {
+   "drop": true
+  },
+  "c5d17f34c980": {
+   "dup": "204fb832dfac"
+  },
+  "3ca14a80cabe": {
+   "drop": true
+  },
+  "8bf2e42d0d88": {
+   "dup": "2358cd20b86a"
+  },
+  "3f67ccb82ccc": {
+   "dup": "235760bef9e4"
+  },
+  "152998e11738": {
+   "dup": "2026-12-14-celltrion-herzuma-sc-chmp"
+  },
+  "8db5c98f537c": {
+   "dup": "2026-12-14-mfds-reviewer-shortfall"
+  },
+  "8aa69881857c": {
+   "dup": "2026-12-14-ligachem-lcb122a-cd33-adc"
+  },
+  "bafc9bfd9fac": {
+   "dup": "2026-12-14-abl-bio-abl103-sabcs"
+  },
+  "749283431540": {
+   "cat": "clinical",
+   "imp": 7,
+   "summary": "IASO Bio says its in vivo CAR-T IASO208, which targets CD20, produced responses in 10 of 11 patients (90.9%) with relapsed B-cell lymphoma, including 5 complete responses, after one infusion with no cell collection or lymphodepleting chemotherapy. All cytokine release syndrome was grade 2 or lower, with no neurotoxicity or dose-limiting toxicity; the longest complete response has lasted over 8 months. The single-centre investigator-led study (ASH 2026 oral) is small and early; IASO now has US and China IND clearances.",
+   "rel": {
+    "cellgene": {
+     "score": 9,
+     "why": "Early human data for an in vivo CAR-T that skips cell manufacturing and lymphodepletion."
+    },
+    "pharma": {
+     "score": 6,
+     "why": "Adds to the race for off-the-shelf in vivo CAR-T in lymphoma."
+    },
+    "bioprocessing": {
+     "score": 4,
+     "why": "In vivo generation would remove the ex vivo CAR-T manufacturing step."
+    }
+   }
+  },
+  "56a0351477ca": {
+   "cat": "clinical",
+   "imp": 5,
+   "summary": "Verismo Therapeutics says its CD19 KIR-CAR T therapy SynKIR-310 gave objective responses in 6 of 7 evaluable patients with relapsed B-cell lymphoma in the Phase 1 CELESTIAL-301 trial, with complete responses in all 4 patients at dose levels 2 and 3, including 2 who had failed earlier CD19 CAR-T. Only one grade 1 cytokine release syndrome case and no neurotoxicity were seen in 8 treated patients, and 5 were treated as outpatients. Dose escalation continues at five US sites.",
+   "rel": {
+    "cellgene": {
+     "score": 8,
+     "why": "First clinical data for a KIR-based CAR design that splits antigen binding from activation."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Small early lymphoma cohort from a private CAR-T developer."
+    }
+   }
+  },
+  "ae4e5a342a9e": {
+   "cat": "clinical",
+   "imp": 6,
+   "summary": "Innovent says its GPRC5D/BCMA/CD3 trispecific antibody IBI3003 produced an 84.6% response rate and a 46.2% stringent complete response rate in 26 heavily pretreated multiple myeloma patients at the chosen Phase 2 dose, with all 11 evaluable patients MRD-negative and median progression-free survival not reached after 11 months. Across 102 patients, cytokine release syndrome occurred in 52% with no grade 3 or higher cases. A Phase 3 trial against investigator's choice (TriadicMM-1) is under way.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Trispecific hitting two myeloma targets competes with bispecifics and CAR-T."
+    }
+   }
+  },
+  "a93463c7fa89": {
+   "cat": "clinical",
+   "imp": 4,
+   "summary": "Dizal says its JAK1 inhibitor golidocitinib reached a 90.9% response rate at week 8 in adults with secondary HLH and 82.1% with CHOP in first-line PTCL, and that birelentinib gave a 100% response rate with venetoclax and 94.7% alone in untreated CLL/SLL. Patient numbers were not given in the release. Golidocitinib is approved in China for relapsed PTCL; birelentinib holds FDA Fast Track and is in pivotal testing.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Updates on two Chinese haematology drugs heading for wider approvals."
+    }
+   }
+  },
+  "b59bb1991c13": {
+   "cat": "regulatory",
+   "imp": 5,
+   "summary": "CStone says it has agreed with the FDA on key elements of two global Phase 3 trials of CS2009, a PD-1/VEGF/CTLA-4 trispecific antibody, in first-line lung cancer: alone versus Keytruda in high PD-L1 patients, and with chemotherapy versus Keytruda plus chemotherapy. Endpoints were not disclosed; official FDA minutes are due within about 30 days. Over 300 patients have been enrolled in the ongoing Phase 1/2 study in China and Australia.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Another China-born multispecific aiming to challenge Keytruda in front-line lung cancer."
+    }
+   }
+  },
+  "579e474c9e42": {
+   "cat": "policy",
+   "imp": 5,
+   "summary": "In an opinion column in The Scientist, pathologist David Adler argues that biological materials designed with AI should have a formal recall process like medicines do: find affected materials, notify the labs holding them, pause use, reassess independently and dispose of them in a documented way if needed. He wants research institutions, AI developers and regulators to agree the roles in advance, building on NIH biosafety guidelines. The piece follows a recent Science paper on AI-designed bacteriophages.",
+   "rel": {
+    "biosecurity": {
+     "score": 7,
+     "why": "Proposes an oversight mechanism for AI-designed biological materials."
+    },
+    "ai": {
+     "score": 6,
+     "why": "Concerns governance of generative biological design."
+    },
+    "synbio": {
+     "score": 5,
+     "why": "Would cover designed phages and other engineered materials."
+    }
+   }
+  },
+  "64b1d471ed3d": {
+   "cat": "science",
+   "imp": 2,
+   "summary": "The Scientist reports a study in macaques that combined eye tracking and brain imaging to follow how the animals switch reasoning strategies while solving complex choice tasks. It is basic neuroscience with no near-term product link.",
+   "rel": {
+    "healthcare": {
+     "score": 3,
+     "why": "Basic decision-making neuroscience."
+    }
+   }
+  },
+  "ec361a5cde43": {
+   "cat": "other",
+   "imp": 3,
+   "summary": "Korea Biomedical Review interviews Korean dermatology researchers building AI tools to measure chronic itch in older adults, a symptom that leaves no visible signs or blood markers. They aim to give clinicians objective numbers for eldercare. It is an interview, with no product or trial results reported.",
+   "rel": {
+    "ai": {
+     "score": 4,
+     "why": "AI used to quantify a hard-to-measure symptom."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Targets itch care in an ageing population."
+    }
+   }
+  },
+  "704c132a7f30": {
+   "cat": "policy",
+   "imp": 3,
+   "summary": "Korea has widened national insurance cover for a drug treating chronic thromboembolic pulmonary hypertension (CTEPH), but specialists at a Bayer Korea briefing warned that late diagnosis and weak referral routes could keep many patients from benefiting. They called for better screening and coordinated referral between hospitals.",
+   "rel": {
+    "healthcare": {
+     "score": 4,
+     "why": "Reimbursement change and care-pathway gaps in Korea."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Bayer-hosted briefing on drug access."
+    }
+   }
+  },
+  "708697709d6a": {
+   "cat": "policy",
+   "imp": 3,
+   "summary": "Korea's disease control agency (KDCA) reported fewer heart attacks and strokes in 2024 than the year before, but higher 30-day and one-year death rates after stroke. It linked the trend to an ageing population.",
+   "rel": {
+    "healthcare": {
+     "score": 4,
+     "why": "National cardiovascular outcome statistics for Korea."
+    }
+   }
+  },
+  "241a06309147": {
+   "cat": "clinical",
+   "imp": 3,
+   "summary": "Daewoong Pharmaceutical presented early findings on new uses for V-OLET, its fat-dissolving injection approved for double-chin reduction, aiming at body contouring as GLP-1 obesity drugs raise interest in local fat reduction. The release gives no trial size or results figures.",
+   "rel": {
+    "pharma": {
+     "score": 3,
+     "why": "Label-expansion research for an aesthetic injectable."
+    }
+   }
+  },
+  "004b413b171a": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Researchers studying Mycobacterium marinum report that the ESX-1 secreted proteins EspE and EspA damage host membranes only in certain contexts, clarifying how this secretion system lets mycobacteria rupture the phagosome. The work bears on the related mechanism in M. tuberculosis. Not yet peer-reviewed.",
+   "rel": {
+    "healthcare": {
+     "score": 4,
+     "why": "Mechanism behind mycobacterial escape from host cells, relevant to TB."
+    },
+    "tools": {
+     "score": 3,
+     "why": "Uses secretion-system mutants to dissect membrane damage."
+    }
+   }
+  },
+  "44deee0eac52": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A preprint uses physics-informed neural networks to reconstruct how artery and vein cross-sectional area changes over the cardiac cycle from Doppler velocity alone, tested on simulated benchmarks and in-vivo echo-Doppler recordings. If it holds up it would spare patients MRI or manual wall segmentation when building patient-specific vascular models. Not yet peer-reviewed.",
+   "rel": {
+    "ai": {
+     "score": 6,
+     "why": "Physics-informed neural network applied to clinical ultrasound data."
+    },
+    "meddevices": {
+     "score": 5,
+     "why": "Could extract vessel geometry from standard echo-Doppler machines."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Supports patient-specific cardiovascular modelling."
+    }
+   }
+  },
+  "4c8d03a984ac": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "UK NHS researchers built GramMorph, which fuses a convolutional network with a pathology-pretrained vision transformer to classify Gram stains of positive blood cultures into five morphology classes. On 10,995 images from one lab it reached a macro F1 of 0.857 and 95.3% accuracy, beating either model alone, but all models did poorly on an external dataset using a different counterstain until 749 external images were added to training (F1 0.601). The authors conclude local validation is needed before diagnostic use. Not yet peer-reviewed.",
+   "rel": {
+    "diagnostics": {
+     "score": 7,
+     "why": "Automates the first actionable read-out in bloodstream infection."
+    },
+    "ai": {
+     "score": 7,
+     "why": "Hybrid CNN-transformer model with external-validation failure quantified."
+    },
+    "tools": {
+     "score": 5,
+     "why": "Digital microscopy workflow for clinical microbiology labs."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Could cut lab workload and reader variability."
+    }
+   }
+  },
+  "26422fd56b8d": {
+   "cat": "science",
+   "imp": 6,
+   "summary": "Monash-led researchers tested whether methane-eating bacteria can also use hydrogen and CO2, as would be needed to run gas fermentation on biogas rather than purified methane. All three methanotrophs tested fixed added CO2 and made carboxylase enzymes constitutively, but none consumed hydrogen: their hydrogenases were repressed when methane and oxygen were plentiful, and only one strain grew faster with CO2. The authors conclude that metabolic engineering or wider bioprospecting is needed before mixed waste-gas conversion becomes practical. Not yet peer-reviewed.",
+   "rel": {
+    "industrial": {
+     "score": 7,
+     "why": "Bears directly on using waste gas streams instead of purified methane."
+    },
+    "fermentation": {
+     "score": 7,
+     "why": "Defines a limit on mixotrophic gas fermentation with methanotrophs."
+    },
+    "synbio": {
+     "score": 6,
+     "why": "Points to engineering hydrogenase expression as the fix."
+    },
+    "bioprocessing": {
+     "score": 5,
+     "why": "Feedstock cost is central to gas-fermentation economics."
+    }
+   }
+  },
+  "c2d8c9b5bf21": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "A USC-led team describes BEACON, which delivers a focused-ultrasound-switchable CD19 gene to tumour cells with a targeted virus, so that ultrasound at the tumour site makes those cells display CD19 and switches on synNotch CAR-T cells against a native tumour antigen. Transducing about 10% of tumour cells drove substantial clearance in spheroids and human xenografts in mice. The design aims to cut the off-tumour toxicity that has held back CAR-T in solid tumours. Not yet peer-reviewed, mouse data only.",
+   "rel": {
+    "cellgene": {
+     "score": 8,
+     "why": "Dual-gated approach to the solid-tumour CAR-T specificity problem."
+    },
+    "synbio": {
+     "score": 6,
+     "why": "Synthetic AND-gate circuit delivered in vivo."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Preclinical platform for solid-tumour immunotherapy."
+    }
+   }
+  },
+  "a9595867056b": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "University of Michigan researchers report CAPS, a way to make synthetic cells release protein and peptide cargo on demand: calcium activates the protease calpain-1, which cuts the cargo from its membrane tether so an attached cell-penetrating peptide carries it out. They showed release of an mCherry protein and a HiBiT peptide from synthetic cells after calcium influx. The point is to link sensing modules such as ion channels to a reliable release step for programmable delivery. Not yet peer-reviewed.",
+   "rel": {
+    "synbio": {
+     "score": 7,
+     "why": "Modular release mechanism for synthetic-cell engineering."
+    },
+    "cellgene": {
+     "score": 4,
+     "why": "Aimed at stimuli-responsive delivery of biologic cargo."
+    },
+    "tools": {
+     "score": 4,
+     "why": "Builds on supported lipid bilayer and SNAP-tag techniques."
     }
    }
   }
