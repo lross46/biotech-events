@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T05:48:47Z",
+ "updated": "2026-12-14T05:49:44Z",
  "horizon": "Events from now to about 18 months ahead",
  "events": [
   {
@@ -1530,7 +1530,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-11-30"
+   "checked": "2026-12-14"
   },
   {
    "id": "arablab-ksa-2026",
@@ -1562,7 +1562,7 @@
     "ARABLAB"
    ],
    "added": "2026-11-09",
-   "checked": "2026-11-30"
+   "checked": "2026-12-14"
   },
   {
    "id": "biotech-showcase-2027",
@@ -1597,7 +1597,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25",
+   "checked": "2026-12-14",
    "keywords": [
     "JPM week"
    ]
@@ -1639,7 +1639,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-11-30",
+   "checked": "2026-12-14",
    "keywords": [
     "JPM",
     "JPM week"
@@ -6046,51 +6046,6 @@
    "keywords": [
     "BIO convention"
    ]
-  },
-  {
-   "free": false,
-   "id": "seed-synbio-2027",
-   "name": "SEED 2027: Synthetic Biology: Engineering, Evolution & Design",
-   "start": "2027-06-07",
-   "end": "2027-06-10",
-   "type": "conference",
-   "format": "inperson",
-   "region": "namerica",
-   "city": "New Orleans",
-   "country": "USA",
-   "organiser": "AIChE / SBE",
-   "url": "https://synbioconference.org/2027",
-   "summary": "AIChE's annual technical synthetic biology conference, covering foundational design tools through to commercial applications. Attended by academic and industry synthetic biologists.",
-   "rel": {
-    "synbio": {
-     "score": 10,
-     "why": "Core meeting for strain, circuit and organism engineering research."
-    },
-    "industrial": {
-     "score": 6,
-     "why": "Sessions on engineered microbes for chemicals and materials."
-    },
-    "fermentation": {
-     "score": 5,
-     "why": "Scale-up of engineered strains is a recurring theme."
-    },
-    "tools": {
-     "score": 5,
-     "why": "Design-build-test tools, automation and DNA synthesis."
-    },
-    "ai": {
-     "score": 4,
-     "why": "Machine learning for biological design."
-    }
-   },
-   "keywords": [
-    "synbio",
-    "SEED",
-    "AIChE",
-    "SBE"
-   ],
-   "added": "2026-11-23",
-   "checked": "2026-11-23"
   },
   {
    "free": null,
@@ -11015,6 +10970,946 @@
    ],
    "added": "2026-12-07",
    "checked": "2026-12-07"
+  },
+  {
+   "id": "ebrc-annual-meeting-2027",
+   "name": "EBRC 2027 Annual Meeting",
+   "start": "2027-05-19",
+   "end": "2027-05-21",
+   "type": "conference",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "Houston",
+   "country": "USA",
+   "organiser": "Engineering Biology Research Consortium (EBRC)",
+   "url": "https://ebrc.org/ebrc-2027-annual-meeting/",
+   "free": null,
+   "summary": "Annual meeting of the Engineering Biology Research Consortium at Rice University, with research talks, posters and discussion of the engineering biology ecosystem for academia, industry and government members.",
+   "rel": {
+    "synbio": {
+     "score": 10,
+     "why": "The US engineering biology research community's own annual meeting."
+    },
+    "industrial": {
+     "score": 6,
+     "why": "Engineered organisms for chemicals and materials feature in EBRC roadmaps."
+    },
+    "biosecurity": {
+     "score": 4,
+     "why": "EBRC runs security and responsible-innovation work streams."
+    },
+    "fermentation": {
+     "score": 3,
+     "why": "Strain engineering relevant to fermentation processes."
+    }
+   },
+   "keywords": [
+    "EBRC",
+    "engineering biology",
+    "Rice University"
+   ],
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "enzyme-engineering-xxix-2027",
+   "name": "Enzyme Engineering XXIX",
+   "start": "2027-10-17",
+   "end": "2027-10-22",
+   "type": "conference",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "Montreal",
+   "country": "Canada",
+   "organiser": "Engineering Conferences International (ECI)",
+   "url": "https://engconf.org/MyTYK",
+   "free": false,
+   "summary": "Long-running ECI conference on enzyme engineering, from AI-driven design and non-natural catalysis to enzyme production and industrial deployment. Attended by academic and industry enzyme engineers.",
+   "rel": {
+    "industrial": {
+     "score": 9,
+     "why": "Industrial enzymes and scalable biocatalysis are the core focus."
+    },
+    "synbio": {
+     "score": 6,
+     "why": "Enzyme and pathway engineering, non-natural amino acids and new cofactors."
+    },
+    "ai": {
+     "score": 5,
+     "why": "Dedicated session on computational, ML and AI tools for enzyme design."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Enzymatic peptide and oligonucleotide synthesis for drug manufacturing."
+    },
+    "bioprocessing": {
+     "score": 4,
+     "why": "Enzyme production and bioprocess engineering session."
+    }
+   },
+   "keywords": [
+    "biocatalysis",
+    "enzymes",
+    "ECI"
+   ],
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "nextgenbiocat-2027",
+   "name": "NextGenBiocat 2027",
+   "start": "2027-04-28",
+   "end": "2027-04-29",
+   "type": "symposium",
+   "format": "inperson",
+   "region": "uk",
+   "city": "London",
+   "country": "UK",
+   "organiser": "UCL / RSC Biotechnology Interest Group",
+   "url": "https://www.rsc.org/events/find-an-event/nextgenbiocat-2027",
+   "free": false,
+   "summary": "Seventh edition of an early-career symposium on applied biocatalysis and enzyme engineering at UCL East, for about 150 PhD students, postdocs and young PIs; free satellite event on 30 April.",
+   "rel": {
+    "industrial": {
+     "score": 8,
+     "why": "Applied biocatalysis and multi-enzyme cascades for chemical synthesis."
+    },
+    "synbio": {
+     "score": 5,
+     "why": "Protein and metabolic engineering sessions."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Medicinal chemistry applications of biocatalysis."
+    }
+   },
+   "keywords": [
+    "biocatalysis",
+    "enzyme engineering",
+    "RSC",
+    "UCL"
+   ],
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "microbial-engineering-iv-2027",
+   "name": "Microbial Engineering IV: Natural to Synthetic",
+   "start": "2027-02-14",
+   "end": "2027-02-18",
+   "type": "conference",
+   "format": "inperson",
+   "region": "europe",
+   "city": "St. Julian's",
+   "country": "Malta",
+   "organiser": "Engineering Conferences International (ECI)",
+   "url": "https://engconf.org/fVf1Z",
+   "free": false,
+   "summary": "ECI conference on how future microbial bio-factories will produce medicines, chemicals, food and materials, covering strain engineering, cell-free and minimal cells, and microbial bioprocessing. Academic, industry and government attendees.",
+   "rel": {
+    "industrial": {
+     "score": 8,
+     "why": "Biofuels, recycling, microbial mining and bio-based production are a main theme."
+    },
+    "synbio": {
+     "score": 7,
+     "why": "Synthetic and minimal cells, cell-free systems and adaptive evolution."
+    },
+    "bioprocessing": {
+     "score": 7,
+     "why": "Microbial bioprocessing for proteins, vaccines and natural products."
+    },
+    "fermentation": {
+     "score": 6,
+     "why": "Microbial production systems underpin fermentation processes."
+    },
+    "agrifood": {
+     "score": 4,
+     "why": "Biofertilisers, biopesticides and food biotech sessions."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Microbial production of proteins, peptides and vaccines."
+    }
+   },
+   "keywords": [
+    "ECI",
+    "bio-factories",
+    "microbial bioprocessing"
+   ],
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "caclp-2027",
+   "name": "CACLP 2027 (China International Laboratory Medicine & IVD Expo)",
+   "start": "2027-03-19",
+   "end": "2027-03-21",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "apac",
+   "city": "Nanjing",
+   "country": "China",
+   "organiser": "CACLP / GL events",
+   "url": "https://en.caclp.com",
+   "free": null,
+   "summary": "China's largest in vitro diagnostics and laboratory medicine trade show, at the Nanjing International Expo Center, with IVD makers, reagent and instrument suppliers and hospital lab buyers.",
+   "rel": {
+    "diagnostics": {
+     "score": 10,
+     "why": "Dedicated in vitro diagnostics and lab medicine expo."
+    },
+    "tools": {
+     "score": 6,
+     "why": "Lab instruments, reagents and automation suppliers exhibit."
+    },
+    "meddevices": {
+     "score": 5,
+     "why": "IVD devices and point-of-care systems."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Hospital laboratory and blood transfusion buyers attend."
+    }
+   },
+   "keywords": [
+    "IVD",
+    "China",
+    "laboratory medicine",
+    "blood transfusion"
+   ],
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "cmef-spring-2027",
+   "name": "CMEF Spring 2027 (China International Medical Equipment Fair)",
+   "start": "2027-04-07",
+   "end": "2027-04-10",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "apac",
+   "city": "Shanghai",
+   "country": "China",
+   "organiser": "Reed Sinopharm Exhibitions",
+   "url": "https://www.cmef.com.cn/",
+   "free": null,
+   "summary": "The 95th CMEF, Asia's largest medical equipment fair, covering imaging, IVD, surgical devices, digital health and medical robotics, with thousands of exhibitors and hospital buyers.",
+   "rel": {
+    "meddevices": {
+     "score": 10,
+     "why": "Asia's largest medical equipment trade fair."
+    },
+    "diagnostics": {
+     "score": 7,
+     "why": "Large IVD and imaging exhibition zones."
+    },
+    "healthcare": {
+     "score": 6,
+     "why": "Hospital and health-system buyers attend."
+    },
+    "ai": {
+     "score": 4,
+     "why": "AI-enabled imaging and digital health exhibitors."
+    }
+   },
+   "keywords": [
+    "CMEF",
+    "China",
+    "medical equipment",
+    "Reed Sinopharm"
+   ],
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "medevice-boston-2027",
+   "name": "MEDevice Boston 2027",
+   "start": "2027-05-11",
+   "end": "2027-05-12",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "Boston",
+   "country": "USA",
+   "organiser": "Informa Markets",
+   "url": "https://www.medeviceboston.com/",
+   "free": null,
+   "summary": "Medical device design and manufacturing expo and conference (formerly BIOMEDevice Boston) at the Menino Convention Center, for device OEMs, engineers, start-ups and suppliers, with sessions on quality, regulatory strategy and design controls.",
+   "rel": {
+    "meddevices": {
+     "score": 10,
+     "why": "Medical device design, manufacturing and supplier show."
+    },
+    "diagnostics": {
+     "score": 3,
+     "why": "Some diagnostic device makers and suppliers."
+    }
+   },
+   "keywords": [
+    "BIOMEDevice",
+    "MD&M",
+    "medtech manufacturing"
+   ],
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "medtech-summit-2027",
+   "name": "MedTech Summit 2027",
+   "start": "2027-06-07",
+   "end": "2027-06-10",
+   "type": "conference",
+   "format": "hybrid",
+   "region": "europe",
+   "city": "Brussels",
+   "country": "Belgium",
+   "organiser": "Informa Connect",
+   "url": "https://informaconnect.com/medtech-summit/",
+   "free": false,
+   "summary": "Informa's European medical device regulatory conference in Brussels, covering regulatory affairs, clinical evaluation and post-market surveillance for device and IVD makers; can be joined online.",
+   "rel": {
+    "meddevices": {
+     "score": 9,
+     "why": "European medical device regulation is the core subject."
+    },
+    "diagnostics": {
+     "score": 6,
+     "why": "IVD regulatory and clinical evidence sessions."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Notified bodies and regulators attend."
+    }
+   },
+   "keywords": [
+    "MDR",
+    "IVDR",
+    "regulatory affairs",
+    "medical devices"
+   ],
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "eshg-2027",
+   "name": "European Human Genetics Conference (ESHG 2027)",
+   "start": "2027-06-12",
+   "end": "2027-06-15",
+   "type": "conference",
+   "format": "hybrid",
+   "region": "europe",
+   "city": "Rotterdam",
+   "country": "Netherlands",
+   "organiser": "European Society of Human Genetics",
+   "url": "https://2027.eshg.org/",
+   "free": false,
+   "summary": "Europe's main human genetics congress at Rotterdam Ahoy, covering clinical and molecular genetics, genomic medicine, rare disease and sequencing technologies, with an online option.",
+   "rel": {
+    "diagnostics": {
+     "score": 8,
+     "why": "Genetic testing and genomic diagnostics are central."
+    },
+    "tools": {
+     "score": 7,
+     "why": "Sequencing and genomics platform companies exhibit widely."
+    },
+    "healthcare": {
+     "score": 7,
+     "why": "Genomic medicine and rare disease care for clinicians."
+    },
+    "cellgene": {
+     "score": 4,
+     "why": "Gene therapy and genome editing sessions."
+    },
+    "ai": {
+     "score": 4,
+     "why": "Bioinformatics and AI variant interpretation talks."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Rare disease drug developers attend."
+    }
+   },
+   "keywords": [
+    "ESHG",
+    "human genetics",
+    "genomics",
+    "rare disease"
+   ],
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "ispe-europe-2027",
+   "name": "ISPE Europe Annual Conference 2027",
+   "start": "2027-05-10",
+   "end": "2027-05-12",
+   "type": "conference",
+   "format": "hybrid",
+   "region": "europe",
+   "city": "Prague",
+   "country": "Czech Republic",
+   "organiser": "ISPE",
+   "url": "https://ispe.org/index.php/conferences/2027-europe-annual-conference",
+   "free": false,
+   "summary": "ISPE's European conference for pharmaceutical manufacturing, supply chain and regulatory professionals, covering smart manufacturing, AI, ATMPs, biopharmaceuticals and drug shortages; with a virtual option.",
+   "rel": {
+    "bioprocessing": {
+     "score": 8,
+     "why": "Biopharma manufacturing and smart factory operations are core themes."
+    },
+    "pharma": {
+     "score": 7,
+     "why": "Pharmaceutical manufacturers, suppliers and regulators attend."
+    },
+    "cellgene": {
+     "score": 4,
+     "why": "ATMP manufacturing track."
+    },
+    "ai": {
+     "score": 4,
+     "why": "AI and machine learning in manufacturing sessions."
+    }
+   },
+   "keywords": [
+    "ISPE",
+    "GMP",
+    "pharma manufacturing"
+   ],
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "scope-summit-2027",
+   "name": "SCOPE Summit 2027",
+   "start": "2027-03-01",
+   "end": "2027-03-04",
+   "type": "conference",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "Orlando",
+   "country": "USA",
+   "organiser": "Cambridge Healthtech Institute",
+   "url": "https://scopesummit.com/",
+   "free": false,
+   "summary": "Large clinical operations summit at Rosen Shingle Creek with 38 tracks on trial design, recruitment, clinical data, AI and outsourcing; several thousand pharma, biotech, CRO and site professionals attend.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Clinical development operations for drug developers."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Research sites, patient advocates and real-world data."
+    },
+    "ai": {
+     "score": 5,
+     "why": "Generative and agentic AI in clinical research tracks."
+    },
+    "diagnostics": {
+     "score": 3,
+     "why": "Digital endpoints and biomarkers sessions."
+    },
+    "investment": {
+     "score": 3,
+     "why": "ClinTech investment programme."
+    }
+   },
+   "keywords": [
+    "clinical trials",
+    "clinical operations",
+    "CHI"
+   ],
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "festival-of-biologics-basel-2027",
+   "name": "Festival of Biologics Basel 2027",
+   "start": "2027-10-05",
+   "end": "2027-10-07",
+   "type": "conference",
+   "format": "inperson",
+   "region": "europe",
+   "city": "Basel",
+   "country": "Switzerland",
+   "organiser": "Terrapinn",
+   "url": "https://www.terrapinn.com/conference/festival-of-biologics/index.stm",
+   "free": false,
+   "summary": "Three-day biologics conference and exhibition at Messe Basel with 13 tracks from discovery and clinical operations to manufacturing, fill-finish and market access; about 3,000 attendees, 150 exhibitors and 100 start-ups.",
+   "rel": {
+    "pharma": {
+     "score": 9,
+     "why": "Antibody, biosimilar and immunotherapy development across 13 tracks."
+    },
+    "bioprocessing": {
+     "score": 7,
+     "why": "Manufacturing and fill-and-finish tracks with CDMO exhibitors."
+    },
+    "cellgene": {
+     "score": 5,
+     "why": "Cell and gene therapy sessions within the therapies track."
+    },
+    "investment": {
+     "score": 4,
+     "why": "Finance and investment track and start-up zone."
+    },
+    "diagnostics": {
+     "score": 3,
+     "why": "Diagnostics track."
+    }
+   },
+   "keywords": [
+    "biologics",
+    "antibodies",
+    "biosimilars",
+    "Messe Basel"
+   ],
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "singapore-healthcare-week-2027",
+   "name": "Singapore International Healthcare Week 2027 (Smart Health Asia & Smart Pharma Asia)",
+   "start": "2027-07-07",
+   "end": "2027-07-08",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "apac",
+   "city": "Singapore",
+   "country": "Singapore",
+   "organiser": "Messe Berlin Asia Pacific",
+   "url": "https://www.singaporeinternationalhealthcareweek.com",
+   "free": null,
+   "summary": "New healthcare and life sciences trade week at Sands Expo anchored by Smart Health Asia (digital health, medtech, diagnostics, smart hospitals) and the first Smart Pharma Asia (pharmatech, clinical development, precision medicine).",
+   "rel": {
+    "healthcare": {
+     "score": 8,
+     "why": "Smart hospitals and digital health delivery for Asian health systems."
+    },
+    "meddevices": {
+     "score": 6,
+     "why": "MedTech exhibitors and buyers."
+    },
+    "ai": {
+     "score": 6,
+     "why": "AI in healthcare is a headline theme."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "Smart Pharma Asia covers drug development and pharmatech."
+    },
+    "diagnostics": {
+     "score": 5,
+     "why": "Diagnostics is a listed topic."
+    },
+    "investment": {
+     "score": 3,
+     "why": "Investment and commercialisation forums."
+    }
+   },
+   "keywords": [
+    "Smart Health Asia",
+    "Smart Pharma Asia",
+    "Messe Berlin",
+    "SIHW"
+   ],
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "og-liquid-biopsy-apr-2027",
+   "name": "Liquid Biopsies in Early Detection & Patient Monitoring (Oxford Global online)",
+   "start": "2027-04-22",
+   "end": "2027-04-22",
+   "type": "webinar",
+   "format": "online",
+   "region": "global",
+   "organiser": "Oxford Global",
+   "url": "https://oxfordglobal.com/calendar/",
+   "free": null,
+   "summary": "Oxford Global online event on liquid biopsy for early cancer detection and patient monitoring.",
+   "rel": {
+    "diagnostics": {
+     "score": 9,
+     "why": "Liquid biopsy assays for early detection and monitoring are the subject."
+    },
+    "tools": {
+     "score": 5,
+     "why": "Sequencing and assay platforms behind liquid biopsy."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Clinical use in cancer screening and monitoring."
+    }
+   },
+   "keywords": [
+    "liquid biopsy",
+    "ctDNA",
+    "early detection"
+   ],
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "og-nams-jun-2027",
+   "name": "How NAMs Are Transforming Drug Discovery (Oxford Global online)",
+   "start": "2027-06-09",
+   "end": "2027-06-09",
+   "type": "webinar",
+   "format": "online",
+   "region": "global",
+   "organiser": "Oxford Global",
+   "url": "https://oxfordglobal.com/calendar/",
+   "free": null,
+   "summary": "Oxford Global online event on new approach methodologies (NAMs), the non-animal models being adopted in drug discovery.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Preclinical drug discovery models and regulatory acceptance."
+    },
+    "tools": {
+     "score": 7,
+     "why": "Non-animal in vitro and in silico model platforms."
+    },
+    "ai": {
+     "score": 4,
+     "why": "Computational models are among the NAMs discussed."
+    }
+   },
+   "keywords": [
+    "NAMs",
+    "new approach methodologies",
+    "organoids",
+    "organ-on-chip"
+   ],
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "iubmb-congress-2027",
+   "name": "27th IUBMB–FASBMB–SASBMB Congress",
+   "start": "2027-09-19",
+   "end": "2027-09-23",
+   "type": "conference",
+   "format": "inperson",
+   "region": "mena",
+   "city": "Cape Town",
+   "country": "South Africa",
+   "organiser": "IUBMB / SASBMB",
+   "url": "https://www.iubmbcongress2027.co.za",
+   "free": false,
+   "summary": "International biochemistry and molecular biology congress at the Cape Town International Convention Centre, themed 'Biochemistry & Molecular Biology for a Sustainable Future'; the largest life-science research meeting in Africa in 2027.",
+   "rel": {
+    "tools": {
+     "score": 5,
+     "why": "Molecular biology methods and research tool suppliers."
+    },
+    "synbio": {
+     "score": 4,
+     "why": "Molecular engineering research in the sustainability theme."
+    },
+    "industrial": {
+     "score": 4,
+     "why": "Biochemistry for sustainable production."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Biomedical research on African health priorities."
+    },
+    "agrifood": {
+     "score": 3,
+     "why": "Plant and food biochemistry research."
+    }
+   },
+   "keywords": [
+    "IUBMB",
+    "biochemistry",
+    "molecular biology",
+    "Africa"
+   ],
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "asco-gu-2027",
+   "name": "ASCO Genitourinary Cancers Symposium 2027 (GU27)",
+   "start": "2027-02-11",
+   "end": "2027-02-13",
+   "type": "symposium",
+   "format": "hybrid",
+   "region": "namerica",
+   "city": "San Francisco",
+   "country": "USA",
+   "organiser": "ASCO / ASTRO / SUO",
+   "url": "https://www.asco.org/gu",
+   "free": false,
+   "summary": "Annual oncology meeting at Moscone West on prostate, bladder and kidney cancers, where key trial data on new therapies are presented to oncologists, urologists and drug developers; remote attendance available.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Late-breaking trial results for prostate, bladder and kidney cancer drugs."
+    },
+    "healthcare": {
+     "score": 6,
+     "why": "Multidisciplinary clinical care of GU cancers."
+    },
+    "diagnostics": {
+     "score": 4,
+     "why": "Biomarkers and imaging for GU cancers."
+    },
+    "investment": {
+     "score": 3,
+     "why": "Data readouts move oncology biotech stocks."
+    }
+   },
+   "keywords": [
+    "GU27",
+    "ASCO GU",
+    "prostate cancer",
+    "bladder cancer",
+    "kidney cancer"
+   ],
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "biosupply-chain-europe-2027",
+   "name": "BioSupply Chain Europe 2027",
+   "start": "2027-02-24",
+   "end": "2027-02-25",
+   "type": "conference",
+   "format": "inperson",
+   "region": "europe",
+   "city": "Dublin",
+   "country": "Ireland",
+   "organiser": "IMAPAC",
+   "url": "https://www.imapac.com/events/biosupply-chain-europe-2027",
+   "free": false,
+   "summary": "Two-day meeting for about 200 biopharma supply chain leaders on visibility, cold-chain and advanced therapy logistics, resilience and digital traceability.",
+   "rel": {
+    "bioprocessing": {
+     "score": 7,
+     "why": "Biomanufacturing networks, CDMOs and supply chain operations."
+    },
+    "pharma": {
+     "score": 6,
+     "why": "Biopharma supply chain heads attend."
+    },
+    "cellgene": {
+     "score": 4,
+     "why": "Advanced therapy cold-chain logistics sessions."
+    }
+   },
+   "keywords": [
+    "supply chain",
+    "cold chain",
+    "logistics",
+    "IMAPAC"
+   ],
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "asms-2027",
+   "name": "ASMS 2027 Conference on Mass Spectrometry",
+   "start": "2027-06-06",
+   "end": "2027-06-10",
+   "type": "conference",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "Houston",
+   "country": "USA",
+   "organiser": "American Society for Mass Spectrometry",
+   "url": "https://asms.org/conferences/annual-conference/future-annual-conferences",
+   "free": false,
+   "summary": "The 75th ASMS annual conference at the George R. Brown Convention Center, the largest meeting for mass spectrometry in proteomics, metabolomics, drug analysis and instrument development, with a big vendor exhibition.",
+   "rel": {
+    "tools": {
+     "score": 10,
+     "why": "Mass spectrometry instruments and omics methods are the whole focus."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "Drug metabolism, biologics characterisation and bioanalysis sessions."
+    },
+    "diagnostics": {
+     "score": 4,
+     "why": "Clinical mass spectrometry and biomarker discovery."
+    },
+    "bioprocessing": {
+     "score": 3,
+     "why": "Analytics for biologics quality control."
+    }
+   },
+   "keywords": [
+    "ASMS",
+    "mass spectrometry",
+    "proteomics",
+    "metabolomics"
+   ],
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "ismb-eccb-2027",
+   "name": "ISMB/ECCB 2027",
+   "start": "2027-07-18",
+   "end": "2027-07-22",
+   "type": "conference",
+   "format": "hybrid",
+   "region": "europe",
+   "city": "Copenhagen",
+   "country": "Denmark",
+   "organiser": "ISCB",
+   "url": "https://www.iscb.org/ismbeccb2027",
+   "free": false,
+   "summary": "The world's largest bioinformatics and computational biology conference, joint with the European ECCB, at Bella Center Copenhagen with 600+ talks plus workshops and tutorials; virtual attendance available.",
+   "rel": {
+    "ai": {
+     "score": 9,
+     "why": "Machine learning and computational methods for biology are the core subject."
+    },
+    "tools": {
+     "score": 7,
+     "why": "Genomics, omics data analysis and bioinformatics software."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Computational drug discovery sessions."
+    },
+    "synbio": {
+     "score": 3,
+     "why": "Computational design of biological systems."
+    }
+   },
+   "keywords": [
+    "ISMB",
+    "ECCB",
+    "bioinformatics",
+    "computational biology",
+    "ISCB"
+   ],
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "us-hupo-2027",
+   "name": "US HUPO 2027",
+   "start": "2027-03-06",
+   "end": "2027-03-10",
+   "type": "conference",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "Albuquerque",
+   "country": "USA",
+   "organiser": "US Human Proteome Organization",
+   "url": "https://www.hupo.org/Upcoming-Events",
+   "free": false,
+   "summary": "Annual meeting of the US Human Proteome Organization at the Albuquerque Convention Center, covering proteomics technologies, mass spectrometry and protein biomarkers.",
+   "rel": {
+    "tools": {
+     "score": 9,
+     "why": "Proteomics platforms and mass spectrometry methods."
+    },
+    "diagnostics": {
+     "score": 5,
+     "why": "Protein biomarker discovery and clinical proteomics."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Target and drug-response proteomics."
+    },
+    "ai": {
+     "score": 3,
+     "why": "Computational proteomics and data analysis."
+    }
+   },
+   "keywords": [
+    "HUPO",
+    "proteomics",
+    "mass spectrometry"
+   ],
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "aohupo-2027",
+   "name": "13th AOHUPO Congress 2027",
+   "start": "2027-02-15",
+   "end": "2027-02-17",
+   "type": "conference",
+   "format": "inperson",
+   "region": "apac",
+   "city": "Melbourne",
+   "country": "Australia",
+   "organiser": "Asia Oceania Human Proteome Organisation",
+   "url": "https://www.hupo.org/Upcoming-Events",
+   "free": false,
+   "summary": "Asia-Oceania proteomics congress at the Melbourne Convention and Exhibition Centre, for researchers and companies working on proteomics technologies and protein biomarkers.",
+   "rel": {
+    "tools": {
+     "score": 9,
+     "why": "Proteomics and mass spectrometry technologies."
+    },
+    "diagnostics": {
+     "score": 5,
+     "why": "Protein biomarkers and clinical proteomics."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Proteomics in drug discovery."
+    }
+   },
+   "keywords": [
+    "AOHUPO",
+    "HUPO",
+    "proteomics",
+    "Asia Oceania"
+   ],
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
+  },
+  {
+   "id": "eacr-2027",
+   "name": "EACR 2027 Congress",
+   "start": "2027-06-14",
+   "end": "2027-06-17",
+   "type": "conference",
+   "format": "inperson",
+   "region": "europe",
+   "city": "Bilbao",
+   "country": "Spain",
+   "organiser": "European Association for Cancer Research",
+   "url": "https://2027.eacr.org/",
+   "free": false,
+   "summary": "Europe's main cancer research congress, four days in Bilbao on basic, preclinical and translational cancer research, with an industry exhibition.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Preclinical and translational oncology research feeding drug discovery."
+    },
+    "tools": {
+     "score": 5,
+     "why": "Research tool and omics suppliers exhibit."
+    },
+    "diagnostics": {
+     "score": 4,
+     "why": "Cancer biomarker and detection research."
+    },
+    "cellgene": {
+     "score": 3,
+     "why": "Cell-based and gene-targeted cancer therapy research."
+    }
+   },
+   "keywords": [
+    "EACR",
+    "cancer research",
+    "oncology"
+   ],
+   "added": "2026-12-14",
+   "checked": "2026-12-14"
   }
  ]
 }

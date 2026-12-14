@@ -1,18 +1,9 @@
 {
  "about": "Working file for the weekly event update (see UPDATING.md). Not shown in the app.",
- "updated": "2026-12-07",
- "lastGapCheck": "2026-11-16",
+ "updated": "2026-12-14",
+ "lastGapCheck": "2026-12-14",
  "lastOrganiserCheck": "2026-11-30",
- "leads": [
-  {
-   "name": "A4M LongevityFest",
-   "dates": null,
-   "city": null,
-   "url": "https://www.prnewswire.com/news-releases/bioscopeai-to-preview-forecast-and-launch-physician-evaluation-program-at-a4m-longevityfest-302961086.html",
-   "source": "PR Newswire",
-   "added": "2026-12-09"
-  }
- ],
+ "leads": [],
  "candidates": [],
  "dismissed": [
   {
@@ -226,6 +217,10 @@
   {
    "name": "From Evidence to Action at Breakfast: Science, Innovation and Europe’s Health Agenda",
    "reason": "too small (breakfast policy briefing)"
+  },
+  {
+   "name": "A4M LongevityFest",
+   "reason": "anti-ageing clinical medicine congress, not biotech; no official dates found"
   }
  ],
  "organisers": [
@@ -704,9 +699,9 @@
   },
   {
    "series": "BIO-Europe",
-   "lastYear": 2026,
-   "lastStart": "2026-11-09",
-   "lastId": "bio-europe-2026",
+   "lastYear": 2027,
+   "lastStart": "2027-10-25",
+   "lastId": "bio-europe-2027",
    "url": "https://informaconnect.com/bioeurope/",
    "nextKnown": false,
    "note": "2027 edition at Stockholmsmässan, Stockholm, late October 2027; exact dates not yet announced (checked 2026-12-07)."
@@ -2195,10 +2190,10 @@
   },
   {
    "series": "CACLP (China IVD Expo)",
-   "lastYear": 2026,
-   "lastStart": null,
-   "lastId": null,
-   "url": "https://en.caclp.com/",
+   "lastYear": 2027,
+   "lastStart": "2027-03-19",
+   "lastId": "caclp-2027",
+   "url": "https://en.caclp.com",
    "nextKnown": false
   },
   {
@@ -2219,10 +2214,10 @@
   },
   {
    "series": "Festival of Biologics Basel",
-   "lastYear": 2026,
-   "lastStart": null,
-   "lastId": null,
-   "url": "https://www.terrapinn.com/conference/festival-of-biologics/",
+   "lastYear": 2027,
+   "lastStart": "2027-10-05",
+   "lastId": "festival-of-biologics-basel-2027",
+   "url": "https://www.terrapinn.com/conference/festival-of-biologics/index.stm",
    "nextKnown": false
   },
   {
@@ -2847,6 +2842,174 @@
    "lastStart": "2027-05-13",
    "lastId": "og-formulation-delivery-uk-2027",
    "url": "https://oxfordglobal.com/calendar/",
+   "nextKnown": false
+  },
+  {
+   "series": "EBRC Annual Meeting",
+   "lastYear": 2027,
+   "lastStart": "2027-05-19",
+   "lastId": "ebrc-annual-meeting-2027",
+   "url": "https://ebrc.org/ebrc-2027-annual-meeting/",
+   "nextKnown": false
+  },
+  {
+   "series": "Enzyme Engineering (ECI)",
+   "lastYear": 2027,
+   "lastStart": "2027-10-17",
+   "lastId": "enzyme-engineering-xxix-2027",
+   "url": "https://engconf.org/MyTYK",
+   "nextKnown": false
+  },
+  {
+   "series": "NextGenBiocat",
+   "lastYear": 2027,
+   "lastStart": "2027-04-28",
+   "lastId": "nextgenbiocat-2027",
+   "url": "https://www.rsc.org/events/find-an-event/nextgenbiocat-2027",
+   "nextKnown": false
+  },
+  {
+   "series": "Microbial Engineering (ECI)",
+   "lastYear": 2027,
+   "lastStart": "2027-02-14",
+   "lastId": "microbial-engineering-iv-2027",
+   "url": "https://engconf.org/fVf1Z",
+   "nextKnown": false
+  },
+  {
+   "series": "CMEF Spring",
+   "lastYear": 2027,
+   "lastStart": "2027-04-07",
+   "lastId": "cmef-spring-2027",
+   "url": "https://www.cmef.com.cn/",
+   "nextKnown": false
+  },
+  {
+   "series": "MEDevice Boston",
+   "lastYear": 2027,
+   "lastStart": "2027-05-11",
+   "lastId": "medevice-boston-2027",
+   "url": "https://www.medeviceboston.com/",
+   "nextKnown": false
+  },
+  {
+   "series": "MedTech Summit (Informa)",
+   "lastYear": 2027,
+   "lastStart": "2027-06-07",
+   "lastId": "medtech-summit-2027",
+   "url": "https://informaconnect.com/medtech-summit/",
+   "nextKnown": false
+  },
+  {
+   "series": "European Human Genetics Conference (ESHG)",
+   "lastYear": 2027,
+   "lastStart": "2027-06-12",
+   "lastId": "eshg-2027",
+   "url": "https://2027.eshg.org/",
+   "nextKnown": false
+  },
+  {
+   "series": "ISPE Europe Annual Conference",
+   "lastYear": 2027,
+   "lastStart": "2027-05-10",
+   "lastId": "ispe-europe-2027",
+   "url": "https://ispe.org/index.php/conferences/2027-europe-annual-conference",
+   "nextKnown": false
+  },
+  {
+   "series": "SCOPE Summit",
+   "lastYear": 2027,
+   "lastStart": "2027-03-01",
+   "lastId": "scope-summit-2027",
+   "url": "https://scopesummit.com/",
+   "nextKnown": false
+  },
+  {
+   "series": "Singapore International Healthcare Week",
+   "lastYear": 2027,
+   "lastStart": "2027-07-07",
+   "lastId": "singapore-healthcare-week-2027",
+   "url": "https://www.singaporeinternationalhealthcareweek.com",
+   "nextKnown": false
+  },
+  {
+   "series": "IUBMB Congress",
+   "lastYear": 2027,
+   "lastStart": "2027-09-19",
+   "lastId": "iubmb-congress-2027",
+   "url": "https://www.iubmbcongress2027.co.za",
+   "nextKnown": false
+  },
+  {
+   "series": "ASCO Genitourinary Cancers Symposium",
+   "lastYear": 2027,
+   "lastStart": "2027-02-11",
+   "lastId": "asco-gu-2027",
+   "url": "https://www.asco.org/gu",
+   "nextKnown": false
+  },
+  {
+   "series": "BioSupply Chain Europe",
+   "lastYear": 2027,
+   "lastStart": "2027-02-24",
+   "lastId": "biosupply-chain-europe-2027",
+   "url": "https://www.imapac.com/events/biosupply-chain-europe-2027",
+   "nextKnown": false
+  },
+  {
+   "series": "ASMS Annual Conference",
+   "lastYear": 2027,
+   "lastStart": "2027-06-06",
+   "lastId": "asms-2027",
+   "url": "https://asms.org/conferences/annual-conference/future-annual-conferences",
+   "nextKnown": false
+  },
+  {
+   "series": "ISMB",
+   "lastYear": 2027,
+   "lastStart": "2027-07-18",
+   "lastId": "ismb-eccb-2027",
+   "url": "https://www.iscb.org/ismbeccb2027",
+   "nextKnown": false
+  },
+  {
+   "series": "US HUPO",
+   "lastYear": 2027,
+   "lastStart": "2027-03-06",
+   "lastId": "us-hupo-2027",
+   "url": "https://www.hupo.org/Upcoming-Events",
+   "nextKnown": false
+  },
+  {
+   "series": "AOHUPO Congress",
+   "lastYear": 2027,
+   "lastStart": "2027-02-15",
+   "lastId": "aohupo-2027",
+   "url": "https://www.hupo.org/Upcoming-Events",
+   "nextKnown": false
+  },
+  {
+   "series": "EACR Congress",
+   "lastYear": 2027,
+   "lastStart": "2027-06-14",
+   "lastId": "eacr-2027",
+   "url": "https://2027.eacr.org/",
+   "nextKnown": false
+  },
+  {
+   "series": "Synthetic Biology & Biosecurity Conference in Africa (SynBio Africa)",
+   "lastYear": 2026,
+   "lastStart": "2026-10-07",
+   "lastId": null,
+   "url": "https://www.eventbrite.sg/e/sba50-international-synthetic-biology-and-biosecurity-conference-in-africa-tickets-1977477562622",
+   "nextKnown": false
+  },
+  {
+   "series": "Future of Protein Production North America",
+   "lastYear": 2026,
+   "lastStart": "2026-02-24",
+   "lastId": null,
+   "url": "https://www.futureofproteinproductionchicago.com/",
    "nextKnown": false
   }
  ],
