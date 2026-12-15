@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-15T06:44:45.779Z",
+ "updated": "2026-12-15T13:40:26.018Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
-  "date": "2026-12-15T06:44:45.779Z",
+  "date": "2026-12-15T13:40:26.018Z",
   "points": [
    {
     "sec": "results",
@@ -30,11 +30,12 @@
    {
     "sec": "approvals",
     "ids": [
+     "11d5cc675a03",
      "63ec893ef515",
      "90a4c833adb4",
      "b396510c1aa4"
     ],
-    "text": "The UK MHRA published the first full regulatory framework for personalised mRNA cancer vaccines, letting one marketing authorisation cover a product with a patient-tailored active ingredient, and laid new medical device rules before Parliament with stronger safety requirements, device identifiers and fast reliance routes for US, Canadian and Australian approvals. In the EU, electronic product leaflets went live for voluntary submissions, starting with vaccines. Otherwise quiet after Friday's FDA approvals."
+    "text": "The FDA approved Novartis's Khondaya (ianalumab), the first targeted US treatment for severe Sjögren's disease, on the NEPTUNUS phase 3 trials; filings are in for the EU, China and Japan, and lupus, ITP and systemic sclerosis readouts follow by 2027. The UK MHRA published the first full regulatory framework for personalised mRNA cancer vaccines, letting one marketing authorisation cover a patient-tailored active ingredient, and laid new medical device rules before Parliament with device identifiers and fast reliance routes for US, Canadian and Australian approvals. In the EU, electronic product leaflets went live for voluntary submissions, starting with vaccines."
    },
    {
     "sec": "policy",
@@ -48,14 +49,14 @@
    {
     "sec": "money",
     "ids": [
+     "4459653a2b78",
      "097917f4a11e",
      "6351e0b2f09b",
      "c0be3a25f530",
-     "df95d3715425",
-     "7965540999bf",
-     "acef56afcf1d"
+     "9e53dc720eea",
+     "df95d3715425"
     ],
-    "text": "Saudi Arabia's industrial fund put about $80 million into BioProtein, Unibio's joint venture building a 50,000-tonne methane-fed protein plant at Al-Jubail, one of the biggest gas-fermentation projects yet. Chugai signed a covalent cancer discovery deal with Frontier Medicines worth about $1 billion, Erasca licensed the brain-penetrant PRMT5 inhibitor ERAS-182 and is raising $300 million, and Oruka launched a $500 million offering on its psoriasis data. Arrowhead sold a priority review voucher for $210 million, Solar Foods lined up Finland's largest retailer for Solein once EU approval lands in 2027, and Lunit joined the 700,000-woman UK EDITH trial of AI in breast screening."
+    "text": "AstraZeneca agreed to buy Rhythm Pharmaceuticals for $10.1 billion in cash plus a $1.1 billion milestone right, adding the rare-obesity drug Imcivree to Alexion in one of the year's largest biotech takeovers; it expects to close in the first half of 2027. Saudi Arabia's industrial fund put about $80 million into BioProtein, Unibio's 50,000-tonne methane-fed protein plant at Al-Jubail, one of the biggest gas-fermentation projects yet. Chugai signed a covalent cancer discovery deal with Frontier Medicines worth about $1 billion, Erasca upsized its offering to $400 million after licensing a brain-penetrant PRMT5 inhibitor, and Oruka launched a $500 million raise. Arrowhead sold a priority review voucher for $210 million and Solar Foods lined up Finland's largest retailer for Solein."
    },
    {
     "sec": "companies",
@@ -49073,6 +49074,577 @@
    "drop": true
   },
   "27957ae77639": {
+   "drop": true
+  },
+  "f5f452cf310d": {
+   "drop": true
+  },
+  "fa838f144455": {
+   "drop": true
+  },
+  "bc7bf0e1c6b0": {
+   "drop": true
+  },
+  "41b5248342af": {
+   "dup": "57d2f91438dc"
+  },
+  "b384e51a46f5": {
+   "dup": "87edda948b3a"
+  },
+  "ff77e46cd417": {
+   "dup": "94eb5a052123"
+  },
+  "158c7e303459": {
+   "drop": true
+  },
+  "290a087c9f1a": {
+   "drop": true
+  },
+  "2da354e882b4": {
+   "drop": true
+  },
+  "3b1c5fd8be48": {
+   "drop": true
+  },
+  "3f67ccb82ccc": {
+   "dup": "235760bef9e4"
+  },
+  "277e7637609a": {
+   "drop": true
+  },
+  "055b43898123": {
+   "drop": true
+  },
+  "1de4c127d290": {
+   "dup": "0439b9b288dc"
+  },
+  "f94fc0cec417": {
+   "drop": true
+  },
+  "b4d11f8ef727": {
+   "drop": true
+  },
+  "d554d8063984": {
+   "drop": true
+  },
+  "c480cc36ad1b": {
+   "drop": true
+  },
+  "96c96d34cc37": {
+   "drop": true
+  },
+  "aa3da6ee3acb": {
+   "dup": "a2a3ba300e93"
+  },
+  "12d55b9b1371": {
+   "dup": "d340f8766efa"
+  },
+  "0f126bd69039": {
+   "dup": "2ea880126373"
+  },
+  "1b15fb327d19": {
+   "dup": "ad0ca744535f"
+  },
+  "f448747f29a4": {
+   "drop": true
+  },
+  "49570f26ecdf": {
+   "drop": true
+  },
+  "dcc89850cb3d": {
+   "dup": "ea114bfbd6a6"
+  },
+  "e06135da6e85": {
+   "drop": true
+  },
+  "56a51dfbe7b8": {
+   "drop": true
+  },
+  "34a98ac6881a": {
+   "drop": true
+  },
+  "ebe691dc1f26": {
+   "dup": "59f6eda36f25"
+  },
+  "f527076d3597": {
+   "drop": true
+  },
+  "b785589443b6": {
+   "drop": true
+  },
+  "a0f3a47472ba": {
+   "dup": "402ac0caab07"
+  },
+  "49f2d45f0e6c": {
+   "dup": "5c3fb7801ebf"
+  },
+  "26c7d05ba61d": {
+   "drop": true
+  },
+  "fb902873630e": {
+   "drop": true
+  },
+  "d9f68bdbc84b": {
+   "dup": "c3bb075b98e0"
+  },
+  "c9baec36220f": {
+   "dup": "402ac0caab07"
+  },
+  "ed69138b0cb9": {
+   "drop": true
+  },
+  "eed98eba196c": {
+   "drop": true
+  },
+  "de543acdcaf4": {
+   "dup": "c3bb075b98e0"
+  },
+  "ec22c7c3ae1f": {
+   "drop": true
+  },
+  "ad25ab028b3e": {
+   "drop": true
+  },
+  "51fca2e331de": {
+   "dup": "64b88d82b5c4"
+  },
+  "106dae019d33": {
+   "drop": true
+  },
+  "0824280d3925": {
+   "drop": true
+  },
+  "4dae8559de1b": {
+   "dup": "60a0176e32ea"
+  },
+  "68a5d48f9e38": {
+   "drop": true
+  },
+  "08ca6b64d384": {
+   "drop": true
+  },
+  "658616ff9791": {
+   "drop": true
+  },
+  "959b3b6ef9b9": {
+   "drop": true
+  },
+  "ebd8bb790572": {
+   "drop": true
+  },
+  "e67c7d231226": {
+   "drop": true
+  },
+  "76f44347c8f5": {
+   "drop": true
+  },
+  "b8af36bba84c": {
+   "dup": "40d3febf9753"
+  },
+  "f4a01197e0b4": {
+   "drop": true
+  },
+  "63abe1a25f46": {
+   "drop": true
+  },
+  "adba9c3674a5": {
+   "drop": true
+  },
+  "25afe933b0e8": {
+   "drop": true
+  },
+  "5d4d69325dfc": {
+   "drop": true
+  },
+  "386c70459af9": {
+   "dup": "2e20b989713e"
+  },
+  "5716cfb6cc6f": {
+   "drop": true
+  },
+  "35c6d2864ff7": {
+   "dup": "2edbbfd9093f"
+  },
+  "de812e39760f": {
+   "dup": "cf3c350cfb69"
+  },
+  "ab835a1e484d": {
+   "dup": "60a0176e32ea"
+  },
+  "dbd5e0948d7e": {
+   "drop": true
+  },
+  "6941a928c53f": {
+   "drop": true
+  },
+  "8bc130437db7": {
+   "drop": true
+  },
+  "263a3f3caf04": {
+   "drop": true
+  },
+  "cde845c4d019": {
+   "drop": true
+  },
+  "83c6bede59fe": {
+   "drop": true
+  },
+  "a828fe881e21": {
+   "drop": true
+  },
+  "d233b0560de6": {
+   "drop": true
+  },
+  "41f42e4ffbfc": {
+   "drop": true
+  },
+  "855f248e3fc2": {
+   "drop": true
+  },
+  "779c350a8866": {
+   "drop": true
+  },
+  "0109543f532c": {
+   "dup": "272b24f97dd1"
+  },
+  "2f23f6626631": {
+   "drop": true
+  },
+  "74b326855663": {
+   "drop": true
+  },
+  "c61da180827a": {
+   "drop": true
+  },
+  "8303cc050d93": {
+   "drop": true
+  },
+  "85ab5b945d87": {
+   "drop": true
+  },
+  "de0413ab8d02": {
+   "drop": true
+  },
+  "53fd02e53f20": {
+   "drop": true
+  },
+  "8f28e64cb27c": {
+   "drop": true
+  },
+  "9b5ae76a6699": {
+   "drop": true
+  },
+  "c6418e50c6e6": {
+   "drop": true
+  },
+  "17aa953efd6f": {
+   "drop": true
+  },
+  "6e289bd8f959": {
+   "drop": true
+  },
+  "75c2a5e1591d": {
+   "drop": true
+  },
+  "4a2703eec34a": {
+   "drop": true
+  },
+  "75316831c8f6": {
+   "drop": true
+  },
+  "36e35cf1d138": {
+   "drop": true
+  },
+  "0bdcf3b02322": {
+   "drop": true
+  },
+  "995be0d801cd": {
+   "drop": true
+  },
+  "2203eb06f6d0": {
+   "drop": true
+  },
+  "fc3cef971b97": {
+   "drop": true
+  },
+  "a453826ae6c3": {
+   "drop": true
+  },
+  "2bb885681679": {
+   "drop": true
+  },
+  "33e57ebc8ddb": {
+   "dup": "57d2f91438dc"
+  },
+  "19613e3b1ac6": {
+   "drop": true
+  },
+  "a0f9ee94494f": {
+   "drop": true
+  },
+  "e117ffb7fc63": {
+   "drop": true
+  },
+  "7d5b5ba4e343": {
+   "drop": true
+  },
+  "00bede295483": {
+   "drop": true
+  },
+  "86e451c690fe": {
+   "drop": true
+  },
+  "fb867d963c3e": {
+   "drop": true
+  },
+  "b3d2183a283a": {
+   "drop": true
+  },
+  "79a8c3abc1ca": {
+   "drop": true
+  },
+  "86adca26189b": {
+   "drop": true
+  },
+  "339486b82bc4": {
+   "drop": true
+  },
+  "b98195a94ebf": {
+   "drop": true
+  },
+  "e6c748e61d83": {
+   "drop": true
+  },
+  "f706c67adfcc": {
+   "drop": true
+  },
+  "01af16abed49": {
+   "drop": true
+  },
+  "e6814c29af02": {
+   "drop": true
+  },
+  "6932ecfcbe5d": {
+   "drop": true
+  },
+  "e20719f09e0e": {
+   "drop": true
+  },
+  "1a27b5205766": {
+   "drop": true
+  },
+  "5ae30e9576d4": {
+   "cat": "funding",
+   "imp": 4,
+   "summary": "Korean RNAi drug developer OliX Pharmaceuticals raised a further 45 billion won (about $33.6 million) from BOLD, L'Oréal's venture fund, and US asset manager Weiss Asset Management, both of which joined its June share placement. OliX says the money will go to siRNA research, its RNAi platform and preclinical and clinical programmes. L'Oréal has worked with OliX since 2025 on siRNA beauty products and in June 2026 widened the tie-up beyond hair and skin regeneration.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Funds an RNAi developer with obesity, MASH, eye and hair-loss programmes."
+    },
+    "cellgene": {
+     "score": 4,
+     "why": "siRNA is a nucleic-acid medicine platform."
+    },
+    "investment": {
+     "score": 6,
+     "why": "A cosmetics major's venture arm doubling down on a Korean RNAi biotech."
+    }
+   }
+  },
+  "79135f454c18": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A Samsung Medical Center study of Korean women treated for breast cancer found that those whose muscle-to-fat ratio declined after treatment had a higher risk of recurrence, while those who lost fat-free mass had a higher risk of death. The authors suggest body composition, not just weight, should be tracked during survivorship care.",
+   "rel": {
+    "healthcare": {
+     "score": 5,
+     "why": "Points to body-composition monitoring in breast cancer survivorship care."
+    }
+   }
+  },
+  "fc78faeaed95": {
+   "dup": "2026-12-15-gc-cell-cd5-car-nk-ash"
+  },
+  "a0093efbf403": {
+   "dup": "d22c0c4a7443"
+  },
+  "7f7431c8d13b": {
+   "drop": true
+  },
+  "6e6c90040960": {
+   "dup": "2026-12-15-hk-inno-n-k-cab-japan-fuji"
+  },
+  "09cd5b15627e": {
+   "dup": "2026-12-15-korea-hta-deferral-bottleneck"
+  },
+  "9f7afe982ec1": {
+   "dup": "2026-12-15-abtis-whitehawk-abclick-adc"
+  },
+  "af9aa9ee0478": {
+   "dup": "2026-12-15-lunit-uk-edith-breast-screening"
+  },
+  "eaee19548ca7": {
+   "drop": true
+  },
+  "11d5cc675a03": {
+   "cat": "regulatory",
+   "imp": 8,
+   "summary": "The FDA approved Novartis's Khondaya (ianalumab) for adults with severe Sjögren's disease, which Novartis calls the first targeted US treatment for the autoimmune condition. The antibody both depletes B cells and blocks BAFF-receptor signalling. Approval rests on the NEPTUNUS-1 and -2 phase 3 trials, the first global studies to cut ESSDAI disease activity significantly; in pooled patients with baseline ESSDAI above 13 the week-48 gain over placebo was 2.8 points. Filings are in the EU, China and Japan, and pivotal trials in ITP, lupus, lupus nephritis and systemic sclerosis read out by end-2027.",
+   "rel": {
+    "pharma": {
+     "score": 9,
+     "why": "First approved targeted drug for Sjögren's and a new B-cell/BAFF mechanism for Novartis's immunology franchise."
+    },
+    "healthcare": {
+     "score": 6,
+     "why": "Gives rheumatologists a first disease-modifying option for severe Sjögren's."
+    }
+   }
+  },
+  "04c149b485ea": {
+   "dup": "8937f3a6be1d"
+  },
+  "cfa11edc0f9e": {
+   "cat": "deals",
+   "imp": 4,
+   "summary": "Brazil's Blau Farmacêutica licensed its pembrolizumab (Keytruda) biosimilar to Turkish drugmaker Pharminal, which Blau says could mean supplying about 600,000 vials over five years. Blau presents it as its first international licence for a Brazilian-made biologic, positioning ahead of Keytruda patent expiries.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Early international deal for a Keytruda biosimilar ahead of patent expiry."
+    },
+    "bioprocessing": {
+     "score": 3,
+     "why": "Brazilian biologics manufacturing reaching export markets."
+    }
+   }
+  },
+  "a6f52bec554d": {
+   "drop": true
+  },
+  "4459653a2b78": {
+   "cat": "deals",
+   "imp": 9,
+   "summary": "AstraZeneca agreed to buy Rhythm Pharmaceuticals for $128 a share in cash (about $10.1 billion) plus a $14 contingent value right tied to a regulatory milestone, up to $11.2 billion in all and a 48% premium to Rhythm's early-November price. Rhythm sells Imcivree (setmelanotide), an MC4R agonist approved for acquired hypothalamic obesity and genetic obesities such as Bardet-Biedl syndrome, and is developing oral bivamelagon and RM-718 in Prader-Willi syndrome. The rare-obesity franchise joins Alexion; AstraZeneca will fund it with debt and expects closing in the first half of 2027.",
+   "rel": {
+    "pharma": {
+     "score": 9,
+     "why": "One of the year's largest biotech takeovers, adding a rare obesity franchise to AstraZeneca's Alexion unit."
+    },
+    "investment": {
+     "score": 8,
+     "why": "Up to $11.2B with a 48-64% premium, a big biotech exit at year-end."
+    }
+   }
+  },
+  "ffb437d951ff": {
+   "dup": "4459653a2b78"
+  },
+  "e8f7a630fdd5": {
+   "cat": "clinical",
+   "imp": 3,
+   "summary": "Pentixapharm says the phase 1/2 PENTILULA study of its CXCR4-targeted radiopharmaceutical PentixaTher in acute leukaemia has completed dose escalation across all five planned levels, with significant bone-marrow uptake in 74% of treated patients. The company says investigators see room for further development; no efficacy data were reported.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Early radioligand data in acute leukaemia."
+    }
+   }
+  },
+  "5e43a71a7005": {
+   "cat": "deals",
+   "imp": 4,
+   "summary": "Basilea and the antibacterial accelerator CARB-X signed a five-year framework to jointly pick and back up to five early-stage antibacterial projects, offering developers CARB-X funding plus Basilea's development expertise and a route to later-stage development. No amounts were given. It builds on a collaboration since 2021 that co-funded Basilea's BAL2420, now in phase 1.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "A rare company commitment to early antibiotic development."
+    },
+    "biosecurity": {
+     "score": 4,
+     "why": "Strengthens the pipeline against antimicrobial resistance."
+    }
+   }
+  },
+  "8dc7de481ca1": {
+   "cat": "clinical",
+   "imp": 5,
+   "summary": "Biotalys says BioFun-6, the second biocontrol candidate from its AGROBODY protein platform, controlled grey mould (Botrytis) on grapes as well as its EVOCA product at half the application rate across 12 field trials over two seasons in six countries, beating a Bacillus biofungicide and matching three conventional fungicides. Trials continue in 2027 and on strawberries, tomatoes and cucumbers, with filings planned for 2028 (US) and 2029 (EU). Biotalys notes its cash runs only into March 2027.",
+   "rel": {
+    "agrifood": {
+     "score": 8,
+     "why": "Protein-based biofungicide matching chemical fungicides in field trials."
+    },
+    "industrial": {
+     "score": 4,
+     "why": "Biological crop protection replacing synthetic chemistry."
+    }
+   }
+  },
+  "a01661f0b28b": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A The Scientist feature reviews research on why the brain's waste-clearance systems fail in Alzheimer's disease and how the molecular mechanisms that block toxin clearance could become drug targets for Alzheimer's and other brain disorders.",
+   "rel": {
+    "pharma": {
+     "score": 3,
+     "why": "Background on clearance pathways as a neurodegeneration target."
+    }
+   }
+  },
+  "12c52e2b1594": {
+   "drop": true
+  },
+  "9fba0a342f7a": {
+   "cat": "science",
+   "imp": 6,
+   "summary": "Syracuse University researchers describe in Cell a 'fire amoeba', Incendiamoeba cascadensis, from hot springs in California's Lassen Volcanic National Park that grows and divides at 63°C and survives 70°C by forming a protective cyst. That breaks the long-accepted ~60°C ceiling for complex (eukaryotic) cells. Its genome carries extra protein-maintenance and DNA-repair genes and its proteins are richer in positively charged amino acids, clues to heat stability.",
+   "rel": {
+    "tools": {
+     "score": 3,
+     "why": "A new source of heat-stable eukaryotic proteins for study."
+    },
+    "industrial": {
+     "score": 4,
+     "why": "Thermostable eukaryotic proteins are of interest for high-temperature bioprocesses."
+    },
+    "synbio": {
+     "score": 3,
+     "why": "Heat-tolerance mechanisms that engineers may borrow."
+    }
+   }
+  },
+  "9e53dc720eea": {
+   "cat": "funding",
+   "imp": 5,
+   "summary": "Erasca priced an upsized public offering of about 24.2 million shares at $16.50, raising about $400 million gross, closing 16 December, with an option for 3.6 million more shares. It follows strong data for its RAS-targeted cancer drugs and an in-licensing deal; proceeds fund R&D and general purposes.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Funds a RAS-focused precision oncology pipeline."
+    },
+    "investment": {
+     "score": 6,
+     "why": "A $400M follow-on, a sign of open equity markets for oncology biotech."
+    }
+   }
+  },
+  "1e45a584dcf4": {
+   "cat": "regulatory",
+   "imp": 3,
+   "summary": "Mabwell says China's NMPA cleared a phase 2 trial of its Nectin-4 ADC 9MW2821 combined with other cancer drugs and concurrent chemoradiotherapy in cervical cancer, widening the ADC's development after earlier positive interim data.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Extends a Chinese Nectin-4 ADC into earlier cervical cancer treatment."
+    }
+   }
+  },
+  "92a8b13c31a2": {
+   "drop": true
+  },
+  "dce8a6b9492d": {
    "drop": true
   }
  },
