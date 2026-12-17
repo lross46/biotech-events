@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T06:41:38.098Z",
+ "updated": "2026-12-17T06:46:30.895Z",
  "note": "Feeds read by scripts/fetch-news.mjs 4 times a day. kind sets the evidence badge. filter=true keeps only items that mention biotech terms (for broad feeds). status 'trial' = added by Claude, reviewed when trialEnds passes. See NEWS-UPDATING.md.",
  "sources": [
   {
@@ -506,7 +506,8 @@
    "\"sustainable aviation fuel\" microbes OR \"biological carbon capture\" OR \"enzymatic recycling\" OR \"plastic-eating enzyme\"",
    "\"precision fermentation\" funding OR plant OR scale-up OR approval",
    "site:fiercebiotech.com OR site:fiercepharma.com",
-   "site:agfundernews.com"
+   "site:agfundernews.com",
+   "site:cidrap.umn.edu"
   ],
   "trustedOutlets": [
    "reuters.com",
@@ -627,6 +628,10 @@
   {
    "date": "2026-12-13",
    "text": "AgFunderNews feed returns HTTP 403 to the fetcher since 10 Dec although it still works in a browser (bot blocking, like Fierce). Added a Google News query for agfundernews.com as a fallback; direct feed kept in case it recovers."
+  },
+  {
+   "date": "2026-12-17",
+   "text": "CIDRAP topic feeds return HTTP 403 to the fetcher since 15 Dec although the feed still parses when fetched in a browser-like request (bot blocking, as with Fierce and AgFunder). Added a Google News query for cidrap.umn.edu as a fallback; direct topic feeds kept in case they recover."
   }
  ]
 }
