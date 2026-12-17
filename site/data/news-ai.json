@@ -1,19 +1,20 @@
 {
- "updated": "2026-12-17T06:46:01.016Z",
+ "updated": "2026-12-17T13:43:10.537Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
-  "date": "2026-12-17T06:46:01.013Z",
+  "date": "2026-12-17T13:43:10.532Z",
   "points": [
    {
     "sec": "results",
     "ids": [
      "fafe3231e2ca",
+     "50bb827f24a7",
+     "1397f9f9c021",
      "779db1b16fa7",
-     "9b52f41bdd3d",
-     "002a45523924",
-     "59d941b5a937"
+     "513e28fcf57d",
+     "9b52f41bdd3d"
     ],
-    "text": "Xenon's potassium channel drug azetukalner pulled off a rare phase 3 win in major depression: across 357 patients, depression scores fell 12.3 points, about four points better than placebo, though nearly 20% of those on drug quit over side effects and enrolment had been paused in September after reversible hallucinations in 3.4% of patients. Alkermes said its orexin 2 agonist alixorexton cut daytime sleepiness in idiopathic hypersomnia by 5.3 Epworth points more than placebo in a 141-patient phase 2, nominally significant, and will go to phase 3 next year; shares rose over 23%. Rezolute's full phase 3 analysis of ersodetug in tumour hyperinsulinism confirmed 14 of 16 patients responded, and Merck said a combination of its newly approved oral PCSK9 inhibitor Lipfendra met its phase 3 cholesterol goals. Smaller readouts: Krystal's topical gene therapy KB111 improved lesions in all five Hailey-Hailey patients, AC Immune showed its Parkinson's vaccine raises selective antibodies, and Absci's AI-designed hair-loss antibody left investors unconvinced."
+    "text": "Xenon's potassium channel drug azetukalner pulled off a rare phase 3 win in major depression: across 357 patients, depression scores fell 12.3 points, about four points better than placebo, though nearly 20% of those on drug quit over side effects and enrolment had been paused in September after reversible hallucinations in 3.4% of patients. Alkermes said its orexin 2 agonist alixorexton cut daytime sleepiness in idiopathic hypersomnia by 5.3 Epworth points more than placebo in a 141-patient phase 2, nominally significant, and will go to phase 3 next year; shares rose over 23%. Rezolute's full phase 3 analysis of ersodetug in tumour hyperinsulinism confirmed 14 of 16 patients responded, and Merck said a combination of its newly approved oral PCSK9 inhibitor Lipfendra met its phase 3 cholesterol goals. Later in the day, Merck and Moderna said their personalised mRNA vaccine intismeran plus Keytruda beat Keytruda alone on disease-free survival at an interim look in 210 patients with high-risk muscle-invasive bladder cancer, a second tumour type after melanoma, and a Lancet trial across 18 countries found Tamiflu did not improve survival in critically ill hospitalised flu patients. NEJM published Bayer's sevabertinib data showing a 75% response rate in untreated HER2-mutant lung cancer. Smaller readouts: Krystal's topical gene therapy KB111 improved lesions in all five Hailey-Hailey patients, AC Immune showed its Parkinson's vaccine raises selective antibodies, and Absci's AI-designed hair-loss antibody left investors unconvinced."
    },
    {
     "sec": "science",
@@ -53,24 +54,24 @@
     "sec": "money",
     "ids": [
      "22a4323df32a",
+     "07fd99e03873",
      "7eb661eb2c83",
      "83d92fb25821",
-     "2026-12-17-hk-innon-menarini-kcab",
-     "f60c2151656e",
-     "9d2dddfb64dd"
+     "d33d6c3964fa",
+     "6780f674bfe9"
     ],
-    "text": "GSK agreed to buy Clement Therapeutics for up to $1.4 billion, its fourth acquisition of 2026, gaining a phase 1 bispecific against TSLP and IL-33 for COPD and asthma. Harmony Biosciences will pay $585 million upfront, up to $1.1 billion in all, for Neurelis and its $300-million-a-year seizure nasal spray Valtoco. AI drug discovery kept drawing money: Terray raised a $157 million Series C from Nvidia and Jane Street, and Polyphron an $82 million Series A for human tissue models, while GSK licensed immune-response data from Onyx Bio to train its immunology models. Korea's HK inno.N out-licensed K-CAB to Menarini for 47 countries in a deal worth up to 530 million euros. Elsewhere Beam paid Editas $30 million to option Cas9 patents, Sobi backed NV Therapeutics' non-viral gene writing for haemophilia A, Antheia confirmed US production of fermentation-made drug ingredients under the BioMaP consortium, Damora priced a $250 million offering, and Canada put C$100 million into plant-based protein innovation."
+    "text": "GSK agreed to buy Clement Therapeutics for up to $1.4 billion, its fourth acquisition of 2026, gaining a phase 1 bispecific against TSLP and IL-33 for COPD and asthma. Harmony Biosciences will pay $585 million upfront, up to $1.1 billion in all, for Neurelis and its $300-million-a-year seizure nasal spray Valtoco. AI drug discovery kept drawing money: Terray raised a $157 million Series C from Nvidia and Jane Street, and Polyphron an $82 million Series A for human tissue models, while GSK licensed immune-response data from Onyx Bio to train its immunology models. Airfield Bio launched with a $285 million series A backed by J&J for a China-sourced TSLP x IL-33 bispecific headed for phase 2 in COPD, and Perceptive Advisors closed a $1.9 billion credit fund for debt and royalty deals. Japan's Umios took 45% of Mara Renewables for its fermentation-made algal DHA. Korea's HK inno.N out-licensed K-CAB to Menarini for 47 countries in a deal worth up to 530 million euros. Elsewhere Beam paid Editas $30 million to option Cas9 patents, Sobi backed NV Therapeutics' non-viral gene writing for haemophilia A, Antheia confirmed US production of fermentation-made drug ingredients under the BioMaP consortium, Damora priced a $250 million offering, and Canada put C$100 million into plant-based protein innovation."
    },
    {
     "sec": "companies",
     "ids": [
      "ca9730e77933",
+     "c88d5544f5b1",
      "8a41e3d76848",
      "16707df3f563",
-     "a3253d464cfe",
-     "9741cf8b6a0d"
+     "a3253d464cfe"
     ],
-    "text": "Adicet is cutting about 43% of its staff and abandoning its off-the-shelf cell therapies for prostate cancer and lupus to chase in vivo cell therapy, with cash now into 2028. EyePoint also restructured, narrowing to its pivotal diabetic macular edema programme, and Annexon pushed its geographic atrophy readout into next year, knocking 40% off its shares. Medtronic's chief executive said the device maker will spend more on acquisitions and venture deals, favouring assets already generating revenue, as Endpoints reviewed Eli Lilly's $34 billion year of dealmaking and the integration work still ahead. In products and services, Danaher's IDBS launched an AI co-scientist for lab data, Locus Ingredients opened early access to bio-based coalescents for waterborne paints, Roche Korea launched the country's first digital IVD under new rules, Celltrion took its aflibercept biosimilar into Brazil, and Elevance introduced an employer plan with no deductibles or copays."
+    "text": "Adicet is cutting about 43% of its staff and abandoning its off-the-shelf cell therapies for prostate cancer and lupus to chase in vivo cell therapy, with cash now into 2028. EyePoint also restructured, narrowing to its pivotal diabetic macular edema programme, and Annexon pushed its geographic atrophy readout into next year, knocking 40% off its shares. Solar Foods pushed its 12,800-tonne Solein gas-fermentation protein factory back a year to 2029, blaming slow EU and US approvals, and Hanmi named R&D chief Choi In-young CEO amid a shareholder dispute. Medtronic's chief executive said the device maker will spend more on acquisitions and venture deals, favouring assets already generating revenue, as Endpoints reviewed Eli Lilly's $34 billion year of dealmaking and the integration work still ahead. In products and services, Danaher's IDBS launched an AI co-scientist for lab data, Locus Ingredients opened early access to bio-based coalescents for waterborne paints, Roche Korea launched the country's first digital IVD under new rules, Celltrion took its aflibercept biosimilar into Brazil, and Elevance introduced an employer plan with no deductibles or copays."
    },
    {
     "sec": "biodef",
@@ -52542,6 +52543,989 @@
   },
   "441f10d6b58e": {
    "drop": true
+  },
+  "b8d41f3935a6": {
+   "drop": true
+  },
+  "eb0dc8d17d55": {
+   "dup": "b65654ba2d88"
+  },
+  "1285a5164989": {
+   "drop": true
+  },
+  "d6a3dc26c82b": {
+   "drop": true
+  },
+  "1527169ce0ea": {
+   "drop": true
+  },
+  "677778b4b16e": {
+   "dup": "5eff4a69f044"
+  },
+  "c813a23fe592": {
+   "dup": "bd2b816d7892"
+  },
+  "915e2663bb52": {
+   "drop": true
+  },
+  "8db5c98f537c": {
+   "dup": "2026-12-14-mfds-reviewer-shortfall"
+  },
+  "7fb5aff32973": {
+   "drop": true
+  },
+  "cce2cd389038": {
+   "drop": true
+  },
+  "ffa2eff00134": {
+   "drop": true
+  },
+  "56d1cd88a2d1": {
+   "drop": true
+  },
+  "dce8a6b9492d": {
+   "drop": true
+  },
+  "51e8bc21aa88": {
+   "dup": "63ec893ef515"
+  },
+  "7c6351dd3824": {
+   "drop": true
+  },
+  "f349d0b13fb1": {
+   "drop": true
+  },
+  "c63277420c01": {
+   "drop": true
+  },
+  "c588666f588a": {
+   "drop": true
+  },
+  "263a3f3caf04": {
+   "drop": true
+  },
+  "a7622de8692b": {
+   "drop": true
+  },
+  "3bb90cb9d909": {
+   "cat": "regulatory",
+   "imp": 5,
+   "summary": "Huonslab, a Huons Global subsidiary, won Korean approval for Hydizyme Injection, a recombinant human hyaluronidase and its first in-house drug, about a year after filing with the MFDS. The enzyme briefly breaks down hyaluronic acid so co-injected drugs disperse under the skin. Huonslab says its sequence matches Halozyme's ENHANZE enzyme, holds patents in Korea and Japan, and has tested it preclinically with 11 antibody drugs as it pitches it for subcutaneous reformulations.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "A Korean alternative to Halozyme's enzyme for turning IV antibodies into under-the-skin shots."
+    },
+    "bioprocessing": {
+     "score": 3,
+     "why": "Recombinant enzyme made as a formulation excipient."
+    }
+   }
+  },
+  "ce4459b2769c": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "Korea's MFDS tightened safe-use rules for propofol and the ADHD drug methylphenidate to curb misuse. Propofol is now capped at 12 uses a year and 3 a month, with a 240 mg standard dose per session and 360 mg at most. Methylphenidate needs a specialist diagnosis and is approved from age 6, and prescription-history checks start on 24 December.",
+   "rel": {
+    "healthcare": {
+     "score": 5,
+     "why": "New national limits on two commonly misused drugs in Korea."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Prescribing curbs affect sales of these products."
+    }
+   }
+  },
+  "b196b69be127": {
+   "cat": "other",
+   "imp": 4,
+   "summary": "Hanmi Pharmaceutical named its R&D chief Choi In-young as CEO, its second leadership change this year, after Hwang Sang-yeon quit on 7 December nine months into the job amid a dispute among major shareholders. Choi joined in 1998 and oversaw most of the drugs Hanmi has licensed out. A co-CEO plan with founding-family member Lim Jong-hoon was dropped in favour of a single CEO from outside the family.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Leadership change at one of Korea's biggest drug developers and out-licensers."
+    }
+   }
+  },
+  "c59949be4d67": {
+   "drop": true
+  },
+  "e040cb27ea48": {
+   "cat": "deals",
+   "imp": 6,
+   "summary": "HK inno.N licensed its acid-blocking reflux drug K-CAB (tegoprazan) to Italy's Menarini for 47 countries, including Italy, Spain, France, the UK, Germany, Turkey and several CIS states, in a deal worth up to 530 million euros (763.1 billion won). The split between upfront and milestone payments was not disclosed. It is the largest licensing deal yet for K-CAB, the Korean-developed potassium-competitive acid blocker, and follows a separate Japanese licence earlier this week.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Largest out-licensing deal for a Korean-developed drug class in Europe."
+    },
+    "investment": {
+     "score": 4,
+     "why": "Up to 530 million euros in deal value."
+    }
+   }
+  },
+  "6cc10d99ed66": {
+   "cat": "other",
+   "imp": 3,
+   "summary": "ROKIT Healthcare and its subsidiary ROKIT Genomics filed seven patent applications in Korea and the US covering modified sirtuin proteins aimed at liver disease, including MASH, and age-related disorders. The filings are early-stage intellectual property; no clinical data were reported.",
+   "rel": {
+    "pharma": {
+     "score": 3,
+     "why": "Early IP on sirtuin-based approaches to MASH and ageing."
+    }
+   }
+  },
+  "982b403f30bc": {
+   "drop": true
+  },
+  "27813de61888": {
+   "drop": true
+  },
+  "000e08f8745d": {
+   "cat": "policy",
+   "imp": 5,
+   "summary": "Korean hemophilia B patients still cannot get CSL's gene therapy Hemgenix (etranacogene dezaparvovec) nearly two years after its approval there, because it is not covered by national health insurance. Severe patients on routine factor IX prophylaxis can cost about 300 million won (about $222,000) a year. Doctors note factor IX levels after the one-time therapy vary between patients and long-term follow-up is still needed.",
+   "rel": {
+    "cellgene": {
+     "score": 7,
+     "why": "Reimbursement is the barrier for an approved AAV gene therapy in Korea."
+    },
+    "healthcare": {
+     "score": 6,
+     "why": "Shows how payers are handling one-time high-cost gene therapies."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Market access for CSL's gene therapy in Asia."
+    }
+   }
+  },
+  "a08102c25f86": {
+   "drop": true
+  },
+  "bf4e5dfa5d71": {
+   "drop": true
+  },
+  "182b2e2c8662": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Caris Life Sciences says a study in npj Breast Cancer used its GPSai molecular classifier on 2,423 tumours first diagnosed as triple-negative breast cancer and flagged 70 as likely coming from elsewhere; 73 in all (3.0%) proved to have non-breast origins, more than half of them lung cancers. The company argues routine molecular tumour-of-origin checks could prevent mistreatment.",
+   "rel": {
+    "diagnostics": {
+     "score": 6,
+     "why": "AI molecular profiling catching misdiagnosed tumours at scale."
+    },
+    "ai": {
+     "score": 4,
+     "why": "Machine-learning classifier used in routine cancer diagnosis."
+    }
+   }
+  },
+  "10472ec49e4b": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "RedHill Biopharma says lab tests run under NIAID's preclinical programme showed its oral drug opaganib had antiviral activity against Nipah virus, with a selectivity index above 20. The results are in vitro only; Nipah is a WHO priority pathogen with no approved treatment.",
+   "rel": {
+    "biosecurity": {
+     "score": 4,
+     "why": "Early host-directed antiviral candidate against a priority pathogen."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Cell-culture data only."
+    }
+   }
+  },
+  "eee30bbd9a28": {
+   "drop": true
+  },
+  "aa5f76fe6162": {
+   "cat": "clinical",
+   "imp": 5,
+   "summary": "Myriad Genetics and DoMore Diagnostics launched LIBRA, a phase 3 trial of more than 1,700 patients with high-risk stage II/III colon cancer that will use Myriad's Precise MRD blood test for circulating tumour DNA together with DoMore's AI pathology biomarker Histotype Px to decide who gets adjuvant chemotherapy. Japan's National Cancer Center Hospital East leads it with Southampton and Oslo; the primary endpoint is disease-free survival. The firms call it the first phase 3 to combine MRD testing and AI pathology.",
+   "rel": {
+    "diagnostics": {
+     "score": 7,
+     "why": "Large randomized test of ctDNA plus AI pathology to guide chemotherapy."
+    },
+    "ai": {
+     "score": 5,
+     "why": "AI digital pathology biomarker in a phase 3 design."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Could cut unnecessary chemotherapy in colon cancer."
+    }
+   }
+  },
+  "17aac69da917": {
+   "drop": true
+  },
+  "1bcb3ea974a7": {
+   "cat": "regulatory",
+   "imp": 3,
+   "summary": "BioCardia says the FDA's device centre sent written feedback on its De Novo pre-submission for the Helix transendocardial delivery catheter, and a meeting with the agency is expected in January 2027.",
+   "rel": {
+    "meddevices": {
+     "score": 4,
+     "why": "Regulatory step for a cardiac cell-delivery catheter."
+    },
+    "cellgene": {
+     "score": 3,
+     "why": "Device is used to deliver cell therapies."
+    }
+   }
+  },
+  "1397f9f9c021": {
+   "cat": "clinical",
+   "imp": 7,
+   "summary": "A randomized trial across 18 countries, published in The Lancet, found Tamiflu (oseltamivir) did not improve survival in critically ill hospitalised flu patients, including those in intensive care; deaths were 20% with the drug versus 14% without, though experts say other factors may explain the gap. The authors say the antiviral still helps when started early in infection. The result challenges routine use of Tamiflu in hospital, where it is standard care.",
+   "rel": {
+    "healthcare": {
+     "score": 8,
+     "why": "Questions standard antiviral care for severe flu in hospitals."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "Evidence against a widely stockpiled antiviral in late disease."
+    },
+    "biosecurity": {
+     "score": 4,
+     "why": "Relevant to pandemic flu treatment plans built on oseltamivir."
+    }
+   }
+  },
+  "c3eee99bee31": {
+   "drop": true
+  },
+  "ac0f997c9101": {
+   "cat": "clinical",
+   "imp": 4,
+   "summary": "Volition says the first emergency departments in France have started enrolling patients in DETECSEPS, a 6.3 million euro government-funded programme testing whether its Nu.Q NETs blood test, measuring the H3.1 nucleosome marker alone, can detect sepsis early. The programme follows a peer-reviewed paper in Critical Care Medicine.",
+   "rel": {
+    "diagnostics": {
+     "score": 6,
+     "why": "Government-funded study of a single-marker sepsis test."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Early sepsis detection in emergency care."
+    }
+   }
+  },
+  "b4971c10f44a": {
+   "drop": true
+  },
+  "cd7d5f5a63a9": {
+   "dup": "83d92fb25821"
+  },
+  "9aeeef28fb6b": {
+   "drop": true
+  },
+  "096315b473a0": {
+   "drop": true
+  },
+  "4c628f410189": {
+   "drop": true
+  },
+  "fe87bbca92fb": {
+   "cat": "other",
+   "imp": 3,
+   "summary": "Diagens released iMed-6.0 Horus, a healthcare foundation model it calls a world model of the human body, and says it ranks first on three international AI benchmarks spanning visual reasoning, clinical multimodal tasks and digital pathology. The rankings are the company's own claims.",
+   "rel": {
+    "ai": {
+     "score": 5,
+     "why": "New medical foundation model with self-reported benchmark results."
+    },
+    "diagnostics": {
+     "score": 3,
+     "why": "Includes digital pathology tasks."
+    }
+   }
+  },
+  "f84567c4e19c": {
+   "drop": true
+  },
+  "3c5114526c10": {
+   "drop": true
+  },
+  "e83aa0038fff": {
+   "cat": "deals",
+   "imp": 4,
+   "summary": "Intuitive Biosciences licensed Monod Bio's AI-designed LuxSit Pro bioluminescent biosensor system for its EVsure platform, which measures extracellular vesicles. The companies say the combination makes EV quantification faster and more consistent for research, therapy development and manufacturing. Terms were not disclosed.",
+   "rel": {
+    "tools": {
+     "score": 6,
+     "why": "De novo designed protein biosensors entering a commercial assay."
+    },
+    "synbio": {
+     "score": 5,
+     "why": "Commercial use of computationally designed proteins."
+    },
+    "ai": {
+     "score": 4,
+     "why": "AI-designed sensor proteins."
+    }
+   }
+  },
+  "28194e7473b3": {
+   "cat": "other",
+   "imp": 3,
+   "summary": "Nu-Tek BioSciences says its plant output rose 119% in 2026 over 2025 as it supplies animal-origin-free peptones and media ingredients for biopharma and vaccine production.",
+   "rel": {
+    "bioprocessing": {
+     "score": 5,
+     "why": "Supply of animal-free media ingredients for biomanufacturing."
+    }
+   }
+  },
+  "a46c7f86e667": {
+   "cat": "regulatory",
+   "imp": 5,
+   "summary": "Iambic submitted an IND to the FDA for IAM-C1, a selective dual CDK2/CDK4 inhibitor aimed at HR+/HER2- breast cancer and CCNE1-amplified tumours, with a phase 1/2 trial planned once cleared. It is the third clinical candidate from Iambic's AI design platform, after the HER2 inhibitor IAM1363, now in phase 2. Separately Iambic hit a second preclinical milestone in its Takeda collaboration, earning $4 million.",
+   "rel": {
+    "ai": {
+     "score": 7,
+     "why": "Third AI-designed drug from one platform heading into the clinic."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "New entrant in next-generation CDK inhibitors for breast cancer."
+    }
+   }
+  },
+  "abea3ba25676": {
+   "dup": "a46c7f86e667"
+  },
+  "1de21fd09a26": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "IN8bio says its gamma-delta T cell engager INB-619 fully depleted B cells in a mouse model of lupus. The data are preclinical and support a move into autoimmune disease alongside its cancer work.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Preclinical B-cell depletion approach for lupus."
+    },
+    "cellgene": {
+     "score": 3,
+     "why": "T cell engager based on gamma-delta T cell biology."
+    }
+   }
+  },
+  "6076bffacd18": {
+   "drop": true
+  },
+  "9a6cc97dceae": {
+   "drop": true
+  },
+  "65e0e351ee6b": {
+   "drop": true
+  },
+  "50bb827f24a7": {
+   "cat": "clinical",
+   "imp": 7,
+   "summary": "Merck and Moderna said their personalised mRNA cancer vaccine intismeran autogene, given with Keytruda, met the interim efficacy threshold for disease-free survival in a mid-stage trial of 210 patients with high-risk muscle-invasive bladder cancer, beating Keytruda alone. No figures were released. The companies say the result meets their criteria to expand the programme; the vaccine already posted strong phase 3 results in melanoma and is heading for an FDA filing there.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Second tumour type where the leading personalised cancer vaccine shows benefit."
+    },
+    "cellgene": {
+     "score": 7,
+     "why": "mRNA medicine extending beyond melanoma."
+    }
+   }
+  },
+  "734031e5cce7": {
+   "cat": "clinical",
+   "imp": 3,
+   "summary": "Racura Oncology received final ethics approval for EMILI, a seamless phase 2b/3 trial of RC220 in relapsed or refractory acute myeloid leukaemia, and picked PSI as its global CRO. First patient treatment is planned for the first quarter of 2027.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Late-stage trial start in relapsed AML."
+    }
+   }
+  },
+  "4349a8f51f50": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Concordia University researchers report in Nature Communications that Porticoccus arcticus, a bacterium from the Beaufort Sea, carries genes for acetone carboxylation, fixing carbon dioxide onto acetone to make building blocks, and for light harvesting with proteorhodopsins while feeding on organic carbon. The mixed strategy helps explain how microbes survive the nutrient-poor Arctic Ocean and adds an unusual carbon-fixing route to the enzymology toolbox.",
+   "rel": {
+    "industrial": {
+     "score": 4,
+     "why": "An unusual CO2-fixing enzyme route of interest for carbon capture."
+    },
+    "synbio": {
+     "score": 4,
+     "why": "New metabolic pathway that could be engineered into other microbes."
+    }
+   }
+  },
+  "63e2b39519fe": {
+   "drop": true
+  },
+  "13eb0146d70e": {
+   "cat": "clinical",
+   "imp": 4,
+   "summary": "Field Medical enrolled the first patient in VERITAS, a pivotal study of its FieldForce pulsed field ablation system for scar-related ventricular tachycardia, after FDA IDE approval. The trial plans 180 patients at up to 35 sites worldwide.",
+   "rel": {
+    "meddevices": {
+     "score": 6,
+     "why": "Pivotal trial extending pulsed field ablation to ventricular arrhythmias."
+    }
+   }
+  },
+  "07fd99e03873": {
+   "cat": "funding",
+   "imp": 6,
+   "summary": "Airfield Bio launched with a $285 million series A, backed by Johnson & Johnson, to develop a TSLP x IL-33 bispecific antibody licensed from China, which it plans to take into a phase 2 trial in COPD. Chip Baird leads the company with several executives from Poplar Therapeutics, which shut down less than a year after extending its own series A. It is one of the largest biotech launches of the year and another big bet on Chinese-sourced immunology assets.",
+   "rel": {
+    "investment": {
+     "score": 7,
+     "why": "One of the year's largest series A rounds."
+    },
+    "pharma": {
+     "score": 6,
+     "why": "Dual-cytokine bispecific competing in the crowded COPD and asthma field."
+    }
+   }
+  },
+  "d33d6c3964fa": {
+   "cat": "funding",
+   "imp": 5,
+   "summary": "Perceptive Advisors closed its fifth credit opportunities fund at $1.9 billion, $400 million above target, to lend to and buy royalties from life-science companies bringing drugs to market. The firm says the oversubscription shows investor appetite for debt and royalty financing as an alternative to equity.",
+   "rel": {
+    "investment": {
+     "score": 7,
+     "why": "Large new pool of non-dilutive debt and royalty capital for biotechs."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Funds commercial launches."
+    }
+   }
+  },
+  "c88d5544f5b1": {
+   "cat": "other",
+   "imp": 6,
+   "summary": "Solar Foods pushed the opening of its industrial Factory 02 for Solein, a protein made by gas-fermenting microbes, back a year to 2029, and its investment decision to 2027, blaming regulatory delays. EFSA has issued a positive opinion, but EU authorisation is now expected only in 2027, and in the US it needs an FDA 'no questions' GRAS letter because the agency plans to end self-affirmed GRAS. The plant is planned at 12,800 tonnes a year at an estimated 4.30 to 5.20 euros per kg of protein.",
+   "rel": {
+    "fermentation": {
+     "score": 8,
+     "why": "Flagship gas-fermentation protein plant delayed by approval timelines."
+    },
+    "agrifood": {
+     "score": 7,
+     "why": "Shows how regulation is slowing novel food proteins in the EU and US."
+    },
+    "industrial": {
+     "score": 4,
+     "why": "Scale-up of CO2/H2-based biomanufacturing."
+    }
+   }
+  },
+  "107bc6ec9ecb": {
+   "drop": true
+  },
+  "f76fef5314aa": {
+   "drop": true
+  },
+  "124a33a53200": {
+   "cat": "clinical",
+   "imp": 3,
+   "summary": "Solstice Oncology dosed the first patient in a phase 2 trial of porustobart with Merck's Keytruda before surgery in microsatellite-stable colon cancer, a group that rarely responds to immunotherapy.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Neoadjuvant immunotherapy combination in a hard-to-treat colon cancer type."
+    }
+   }
+  },
+  "4b57878d5f38": {
+   "drop": true
+  },
+  "3e69ef335c3b": {
+   "cat": "clinical",
+   "imp": 4,
+   "summary": "Opus Genetics dosed the first participant in its registrational phase 3 trial of OPGx-LCA5, a gene therapy for LCA5-associated inherited retinal disease, a rare cause of childhood blindness.",
+   "rel": {
+    "cellgene": {
+     "score": 6,
+     "why": "Ocular gene therapy reaching a registrational trial."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Rare-disease pipeline step."
+    }
+   }
+  },
+  "c0788e4b42f2": {
+   "cat": "clinical",
+   "imp": 3,
+   "summary": "Annovis Bio says Parkinson's patients with alpha-synuclein pathology who had taken its pill buntanetap in an earlier trial declined 44% more slowly over two to three years after stopping treatment. The analysis is the company's own and exploratory.",
+   "rel": {
+    "pharma": {
+     "score": 3,
+     "why": "Exploratory follow-up data for a Parkinson's candidate."
+    }
+   }
+  },
+  "226db40dd156": {
+   "cat": "clinical",
+   "imp": 6,
+   "summary": "Upstream Bio says The Lancet Respiratory Medicine published its phase 2 VIBRANT trial of verekitug, an antibody against the TSLP receptor dosed every 12 weeks, in severe chronic rhinosinusitis with nasal polyps. Polyp scores fell by 1.95 points more than placebo at week 24 (p<0.0001) and the need for surgery or systemic steroids dropped 76%. Phase 3 trials in nasal polyps and severe asthma are due to start in early 2027.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Less frequent dosing could set it apart from Tezspire and other TSLP drugs."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Fewer sinus surgeries if the data hold."
+    }
+   }
+  },
+  "32d349dddb4c": {
+   "drop": true
+  },
+  "24957df375a7": {
+   "dup": "07fd99e03873"
+  },
+  "1f0ace3f321c": {
+   "cat": "other",
+   "imp": 3,
+   "summary": "BD says a hospital study of its blood-sample quality programme found more than 80% fewer clotted EDTA tubes on inpatient wards and over 40% fewer rejected samples overall, cutting repeat blood draws.",
+   "rel": {
+    "diagnostics": {
+     "score": 4,
+     "why": "Pre-analytical sample quality improvements in hospital labs."
+    },
+    "meddevices": {
+     "score": 3,
+     "why": "Collection devices and training."
+    }
+   }
+  },
+  "4d4fb740c260": {
+   "dup": "50bb827f24a7"
+  },
+  "84544ec8d37d": {
+   "cat": "deals",
+   "imp": 4,
+   "summary": "Medtronic invested an undisclosed sum in Spectrumedics, a Galway and Shanghai company developing devices for calcified coronary and peripheral artery disease, to expand its calcium management portfolio.",
+   "rel": {
+    "meddevices": {
+     "score": 6,
+     "why": "Medtronic adding to its vascular calcium-treatment tools."
+    },
+    "investment": {
+     "score": 3,
+     "why": "Strategic corporate investment."
+    }
+   }
+  },
+  "d53daea9040a": {
+   "dup": "e040cb27ea48"
+  },
+  "c77b46c43514": {
+   "drop": true
+  },
+  "2214f454f597": {
+   "drop": true
+  },
+  "ca568dcd8b0f": {
+   "drop": true
+  },
+  "7be0f55fc0e2": {
+   "drop": true
+  },
+  "bb02752647dc": {
+   "drop": true
+  },
+  "caa88a34c27d": {
+   "drop": true
+  },
+  "b6df2e5827ea": {
+   "drop": true
+  },
+  "9767bd898289": {
+   "drop": true
+  },
+  "6780f674bfe9": {
+   "cat": "deals",
+   "imp": 6,
+   "summary": "Umios bought a 45% stake in Canadian microalgae company Mara Renewables, gaining its fermentation technology for producing the omega-3 DHA from microalgae rather than fish oil. Terms were not disclosed. Mara had earlier raised $9.1 million from S2G Investments to commercialise its algal DHA.",
+   "rel": {
+    "fermentation": {
+     "score": 7,
+     "why": "Corporate buy-in to fermentation-made omega-3 oil."
+    },
+    "agrifood": {
+     "score": 6,
+     "why": "Fish-free DHA for food, feed and supplements."
+    },
+    "investment": {
+     "score": 4,
+     "why": "Strategic minority acquisition."
+    }
+   }
+  },
+  "80f4bc2c925d": {
+   "drop": true
+  },
+  "066f99895f70": {
+   "cat": "other",
+   "imp": 5,
+   "summary": "The UK Health Security Agency published its report on the 2026 outbreak caused by cereulide toxin in infant formula, covering the epidemiology, laboratory testing and food-chain investigation across the UK and Crown Dependencies.",
+   "rel": {
+    "agrifood": {
+     "score": 5,
+     "why": "Food-safety investigation of a toxin in infant formula."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Official outbreak report."
+    }
+   }
+  },
+  "8223a8672b98": {
+   "drop": true
+  },
+  "2486f4a38620": {
+   "drop": true
+  },
+  "2a686794effc": {
+   "drop": true
+  },
+  "ffdb0d4bf4ec": {
+   "cat": "other",
+   "imp": 4,
+   "summary": "STAT examines real-world data on an AI tool that estimates blood flow in coronary arteries from CT scans (FFRct), which was meant to cut unnecessary invasive angiograms and lower costs, asking whether the savings have materialised.",
+   "rel": {
+    "ai": {
+     "score": 5,
+     "why": "Real-world test of an AI diagnostic's cost case."
+    },
+    "meddevices": {
+     "score": 4,
+     "why": "AI imaging software in cardiology."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Value of AI tools to health systems."
+    }
+   }
+  },
+  "66f7e945c7da": {
+   "drop": true
+  },
+  "50d8781563f8": {
+   "cat": "deals",
+   "imp": 4,
+   "summary": "Boehringer Ingelheim handed back to OSE Immunotherapeutics a partnered drug it had been testing in cancer, after the same programme had already failed in MASH. The French biotech also reported first-half results and set up a flexible bridge equity financing as it narrows its pipeline to late-stage assets.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Big-pharma exit from a partnered biotech asset."
+    }
+   }
+  },
+  "a4bb8fdc7356": {
+   "cat": "policy",
+   "imp": 5,
+   "summary": "The UK government published long-awaited voluntary guidelines setting up a registry where drug and device makers disclose payments to doctors and other health professionals. The scheme is voluntary, unlike the mandatory US Open Payments database.",
+   "rel": {
+    "healthcare": {
+     "score": 5,
+     "why": "Transparency of industry payments to UK clinicians."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "New disclosure expectations for drugmakers."
+    },
+    "meddevices": {
+     "score": 4,
+     "why": "Device makers are covered too."
+    }
+   }
+  },
+  "7e3317c98070": {
+   "drop": true
+  },
+  "3800f2feaa0c": {
+   "cat": "other",
+   "imp": 5,
+   "summary": "Vivici, the precision-fermentation dairy protein maker set up by dsm-firmenich and Fonterra, is turning to India to scale up production of its animal-free whey proteins.",
+   "rel": {
+    "fermentation": {
+     "score": 7,
+     "why": "Scale-up of precision-fermented whey in a low-cost manufacturing hub."
+    },
+    "agrifood": {
+     "score": 6,
+     "why": "Animal-free dairy ingredients."
+    }
+   }
+  },
+  "c1d953e130c9": {
+   "cat": "deals",
+   "imp": 3,
+   "summary": "Canada's Open Quantum Design and Singapore's NYB.AI agreed to combine quantum computing and AI to speed drug discovery. No financial terms or targets were disclosed.",
+   "rel": {
+    "ai": {
+     "score": 4,
+     "why": "Early AI and quantum computing tie-up for drug design."
+    }
+   }
+  },
+  "8a52c0889057": {
+   "drop": true
+  },
+  "1960d0b90a24": {
+   "dup": "d593815c6b04"
+  },
+  "170e28196c02": {
+   "drop": true
+  },
+  "cda804fd02af": {
+   "dup": "50d8781563f8"
+  },
+  "b10b225e80c0": {
+   "dup": "c1d953e130c9"
+  },
+  "77bdb43fc1d8": {
+   "cat": "clinical",
+   "imp": 3,
+   "summary": "JJP Biologics, a Warsaw biotech, received Polish approval to start a phase 2a basket trial of nebaprubart in immune-mediated kidney diseases.",
+   "rel": {
+    "pharma": {
+     "score": 3,
+     "why": "Early-stage trial start in kidney disease."
+    }
+   }
+  },
+  "c75b8dd7c0ab": {
+   "cat": "deals",
+   "imp": 5,
+   "summary": "Basilea in-licensed a preclinical broad-spectrum antibiotic programme from Oxford Drug Design aimed at hospital-acquired Gram-negative infections, paying an undisclosed upfront fee with up to $115 million in milestones plus royalties. CARB-X is providing $1.5 million in initial funding for lead optimisation, with more possible if milestones are met. New antibiotic deals are rare because the market pays poorly.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Rare new deal for a Gram-negative antibiotic."
+    },
+    "biosecurity": {
+     "score": 4,
+     "why": "Antimicrobial resistance pipeline backed by CARB-X."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Addresses resistant hospital infections."
+    }
+   }
+  },
+  "a21a21119bfe": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Nature's look ahead at 2027 names the developments set to shape research next year, among them advances in AI and new drugs reaching patients.",
+   "rel": {
+    "ai": {
+     "score": 3,
+     "why": "AI named as a major research trend for 2027."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Drug developments expected in 2027."
+    }
+   }
+  },
+  "2a2d5cabce03": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A preprint maps how the stiffness and network structure of microgel particles, and the interactions between them, set the flow behaviour of granular hydrogels used as injectable scaffolds. Not yet peer-reviewed.",
+   "rel": {
+    "tools": {
+     "score": 3,
+     "why": "Design rules for injectable biomaterials."
+    }
+   }
+  },
+  "548da768e2e0": {
+   "drop": true
+  },
+  "e16055ac3f5d": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A preprint shows that short aromatic peptides can drive the formation of multiphase condensates inside E. coli, offering a simple way to build membraneless compartments in bacteria. Not yet peer-reviewed.",
+   "rel": {
+    "synbio": {
+     "score": 5,
+     "why": "Tool for engineering compartments in bacterial cells."
+    }
+   }
+  },
+  "3cba3f23f633": {
+   "drop": true
+  },
+  "ea5f223a1889": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "A preprint reports that experimental Ebola and Sudan virus vaccines built on the yellow fever 17D vector gave cross-protection against Bundibugyo virus, the strain behind the current Central African outbreak, in a mouse model. Not yet peer-reviewed.",
+   "rel": {
+    "biosecurity": {
+     "score": 4,
+     "why": "Vaccine cross-protection research."
+    }
+   }
+  },
+  "9e26b9d525d2": {
+   "drop": true
+  },
+  "fce1896d9263": {
+   "cat": "other",
+   "imp": 3,
+   "summary": "CIDRAP reports a small study finding that half of adult solid-organ transplant recipients had no detectable measles antibodies.",
+   "rel": {
+    "healthcare": {
+     "score": 4,
+     "why": "Gap in measles protection in transplant patients."
+    }
+   }
+  },
+  "036c89903018": {
+   "cat": "other",
+   "imp": 5,
+   "summary": "CIDRAP news roundup covering anthrax deaths in Kenya, the continuing Ebola outbreak and new funding for Tulane to develop measles treatments.",
+   "rel": {
+    "biosecurity": {
+     "score": 5,
+     "why": "Roundup of current outbreak news."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Outbreak response."
+    }
+   }
+  },
+  "27af6b5f39a3": {
+   "dup": "c6f5bebd48a1"
+  },
+  "513e28fcf57d": {
+   "cat": "clinical",
+   "imp": 6,
+   "summary": "In Bayer's phase 1-2 SOHO-01 study in NEJM, the oral HER2 kinase inhibitor sevabertinib produced responses in 75% of 73 previously untreated patients with advanced HER2-mutant lung cancer, with median response lasting 15.1 months and median progression-free survival 13.5 months. In 31 pretreated patients with active brain metastases, 26% had brain responses. Diarrhoea was the main side effect, and blood tests at progression showed the HER2 T862A mutation was the most common resistance route.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Strong first-line data for a newly approved targeted lung cancer drug."
+    },
+    "diagnostics": {
+     "score": 4,
+     "why": "ctDNA tracking of resistance mutations."
+    }
+   }
+  },
+  "584e80f41358": {
+   "drop": true
+  },
+  "cae7ca59d03b": {
+   "drop": true
+  },
+  "3c1a6b43aa69": {
+   "drop": true
+  },
+  "b37d2d2245f6": {
+   "drop": true
+  },
+  "22ab03aed36f": {
+   "drop": true
+  },
+  "a27e5156ee1a": {
+   "drop": true
+  },
+  "77b511ad69f6": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "An NEJM editorial discusses personalised neoantigen cancer vaccines in light of the latest trial data, as Merck and Moderna's mRNA vaccine nears a filing in melanoma.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Expert view on personalised cancer vaccines."
+    },
+    "cellgene": {
+     "score": 4,
+     "why": "mRNA vaccine approach."
+    }
+   }
+  },
+  "a08dd5d2a80e": {
+   "drop": true
+  },
+  "a924fe9e0f8c": {
+   "drop": true
+  },
+  "c8ab969738d8": {
+   "drop": true
+  },
+  "4e88461359c3": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "An NEJM clinical review uses the name polyendocrine metabolic ovarian syndrome for the condition long called polycystic ovary syndrome, reflecting the push to rename it around its hormonal and metabolic features.",
+   "rel": {
+    "healthcare": {
+     "score": 5,
+     "why": "Change in how a common women's health condition is named and framed."
+    }
+   }
+  },
+  "436ff1956767": {
+   "drop": true
+  },
+  "55e6e853a3aa": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "CIDRAP reports research suggesting severe COVID can reactivate latent viruses in the body, which may contribute to autoimmune disease and long COVID.",
+   "rel": {
+    "healthcare": {
+     "score": 4,
+     "why": "Possible mechanism for long COVID."
+    }
+   }
+  },
+  "974822a16873": {
+   "drop": true
+  },
+  "e383ee333e52": {
+   "drop": true
+  },
+  "90a5b4aab71c": {
+   "drop": true
+  },
+  "230b3aa1195d": {
+   "cat": "other",
+   "imp": 3,
+   "summary": "CIDRAP reports evidence that the rare tick-borne Bourbon virus may be more common in the US than thought.",
+   "rel": {
+    "healthcare": {
+     "score": 3,
+     "why": "Surveillance of a rare tick-borne infection."
+    },
+    "biosecurity": {
+     "score": 3,
+     "why": "Emerging infection surveillance."
+    }
+   }
+  },
+  "8b71e15fb3f4": {
+   "drop": true
+  },
+  "f4adad43d612": {
+   "dup": "d5b36528ad95"
+  },
+  "c551ef5bb81f": {
+   "drop": true
   }
  },
  "extra": [
@@ -54911,27 +55895,6 @@
     "investment": {
      "score": 4,
      "why": "New Japanese public financing model."
-    }
-   }
-  },
-  {
-   "id": "2026-12-17-hk-innon-menarini-kcab",
-   "title": "HK inno.N signs 530 million euro K-CAB licensing deal with Menarini covering 47 countries",
-   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34228",
-   "source": "Korea Biomedical Review",
-   "kind": "news",
-   "published": "2026-12-17T00:00:00Z",
-   "cat": "deals",
-   "imp": 6,
-   "summary": "HK inno.N licensed its acid-blocking reflux drug K-CAB (tegoprazan) to Italy's Menarini for 47 countries, including Italy, Spain, France, the UK, Germany, Turkey and several CIS states, in a deal worth up to 530 million euros (763.1 billion won). The split between upfront and milestone payments was not disclosed. It is the largest licensing deal yet for K-CAB, the Korean-developed potassium-competitive acid blocker, and follows a separate Japanese licence earlier this week.",
-   "rel": {
-    "pharma": {
-     "score": 7,
-     "why": "Largest out-licensing deal for a Korean-developed drug class in Europe."
-    },
-    "investment": {
-     "score": 4,
-     "why": "Up to 530 million euros in deal value."
     }
    }
   },
