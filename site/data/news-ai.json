@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T06:45:25.842Z",
+ "updated": "2026-12-18T13:40:37Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
   "date": "2026-12-18T06:45:25.842Z",
@@ -54006,6 +54006,619 @@
   },
   "141f618f266b": {
    "drop": true
+  },
+  "0e1ef93b64b4": {
+   "drop": true
+  },
+  "f959a5a11432": {
+   "drop": true
+  },
+  "651f1733d8ff": {
+   "drop": true
+  },
+  "650a5a617cb4": {
+   "drop": true
+  },
+  "92cab83aa200": {
+   "drop": true
+  },
+  "55891c952ba9": {
+   "dup": "6c547d06b363"
+  },
+  "13add1c278aa": {
+   "dup": "245a3855371a"
+  },
+  "7e6cb9015f59": {
+   "drop": true
+  },
+  "2849bcbfa171": {
+   "drop": true
+  },
+  "4db9c745236f": {
+   "dup": "4459653a2b78"
+  },
+  "ed81817507a9": {
+   "dup": "c8dbfde74e30"
+  },
+  "3a5742dfe9a3": {
+   "drop": true
+  },
+  "fc78faeaed95": {
+   "dup": "2026-12-15-gc-cell-cd5-car-nk-ash"
+  },
+  "a0093efbf403": {
+   "dup": "d22c0c4a7443"
+  },
+  "7f7431c8d13b": {
+   "drop": true
+  },
+  "499d84f21dbf": {
+   "dup": "5d405d0b83ab"
+  },
+  "52a0b77180a6": {
+   "drop": true
+  },
+  "90ae09a68dbe": {
+   "drop": true
+  },
+  "720add02566d": {
+   "drop": true
+  },
+  "946138a28992": {
+   "drop": true
+  },
+  "eb0dc8d17d55": {
+   "dup": "b65654ba2d88"
+  },
+  "1285a5164989": {
+   "drop": true
+  },
+  "d6a3dc26c82b": {
+   "drop": true
+  },
+  "677778b4b16e": {
+   "dup": "5eff4a69f044"
+  },
+  "c813a23fe592": {
+   "dup": "bd2b816d7892"
+  },
+  "915e2663bb52": {
+   "drop": true
+  },
+  "7fb5aff32973": {
+   "drop": true
+  },
+  "cce2cd389038": {
+   "drop": true
+  },
+  "ffa2eff00134": {
+   "drop": true
+  },
+  "56d1cd88a2d1": {
+   "drop": true
+  },
+  "dce8a6b9492d": {
+   "drop": true
+  },
+  "7c6351dd3824": {
+   "drop": true
+  },
+  "04dda9c04083": {
+   "drop": true
+  },
+  "0413d33da1ef": {
+   "drop": true
+  },
+  "341f2b16bbf7": {
+   "drop": true
+  },
+  "41b5248342af": {
+   "dup": "57d2f91438dc"
+  },
+  "2da354e882b4": {
+   "drop": true
+  },
+  "f6a4f8ca5399": {
+   "drop": true
+  },
+  "fb0ed773ef3f": {
+   "drop": true
+  },
+  "055b43898123": {
+   "drop": true
+  },
+  "f448747f29a4": {
+   "drop": true
+  },
+  "49570f26ecdf": {
+   "drop": true
+  },
+  "290a087c9f1a": {
+   "drop": true
+  },
+  "158c7e303459": {
+   "drop": true
+  },
+  "59bbe71e448e": {
+   "drop": true
+  },
+  "34a98ac6881a": {
+   "drop": true
+  },
+  "ebe691dc1f26": {
+   "dup": "59f6eda36f25"
+  },
+  "fb902873630e": {
+   "drop": true
+  },
+  "26c7d05ba61d": {
+   "drop": true
+  },
+  "c588666f588a": {
+   "drop": true
+  },
+  "ed69138b0cb9": {
+   "drop": true
+  },
+  "eed98eba196c": {
+   "drop": true
+  },
+  "de543acdcaf4": {
+   "dup": "c3bb075b98e0"
+  },
+  "ec22c7c3ae1f": {
+   "drop": true
+  },
+  "106dae019d33": {
+   "drop": true
+  },
+  "4dae8559de1b": {
+   "dup": "60a0176e32ea"
+  },
+  "0824280d3925": {
+   "drop": true
+  },
+  "68a5d48f9e38": {
+   "drop": true
+  },
+  "25afe933b0e8": {
+   "drop": true
+  },
+  "5d4d69325dfc": {
+   "drop": true
+  },
+  "386c70459af9": {
+   "dup": "2e20b989713e"
+  },
+  "5716cfb6cc6f": {
+   "drop": true
+  },
+  "35c6d2864ff7": {
+   "dup": "2edbbfd9093f"
+  },
+  "8bc130437db7": {
+   "drop": true
+  },
+  "83c6bede59fe": {
+   "drop": true
+  },
+  "a828fe881e21": {
+   "drop": true
+  },
+  "d233b0560de6": {
+   "drop": true
+  },
+  "74b326855663": {
+   "drop": true
+  },
+  "2f23f6626631": {
+   "drop": true
+  },
+  "c61da180827a": {
+   "drop": true
+  },
+  "8303cc050d93": {
+   "drop": true
+  },
+  "85ab5b945d87": {
+   "drop": true
+  },
+  "de0413ab8d02": {
+   "drop": true
+  },
+  "53fd02e53f20": {
+   "drop": true
+  },
+  "8f28e64cb27c": {
+   "drop": true
+  },
+  "9b5ae76a6699": {
+   "drop": true
+  },
+  "c6418e50c6e6": {
+   "drop": true
+  },
+  "067e0096aa0c": {
+   "drop": true
+  },
+  "27957ae77639": {
+   "drop": true
+  },
+  "4a2703eec34a": {
+   "drop": true
+  },
+  "75316831c8f6": {
+   "drop": true
+  },
+  "36e35cf1d138": {
+   "drop": true
+  },
+  "bd31a4e6293c": {
+   "drop": true
+  },
+  "d4f09d2da522": {
+   "drop": true
+  },
+  "acb8a05413cf": {
+   "drop": true
+  },
+  "dd8076715f9d": {
+   "drop": true
+  },
+  "d8fb562dd0b7": {
+   "drop": true
+  },
+  "c6af8ca3ad22": {
+   "drop": true
+  },
+  "11064df4d8e2": {
+   "drop": true
+  },
+  "e2d78c66793d": {
+   "drop": true
+  },
+  "4f11d23773d7": {
+   "drop": true
+  },
+  "35363ef965ef": {
+   "drop": true
+  },
+  "8c8312e06516": {
+   "drop": true
+  },
+  "87b678cb05da": {
+   "drop": true
+  },
+  "a57d7a2719ee": {
+   "drop": true
+  },
+  "2ea316a2fd08": {
+   "drop": true
+  },
+  "19dc3538050c": {
+   "drop": true
+  },
+  "441ce7beac6b": {
+   "drop": true
+  },
+  "51c9ca4e2835": {
+   "drop": true
+  },
+  "6a22832d5c1a": {
+   "drop": true
+  },
+  "7c08159d48ba": {
+   "drop": true
+  },
+  "9ea5cb556fd9": {
+   "drop": true
+  },
+  "fcd9ed59d034": {
+   "drop": true
+  },
+  "f5770fec71c5": {
+   "dup": "2026-12-18-curocell-ngenebio-mrd"
+  },
+  "9725d927296d": {
+   "dup": "b59a618a6594"
+  },
+  "35a820b4d79d": {
+   "dup": "1140daceb292"
+  },
+  "3181682e2565": {
+   "dup": "a876dff20cce"
+  },
+  "67ba7a7e3f7e": {
+   "cat": "deals",
+   "imp": 3,
+   "summary": "Korea's Myongji Hospital signed a memorandum of understanding with digital health firm ActiMedi to bring in AI-assisted clinical documentation first, then run joint research and develop AI healthcare services.",
+   "rel": {
+    "ai": {
+     "score": 5,
+     "why": "Generative AI for hospital records."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Hospital workflow automation in Korea."
+    }
+   }
+  },
+  "b1f8e42e78a6": {
+   "cat": "deals",
+   "imp": 3,
+   "summary": "ROKIT Healthcare signed a memorandum of understanding with UAE-based Chapter 3 LLC to commercialise its AI-based kidney regeneration platform in the Middle East, covering work with local hospitals, clinical study planning and regulatory approvals. An MOU, not a binding deal.",
+   "rel": {
+    "meddevices": {
+     "score": 4,
+     "why": "Regenerative kidney platform heading to a new market."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Middle East expansion of a Korean therapy."
+    }
+   }
+  },
+  "a769c6b3fa03": {
+   "cat": "policy",
+   "imp": 3,
+   "summary": "Korea's Ministry of Food and Drug Safety caught 38 online sellers falsely or misleadingly marketing supplements containing inositol, folate or NMN as fertility aids, in a country with one of the world's lowest birth rates.",
+   "rel": {
+    "healthcare": {
+     "score": 4,
+     "why": "Consumer protection on fertility supplement claims."
+    },
+    "agrifood": {
+     "score": 3,
+     "why": "Food supplement labelling enforcement."
+    }
+   }
+  },
+  "da614b229351": {
+   "cat": "clinical",
+   "imp": 4,
+   "summary": "Korea's disease agency (KDCA) says shorter 6-9 month regimens for multidrug-resistant tuberculosis, introduced in April 2024, cut discontinuation from 4.3% to 1.4% versus the old 18-20 month regimens. Treatment success rose slightly, from 72.2% (532 patients, 2023) to 74.7% (363 patients, April 2024 to March 2025).",
+   "rel": {
+    "healthcare": {
+     "score": 6,
+     "why": "Real-world national data backing short MDR-TB regimens."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Supports uptake of newer TB drug combinations."
+    }
+   }
+  },
+  "829e5b231dd7": {
+   "cat": "funding",
+   "imp": 4,
+   "summary": "Shanghai's Biowings Therapeutics says it raised more than RMB 100 million (about $14 million) in a seed round led by Qiming Venture Partners. The money will fund more than ten programmes and its AI protein engineering platform.",
+   "rel": {
+    "ai": {
+     "score": 6,
+     "why": "AI-designed protein therapeutics."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "Early-stage Chinese biologics pipeline."
+    },
+    "investment": {
+     "score": 5,
+     "why": "Sizeable seed round from a top Chinese VC."
+    }
+   }
+  },
+  "f1f143e5cd16": {
+   "cat": "regulatory",
+   "imp": 6,
+   "summary": "Japan approved Padcev (enfortumab vedotin) plus Keytruda as the first perioperative treatment for cisplatin-ineligible adults with muscle-invasive bladder cancer. The companies say the phase 3 EV-303 trial showed the combination cut the risk of recurrence, progression or death by 60% and of death by 50% versus surgery alone.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Extends an ADC-checkpoint combination into earlier bladder cancer in Japan."
+    }
+   }
+  },
+  "91966d984242": {
+   "cat": "deals",
+   "imp": 3,
+   "summary": "Health Hope Pharma of Hong Kong says it has finished integrating all core assets bought from Clearside Biomedical and plans two global phase 3 trials in 2027, one in wet AMD and one in metastatic breast cancer.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Asset transfer of an ophthalmic drug-delivery pipeline to China."
+    }
+   }
+  },
+  "160d3733bfff": {
+   "cat": "other",
+   "imp": 6,
+   "summary": "Bühler Group and Ever After Foods built a modular platform for industrial-scale cultivated meat that combines Ever After's edible packed-bed bioreactors with Bühler's process engineering. Each standard 200-litre module yields over 160 kg of structured biomass in about 10 days, cells growing on an edible scaffold, and Ever After claims costs could fall by up to 90%. Capacity scales by adding modules.",
+   "rel": {
+    "agrifood": {
+     "score": 8,
+     "why": "A major food-equipment maker backing scalable cultivated meat."
+    },
+    "bioprocessing": {
+     "score": 7,
+     "why": "New modular bioreactor design for cell culture at scale."
+    },
+    "industrial": {
+     "score": 4,
+     "why": "Manufacturing scale-up for cell-based food."
+    }
+   }
+  },
+  "7220073fbcd9": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "Fierce Biotech reports that the US congressional biotech commission sees the Nvidia scandal as another reminder of the risks of relying on China in biotech. Only the headline was visible.",
+   "rel": {
+    "biosecurity": {
+     "score": 5,
+     "why": "US-China biotech security policy."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Pressure on China ties for US drug developers."
+    }
+   }
+  },
+  "dfe5da6b2525": {
+   "cat": "other",
+   "imp": 5,
+   "summary": "Enveda's CEO told Endpoints the company used AI, through a partnership with Anthropic, to help write a key part of an IND submission to the FDA, which drug developers rarely admit to. Only the opening of the article was visible.",
+   "rel": {
+    "ai": {
+     "score": 7,
+     "why": "Generative AI used openly in regulatory filings."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "May change how biotechs prepare INDs."
+    }
+   }
+  },
+  "228550e3fb5d": {
+   "cat": "other",
+   "imp": 4,
+   "summary": "BioPharma Dive analyses how three phase 3 readouts could move Genmab beyond royalty income: Epkinly with R-CHOP cut progression or death by 51% in frontline DLBCL (filing delayed by an FDA request for an independent data review), Rina-S cut it by 71% and 67% in two platinum-resistant ovarian cancer cohorts, and petosemtamab plus Keytruda cut the risk of death by 50% in head and neck cancer.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Shift of a major antibody company to its own products."
+    },
+    "investment": {
+     "score": 4,
+     "why": "Changes Genmab's revenue outlook."
+    }
+   }
+  },
+  "e915d891342b": {
+   "cat": "deals",
+   "imp": 3,
+   "summary": "Foxconn and Rakuten Medical will develop AI-based 3D treatment planning software for photoimmunotherapy in head and neck cancer, building patient-specific models and light simulations, aiming for approval as medical device software.",
+   "rel": {
+    "meddevices": {
+     "score": 5,
+     "why": "Planning software for a light-activated cancer therapy."
+    },
+    "ai": {
+     "score": 4,
+     "why": "AI modelling for treatment planning."
+    }
+   }
+  },
+  "a876dff20cce": {
+   "cat": "policy",
+   "imp": 3,
+   "summary": "STAT reports that cancer patients in Hawaii face a severe shortage of clinical trials and specialists, often flying to the mainland for care. A new early-phase research centre in Honolulu aims to bring more trials to the islands.",
+   "rel": {
+    "healthcare": {
+     "score": 4,
+     "why": "Access to trials for remote patients."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Trial site geography and diversity."
+    }
+   }
+  },
+  "b41f285f4b82": {
+   "cat": "other",
+   "imp": 3,
+   "summary": "STAT traces how influencers distorted a legitimate study on the 'sunscreen paradox' into a viral claim that sunscreen causes skin cancer.",
+   "rel": {
+    "healthcare": {
+     "score": 4,
+     "why": "Health misinformation and public trust in research."
+    }
+   }
+  },
+  "320b42132ac5": {
+   "cat": "other",
+   "imp": 3,
+   "summary": "Two new international collaborations, prompted by the Aaron Matthew SIDS Research Guild, will double the data available for studying genetic causes of sudden infant death and other sudden unexplained deaths.",
+   "rel": {
+    "healthcare": {
+     "score": 4,
+     "why": "Genetic research on sudden unexplained deaths."
+    },
+    "diagnostics": {
+     "score": 3,
+     "why": "Could lead to genetic screening."
+    }
+   }
+  },
+  "b12749cd2df9": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "The Scientist profiles a tool built by high school students that uses a webcam and AI to analyse eye movements and brain waves to flag Alzheimer's disease risk, as a possible low-cost screening approach.",
+   "rel": {
+    "diagnostics": {
+     "score": 4,
+     "why": "Low-cost digital screening idea."
+    },
+    "ai": {
+     "score": 4,
+     "why": "AI analysis of eye movements."
+    }
+   }
+  },
+  "95f20f918ace": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "The Scientist explains how precision-cut tissue slices, which keep human organ structure intact outside the body, are used to predict whether drugs will work before human trials.",
+   "rel": {
+    "tools": {
+     "score": 5,
+     "why": "Ex vivo human tissue models for drug testing."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Could reduce late trial failures."
+    }
+   }
+  },
+  "79209d69fc31": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "A Nature Chemical Biology paper describes a deep learning framework that designs peptides which both enter host cells and kill bacteria, aimed at intracellular pathogens that standard antibiotics struggle to reach.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "New route to antibiotics for intracellular infections."
+    },
+    "ai": {
+     "score": 6,
+     "why": "Generative design of functional peptides."
+    }
+   }
+  },
+  "c0e51128e55f": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Researchers present a quantitative recombinase polymerase amplification test that detects RNA of the saxitoxin gene sxtA4 in toxic Alexandrium algae, for fast early warning of harmful algal blooms. Not yet peer-reviewed.",
+   "rel": {
+    "diagnostics": {
+     "score": 4,
+     "why": "Rapid field molecular test."
+    },
+    "agrifood": {
+     "score": 3,
+     "why": "Shellfish and coastal food safety."
+    }
+   }
+  },
+  "1088fc0380b9": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A study finds that blocking the heat shock factor HSF1 strengthens the antifungal effect of 2H, an inhibitor of fungal Hsp110, by increasing protein instability. Not yet peer-reviewed.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Possible antifungal combination strategy."
+    }
+   }
   }
  },
  "extra": [
