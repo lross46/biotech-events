@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T06:43:35.091Z",
+ "updated": "2026-12-19T13:39:29.439Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
   "date": "2026-12-19T06:43:35.091Z",
@@ -54847,6 +54847,375 @@
   },
   "6578c3810be1": {
    "drop": true
+  },
+  "ee544f9e93a1": {
+   "dup": "62860cd847b6"
+  },
+  "a57d7a2719ee": {
+   "drop": true
+  },
+  "17c79272bec8": {
+   "dup": "22a4323df32a"
+  },
+  "17131cc896fc": {
+   "dup": "7756841636d0"
+  },
+  "2213162706e7": {
+   "drop": true
+  },
+  "45f56cf0d215": {
+   "dup": "c8dbfde74e30"
+  },
+  "e6d65ef7038a": {
+   "drop": true
+  },
+  "ef8c1c5d029f": {
+   "drop": true
+  },
+  "fd3259eaef21": {
+   "drop": true
+  },
+  "e13a8a540909": {
+   "drop": true
+  },
+  "cd10dbf6af32": {
+   "drop": true
+  },
+  "673dbc6a852a": {
+   "drop": true
+  },
+  "0567356a627e": {
+   "drop": true
+  },
+  "584e80f41358": {
+   "drop": true
+  },
+  "cae7ca59d03b": {
+   "drop": true
+  },
+  "3c1a6b43aa69": {
+   "drop": true
+  },
+  "b37d2d2245f6": {
+   "drop": true
+  },
+  "22ab03aed36f": {
+   "drop": true
+  },
+  "a27e5156ee1a": {
+   "drop": true
+  },
+  "a08dd5d2a80e": {
+   "drop": true
+  },
+  "a924fe9e0f8c": {
+   "drop": true
+  },
+  "c8ab969738d8": {
+   "drop": true
+  },
+  "349d810cc66c": {
+   "drop": true
+  },
+  "0e1ef93b64b4": {
+   "drop": true
+  },
+  "2ea316a2fd08": {
+   "drop": true
+  },
+  "55891c952ba9": {
+   "dup": "6c547d06b363"
+  },
+  "13add1c278aa": {
+   "dup": "245a3855371a"
+  },
+  "f959a5a11432": {
+   "drop": true
+  },
+  "651f1733d8ff": {
+   "drop": true
+  },
+  "650a5a617cb4": {
+   "drop": true
+  },
+  "92cab83aa200": {
+   "drop": true
+  },
+  "ed81817507a9": {
+   "dup": "c8dbfde74e30"
+  },
+  "3a5742dfe9a3": {
+   "drop": true
+  },
+  "fc78faeaed95": {
+   "dup": "2026-12-15-gc-cell-cd5-car-nk-ash"
+  },
+  "a0093efbf403": {
+   "dup": "d22c0c4a7443"
+  },
+  "7f7431c8d13b": {
+   "drop": true
+  },
+  "499d84f21dbf": {
+   "dup": "5d405d0b83ab"
+  },
+  "52a0b77180a6": {
+   "drop": true
+  },
+  "90ae09a68dbe": {
+   "drop": true
+  },
+  "720add02566d": {
+   "drop": true
+  },
+  "946138a28992": {
+   "drop": true
+  },
+  "eb0dc8d17d55": {
+   "dup": "b65654ba2d88"
+  },
+  "1285a5164989": {
+   "drop": true
+  },
+  "d6a3dc26c82b": {
+   "drop": true
+  },
+  "915e2663bb52": {
+   "drop": true
+  },
+  "7fb5aff32973": {
+   "drop": true
+  },
+  "cce2cd389038": {
+   "drop": true
+  },
+  "ffa2eff00134": {
+   "drop": true
+  },
+  "56d1cd88a2d1": {
+   "drop": true
+  },
+  "dce8a6b9492d": {
+   "drop": true
+  },
+  "7c6351dd3824": {
+   "drop": true
+  },
+  "04dda9c04083": {
+   "drop": true
+  },
+  "0413d33da1ef": {
+   "drop": true
+  },
+  "341f2b16bbf7": {
+   "drop": true
+  },
+  "41b5248342af": {
+   "dup": "57d2f91438dc"
+  },
+  "2da354e882b4": {
+   "drop": true
+  },
+  "f6a4f8ca5399": {
+   "drop": true
+  },
+  "fb0ed773ef3f": {
+   "drop": true
+  },
+  "055b43898123": {
+   "drop": true
+  },
+  "f448747f29a4": {
+   "drop": true
+  },
+  "49570f26ecdf": {
+   "drop": true
+  },
+  "290a087c9f1a": {
+   "drop": true
+  },
+  "158c7e303459": {
+   "drop": true
+  },
+  "59bbe71e448e": {
+   "drop": true
+  },
+  "34a98ac6881a": {
+   "drop": true
+  },
+  "ebe691dc1f26": {
+   "dup": "59f6eda36f25"
+  },
+  "fb902873630e": {
+   "drop": true
+  },
+  "26c7d05ba61d": {
+   "drop": true
+  },
+  "ed69138b0cb9": {
+   "drop": true
+  },
+  "eed98eba196c": {
+   "drop": true
+  },
+  "de543acdcaf4": {
+   "dup": "c3bb075b98e0"
+  },
+  "ec22c7c3ae1f": {
+   "drop": true
+  },
+  "c588666f588a": {
+   "drop": true
+  },
+  "8a1c6b54e71f": {
+   "drop": true
+  },
+  "106dae019d33": {
+   "drop": true
+  },
+  "0824280d3925": {
+   "drop": true
+  },
+  "4dae8559de1b": {
+   "dup": "60a0176e32ea"
+  },
+  "68a5d48f9e38": {
+   "drop": true
+  },
+  "25afe933b0e8": {
+   "drop": true
+  },
+  "5d4d69325dfc": {
+   "drop": true
+  },
+  "386c70459af9": {
+   "dup": "2e20b989713e"
+  },
+  "5716cfb6cc6f": {
+   "drop": true
+  },
+  "35c6d2864ff7": {
+   "dup": "2edbbfd9093f"
+  },
+  "8bc130437db7": {
+   "drop": true
+  },
+  "83c6bede59fe": {
+   "drop": true
+  },
+  "a828fe881e21": {
+   "drop": true
+  },
+  "d233b0560de6": {
+   "drop": true
+  },
+  "74b326855663": {
+   "drop": true
+  },
+  "2f23f6626631": {
+   "drop": true
+  },
+  "c61da180827a": {
+   "drop": true
+  },
+  "8303cc050d93": {
+   "drop": true
+  },
+  "85ab5b945d87": {
+   "drop": true
+  },
+  "de0413ab8d02": {
+   "drop": true
+  },
+  "53fd02e53f20": {
+   "drop": true
+  },
+  "8f28e64cb27c": {
+   "drop": true
+  },
+  "9b5ae76a6699": {
+   "drop": true
+  },
+  "c6418e50c6e6": {
+   "drop": true
+  },
+  "d31aeb02a6c8": {
+   "drop": true
+  },
+  "c7b7be34eb58": {
+   "drop": true
+  },
+  "6798fce7f9ca": {
+   "drop": true
+  },
+  "10b09c80e775": {
+   "drop": true
+  },
+  "91bb514a9720": {
+   "drop": true
+  },
+  "ba7af4c61fdd": {
+   "drop": true
+  },
+  "61d1a00fee40": {
+   "drop": true
+  },
+  "c87fbf76cc39": {
+   "cat": "science",
+   "imp": 6,
+   "summary": "MRC Laboratory of Medical Sciences researchers used AI (DeepMesh and Cardio4D-VAE) to turn routine heart MRI scans from about 78,000 UK Biobank participants into 3D motion models, reduced to 32 heart-motion measures. A genome-wide study in about 65,000 of them found 39 linked DNA regions, 26 of them new and invisible to conventional measures, implicating fibroblasts, endothelial cells and autonomic neurons as well as heart muscle. Published in Nature Communications; the authors say it could help diagnosis from routine scans.",
+   "rel": {
+    "ai": {
+     "score": 7,
+     "why": "Shows deep learning on imaging turning routine MRI into new genetic discovery."
+    },
+    "healthcare": {
+     "score": 6,
+     "why": "Could help clinicians read more from routine cardiac MRI."
+    },
+    "tools": {
+     "score": 5,
+     "why": "Imaging-genetics pipeline at UK Biobank scale."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "New loci hint at non-muscle cardiac drug targets."
+    }
+   }
+  },
+  "9e212892e7a0": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "A bioRxiv preprint characterises RW.1.1, a SARS-CoV-2 descendant of XFJ with five extra spike changes that recently rose in frequency in North America, measuring how well it escapes serum antibodies and how it binds its receptor. Such data feed decisions on whether current vaccine strains still match circulating variants. Not yet peer-reviewed.",
+   "rel": {
+    "healthcare": {
+     "score": 5,
+     "why": "Variant immune escape informs COVID vaccine strain choices."
+    },
+    "biosecurity": {
+     "score": 4,
+     "why": "Tracks an emerging, spreading SARS-CoV-2 lineage."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Relevant to vaccine and antibody makers' strain updates."
+    }
+   }
+  },
+  "5096c979e3e4": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A bioRxiv preprint reports that interferon-stimulated genes in host cells act against the phagosomal membrane damage Mycobacterium tuberculosis uses to reach the cell cytosol, adding host factors to the known bacterial drivers ESX-1 and PDIM. It is basic infection biology that could inform host-directed TB therapies. Not yet peer-reviewed.",
+   "rel": {
+    "pharma": {
+     "score": 3,
+     "why": "Possible angle for host-directed tuberculosis treatment."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Basic insight into how TB survives inside immune cells."
+    }
+   }
   }
  },
  "extra": [
