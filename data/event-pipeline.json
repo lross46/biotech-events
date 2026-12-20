@@ -6,40 +6,40 @@
  "leads": [],
  "candidates": [
   {
-   "name": "Dissecting Immunometabolism and Vaccine Response by Spectral Cytometry",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "url": "https://www.labroots.com/webinar/dissecting-immunometabolism-vaccine-response-spectral-cytometry-dec2026",
+   "name": "Novel Triple Combination Therapy Overcomes Immune Barriers to Cancer",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "url": "https://www.labroots.com/trending/nocat/31539/novel-triple-combination-therapy-overcomes-immune-barriers-cancer",
    "city": "",
    "country": "",
    "online": false,
    "guessed": true,
    "source": "Labroots virtual events",
-   "seen": "2026-12-14"
+   "seen": "2026-12-20"
   },
   {
-   "name": "Can You Scale Up BioLector XT Microbioreactor Results With Confidence to 20 L Scale?",
-   "start": "2026-12-15",
-   "end": "2026-12-15",
-   "url": "https://www.labroots.com/webinar/scale-biolector-xt-microbioreactor-results-confidence-20-scale",
+   "name": "Estrogen Improves Immune Response Against Urinary Tract Infections",
+   "start": "2026-12-20",
+   "end": "2026-12-20",
+   "url": "https://www.labroots.com/trending/nocat/31542/estrogen-improves-immune-response-urinary-tract-infections",
    "city": "",
    "country": "",
    "online": false,
    "guessed": true,
    "source": "Labroots virtual events",
-   "seen": "2026-12-14"
+   "seen": "2026-12-20"
   },
   {
-   "name": "Overcoming Complex Protein Expression Challenges: Expi293 PRO Restores Yield for SARS-CoV-2 Omicron Spike",
-   "start": "2026-12-17",
-   "end": "2026-12-17",
-   "url": "https://www.labroots.com/webinar/overcoming-complex-protein-expression-challenges-expi293-pro-restores-yield-sars-cov-2-omicron-spike",
+   "name": "19th Annual PFS & Injectable Drug Devices Europe",
+   "start": "2027-01-12",
+   "end": "2027-01-12",
+   "url": "https://www.eurosciencejobs.com/conferences/2885/19th_annual_pfs_injectable_drug_devices_europe",
    "city": "",
    "country": "",
    "online": false,
    "guessed": true,
-   "source": "Labroots virtual events",
-   "seen": "2026-12-14"
+   "source": "EuroScienceJobs conferences",
+   "seen": "2026-12-20"
   },
   {
    "name": "Next Generation Flow™ in Action: Exploring PIDOT Data Analysis",
@@ -52,6 +52,42 @@
    "guessed": true,
    "source": "Labroots virtual events",
    "seen": "2026-12-14"
+  },
+  {
+   "name": "AI-Ready Transcriptomics: Getting More Signal from Well-Based Drug Screens",
+   "start": "2027-02-10",
+   "end": "2027-02-10",
+   "url": "https://www.labroots.com/webinar/ai-ready-transcriptomics-getting-signal-well-based-drug-screens",
+   "city": "",
+   "country": "",
+   "online": false,
+   "guessed": true,
+   "source": "Labroots virtual events",
+   "seen": "2026-12-20"
+  },
+  {
+   "name": "Livestock Health Live 2027",
+   "start": "2027-09-15",
+   "end": "2027-09-15",
+   "url": "https://www.terrapinn.com/exhibition/livestock-health-live?",
+   "city": "",
+   "country": "",
+   "online": false,
+   "guessed": true,
+   "source": "Terrapinn events",
+   "seen": "2026-12-20"
+  },
+  {
+   "name": "Comic Con London",
+   "start": "2027-09-28",
+   "end": "2027-09-28",
+   "url": "https://olympia.london/events/london-film-comic-con",
+   "city": "",
+   "country": "",
+   "online": false,
+   "guessed": true,
+   "source": "Olympia London calendar",
+   "seen": "2026-12-20"
   }
  ],
  "dismissed": [
@@ -3062,19 +3098,19 @@
    "nextKnown": false
   }
  ],
- "lastListingScan": "2026-12-14",
+ "lastListingScan": "2026-12-20",
  "listingScanReport": [
-  "EuroScienceJobs conferences: HTTP 200, 12 events on page",
-  "Labroots virtual events: HTTP 200, 25 events on page",
+  "EuroScienceJobs conferences: HTTP 200, 16 events on page",
+  "Labroots virtual events: HTTP 200, 23 events on page",
   "Showsbee Basel: HTTP 200, 0 events on page",
   "Tradefairdates Basel: HTTP 200, 0 events on page",
   "Messe Basel calendar: HTTP 200, 0 events on page",
   "ExCeL London calendar: HTTP 200, 1 events on page",
-  "Olympia London calendar: HTTP 200, 1 events on page",
+  "Olympia London calendar: HTTP 200, 2 events on page",
   "NEC Birmingham calendar: HTTP 200, 6 events on page",
   "Moscone Center calendar: HTTP 200, 0 events on page",
   "Marina Bay Sands Expo calendar: HTTP timeout, 0 events on page",
-  "Terrapinn events: HTTP 200, 1 events on page",
+  "Terrapinn events: HTTP 200, 2 events on page",
   "Kisaco Research events: HTTP 200, 0 events on page",
   "Cambridge Healthtech events: HTTP 200, 3 events on page",
   "Fleming events: HTTP 200, 1 events on page",
