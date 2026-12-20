@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T06:40:42.623Z",
+ "updated": "2026-12-20T13:40:08.542Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
   "date": "2026-12-20T06:40:42.623Z",
@@ -54656,6 +54656,524 @@
     "pharma": {
      "score": 3,
      "why": "Early-stage siRNA delivery vehicle for nerve cells."
+    }
+   }
+  },
+  "3b288f543422": {
+   "drop": true
+  },
+  "5d34dcd6c3a9": {
+   "dup": "e825f5e46889"
+  },
+  "3354c48bef79": {
+   "dup": "3e9462b856b7"
+  },
+  "f84837fee43b": {
+   "drop": true
+  },
+  "134839f331a3": {
+   "drop": true
+  },
+  "1f31e9c9e756": {
+   "dup": "20a6ce05710b"
+  },
+  "6f3820b4b979": {
+   "drop": true
+  },
+  "e1ddc7ec782b": {
+   "drop": true
+  },
+  "8195c18b90a1": {
+   "dup": "dabc47483c24"
+  },
+  "1f9dc0f29a62": {
+   "dup": "50bb827f24a7"
+  },
+  "d2ce5e9f8810": {
+   "dup": "dabc47483c24"
+  },
+  "49d7980d67b0": {
+   "drop": true
+  },
+  "c4cdedc0ba94": {
+   "drop": true
+  },
+  "552e7828b20a": {
+   "drop": true
+  },
+  "982214c6da23": {
+   "dup": "3800f2feaa0c"
+  },
+  "278567d5dee5": {
+   "dup": "16b2f6324797"
+  },
+  "096cbea3d733": {
+   "dup": "07fd99e03873"
+  },
+  "c59949be4d67": {
+   "drop": true
+  },
+  "fbc8a6fcfd2a": {
+   "drop": true
+  },
+  "982b403f30bc": {
+   "drop": true
+  },
+  "76dfc5fbf30b": {
+   "drop": true
+  },
+  "27813de61888": {
+   "drop": true
+  },
+  "81da9d2d501d": {
+   "dup": "22a4323df32a"
+  },
+  "73b760311506": {
+   "drop": true
+  },
+  "263a3f3caf04": {
+   "drop": true
+  },
+  "b8d41f3935a6": {
+   "drop": true
+  },
+  "36f34cb15b01": {
+   "drop": true
+  },
+  "caa88a34c27d": {
+   "drop": true
+  },
+  "8ff6e3882e62": {
+   "drop": true
+  },
+  "5f1ad947fc5c": {
+   "dup": "e7f89d7c61a1"
+  },
+  "1960d0b90a24": {
+   "dup": "d593815c6b04"
+  },
+  "cf1650b2fb4d": {
+   "drop": true
+  },
+  "a57d7a2719ee": {
+   "drop": true
+  },
+  "e002c2983ef3": {
+   "drop": true
+  },
+  "17c79272bec8": {
+   "dup": "22a4323df32a"
+  },
+  "17131cc896fc": {
+   "dup": "7756841636d0"
+  },
+  "2213162706e7": {
+   "drop": true
+  },
+  "45f56cf0d215": {
+   "dup": "c8dbfde74e30"
+  },
+  "e6d65ef7038a": {
+   "drop": true
+  },
+  "ef8c1c5d029f": {
+   "drop": true
+  },
+  "fd3259eaef21": {
+   "drop": true
+  },
+  "e13a8a540909": {
+   "drop": true
+  },
+  "cd10dbf6af32": {
+   "drop": true
+  },
+  "673dbc6a852a": {
+   "drop": true
+  },
+  "0567356a627e": {
+   "drop": true
+  },
+  "584e80f41358": {
+   "drop": true
+  },
+  "cae7ca59d03b": {
+   "drop": true
+  },
+  "3c1a6b43aa69": {
+   "drop": true
+  },
+  "b37d2d2245f6": {
+   "drop": true
+  },
+  "22ab03aed36f": {
+   "drop": true
+  },
+  "a27e5156ee1a": {
+   "drop": true
+  },
+  "a08dd5d2a80e": {
+   "drop": true
+  },
+  "a924fe9e0f8c": {
+   "drop": true
+  },
+  "c8ab969738d8": {
+   "drop": true
+  },
+  "349d810cc66c": {
+   "drop": true
+  },
+  "0e1ef93b64b4": {
+   "drop": true
+  },
+  "f959a5a11432": {
+   "drop": true
+  },
+  "651f1733d8ff": {
+   "drop": true
+  },
+  "650a5a617cb4": {
+   "drop": true
+  },
+  "92cab83aa200": {
+   "drop": true
+  },
+  "2ea316a2fd08": {
+   "drop": true
+  },
+  "55891c952ba9": {
+   "dup": "6c547d06b363"
+  },
+  "13add1c278aa": {
+   "dup": "245a3855371a"
+  },
+  "ed81817507a9": {
+   "dup": "c8dbfde74e30"
+  },
+  "3a5742dfe9a3": {
+   "drop": true
+  },
+  "fc78faeaed95": {
+   "dup": "2026-12-15-gc-cell-cd5-car-nk-ash"
+  },
+  "a0093efbf403": {
+   "dup": "d22c0c4a7443"
+  },
+  "7f7431c8d13b": {
+   "drop": true
+  },
+  "6578c3810be1": {
+   "drop": true
+  },
+  "499d84f21dbf": {
+   "dup": "5d405d0b83ab"
+  },
+  "52a0b77180a6": {
+   "drop": true
+  },
+  "90ae09a68dbe": {
+   "drop": true
+  },
+  "720add02566d": {
+   "drop": true
+  },
+  "946138a28992": {
+   "drop": true
+  },
+  "eb0dc8d17d55": {
+   "dup": "b65654ba2d88"
+  },
+  "1285a5164989": {
+   "drop": true
+  },
+  "d6a3dc26c82b": {
+   "drop": true
+  },
+  "915e2663bb52": {
+   "drop": true
+  },
+  "7fb5aff32973": {
+   "drop": true
+  },
+  "cce2cd389038": {
+   "drop": true
+  },
+  "ffa2eff00134": {
+   "drop": true
+  },
+  "56d1cd88a2d1": {
+   "drop": true
+  },
+  "dce8a6b9492d": {
+   "drop": true
+  },
+  "7c6351dd3824": {
+   "drop": true
+  },
+  "04dda9c04083": {
+   "drop": true
+  },
+  "0413d33da1ef": {
+   "drop": true
+  },
+  "341f2b16bbf7": {
+   "drop": true
+  },
+  "41b5248342af": {
+   "dup": "57d2f91438dc"
+  },
+  "2da354e882b4": {
+   "drop": true
+  },
+  "f6a4f8ca5399": {
+   "drop": true
+  },
+  "fb0ed773ef3f": {
+   "drop": true
+  },
+  "055b43898123": {
+   "drop": true
+  },
+  "f448747f29a4": {
+   "drop": true
+  },
+  "49570f26ecdf": {
+   "drop": true
+  },
+  "290a087c9f1a": {
+   "drop": true
+  },
+  "158c7e303459": {
+   "drop": true
+  },
+  "59bbe71e448e": {
+   "drop": true
+  },
+  "34a98ac6881a": {
+   "drop": true
+  },
+  "ebe691dc1f26": {
+   "dup": "59f6eda36f25"
+  },
+  "fb902873630e": {
+   "drop": true
+  },
+  "26c7d05ba61d": {
+   "drop": true
+  },
+  "c588666f588a": {
+   "drop": true
+  },
+  "ed69138b0cb9": {
+   "drop": true
+  },
+  "eed98eba196c": {
+   "drop": true
+  },
+  "de543acdcaf4": {
+   "dup": "c3bb075b98e0"
+  },
+  "ec22c7c3ae1f": {
+   "drop": true
+  },
+  "8a1c6b54e71f": {
+   "drop": true
+  },
+  "106dae019d33": {
+   "drop": true
+  },
+  "0824280d3925": {
+   "drop": true
+  },
+  "4dae8559de1b": {
+   "dup": "60a0176e32ea"
+  },
+  "68a5d48f9e38": {
+   "drop": true
+  },
+  "25afe933b0e8": {
+   "drop": true
+  },
+  "5d4d69325dfc": {
+   "drop": true
+  },
+  "386c70459af9": {
+   "dup": "2e20b989713e"
+  },
+  "5716cfb6cc6f": {
+   "drop": true
+  },
+  "35c6d2864ff7": {
+   "dup": "2edbbfd9093f"
+  },
+  "8bc130437db7": {
+   "drop": true
+  },
+  "83c6bede59fe": {
+   "drop": true
+  },
+  "a828fe881e21": {
+   "drop": true
+  },
+  "d233b0560de6": {
+   "drop": true
+  },
+  "74b326855663": {
+   "drop": true
+  },
+  "2f23f6626631": {
+   "drop": true
+  },
+  "c61da180827a": {
+   "drop": true
+  },
+  "8303cc050d93": {
+   "drop": true
+  },
+  "85ab5b945d87": {
+   "drop": true
+  },
+  "de0413ab8d02": {
+   "drop": true
+  },
+  "53fd02e53f20": {
+   "drop": true
+  },
+  "8f28e64cb27c": {
+   "drop": true
+  },
+  "9b5ae76a6699": {
+   "drop": true
+  },
+  "c6418e50c6e6": {
+   "drop": true
+  },
+  "bb2e40a0a186": {
+   "drop": true
+  },
+  "4359d53146d0": {
+   "drop": true
+  },
+  "4ed18a6bdfea": {
+   "drop": true
+  },
+  "82be7736d08b": {
+   "drop": true
+  },
+  "c13e948a52d7": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "CVS Health says Congress has passed the Equitable Community Access to Pharmacist Services Act, folded into the Health Care Extenders and Improvement Act (H.R. 11321), which would let Medicare pay pharmacists for testing and treating common illnesses such as flu and strep throat where state law allows. The bill now awaits the President's signature.",
+   "rel": {
+    "healthcare": {
+     "score": 6,
+     "why": "Expands Medicare-covered pharmacist testing and treatment, especially for rural seniors."
+    },
+    "diagnostics": {
+     "score": 3,
+     "why": "Could widen pharmacy point-of-care testing for flu and strep."
+    }
+   }
+  },
+  "f85ccb60b5d4": {
+   "cat": "policy",
+   "imp": 5,
+   "summary": "The Wall Street Journal reports that US biotech venture firms are putting money into Chinese biotechs and licensed Chinese drugs, drawing scrutiny in Washington. It follows Treasury's pending rules on outbound investment in China-linked biotech, which investors have pushed back against. The article is paywalled, so details beyond the headline are not shown.",
+   "rel": {
+    "investment": {
+     "score": 6,
+     "why": "Political risk for VC strategies built on China-sourced assets."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "China in-licensing has become a major source of new drug candidates."
+    }
+   }
+  },
+  "5207869a58b5": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "University of South Carolina researchers report that lysing AAV-producing cells in plain water, without detergent, recovered rAAV6 at levels similar to standard freeze-thaw lysis, with intact capsid proteins and working gene transfer; six other serotypes showed no significant difference in genome yield. Full recovery, purity and potency still need measuring. Not yet peer-reviewed.",
+   "rel": {
+    "bioprocessing": {
+     "score": 4,
+     "why": "Simpler detergent-free harvest step for AAV vector production."
+    },
+    "cellgene": {
+     "score": 3,
+     "why": "Could simplify small-scale AAV vector preparation."
+    }
+   }
+  },
+  "377903da1d1b": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Institut Pasteur researchers used AI-guided protein design to make binders (60 candidates screened) that recruit into or dissolve synthetic condensates in human cells depending on dose and affinity, and fused them to an RNA-binding domain to pull chosen RNAs into condensates. This gives genetically encodable controls over condensate assembly without redesigning the scaffold. Not yet peer-reviewed.",
+   "rel": {
+    "synbio": {
+     "score": 5,
+     "why": "New programmable parts for organising engineered cells."
+    },
+    "ai": {
+     "score": 4,
+     "why": "Applies AI de novo binder design to a new control problem."
+    },
+    "tools": {
+     "score": 3,
+     "why": "Research tool for studying condensate biology."
+    }
+   }
+  },
+  "a65b1d5cb197": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Rutgers researchers built an inducible system to release nitric oxide inside bacteria and found Pseudomonas aeruginosa needs two detox enzymes, then recycles the resulting nitrate through denitrification. That metabolic cycling, plus lower membrane potential, let it grow despite aminoglycoside and fluoroquinolone antibiotics; Acinetobacter, lacking denitrification, could not. Not yet peer-reviewed.",
+   "rel": {
+    "pharma": {
+     "score": 3,
+     "why": "Explains a tolerance route relevant to antibiotic development."
+    }
+   }
+  },
+  "c34034a9c5a6": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A Max Planck team led by Emmanuelle Charpentier shows by cryo-EM that the small protein ZinP replaces the zinc-binding ribosomal protein bL36 in streptococci when zinc is scarce, as during infection. Deleting it barely affected Streptococcus pyogenes but weakened colonisation and virulence of group B Streptococcus in mice. Not yet peer-reviewed.",
+   "rel": {
+    "pharma": {
+     "score": 3,
+     "why": "Points to a possible antibacterial target in zinc-starved pathogens."
+    }
+   }
+  },
+  "29e09efadc52": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "In 150 adolescents in Kuwait, a saliva microbiome classifier identified elevated blood pressure with an AUC of 0.70, slightly better than blood metabolites (0.63); combining both did not help. The study is small and cross-sectional, so it shows association, not a usable test. Not yet peer-reviewed.",
+   "rel": {
+    "diagnostics": {
+     "score": 3,
+     "why": "Early evidence for saliva-based cardiometabolic screening."
+    }
+   }
+  },
+  "b76756d0f313": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "South China University of Technology researchers mapped the COPII secretion machinery of the industrial fungus Aspergillus niger, setting up TurboID proximity labelling in the species. Five cargo receptors mattered for growth and secretion, with Erv14 and Svp26 needed for glucoamylase export, giving concrete targets for engineering higher-yield enzyme production strains. Not yet peer-reviewed.",
+   "rel": {
+    "industrial": {
+     "score": 5,
+     "why": "Targets for improving A. niger, a workhorse for industrial enzymes."
+    },
+    "fermentation": {
+     "score": 4,
+     "why": "Could raise secreted protein yields in fungal fermentation."
+    },
+    "synbio": {
+     "score": 3,
+     "why": "Adds tools and engineering targets for filamentous fungi."
     }
    }
   }
