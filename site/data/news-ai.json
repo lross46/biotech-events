@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-19T13:39:29.439Z",
+ "updated": "2026-12-20T06:40:42.623Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
-  "date": "2026-12-19T06:43:35.091Z",
+  "date": "2026-12-20T06:40:42.623Z",
   "points": [
    {
     "sec": "results",
@@ -15,12 +15,13 @@
    },
    {
     "sec": "science",
-    "text": "Industrial and synthetic biology preprints stood out. Washington University showed an engineered cyanobacterium secreting up to 80% of its fixed carbon as sucrose while growth-arrested, reaching about 6 g/L, and University of Texas used AI binder design to make the first off-switches for compact Cas12f gene editors. Imperial College's STAMPS transformer designed signal peptides that lifted antibody secretion 2.3-fold in an industrial CHO line, and Fudan built a live-mouse imaging screen for brain-penetrant biologics. Science reported that PET scans can now detect senescent 'zombie' cells, and a gut-microbe pathway for a diabetes-linked metabolite was mapped.",
+    "text": "Industrial and synthetic biology preprints stood out. Washington University showed an engineered cyanobacterium secreting up to 80% of its fixed carbon as sucrose while growth-arrested, reaching about 6 g/L, and University of Texas used AI binder design to make the first off-switches for compact Cas12f gene editors. In Nature Communications, MRC researchers turned UK Biobank heart MRIs into 3D motion models and found 39 genetic regions linked to heart movement, 26 of them new. Imperial College's STAMPS transformer lifted antibody secretion 2.3-fold in an industrial CHO line, Leibniz INM engineered E. coli living materials in 30 programmable colours, and Science reported that PET scans can now detect senescent 'zombie' cells.",
     "ids": [
      "400f8b818e39",
      "b0ac3625d791",
+     "c87fbf76cc39",
      "8a14a8123be0",
-     "ad794cb5c20b"
+     "f9a1dbed23bd"
     ]
    },
    {
@@ -49927,9 +49928,6 @@
     }
    }
   },
-  "36f34cb15b01": {
-   "drop": true
-  },
   "b995672e0a08": {
    "cat": "regulatory",
    "imp": 5,
@@ -49959,12 +49957,6 @@
      "why": "Biosimilar expansion into a large Latin American market."
     }
    }
-  },
-  "292e4c9b4bd1": {
-   "drop": true
-  },
-  "cf1650b2fb4d": {
-   "drop": true
   },
   "1f4868f0db75": {
    "cat": "science",
@@ -51533,15 +51525,6 @@
     }
    }
   },
-  "b8d41f3935a6": {
-   "drop": true
-  },
-  "263a3f3caf04": {
-   "drop": true
-  },
-  "a7622de8692b": {
-   "drop": true
-  },
   "3bb90cb9d909": {
    "cat": "regulatory",
    "imp": 5,
@@ -51583,9 +51566,6 @@
     }
    }
   },
-  "c59949be4d67": {
-   "drop": true
-  },
   "e040cb27ea48": {
    "cat": "deals",
    "imp": 6,
@@ -51612,12 +51592,6 @@
     }
    }
   },
-  "982b403f30bc": {
-   "drop": true
-  },
-  "27813de61888": {
-   "drop": true
-  },
   "000e08f8745d": {
    "cat": "policy",
    "imp": 5,
@@ -51636,12 +51610,6 @@
      "why": "Market access for CSL's gene therapy in Asia."
     }
    }
-  },
-  "a08102c25f86": {
-   "drop": true
-  },
-  "bf4e5dfa5d71": {
-   "drop": true
   },
   "182b2e2c8662": {
    "cat": "science",
@@ -51673,9 +51641,6 @@
     }
    }
   },
-  "eee30bbd9a28": {
-   "drop": true
-  },
   "aa5f76fe6162": {
    "cat": "clinical",
    "imp": 5,
@@ -51694,9 +51659,6 @@
      "why": "Could cut unnecessary chemotherapy in colon cancer."
     }
    }
-  },
-  "17aac69da917": {
-   "drop": true
   },
   "1bcb3ea974a7": {
    "cat": "regulatory",
@@ -51732,9 +51694,6 @@
     }
    }
   },
-  "c3eee99bee31": {
-   "drop": true
-  },
   "ac0f997c9101": {
    "cat": "clinical",
    "imp": 4,
@@ -51750,21 +51709,6 @@
     }
    }
   },
-  "b4971c10f44a": {
-   "drop": true
-  },
-  "cd7d5f5a63a9": {
-   "dup": "83d92fb25821"
-  },
-  "9aeeef28fb6b": {
-   "drop": true
-  },
-  "096315b473a0": {
-   "drop": true
-  },
-  "4c628f410189": {
-   "drop": true
-  },
   "fe87bbca92fb": {
    "cat": "other",
    "imp": 3,
@@ -51779,12 +51723,6 @@
      "why": "Includes digital pathology tasks."
     }
    }
-  },
-  "f84567c4e19c": {
-   "drop": true
-  },
-  "3c5114526c10": {
-   "drop": true
   },
   "e83aa0038fff": {
    "cat": "deals",
@@ -51831,9 +51769,6 @@
     }
    }
   },
-  "abea3ba25676": {
-   "dup": "a46c7f86e667"
-  },
   "1de21fd09a26": {
    "cat": "science",
    "imp": 3,
@@ -51848,15 +51783,6 @@
      "why": "T cell engager based on gamma-delta T cell biology."
     }
    }
-  },
-  "6076bffacd18": {
-   "drop": true
-  },
-  "9a6cc97dceae": {
-   "drop": true
-  },
-  "65e0e351ee6b": {
-   "drop": true
   },
   "50bb827f24a7": {
    "cat": "clinical",
@@ -51898,9 +51824,6 @@
      "why": "New metabolic pathway that could be engineered into other microbes."
     }
    }
-  },
-  "63e2b39519fe": {
-   "drop": true
   },
   "13eb0146d70e": {
    "cat": "clinical",
@@ -51962,12 +51885,6 @@
     }
    }
   },
-  "107bc6ec9ecb": {
-   "drop": true
-  },
-  "f76fef5314aa": {
-   "drop": true
-  },
   "124a33a53200": {
    "cat": "clinical",
    "imp": 3,
@@ -51978,9 +51895,6 @@
      "why": "Neoadjuvant immunotherapy combination in a hard-to-treat colon cancer type."
     }
    }
-  },
-  "4b57878d5f38": {
-   "drop": true
   },
   "3e69ef335c3b": {
    "cat": "clinical",
@@ -52023,12 +51937,6 @@
     }
    }
   },
-  "32d349dddb4c": {
-   "drop": true
-  },
-  "24957df375a7": {
-   "dup": "07fd99e03873"
-  },
   "1f0ace3f321c": {
    "cat": "other",
    "imp": 3,
@@ -52044,45 +51952,6 @@
     }
    }
   },
-  "4d4fb740c260": {
-   "dup": "50bb827f24a7"
-  },
-  "84544ec8d37d": {
-   "dup": "a78a23e8f31c"
-  },
-  "d53daea9040a": {
-   "dup": "e040cb27ea48"
-  },
-  "c77b46c43514": {
-   "drop": true
-  },
-  "2214f454f597": {
-   "drop": true
-  },
-  "ca568dcd8b0f": {
-   "drop": true
-  },
-  "7be0f55fc0e2": {
-   "drop": true
-  },
-  "bb02752647dc": {
-   "drop": true
-  },
-  "caa88a34c27d": {
-   "drop": true
-  },
-  "b6df2e5827ea": {
-   "drop": true
-  },
-  "9767bd898289": {
-   "drop": true
-  },
-  "6780f674bfe9": {
-   "dup": "70e38f335217"
-  },
-  "80f4bc2c925d": {
-   "drop": true
-  },
   "066f99895f70": {
    "cat": "other",
    "imp": 5,
@@ -52097,15 +51966,6 @@
      "why": "Official outbreak report."
     }
    }
-  },
-  "8223a8672b98": {
-   "drop": true
-  },
-  "2486f4a38620": {
-   "drop": true
-  },
-  "2a686794effc": {
-   "drop": true
   },
   "ffdb0d4bf4ec": {
    "cat": "other",
@@ -52125,9 +51985,6 @@
      "why": "Value of AI tools to health systems."
     }
    }
-  },
-  "66f7e945c7da": {
-   "drop": true
   },
   "50d8781563f8": {
    "cat": "deals",
@@ -52159,9 +52016,6 @@
     }
    }
   },
-  "7e3317c98070": {
-   "drop": true
-  },
   "3800f2feaa0c": {
    "cat": "other",
    "imp": 5,
@@ -52187,21 +52041,6 @@
      "why": "Early AI and quantum computing tie-up for drug design."
     }
    }
-  },
-  "8a52c0889057": {
-   "drop": true
-  },
-  "1960d0b90a24": {
-   "dup": "d593815c6b04"
-  },
-  "170e28196c02": {
-   "drop": true
-  },
-  "cda804fd02af": {
-   "dup": "50d8781563f8"
-  },
-  "b10b225e80c0": {
-   "dup": "c1d953e130c9"
   },
   "77bdb43fc1d8": {
    "cat": "clinical",
@@ -52548,9 +52387,6 @@
     }
    }
   },
-  "92b4399176cd": {
-   "drop": true
-  },
   "70e38f335217": {
    "cat": "deals",
    "imp": 6,
@@ -52569,12 +52405,6 @@
      "why": "Strategic minority acquisition."
     }
    }
-  },
-  "54c780c79473": {
-   "drop": true
-  },
-  "c0bf9f046d4a": {
-   "drop": true
   },
   "35fd26ca0bd1": {
    "cat": "clinical",
@@ -52606,9 +52436,6 @@
     }
    }
   },
-  "79174d59ac29": {
-   "dup": "3e9462b856b7"
-  },
   "9e5a6ee7ed6c": {
    "cat": "clinical",
    "imp": 4,
@@ -52623,21 +52450,6 @@
      "why": "NBTXR3 is a physically acting nanoparticle used with radiotherapy."
     }
    }
-  },
-  "42d72eae2da8": {
-   "dup": "3e9462b856b7"
-  },
-  "3b288f543422": {
-   "drop": true
-  },
-  "5d34dcd6c3a9": {
-   "dup": "e825f5e46889"
-  },
-  "3354c48bef79": {
-   "dup": "3e9462b856b7"
-  },
-  "1ce0e1adfdf6": {
-   "dup": "3e9462b856b7"
   },
   "a0257efc2287": {
    "cat": "clinical",
@@ -52688,9 +52500,6 @@
     }
    }
   },
-  "79b641b9b8c8": {
-   "drop": true
-  },
   "70e0d791a2fc": {
    "cat": "policy",
    "imp": 6,
@@ -52721,12 +52530,6 @@
     }
    }
   },
-  "c4c85afbbf0a": {
-   "drop": true
-  },
-  "f84837fee43b": {
-   "drop": true
-  },
   "d944ee41ea58": {
    "cat": "regulatory",
    "imp": 3,
@@ -52737,36 +52540,6 @@
      "why": "Regulatory step for an oral therapy in a rare retinal disease."
     }
    }
-  },
-  "1a451d4c48be": {
-   "drop": true
-  },
-  "134839f331a3": {
-   "drop": true
-  },
-  "1f31e9c9e756": {
-   "dup": "20a6ce05710b"
-  },
-  "6f3820b4b979": {
-   "drop": true
-  },
-  "aa10f1d32eea": {
-   "drop": true
-  },
-  "d5c8c7091123": {
-   "drop": true
-  },
-  "e1ddc7ec782b": {
-   "drop": true
-  },
-  "823a96342c06": {
-   "drop": true
-  },
-  "240d734e4261": {
-   "drop": true
-  },
-  "4e46df1aef04": {
-   "drop": true
   },
   "ecfb7692a6e9": {
    "cat": "funding",
@@ -52806,9 +52579,6 @@
     }
    }
   },
-  "8195c18b90a1": {
-   "dup": "dabc47483c24"
-  },
   "dace532c4084": {
    "cat": "other",
    "imp": 4,
@@ -52823,18 +52593,6 @@
      "why": "Capacity for approved and late-stage cell therapies."
     }
    }
-  },
-  "e94e29e097a1": {
-   "drop": true
-  },
-  "1deed45c8c43": {
-   "drop": true
-  },
-  "2e75f889926d": {
-   "drop": true
-  },
-  "6bfd8c273a39": {
-   "drop": true
   },
   "c41bdcb03e1e": {
    "cat": "other",
@@ -52930,45 +52688,6 @@
     }
    }
   },
-  "6f3ef6cbc8e6": {
-   "drop": true
-  },
-  "1755f09ec6a8": {
-   "drop": true
-  },
-  "e39b5e1e552b": {
-   "drop": true
-  },
-  "a53976e48f72": {
-   "drop": true
-  },
-  "9218f3b9e66b": {
-   "drop": true
-  },
-  "1f9dc0f29a62": {
-   "dup": "50bb827f24a7"
-  },
-  "7ab7c977d818": {
-   "drop": true
-  },
-  "67cc71160d8c": {
-   "drop": true
-  },
-  "d655ab08bf8e": {
-   "drop": true
-  },
-  "39e4bd45d27b": {
-   "drop": true
-  },
-  "d2ce5e9f8810": {
-   "dup": "dabc47483c24"
-  },
-  "49d7980d67b0": {
-   "drop": true
-  },
-  "c4cdedc0ba94": {
-   "drop": true
-  },
   "622e4f68d664": {
    "cat": "regulatory",
    "imp": 6,
@@ -52987,39 +52706,6 @@
      "why": "Targets food packaging, labels, tea bags and capsules."
     }
    }
-  },
-  "552e7828b20a": {
-   "drop": true
-  },
-  "75bba6f4c06a": {
-   "drop": true
-  },
-  "f9bd58b62093": {
-   "drop": true
-  },
-  "807180ee4a7c": {
-   "drop": true
-  },
-  "ff7b9a98a175": {
-   "drop": true
-  },
-  "3a5e46983925": {
-   "drop": true
-  },
-  "2030683c49a6": {
-   "drop": true
-  },
-  "0df9a362c57b": {
-   "drop": true
-  },
-  "260c83fae71f": {
-   "drop": true
-  },
-  "afb717599d0f": {
-   "drop": true
-  },
-  "982214c6da23": {
-   "dup": "3800f2feaa0c"
   },
   "fedc2a650363": {
    "cat": "deals",
@@ -53070,12 +52756,6 @@
     }
    }
   },
-  "278567d5dee5": {
-   "dup": "16b2f6324797"
-  },
-  "096cbea3d733": {
-   "dup": "07fd99e03873"
-  },
   "e2af2361b22c": {
    "cat": "clinical",
    "imp": 7,
@@ -53090,9 +52770,6 @@
      "why": "Competition intensifying in a field drawing big pharma deals."
     }
    }
-  },
-  "fbc8a6fcfd2a": {
-   "drop": true
   },
   "b59a618a6594": {
    "cat": "clinical",
@@ -53120,12 +52797,6 @@
     }
    }
   },
-  "76dfc5fbf30b": {
-   "drop": true
-  },
-  "9d57446d7970": {
-   "dup": "07fd99e03873"
-  },
   "8db70504ea69": {
    "cat": "funding",
    "imp": 5,
@@ -53145,9 +52816,6 @@
     }
    }
   },
-  "81da9d2d501d": {
-   "dup": "22a4323df32a"
-  },
   "7976d809e97d": {
    "cat": "clinical",
    "imp": 5,
@@ -53162,15 +52830,6 @@
      "why": "High-mortality infections in advanced HIV."
     }
    }
-  },
-  "7d2b14ffbb66": {
-   "drop": true
-  },
-  "73b760311506": {
-   "drop": true
-  },
-  "a70637200c22": {
-   "drop": true
   },
   "213e03ec7b24": {
    "cat": "contracts",
@@ -53202,9 +52861,6 @@
     }
    }
   },
-  "fb6148d4756f": {
-   "drop": true
-  },
   "a26fe23ea8d5": {
    "cat": "regulatory",
    "imp": 4,
@@ -53220,15 +52876,6 @@
     }
    }
   },
-  "cf3b5483083e": {
-   "drop": true
-  },
-  "588a72be8d82": {
-   "dup": "50bb827f24a7"
-  },
-  "bceecf863490": {
-   "drop": true
-  },
   "2803f292ba7c": {
    "cat": "science",
    "imp": 6,
@@ -53243,9 +52890,6 @@
      "why": "Cell-identity control relevant to engineered cells."
     }
    }
-  },
-  "8ff6e3882e62": {
-   "drop": true
   },
   "b8c967b99cb2": {
    "cat": "science",
@@ -53276,9 +52920,6 @@
      "why": "Affects about a third of epilepsy patients."
     }
    }
-  },
-  "5f1ad947fc5c": {
-   "dup": "e7f89d7c61a1"
   },
   "3e15e30cf660": {
    "cat": "policy",
@@ -53659,9 +53300,6 @@
   "8c8312e06516": {
    "drop": true
   },
-  "87b678cb05da": {
-   "drop": true
-  },
   "19dc3538050c": {
    "drop": true
   },
@@ -53672,9 +53310,6 @@
    "drop": true
   },
   "6a22832d5c1a": {
-   "drop": true
-  },
-  "7c08159d48ba": {
    "drop": true
   },
   "9ea5cb556fd9": {
@@ -54623,12 +54258,6 @@
   "d5971f100513": {
    "drop": true
   },
-  "cda798cbca96": {
-   "drop": true
-  },
-  "86a160f9d365": {
-   "drop": true
-  },
   "400f8b818e39": {
    "cat": "science",
    "imp": 6,
@@ -54682,12 +54311,6 @@
     }
    }
   },
-  "aca40248d5f0": {
-   "drop": true
-  },
-  "3f1c2d89644b": {
-   "drop": true
-  },
   "120c4f6af7bf": {
    "cat": "science",
    "imp": 3,
@@ -54702,18 +54325,6 @@
      "why": "Myxobacteria are a source of new antibiotics."
     }
    }
-  },
-  "28caafcfefe7": {
-   "drop": true
-  },
-  "ddb8dab8da84": {
-   "drop": true
-  },
-  "4591349026df": {
-   "drop": true
-  },
-  "ac119686dcba": {
-   "drop": true
   },
   "de2ef76cb240": {
    "cat": "science",
@@ -54745,12 +54356,6 @@
     }
    }
   },
-  "4165a62c6c1c": {
-   "drop": true
-  },
-  "93d4423873c9": {
-   "drop": true
-  },
   "98180789abcf": {
    "cat": "science",
    "imp": 4,
@@ -54766,15 +54371,6 @@
     }
    }
   },
-  "ba809f13966c": {
-   "drop": true
-  },
-  "0c1d41638d86": {
-   "drop": true
-  },
-  "d113c8fd6146": {
-   "drop": true
-  },
   "b5584fe70df5": {
    "cat": "science",
    "imp": 4,
@@ -54789,9 +54385,6 @@
      "why": "Recombinant production of food peptides."
     }
    }
-  },
-  "26d7e18838a0": {
-   "drop": true
   },
   "5ac21c1993b6": {
    "cat": "science",
@@ -54827,317 +54420,8 @@
     }
    }
   },
-  "d001d6660d65": {
-   "drop": true
-  },
-  "e6482f736349": {
-   "drop": true
-  },
-  "c8d4a06911e0": {
-   "drop": true
-  },
-  "c6e1a99778f7": {
-   "drop": true
-  },
-  "ef9c23339c0b": {
-   "drop": true
-  },
-  "e002c2983ef3": {
-   "drop": true
-  },
-  "6578c3810be1": {
-   "drop": true
-  },
   "ee544f9e93a1": {
    "dup": "62860cd847b6"
-  },
-  "a57d7a2719ee": {
-   "drop": true
-  },
-  "17c79272bec8": {
-   "dup": "22a4323df32a"
-  },
-  "17131cc896fc": {
-   "dup": "7756841636d0"
-  },
-  "2213162706e7": {
-   "drop": true
-  },
-  "45f56cf0d215": {
-   "dup": "c8dbfde74e30"
-  },
-  "e6d65ef7038a": {
-   "drop": true
-  },
-  "ef8c1c5d029f": {
-   "drop": true
-  },
-  "fd3259eaef21": {
-   "drop": true
-  },
-  "e13a8a540909": {
-   "drop": true
-  },
-  "cd10dbf6af32": {
-   "drop": true
-  },
-  "673dbc6a852a": {
-   "drop": true
-  },
-  "0567356a627e": {
-   "drop": true
-  },
-  "584e80f41358": {
-   "drop": true
-  },
-  "cae7ca59d03b": {
-   "drop": true
-  },
-  "3c1a6b43aa69": {
-   "drop": true
-  },
-  "b37d2d2245f6": {
-   "drop": true
-  },
-  "22ab03aed36f": {
-   "drop": true
-  },
-  "a27e5156ee1a": {
-   "drop": true
-  },
-  "a08dd5d2a80e": {
-   "drop": true
-  },
-  "a924fe9e0f8c": {
-   "drop": true
-  },
-  "c8ab969738d8": {
-   "drop": true
-  },
-  "349d810cc66c": {
-   "drop": true
-  },
-  "0e1ef93b64b4": {
-   "drop": true
-  },
-  "2ea316a2fd08": {
-   "drop": true
-  },
-  "55891c952ba9": {
-   "dup": "6c547d06b363"
-  },
-  "13add1c278aa": {
-   "dup": "245a3855371a"
-  },
-  "f959a5a11432": {
-   "drop": true
-  },
-  "651f1733d8ff": {
-   "drop": true
-  },
-  "650a5a617cb4": {
-   "drop": true
-  },
-  "92cab83aa200": {
-   "drop": true
-  },
-  "ed81817507a9": {
-   "dup": "c8dbfde74e30"
-  },
-  "3a5742dfe9a3": {
-   "drop": true
-  },
-  "fc78faeaed95": {
-   "dup": "2026-12-15-gc-cell-cd5-car-nk-ash"
-  },
-  "a0093efbf403": {
-   "dup": "d22c0c4a7443"
-  },
-  "7f7431c8d13b": {
-   "drop": true
-  },
-  "499d84f21dbf": {
-   "dup": "5d405d0b83ab"
-  },
-  "52a0b77180a6": {
-   "drop": true
-  },
-  "90ae09a68dbe": {
-   "drop": true
-  },
-  "720add02566d": {
-   "drop": true
-  },
-  "946138a28992": {
-   "drop": true
-  },
-  "eb0dc8d17d55": {
-   "dup": "b65654ba2d88"
-  },
-  "1285a5164989": {
-   "drop": true
-  },
-  "d6a3dc26c82b": {
-   "drop": true
-  },
-  "915e2663bb52": {
-   "drop": true
-  },
-  "7fb5aff32973": {
-   "drop": true
-  },
-  "cce2cd389038": {
-   "drop": true
-  },
-  "ffa2eff00134": {
-   "drop": true
-  },
-  "56d1cd88a2d1": {
-   "drop": true
-  },
-  "dce8a6b9492d": {
-   "drop": true
-  },
-  "7c6351dd3824": {
-   "drop": true
-  },
-  "04dda9c04083": {
-   "drop": true
-  },
-  "0413d33da1ef": {
-   "drop": true
-  },
-  "341f2b16bbf7": {
-   "drop": true
-  },
-  "41b5248342af": {
-   "dup": "57d2f91438dc"
-  },
-  "2da354e882b4": {
-   "drop": true
-  },
-  "f6a4f8ca5399": {
-   "drop": true
-  },
-  "fb0ed773ef3f": {
-   "drop": true
-  },
-  "055b43898123": {
-   "drop": true
-  },
-  "f448747f29a4": {
-   "drop": true
-  },
-  "49570f26ecdf": {
-   "drop": true
-  },
-  "290a087c9f1a": {
-   "drop": true
-  },
-  "158c7e303459": {
-   "drop": true
-  },
-  "59bbe71e448e": {
-   "drop": true
-  },
-  "34a98ac6881a": {
-   "drop": true
-  },
-  "ebe691dc1f26": {
-   "dup": "59f6eda36f25"
-  },
-  "fb902873630e": {
-   "drop": true
-  },
-  "26c7d05ba61d": {
-   "drop": true
-  },
-  "ed69138b0cb9": {
-   "drop": true
-  },
-  "eed98eba196c": {
-   "drop": true
-  },
-  "de543acdcaf4": {
-   "dup": "c3bb075b98e0"
-  },
-  "ec22c7c3ae1f": {
-   "drop": true
-  },
-  "c588666f588a": {
-   "drop": true
-  },
-  "8a1c6b54e71f": {
-   "drop": true
-  },
-  "106dae019d33": {
-   "drop": true
-  },
-  "0824280d3925": {
-   "drop": true
-  },
-  "4dae8559de1b": {
-   "dup": "60a0176e32ea"
-  },
-  "68a5d48f9e38": {
-   "drop": true
-  },
-  "25afe933b0e8": {
-   "drop": true
-  },
-  "5d4d69325dfc": {
-   "drop": true
-  },
-  "386c70459af9": {
-   "dup": "2e20b989713e"
-  },
-  "5716cfb6cc6f": {
-   "drop": true
-  },
-  "35c6d2864ff7": {
-   "dup": "2edbbfd9093f"
-  },
-  "8bc130437db7": {
-   "drop": true
-  },
-  "83c6bede59fe": {
-   "drop": true
-  },
-  "a828fe881e21": {
-   "drop": true
-  },
-  "d233b0560de6": {
-   "drop": true
-  },
-  "74b326855663": {
-   "drop": true
-  },
-  "2f23f6626631": {
-   "drop": true
-  },
-  "c61da180827a": {
-   "drop": true
-  },
-  "8303cc050d93": {
-   "drop": true
-  },
-  "85ab5b945d87": {
-   "drop": true
-  },
-  "de0413ab8d02": {
-   "drop": true
-  },
-  "53fd02e53f20": {
-   "drop": true
-  },
-  "8f28e64cb27c": {
-   "drop": true
-  },
-  "9b5ae76a6699": {
-   "drop": true
-  },
-  "c6418e50c6e6": {
-   "drop": true
   },
   "d31aeb02a6c8": {
    "drop": true
@@ -55155,9 +54439,6 @@
    "drop": true
   },
   "ba7af4c61fdd": {
-   "drop": true
-  },
-  "61d1a00fee40": {
    "drop": true
   },
   "c87fbf76cc39": {
@@ -55214,6 +54495,167 @@
     "healthcare": {
      "score": 3,
      "why": "Basic insight into how TB survives inside immune cells."
+    }
+   }
+  },
+  "5e254dba670c": {
+   "dup": "f0fa917a332c"
+  },
+  "87909aa3e25c": {
+   "dup": "dabc47483c24"
+  },
+  "7de7ead94e5a": {
+   "drop": true
+  },
+  "f9a1dbed23bd": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Researchers at the Leibniz Institute for New Materials describe MOSAIC, a platform in which engineered E. coli produce both the protein fibres that form a living material and the fluorescent proteins that colour it. Using single and fused fluorescent proteins and co-cultures at set ratios, they made 30 distinct colours, plus self-lit materials with bioluminescent bacteria and a smartphone-readable QR-code biosensor. The work makes colour a genetically programmable property of engineered living materials, a possible route to dye-free coloured products. Not yet peer-reviewed.",
+   "rel": {
+    "synbio": {
+     "score": 7,
+     "why": "Genetic program in E. coli co-produces material fibres and colour, a new engineered-living-material design."
+    },
+    "industrial": {
+     "score": 5,
+     "why": "Points to biologically grown, dye-free coloured materials."
+    }
+   }
+  },
+  "f424d6bd5062": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Researchers released CaliciTyper, an open command-line tool that genotypes both the polymerase and capsid regions of norovirus and sapovirus genomes, to support genomic surveillance of new variants. Not yet peer-reviewed.",
+   "rel": {
+    "diagnostics": {
+     "score": 4,
+     "why": "Software for typing sequenced samples in public-health labs."
+    }
+   }
+  },
+  "9f0d65c175e9": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "A University of Alberta team built flex-ISMS, a thin polyimide implant with 42 stimulation sites on 14 flexible arms that penetrate the spinal cord at chosen depths. In pigs it produced graded hip, knee and ankle movements approaching walking ranges (about 40 degrees and 30 N for knee extension) with little acute tissue damage. Chronic studies in spinal-injury models come next. Not yet peer-reviewed.",
+   "rel": {
+    "meddevices": {
+     "score": 6,
+     "why": "New flexible intraspinal stimulation array for restoring movement after spinal cord injury."
+    }
+   }
+  },
+  "5ec7b6ab7bd4": {
+   "drop": true
+  },
+  "361c3624dcef": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Researchers paired an image-based lateral flow test with machine-learning quantification to give semi-quantitative readings of indoor allergens in house dust, aiming to replace central-lab immunoassays for asthma exposure monitoring. Not yet peer-reviewed.",
+   "rel": {
+    "diagnostics": {
+     "score": 4,
+     "why": "Low-cost point-of-need allergen test read by ML."
+    },
+    "ai": {
+     "score": 3,
+     "why": "Machine learning reads the test strip images."
+    }
+   }
+  },
+  "53c77a7eda1e": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Researchers show that a low-frequency ultrasound imaging probe can register a transcranial focused ultrasound transducer to a patient's CT skull model, potentially removing the need for MRI guidance or optical tracking during treatment planning. Not yet peer-reviewed.",
+   "rel": {
+    "meddevices": {
+     "score": 4,
+     "why": "Simpler navigation for transcranial focused ultrasound systems."
+    }
+   }
+  },
+  "fa5f36f7bbf9": {
+   "drop": true
+  },
+  "4da24d2a5be7": {
+   "drop": true
+  },
+  "4b556130f0d2": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A Korean study compared three antigen doses of an inactivated H9N2 poultry vaccine in chickens, measuring antibody responses and protection against a matched strain. H9N2 has circulated in Korean flocks since 2001 and returned in 2020 despite vaccination. Not yet peer-reviewed.",
+   "rel": {
+    "agrifood": {
+     "score": 4,
+     "why": "Dose guidance for a poultry vaccine used against an endemic flu strain."
+    },
+    "biosecurity": {
+     "score": 3,
+     "why": "H9N2 control in poultry reduces zoonotic flu risk."
+    }
+   }
+  },
+  "9da229ae22b9": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Researchers adapted a lab gut model, MicroColon, to screen how different fermented foods change gut microbe composition and metabolite output, as a faster way to test health claims. Not yet peer-reviewed.",
+   "rel": {
+    "agrifood": {
+     "score": 4,
+     "why": "Screening method for fermented-food health effects."
+    },
+    "fermentation": {
+     "score": 3,
+     "why": "Compares effects of fermented food products on gut microbes."
+    }
+   }
+  },
+  "4921d427d99d": {
+   "drop": true
+  },
+  "00f4ec6f8cb1": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Mainz researchers studied how the bacterium Solibacillus silvestris precipitates calcium carbonate from acetate, a route relevant to bio-based cement. Mineral output depended on acetate metabolism (enzyme AcsA), while evolved calcium-tolerant strains grew better without precipitating more, so strain engineers must tune the two traits separately. Not yet peer-reviewed.",
+   "rel": {
+    "industrial": {
+     "score": 5,
+     "why": "Guides strain engineering for microbial biocement."
+    },
+    "synbio": {
+     "score": 3,
+     "why": "Identifies genetic targets for engineering biomineralising strains."
+    }
+   }
+  },
+  "0e16e666c4d2": {
+   "drop": true
+  },
+  "7769660ea425": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "University of Maryland researchers built ANDROMEDA, a catalogue of about 7 million non-redundant oral microbiome genes from over 100,000 genomes, annotated by taxon and function, with an analysis framework for metagenomic and metatranscriptomic data. Not yet peer-reviewed.",
+   "rel": {
+    "tools": {
+     "score": 5,
+     "why": "New reference resource for oral microbiome omics analysis."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Supports research on oral microbes in disease."
+    }
+   }
+  },
+  "6ff3a78f9224": {
+   "drop": true
+  },
+  "5ace8c765627": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Researchers made PEGylated hybrids of Schwann-cell extracellular vesicles and liposomes that carried siRNA into Schwann cells more efficiently, as a possible delivery route for peripheral nerve repair. Not yet peer-reviewed.",
+   "rel": {
+    "pharma": {
+     "score": 3,
+     "why": "Early-stage siRNA delivery vehicle for nerve cells."
     }
    }
   }
