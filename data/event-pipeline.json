@@ -1,95 +1,10 @@
 {
  "about": "Working file for the weekly event update (see UPDATING.md). Not shown in the app.",
- "updated": "2026-12-14",
+ "updated": "2026-12-21",
  "lastGapCheck": "2026-12-14",
  "lastOrganiserCheck": "2026-11-30",
  "leads": [],
- "candidates": [
-  {
-   "name": "Novel Triple Combination Therapy Overcomes Immune Barriers to Cancer",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "url": "https://www.labroots.com/trending/nocat/31539/novel-triple-combination-therapy-overcomes-immune-barriers-cancer",
-   "city": "",
-   "country": "",
-   "online": false,
-   "guessed": true,
-   "source": "Labroots virtual events",
-   "seen": "2026-12-20"
-  },
-  {
-   "name": "Estrogen Improves Immune Response Against Urinary Tract Infections",
-   "start": "2026-12-20",
-   "end": "2026-12-20",
-   "url": "https://www.labroots.com/trending/nocat/31542/estrogen-improves-immune-response-urinary-tract-infections",
-   "city": "",
-   "country": "",
-   "online": false,
-   "guessed": true,
-   "source": "Labroots virtual events",
-   "seen": "2026-12-20"
-  },
-  {
-   "name": "19th Annual PFS & Injectable Drug Devices Europe",
-   "start": "2027-01-12",
-   "end": "2027-01-12",
-   "url": "https://www.eurosciencejobs.com/conferences/2885/19th_annual_pfs_injectable_drug_devices_europe",
-   "city": "",
-   "country": "",
-   "online": false,
-   "guessed": true,
-   "source": "EuroScienceJobs conferences",
-   "seen": "2026-12-20"
-  },
-  {
-   "name": "Next Generation Flow™ in Action: Exploring PIDOT Data Analysis",
-   "start": "2027-01-19",
-   "end": "2027-01-19",
-   "url": "https://www.labroots.com/webinar/generation-flow-action-exploring-pidot-data-analysis",
-   "city": "",
-   "country": "",
-   "online": false,
-   "guessed": true,
-   "source": "Labroots virtual events",
-   "seen": "2026-12-14"
-  },
-  {
-   "name": "AI-Ready Transcriptomics: Getting More Signal from Well-Based Drug Screens",
-   "start": "2027-02-10",
-   "end": "2027-02-10",
-   "url": "https://www.labroots.com/webinar/ai-ready-transcriptomics-getting-signal-well-based-drug-screens",
-   "city": "",
-   "country": "",
-   "online": false,
-   "guessed": true,
-   "source": "Labroots virtual events",
-   "seen": "2026-12-20"
-  },
-  {
-   "name": "Livestock Health Live 2027",
-   "start": "2027-09-15",
-   "end": "2027-09-15",
-   "url": "https://www.terrapinn.com/exhibition/livestock-health-live?",
-   "city": "",
-   "country": "",
-   "online": false,
-   "guessed": true,
-   "source": "Terrapinn events",
-   "seen": "2026-12-20"
-  },
-  {
-   "name": "Comic Con London",
-   "start": "2027-09-28",
-   "end": "2027-09-28",
-   "url": "https://olympia.london/events/london-film-comic-con",
-   "city": "",
-   "country": "",
-   "online": false,
-   "guessed": true,
-   "source": "Olympia London calendar",
-   "seen": "2026-12-20"
-  }
- ],
+ "candidates": [],
  "dismissed": [
   {
    "name": "Novel Mechanism of Wound Healing Helps Tumors Evade Immunity",
@@ -306,6 +221,26 @@
   {
    "name": "A4M LongevityFest",
    "reason": "anti-ageing clinical medicine congress, not biotech; no official dates found"
+  },
+  {
+   "name": "Novel Triple Combination Therapy Overcomes Immune Barriers to Cancer",
+   "reason": "news article, not an event"
+  },
+  {
+   "name": "Estrogen Improves Immune Response Against Urinary Tract Infections",
+   "reason": "news article, not an event"
+  },
+  {
+   "name": "Next Generation Flow™ in Action: Exploring PIDOT Data Analysis",
+   "reason": "too small (single sponsored webinar)"
+  },
+  {
+   "name": "AI-Ready Transcriptomics: Getting More Signal from Well-Based Drug Screens",
+   "reason": "too small (single sponsored webinar)"
+  },
+  {
+   "name": "Comic Con London",
+   "reason": "not biotech"
   }
  ],
  "organisers": [
@@ -716,7 +651,7 @@
    "lastStart": "2026-12-12",
    "lastId": "ash-2026",
    "url": "https://www.hematology.org/meetings/annual-meeting",
-   "nextKnown": false
+   "nextKnown": true
   },
   {
    "series": "ASHG Annual Meeting",
@@ -1770,7 +1705,7 @@
    "lastId": "",
    "url": "https://intelligence-sec.com/events/cbrne-summit-europe-2027/",
    "nextKnown": false,
-   "note": "2027: Hilton Tallinn Park, 26-28 April 2027 per one listing; official site unreadable, needs a second source"
+   "note": "One listing (infosec-conferences) gives 26-28 Apr 2027, Hilton Tallinn Park; official site blocks reading. Add once confirmed."
   },
   {
    "series": "Bioprocessing Summit Europe",
@@ -2061,7 +1996,7 @@
    "lastId": "pegs-europe-2026",
    "url": "https://www.pegsummiteurope.com/",
    "nextKnown": false,
-   "note": "2027: 8-11 Nov 2027, city not yet stated (checked 2026-12-07)"
+   "note": "Save the date 8-11 Nov 2027, city not yet stated (2026-12-21)."
   },
   {
    "series": "VEITHsymposium",
@@ -2094,7 +2029,7 @@
    "lastId": null,
    "url": "https://car-tcr-summit.com/",
    "nextKnown": false,
-   "note": "returning 8-9 Sep 2027, city not yet stated (checked 2026-12-07)"
+   "note": "Official site: returning 8-9 Sep 2027, city not yet stated (2026-12-21)."
   },
   {
    "series": "World Bispecific Summit US",
@@ -2271,7 +2206,8 @@
    "lastStart": "2026-05-04",
    "lastId": null,
    "url": "https://www.triconference.com/",
-   "nextKnown": false
+   "nextKnown": true,
+   "note": "Merged into CHI's Dx World Summit (dx-world-summit-2027, already listed)."
   },
   {
    "series": "CACLP (China IVD Expo)",
@@ -2639,7 +2575,7 @@
    "lastStart": "2026-12-08",
    "lastId": "sabcs-2026",
    "url": "https://www.aacr.org/meeting/san-antonio-breast-cancer-symposium-2026/",
-   "nextKnown": false
+   "nextKnown": true
   },
   {
    "series": "ISCB UK",
@@ -3095,6 +3031,79 @@
    "lastStart": "2026-02-24",
    "lastId": null,
    "url": "https://www.futureofproteinproductionchicago.com/",
+   "nextKnown": false,
+   "note": "No 2027 NA edition; next NA edition 7-8 Jun 2028, venue TBA (2026-12-21)."
+  },
+  {
+   "series": "PFS & Injectable Drug Devices Europe",
+   "lastYear": 2027,
+   "lastStart": "2027-01-12",
+   "lastId": "pfs-injectable-devices-europe-2027",
+   "url": "https://www.smgconferences.com/pharmaceuticals/uk/conference/pre-filled-syringes",
+   "nextKnown": false
+  },
+  {
+   "series": "TIDES Asia",
+   "lastYear": 2027,
+   "lastStart": "2027-02-24",
+   "lastId": "tides-asia-2027",
+   "url": "https://informaconnect.com/asia-tides/",
+   "nextKnown": false
+  },
+  {
+   "series": "ICT&health World Conference",
+   "lastYear": 2027,
+   "lastStart": "2027-01-26",
+   "lastId": "icthealth-world-2027",
+   "url": "https://www.icthealth.org/",
+   "nextKnown": false
+  },
+  {
+   "series": "Rare Disease Summit (Access USA)",
+   "lastYear": 2027,
+   "lastStart": "2027-03-23",
+   "lastId": "rare-disease-summit-2027",
+   "url": "https://informaconnect.com/rare-disease-summit/",
+   "nextKnown": false
+  },
+  {
+   "series": "Meeting in the Millyard (ARMI)",
+   "lastYear": 2027,
+   "lastStart": "2027-05-18",
+   "lastId": "mitm-2027",
+   "url": "https://www.armiusa.org/",
+   "nextKnown": false
+  },
+  {
+   "series": "AI for Drug Discovery Summit Asia",
+   "lastYear": 2027,
+   "lastStart": "2027-06-24",
+   "lastId": "aidd-asia-singapore-2027",
+   "url": "https://worldaiready.com/aiddsingapore2027/",
+   "nextKnown": false
+  },
+  {
+   "series": "Multiomics in Drug Discovery",
+   "lastYear": 2027,
+   "lastStart": "2027-11-08",
+   "lastId": "multiomics-drug-discovery-2027",
+   "url": "https://www.biognosys-conference.org/",
+   "nextKnown": false
+  },
+  {
+   "series": "BioCentury-BayHelix China Healthcare Summit",
+   "lastYear": 2027,
+   "lastStart": "2027-11-01",
+   "lastId": "china-healthcare-summit-2027",
+   "url": "https://conferences.biocentury.com/china-healthcare-summit",
+   "nextKnown": false
+  },
+  {
+   "series": "Livestock Health Live",
+   "lastYear": 2027,
+   "lastStart": "2027-09-15",
+   "lastId": "livestock-health-live-2027",
+   "url": "https://www.terrapinn.com/exhibition/livestock-health-live",
    "nextKnown": false
   }
  ],

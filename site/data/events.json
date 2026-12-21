@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T05:49:44Z",
+ "updated": "2026-12-21T05:46:48Z",
  "horizon": "Events from now to about 18 months ahead",
  "events": [
   {
@@ -1597,7 +1597,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "keywords": [
     "JPM week"
    ]
@@ -1639,7 +1639,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-12-14",
+   "checked": "2026-12-21",
    "keywords": [
     "JPM",
     "JPM week"
@@ -1683,7 +1683,7 @@
     "CGT"
    ],
    "added": "2026-11-02",
-   "checked": "2026-11-02"
+   "checked": "2026-12-21"
   },
   {
    "free": true,
@@ -11910,6 +11910,466 @@
    ],
    "added": "2026-12-14",
    "checked": "2026-12-14"
+  },
+  {
+   "id": "pfs-injectable-devices-europe-2027",
+   "name": "PFS & Injectable Drug Devices Europe 2027",
+   "start": "2027-01-12",
+   "end": "2027-01-14",
+   "type": "conference",
+   "format": "inperson",
+   "region": "uk",
+   "city": "London",
+   "country": "UK",
+   "organiser": "SAE Media Group",
+   "url": "https://www.smgconferences.com/pharmaceuticals/uk/conference/pre-filled-syringes",
+   "free": false,
+   "summary": "19th annual conference on pre-filled syringes, autoinjectors and other injectable drug delivery devices, with a focus day on PFS design. Attended by device engineers, combination-product and packaging teams from pharma and device makers.",
+   "rel": {
+    "meddevices": {
+     "score": 9,
+     "why": "Built around drug delivery devices and combination products."
+    },
+    "pharma": {
+     "score": 7,
+     "why": "Injectable biologics developers plan device and primary-container strategy here."
+    },
+    "bioprocessing": {
+     "score": 4,
+     "why": "Primary container, fill-finish and biocompatibility sessions."
+    }
+   },
+   "keywords": [
+    "pre-filled syringes",
+    "autoinjector",
+    "combination products",
+    "drug delivery"
+   ],
+   "added": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "tides-asia-2027",
+   "name": "TIDES Asia 2027: Oligonucleotide & Peptide Therapeutics",
+   "start": "2027-02-24",
+   "end": "2027-02-26",
+   "type": "conference",
+   "format": "inperson",
+   "region": "apac",
+   "city": "Tokyo",
+   "country": "Japan",
+   "organiser": "Informa Connect",
+   "url": "https://informaconnect.com/asia-tides/",
+   "free": false,
+   "summary": "Asia-Pacific edition of the TIDES meeting on oligonucleotide, peptide, mRNA and genome-editing therapeutics, covering discovery, delivery, CMC and clinical development. Draws drug developers, CDMOs and suppliers from Japan and the region.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Oligonucleotide and peptide drug developers present pipelines and clinical data."
+    },
+    "bioprocessing": {
+     "score": 6,
+     "why": "CMC and manufacturing of oligos, peptides and mRNA is a major track."
+    },
+    "cellgene": {
+     "score": 5,
+     "why": "Genome editing and mRNA delivery sessions."
+    },
+    "tools": {
+     "score": 3,
+     "why": "Synthesis and analytical suppliers exhibit."
+    }
+   },
+   "keywords": [
+    "TIDES",
+    "oligonucleotides",
+    "peptides",
+    "mRNA",
+    "RNA therapeutics"
+   ],
+   "added": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "icthealth-world-2027",
+   "name": "ICT&health World Conference 2027",
+   "start": "2027-01-26",
+   "end": "2027-01-28",
+   "type": "conference",
+   "format": "inperson",
+   "region": "europe",
+   "city": "Maastricht",
+   "country": "Netherlands",
+   "organiser": "ICT&health",
+   "url": "https://www.icthealth.org/events/icthealth-world-conference-2027/information",
+   "free": false,
+   "summary": "Large European digital health conference at MECC Maastricht on putting healthcare innovation into practice: AI, interoperability, the European Health Data Space, hybrid care and cybersecurity. Most attendees are healthcare professionals, administrators and CIOs.",
+   "rel": {
+    "healthcare": {
+     "score": 9,
+     "why": "Focused on implementing digital innovation in health systems."
+    },
+    "ai": {
+     "score": 6,
+     "why": "AI in care delivery is a headline 2027 theme."
+    },
+    "meddevices": {
+     "score": 5,
+     "why": "Home monitoring and connected device providers attend."
+    }
+   },
+   "keywords": [
+    "digital health",
+    "EHDS",
+    "health IT"
+   ],
+   "added": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "rare-disease-summit-2027",
+   "name": "Rare Disease Summit 2027",
+   "start": "2027-03-23",
+   "end": "2027-03-25",
+   "type": "conference",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "National Harbor, MD",
+   "country": "USA",
+   "organiser": "Informa Connect",
+   "url": "https://informaconnect.com/rare-disease-summit/",
+   "free": false,
+   "summary": "Rare disease conference held as part of Access USA at the Gaylord National Resort, with pre-conference workshops on 22 March. Brings together rare disease drug developers, patient advocates, payers and market-access teams.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Orphan drug developers discuss development, access and launch."
+    },
+    "healthcare": {
+     "score": 6,
+     "why": "Patient advocacy, payers and access policy are central."
+    },
+    "cellgene": {
+     "score": 4,
+     "why": "Many rare disease programmes are gene therapies."
+    }
+   },
+   "keywords": [
+    "rare disease",
+    "orphan drugs",
+    "market access"
+   ],
+   "added": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "mitm-2027",
+   "name": "Meeting in the Millyard 2027 (ARMI | BioFabUSA)",
+   "start": "2027-05-18",
+   "end": "2027-05-20",
+   "type": "conference",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "Manchester, NH",
+   "country": "USA",
+   "organiser": "ARMI | BioFabUSA",
+   "url": "https://www.armiusa.org/events/tag/mitm27/day/2027-05-18/",
+   "free": null,
+   "summary": "Flagship meeting of ARMI | BioFabUSA, the US manufacturing institute for engineered tissues and regenerative medicine, marking its 10th anniversary. Brings together biomanufacturing, regenerative medicine, government and workforce leaders.",
+   "rel": {
+    "bioprocessing": {
+     "score": 7,
+     "why": "Scale-up and automation of cell and tissue manufacturing is the institute's mission."
+    },
+    "cellgene": {
+     "score": 7,
+     "why": "Regenerative medicine and cell-based products are core."
+    },
+    "meddevices": {
+     "score": 5,
+     "why": "Engineered tissues and biofabrication equipment."
+    },
+    "defence": {
+     "score": 3,
+     "why": "ARMI is a Department of Defense-funded manufacturing institute."
+    }
+   },
+   "keywords": [
+    "ARMI",
+    "BioFabUSA",
+    "regenerative medicine",
+    "biofabrication",
+    "MITM"
+   ],
+   "added": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "aidd-asia-singapore-2027",
+   "name": "AI for Drug Discovery Summit Asia 2027",
+   "start": "2027-06-24",
+   "end": "2027-06-24",
+   "type": "conference",
+   "format": "inperson",
+   "region": "apac",
+   "city": "Singapore",
+   "country": "Singapore",
+   "organiser": "Escom Events",
+   "url": "https://worldaiready.com/aiddsingapore2027/",
+   "free": false,
+   "summary": "One-day summit in Singapore on AI in drug discovery and development, aimed at senior R&D, data science and business leaders from pharma, biotech, AI firms, CROs and investors (200+ executives expected).",
+   "rel": {
+    "ai": {
+     "score": 9,
+     "why": "Built around AI applications in drug discovery."
+    },
+    "pharma": {
+     "score": 7,
+     "why": "Pharma and biotech R&D heads are the core audience."
+    },
+    "investment": {
+     "score": 3,
+     "why": "Some investors attend."
+    }
+   },
+   "keywords": [
+    "AIDD",
+    "AI drug discovery",
+    "machine learning"
+   ],
+   "added": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "embl-cancer-genomics-2027",
+   "name": "EMBL Conference: Cancer Genomics 2027",
+   "start": "2027-11-09",
+   "end": "2027-11-12",
+   "type": "conference",
+   "format": "hybrid",
+   "region": "europe",
+   "city": "Heidelberg",
+   "country": "Germany",
+   "organiser": "EMBL",
+   "url": "https://www.embl.org/about/info/course-and-conference-office/events/CAN27-01/",
+   "free": false,
+   "summary": "Academic conference at the EMBL Advanced Training Centre on cancer genome sequencing, tumour evolution and the genomics behind precision oncology, with a virtual option for watching talks.",
+   "rel": {
+    "tools": {
+     "score": 7,
+     "why": "Sequencing and genomics methods underpin the programme."
+    },
+    "diagnostics": {
+     "score": 5,
+     "why": "Genomic tumour profiling and biomarkers."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "Oncology target and biomarker discovery."
+    },
+    "ai": {
+     "score": 4,
+     "why": "Computational analysis of large cancer genome datasets."
+    }
+   },
+   "keywords": [
+    "cancer genomics",
+    "oncology",
+    "EMBL"
+   ],
+   "added": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "multiomics-drug-discovery-2027",
+   "name": "Multiomics in Drug Discovery 2027",
+   "start": "2027-11-08",
+   "end": "2027-11-10",
+   "type": "conference",
+   "format": "inperson",
+   "region": "europe",
+   "city": "Nice",
+   "country": "France",
+   "organiser": "Biognosys / LD Organisation",
+   "url": "https://www.biognosys-conference.org/",
+   "free": null,
+   "summary": "First edition of a conference hosted by proteomics company Biognosys on using proteomics and other omics data in drug discovery and development. Aimed at pharma, biotech and academic researchers.",
+   "rel": {
+    "tools": {
+     "score": 8,
+     "why": "Proteomics and multiomics platforms are the focus."
+    },
+    "pharma": {
+     "score": 7,
+     "why": "Applications in target discovery and drug development."
+    },
+    "diagnostics": {
+     "score": 4,
+     "why": "Biomarker discovery sessions."
+    },
+    "ai": {
+     "score": 4,
+     "why": "Data integration and analysis of omics datasets."
+    }
+   },
+   "keywords": [
+    "proteomics",
+    "multiomics",
+    "Biognosys"
+   ],
+   "added": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "china-healthcare-summit-2027",
+   "name": "BioCentury-BayHelix China Healthcare Summit 2027",
+   "start": "2027-11-01",
+   "end": "2027-11-03",
+   "type": "partnering",
+   "format": "inperson",
+   "region": "apac",
+   "city": "Shanghai",
+   "country": "China",
+   "organiser": "BioCentury, BayHelix",
+   "url": "https://conferences.biocentury.com/china-healthcare-summit",
+   "free": false,
+   "summary": "Annual summit on China's place in global biopharma, covering out-licensing, NewCo deals and cross-border investment, with a look at China's life sciences ecosystem. Attended by biopharma executives, dealmakers and investors.",
+   "rel": {
+    "investment": {
+     "score": 8,
+     "why": "Licensing, NewCo structures and investment flows are the core topics."
+    },
+    "pharma": {
+     "score": 8,
+     "why": "Chinese and global biopharma executives discuss pipelines and deals."
+    }
+   },
+   "keywords": [
+    "China biotech",
+    "licensing",
+    "BayHelix",
+    "BioCentury"
+   ],
+   "added": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "livestock-health-live-2027",
+   "name": "Livestock Health Live 2027",
+   "start": "2027-09-15",
+   "end": "2027-09-16",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "apac",
+   "city": "Melbourne",
+   "country": "Australia",
+   "organiser": "Terrapinn",
+   "url": "https://www.terrapinn.com/exhibition/livestock-health-live",
+   "free": null,
+   "summary": "Expo and conference at the Melbourne Convention and Exhibition Centre on livestock health and biosecurity: vaccines, diagnostics, genetics, nutrition and precision livestock technology. Free for producers and vets; suppliers need a paid vendor pass.",
+   "rel": {
+    "agrifood": {
+     "score": 8,
+     "why": "Animal health and livestock production are the focus."
+    },
+    "biosecurity": {
+     "score": 6,
+     "why": "Farm and national biosecurity is a headline theme."
+    },
+    "diagnostics": {
+     "score": 4,
+     "why": "Animal disease diagnostics exhibitors."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Veterinary vaccines and medicines."
+    }
+   },
+   "keywords": [
+    "animal health",
+    "veterinary",
+    "livestock vaccines",
+    "agtech"
+   ],
+   "added": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "ash-2027",
+   "name": "ASH Annual Meeting 2027",
+   "start": "2027-12-04",
+   "end": "2027-12-07",
+   "type": "conference",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "San Diego",
+   "country": "USA",
+   "organiser": "American Society of Hematology",
+   "url": "https://www.hematology.org/meetings/annual-meeting",
+   "free": false,
+   "summary": "69th Annual Meeting and Exposition of the American Society of Hematology, the main yearly meeting for blood cancers and blood disorders, where many pivotal trial results are presented.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Major venue for haematology and blood cancer trial readouts."
+    },
+    "cellgene": {
+     "score": 8,
+     "why": "CAR-T, gene therapy and gene editing data feature heavily."
+    },
+    "healthcare": {
+     "score": 7,
+     "why": "Large clinical haematology audience."
+    },
+    "diagnostics": {
+     "score": 4,
+     "why": "Haematologic diagnostics and MRD testing."
+    }
+   },
+   "keywords": [
+    "ASH",
+    "hematology",
+    "haematology",
+    "blood cancer"
+   ],
+   "added": "2026-12-21",
+   "checked": "2026-12-21"
+  },
+  {
+   "id": "sabcs-2027",
+   "name": "San Antonio Breast Cancer Symposium 2027",
+   "start": "2027-12-07",
+   "end": "2027-12-10",
+   "type": "symposium",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "San Antonio",
+   "country": "USA",
+   "organiser": "AACR / UT Health San Antonio",
+   "url": "https://www.aacr.org/meeting/san-antonio-breast-cancer-symposium-2026/",
+   "free": false,
+   "summary": "The largest yearly breast cancer research meeting, at the Henry B. Gonzalez Convention Center, where key clinical trial results in breast oncology are presented to clinicians, researchers and industry.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Breast cancer drug trial readouts are a highlight."
+    },
+    "healthcare": {
+     "score": 7,
+     "why": "Large clinical oncology audience."
+    },
+    "diagnostics": {
+     "score": 5,
+     "why": "Biomarkers, imaging and screening research."
+    }
+   },
+   "keywords": [
+    "SABCS",
+    "breast cancer",
+    "oncology"
+   ],
+   "added": "2026-12-21",
+   "checked": "2026-12-21"
   }
  ]
 }
