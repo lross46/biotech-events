@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:43:57.976Z",
+ "updated": "2026-12-23T13:40:40.644Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
   "date": "2026-12-23T06:43:57.976Z",
@@ -57383,6 +57383,571 @@
    "drop": true
   },
   "acc97f7317bc": {
+   "drop": true
+  },
+  "cf1650b2fb4d": {
+   "drop": true
+  },
+  "b8d41f3935a6": {
+   "drop": true
+  },
+  "263a3f3caf04": {
+   "drop": true
+  },
+  "a7622de8692b": {
+   "drop": true
+  },
+  "caa88a34c27d": {
+   "drop": true
+  },
+  "1960d0b90a24": {
+   "dup": "d593815c6b04"
+  },
+  "420cead2fc4d": {
+   "drop": true
+  },
+  "e7d6f84daf32": {
+   "drop": true
+  },
+  "27b0d355b834": {
+   "drop": true
+  },
+  "59c9de737513": {
+   "drop": true
+  },
+  "86333afd1a3c": {
+   "drop": true
+  },
+  "39895eacf774": {
+   "drop": true
+  },
+  "20172998de7d": {
+   "drop": true
+  },
+  "76a3b97bdac3": {
+   "drop": true
+  },
+  "0e910c2c1d0b": {
+   "drop": true
+  },
+  "71e010a5e261": {
+   "drop": true
+  },
+  "d587ccabbe6d": {
+   "drop": true
+  },
+  "98bf451a258a": {
+   "drop": true
+  },
+  "3b288f543422": {
+   "drop": true
+  },
+  "8195c18b90a1": {
+   "dup": "dabc47483c24"
+  },
+  "552e7828b20a": {
+   "drop": true
+  },
+  "982214c6da23": {
+   "dup": "3800f2feaa0c"
+  },
+  "76dfc5fbf30b": {
+   "drop": true
+  },
+  "73b760311506": {
+   "drop": true
+  },
+  "5f1ad947fc5c": {
+   "dup": "e7f89d7c61a1"
+  },
+  "c6af8ca3ad22": {
+   "drop": true
+  },
+  "e2d78c66793d": {
+   "drop": true
+  },
+  "4f11d23773d7": {
+   "drop": true
+  },
+  "35363ef965ef": {
+   "drop": true
+  },
+  "9ea5cb556fd9": {
+   "drop": true
+  },
+  "f59f00a42a43": {
+   "drop": true
+  },
+  "4a079b6938e3": {
+   "drop": true
+  },
+  "eb468e81a449": {
+   "drop": true
+  },
+  "e4a351fbc789": {
+   "drop": true
+  },
+  "5fabcaae2d89": {
+   "drop": true
+  },
+  "e002c2983ef3": {
+   "drop": true
+  },
+  "6578c3810be1": {
+   "drop": true
+  },
+  "17131cc896fc": {
+   "dup": "7756841636d0"
+  },
+  "e6d65ef7038a": {
+   "drop": true
+  },
+  "fd3259eaef21": {
+   "drop": true
+  },
+  "e13a8a540909": {
+   "drop": true
+  },
+  "cd10dbf6af32": {
+   "drop": true
+  },
+  "673dbc6a852a": {
+   "drop": true
+  },
+  "0567356a627e": {
+   "drop": true
+  },
+  "584e80f41358": {
+   "drop": true
+  },
+  "cae7ca59d03b": {
+   "drop": true
+  },
+  "3c1a6b43aa69": {
+   "drop": true
+  },
+  "b37d2d2245f6": {
+   "drop": true
+  },
+  "22ab03aed36f": {
+   "drop": true
+  },
+  "a27e5156ee1a": {
+   "drop": true
+  },
+  "a08dd5d2a80e": {
+   "drop": true
+  },
+  "a924fe9e0f8c": {
+   "drop": true
+  },
+  "c8ab969738d8": {
+   "drop": true
+  },
+  "349d810cc66c": {
+   "drop": true
+  },
+  "0e1ef93b64b4": {
+   "drop": true
+  },
+  "f959a5a11432": {
+   "drop": true
+  },
+  "651f1733d8ff": {
+   "drop": true
+  },
+  "650a5a617cb4": {
+   "drop": true
+  },
+  "92cab83aa200": {
+   "drop": true
+  },
+  "ed81817507a9": {
+   "dup": "c8dbfde74e30"
+  },
+  "3a5742dfe9a3": {
+   "drop": true
+  },
+  "946138a28992": {
+   "drop": true
+  },
+  "eb0dc8d17d55": {
+   "dup": "b65654ba2d88"
+  },
+  "1285a5164989": {
+   "drop": true
+  },
+  "915e2663bb52": {
+   "drop": true
+  },
+  "7fb5aff32973": {
+   "drop": true
+  },
+  "56d1cd88a2d1": {
+   "drop": true
+  },
+  "dce8a6b9492d": {
+   "drop": true
+  },
+  "04dda9c04083": {
+   "drop": true
+  },
+  "0413d33da1ef": {
+   "drop": true
+  },
+  "341f2b16bbf7": {
+   "drop": true
+  },
+  "41b5248342af": {
+   "dup": "57d2f91438dc"
+  },
+  "f6a4f8ca5399": {
+   "drop": true
+  },
+  "fb0ed773ef3f": {
+   "drop": true
+  },
+  "055b43898123": {
+   "drop": true
+  },
+  "f448747f29a4": {
+   "drop": true
+  },
+  "49570f26ecdf": {
+   "drop": true
+  },
+  "290a087c9f1a": {
+   "drop": true
+  },
+  "158c7e303459": {
+   "drop": true
+  },
+  "59bbe71e448e": {
+   "drop": true
+  },
+  "34a98ac6881a": {
+   "drop": true
+  },
+  "ebe691dc1f26": {
+   "dup": "59f6eda36f25"
+  },
+  "fb902873630e": {
+   "drop": true
+  },
+  "26c7d05ba61d": {
+   "drop": true
+  },
+  "ed69138b0cb9": {
+   "drop": true
+  },
+  "eed98eba196c": {
+   "drop": true
+  },
+  "de543acdcaf4": {
+   "dup": "c3bb075b98e0"
+  },
+  "ec22c7c3ae1f": {
+   "drop": true
+  },
+  "8a1c6b54e71f": {
+   "drop": true
+  },
+  "106dae019d33": {
+   "drop": true
+  },
+  "0824280d3925": {
+   "drop": true
+  },
+  "4ed18a6bdfea": {
+   "drop": true
+  },
+  "e45d659000c7": {
+   "drop": true
+  },
+  "9dfb26ebbc25": {
+   "drop": true
+  },
+  "2d6a9fa50183": {
+   "drop": true
+  },
+  "b6c37a098b03": {
+   "drop": true
+  },
+  "895ed49f9367": {
+   "drop": true
+  },
+  "53b9ddd89bc5": {
+   "cat": "regulatory",
+   "imp": 4,
+   "summary": "SK bioscience has applied to Korea's Ministry of Food and Drug Safety to voluntarily withdraw the marketing authorization for SKYCovione (GBP510), the country's first homegrown Covid-19 vaccine, citing the shift to vaccines updated for newer variants. The recombinant protein vaccine, which targets the original Wuhan strain, was approved in Korea in June 2022 and was co-developed with the University of Washington's Institute for Protein Design with CEPI and Gates Foundation support.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Korean vaccine maker retires its first Covid-19 product."
+    },
+    "biosecurity": {
+     "score": 3,
+     "why": "Pandemic vaccine capacity built with CEPI support leaves the market."
+    }
+   }
+  },
+  "c5418850a75c": {
+   "cat": "deals",
+   "imp": 4,
+   "summary": "Dong-A ST signed a joint research agreement with Boston biotech Interon Laboratories to discover small-molecule drugs that act on cytokine signalling pathways, aiming at oral alternatives to injectable biologics for chronic immune and inflammatory diseases. Financial terms were not given in the feed snippet.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Korea-US discovery tie-up on oral immunology drugs."
+    }
+   }
+  },
+  "688a0c2aa664": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "South Korea's Ministry of Health and Welfare selected 30 healthcare technologies for strategic development, including autonomous surgical robots, AI-powered hospital information systems and precision treatments for hard-to-treat diseases. The list was finalized at a government meeting on Tuesday and sets priorities for state support.",
+   "rel": {
+    "healthcare": {
+     "score": 5,
+     "why": "National priorities for health technology investment in Korea."
+    },
+    "meddevices": {
+     "score": 5,
+     "why": "Autonomous surgical robots named as a strategic target."
+    },
+    "ai": {
+     "score": 4,
+     "why": "AI hospital systems among the 30 priority technologies."
+    }
+   }
+  },
+  "9a042b3b434d": {
+   "cat": "regulatory",
+   "imp": 4,
+   "summary": "LivsMed, a Korean company aiming to rival Intuitive Surgical's da Vinci, must refile for domestic approval of its STARK surgical robot after the Ministry of Food and Drug Safety asked for clinical trial data it could not supply by the deadline. Approval this year, targeted by its CEO in October, is now unlikely; LivsMed will run a Korean trial and use the data for US and Japan filings planned for 2027.",
+   "rel": {
+    "meddevices": {
+     "score": 6,
+     "why": "Setback for a would-be da Vinci competitor in surgical robotics."
+    }
+   }
+  },
+  "7c5652a1210f": {
+   "cat": "regulatory",
+   "imp": 5,
+   "summary": "Korea's MFDS granted fast-track (GIFT) review to ecnoglutide, a once-weekly GLP-1 obesity drug from China's Sciwind that HK inno.N will file in Korea in 2027 and Pfizer has licensed for mainland China (deal worth up to $495 million). An open-label interim phase 2 in 163 Chinese adults showed 12.8% weight loss versus 9.5% on semaglutide at 20 weeks; in the phase 3 SLIMMER trial the top dose cut weight 13.2% at 40 weeks. HK inno.N's 313-patient Korean phase 3 finished enrolling in January.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Another GLP-1 challenger gains speedy review in an Asian market."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Adds an obesity treatment option in Korea."
+    }
+   }
+  },
+  "16f7d1f8c2ed": {
+   "cat": "clinical",
+   "imp": 5,
+   "summary": "Jade Biosciences says it dosed the first patient in EVERGREEN, a global phase 3 trial of JADE101, an extended half-life anti-APRIL antibody, in IgA nephropathy. About 420 adults are randomized 2:1 to drug or placebo, with dosing every 8 or 12 weeks after induction; the primary endpoint is change in urine protein (UPCR) at week 52, with eGFR as key secondary. Interim phase 2 JUNIPER data are due in Q2 2027.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Registrational start in a crowded APRIL-targeting IgAN field."
+    }
+   }
+  },
+  "078441fa4b18": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Scientific American reviews the decades-long hunt for a better tuberculosis vaccine than BCG, introduced over a century ago, and reports that two candidates now in development could offer better protection against the disease.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Late-stage TB vaccine candidates could reshape a big global-health market."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "TB remains a leading infectious killer; a better vaccine matters widely."
+    }
+   }
+  },
+  "e52b4079656d": {
+   "cat": "clinical",
+   "imp": 5,
+   "summary": "MediciNova says its COMBAT-ALS phase 2b/3 trial of oral MN-166 (ibudilast) in amyotrophic lateral sclerosis missed its primary endpoint in the overall population. The company reports numerical differences in the bulbar-onset subgroup and plans further analyses after the open-label extension and overall survival follow-up finish.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Another late-stage ALS failure for a repurposed anti-inflammatory drug."
+    }
+   }
+  },
+  "19f04a7df01e": {
+   "cat": "clinical",
+   "imp": 3,
+   "summary": "Cellenkos says NEJM Evidence published a case report on its investigational CXCR4-enriched cord blood regulatory T-cell therapy CK0804 in a child with acute gastrointestinal graft-versus-host disease refractory to 10 prior therapies. The company reports a more than 78% cut in systemic steroids, resolution of severe GI symptoms and hospital discharge. This is a single patient.",
+   "rel": {
+    "cellgene": {
+     "score": 5,
+     "why": "Single-patient evidence for an off-the-shelf Treg cell therapy."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Early signal in steroid-refractory GVHD."
+    }
+   }
+  },
+  "0e371801c7f7": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "In a STAT opinion piece, stem cell researcher and columnist Paul Knoepfler argues that Japan's conditional-approval system for regenerative medicine is risky and should not be a model for the US FDA, warning that its effects reverberate globally.",
+   "rel": {
+    "cellgene": {
+     "score": 6,
+     "why": "Debate over looser approval paths for cell therapies."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Patient safety in fast-tracked regenerative medicine."
+    }
+   }
+  },
+  "ec7cd656c83c": {
+   "cat": "deals",
+   "imp": 4,
+   "summary": "Foresee Pharmaceuticals licensed exclusive global rights to its ALDH2 activator programs, including oral mirivadelgat (FP-045), to Mitovera Therapeutics for $5 million upfront, up to $473 million in milestones and single-digit royalties, while keeping a 19% stake in Mitovera, which takes over development costs. Mirivadelgat is in the phase 2 WINDWARD study in pulmonary hypertension with interstitial lung disease, with interim data expected in 2027, and has a Parkinson's phase 2a planned.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Small upfront licensing of a mid-stage lung disease asset."
+    },
+    "investment": {
+     "score": 3,
+     "why": "Equity-plus-milestones structure for a spinout-style licensee."
+    }
+   }
+  },
+  "f04d88f7ca88": {
+   "cat": "regulatory",
+   "imp": 5,
+   "summary": "The FDA approved Foundation Medicine's FoundationOne CDx tissue test as a companion diagnostic for Bristol Myers Squibb's targeted cancer drug Augtyro (repotrectinib), so the test can be used to pick patients for the drug.",
+   "rel": {
+    "diagnostics": {
+     "score": 7,
+     "why": "Adds a companion claim to the most widely used comprehensive genomic profiling test."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Eases patient selection for BMS's ROS1/NTRK drug."
+    }
+   }
+  },
+  "200b39271ee5": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Researchers trained PhyloCodon, a 2.2-billion-parameter sequence model, on unaligned bacterial coding sequences in a phylogeny-aware way, and report it captures site-specific codon conservation and dependencies between codons beyond simple strain codon-usage bias. Such models could guide codon choice in gene design for expression. Not yet peer-reviewed.",
+   "rel": {
+    "ai": {
+     "score": 6,
+     "why": "Large biological language model for codon-level sequence design."
+    },
+    "synbio": {
+     "score": 6,
+     "why": "Better codon models help engineer genes for bacterial hosts."
+    },
+    "tools": {
+     "score": 4,
+     "why": "Potential design tool for expression constructs."
+    }
+   }
+  },
+  "14910e70bd91": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Researchers built a two-component synthetic system in yeast using RNA pieces derived from the human XIST long noncoding RNA and their protein partners, and used it to map combinatorial design rules for RNA-guided gene repression. The work shows how lncRNA sequence, architecture and protein recruitment combine to set regulatory strength. Not yet peer-reviewed.",
+   "rel": {
+    "synbio": {
+     "score": 6,
+     "why": "Design rules for programmable RNA-guided repression in engineered cells."
+    },
+    "tools": {
+     "score": 3,
+     "why": "Yeast platform for dissecting lncRNA function."
+    }
+   }
+  },
+  "71e1efbcc0bf": {
+   "dup": "e5e7c64ef832"
+  },
+  "f4b6611fd83b": {
+   "drop": true
+  },
+  "2be75991b296": {
+   "drop": true
+  },
+  "e3af34b67e6e": {
+   "drop": true
+  },
+  "375416c59d8c": {
+   "drop": true
+  },
+  "fad09f7d6f9c": {
+   "drop": true
+  },
+  "bfea8ff32cd1": {
+   "drop": true
+  },
+  "81b4562cd0f4": {
+   "drop": true
+  },
+  "5c9af9fd7866": {
+   "drop": true
+  },
+  "9b2976078ef0": {
+   "drop": true
+  },
+  "969df1e666a0": {
+   "drop": true
+  },
+  "2ba33af6131b": {
+   "drop": true
+  },
+  "7438dad4b8e1": {
+   "drop": true
+  },
+  "6382aa6852be": {
+   "drop": true
+  },
+  "b5e499e97548": {
+   "drop": true
+  },
+  "35873ad46843": {
+   "drop": true
+  },
+  "dcb53ba118a5": {
+   "drop": true
+  },
+  "6501eb4f56d4": {
+   "drop": true
+  },
+  "87833839fcc1": {
+   "drop": true
+  },
+  "71fdd73fcbc8": {
+   "drop": true
+  },
+  "b6ec4f973357": {
+   "drop": true
+  },
+  "10182225faa8": {
+   "drop": true
+  },
+  "fd928d6483fc": {
+   "drop": true
+  },
+  "0f87b5cf4aac": {
    "drop": true
   }
  },
