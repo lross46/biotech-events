@@ -1,80 +1,76 @@
 {
- "updated": "2026-12-23T13:40:40.644Z",
+ "updated": "2026-12-24T06:42:39.093Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
-  "date": "2026-12-23T06:43:57.976Z",
+  "date": "2026-12-24T06:42:39.093Z",
   "points": [
    {
     "sec": "results",
     "ids": [
-     "0640ece86b84",
-     "94275ec56055",
-     "be54961cd5a7",
-     "e5e7c64ef832",
-     "40645c85c428"
+     "86d61e46294e",
+     "e52b4079656d",
+     "1f71361c2079",
+     "a08685834e9d"
     ],
-    "text": "AstraZeneca stopped all trials of volrustomig, its PD-1/CTLA-4 bispecific once forecast at over $5 billion a year, after a Phase 3 lung cancer failure, and MacroGenics dropped its rival lorigerlimab the same day, a double blow to the drug class. Servier halted its menin inhibitor over unresolved safety concerns. BioAge's oral NLRP3 inhibitor BGE-102 met its Phase 2 endpoint in people at high cardiovascular risk, and Cullinan's CD19 T-cell engager produced durable remissions in three autoimmune diseases, but both stocks fell, Cullinan's after a neurological side effect. Vertex's early myotonic dystrophy data split analysts. New starts included Nektar's 850-patient Phase 3 in alopecia areata, Entera's oral PTH Phase 3 in osteoporosis and SK Biopharmaceuticals' first radiopharmaceutical trial."
+    "text": "A quiet pre-holiday day for trial readouts. Two seasons of real-world data put RSV vaccine protection against severe outcomes in older adults at 60% to 70%, supporting the shots' value beyond the first winter. MediciNova's ibudilast missed its primary endpoint in the phase 2b/3 COMBAT-ALS trial, with only a bulbar-onset subgroup signal, and the stock fell. Starts and plans filled the rest: Relmada filed to begin a two-arm phase 3 of its in-office bladder cancer formulation NDV-01 in early 2027, and Jade Biosciences dosed the first volunteers with its anti-interferon-beta antibody JADE301."
    },
    {
     "sec": "science",
     "ids": [
-     "ce2a5f236f4c",
-     "089e725800a5",
-     "a2e6eb51c626",
-     "685822d42b1d",
-     "cbd950c6e3ae"
+     "8b0ca15edb3f",
+     "44ccd189caee",
+     "dd0bdbd3b012",
+     "5d715c75c7aa",
+     "400b4e3db3e8"
     ],
-    "text": "In synthetic biology, a preprint showed de novo designed proteins that template the growth of specific metal oxides, including materials nature does not make, and McGill researchers built a bacteria-powered microfluidic computer that explores many solutions to a maths problem at once. Other bioprocessing preprints covered AI-designed signal peptides for better protein secretion, temperature-switchable gene control in yeast and bioplastic made from lignin waste. A Lancet Infectious Diseases analysis found infectious disease deaths fell from 20.5 million in 1990 to 18.3 million in 2023, but Staphylococcus aureus is now the top killer at 1.57 million. Nature Chemical Biology papers described lymphoma-selective compounds hitting the mitochondrial protein MIMS1 and a self-assembly safeguard in DNMT3A."
+    "text": "Nature solved the active structure of methyl-coenzyme M reductase, the enzyme behind most biological methane, showing how water-driven cofactor shifts trigger C-H bond chemistry; it gives a blueprint for livestock methane inhibitors and engineered methane conversion. Other Nature papers showed that a nucleocapsid-RNA condensate drives SARS-CoV-2 particle assembly, that interferon-gamma T cell signatures flag oral precancers years before they turn malignant, and that human embryo segmentation fails without HOX genes. Umeå researchers reported a BabA-based H. pylori vaccine that prevented stomach cancer in mice, and a Nature comment called for better antibody validation, a long-running reproducibility problem for research tools."
    },
    {
     "sec": "approvals",
     "ids": [
-     "c1191ec72fd0",
-     "b3ced1674c04",
-     "ab3b0a863573",
-     "b1498779fc39"
+     "8802a5d11995",
+     "cb03b4a6345d",
+     "2026-12-24-kisunla-korea-approval",
+     "0902ad490dd7"
     ],
-    "text": "The FDA granted accelerated approval to Gilead's CAR-T Zenddmya (anito-cel) for multiple myeloma after three prior lines, setting up a fight with J&J and Legend's Carvykti; the label shows a 61% complete response rate and analysts expect a $618,000 list price. Merck and Moderna's personalised mRNA vaccine intismeran won priority review for melanoma after surgery, with a decision due by 28 June 2027 that could make it the first approved mRNA cancer vaccine. Viatris won approval for Kladglo, a non-opioid treatment for acute pain. Smaller items: StrongHolt's gene therapy joined the FDA's expedited IND pilot and Laseroptek got a 510(k) for a vascular laser."
+    "text": "Abivax filed its US application for obefazimod in ulcerative colitis, backed by phase 3 induction and week-44 maintenance wins, one of the most watched oral IBD filings. The FDA gave Compass Pathways' psilocybin drug COMP360 priority review with a decision by 4 July 2027, possibly sooner via a national priority voucher, putting the first psychedelic medicine within reach. Korea approved Lilly's Alzheimer's antibody Kisunla with its gentler dosing schedule, and Disc Medicine refiled bitopertin for protoporphyria after a rejection earlier this year. Smaller items included Hanmi's single-tablet enzalutamide in Korea and a 510(k) for MiMedx's Axiofill NXT."
    },
    {
     "sec": "policy",
     "ids": [
-     "009ab7c24803",
-     "95bae9459939",
-     "547a520bd217",
-     "600218d2ff00"
+     "7771580a4c7d",
+     "51e3606c79ee",
+     "d33186b78c7f",
+     "80f39e475df2",
+     "2711a2a0fbe4"
     ],
-    "text": "The US Treasury is weighing outbound investment rules that could cover Chinese biotech investments and joint ventures. That puts at risk a deal flow in which China supplied 51% of big pharma in-licensing deals with $50 million-plus upfronts this year; how licensing would be treated is unclear. The CDC published a plan to regain US measles elimination status but said it will take years, as public health leaders warned that funding cuts could undercut it. Korea tripled the allowed size of production plants in its advanced medical complexes to 15,000 square metres. European experts called for a 12-month roadmap to link AI-driven biomanufacturing sites, and the FDA's acting chief of staff will leave on 9 January."
+    "text": "The US health package Congress passed includes a policy to codify faster Medicare coverage of FDA breakthrough devices, diagnostics included, a long-sought win for medtech. Italy's competition authority found Novartis, Genentech, Samsung and Biogen ran pay-for-delay deals over ranibizumab and its biosimilars. In Korea, ten firms including Samsung Bioepis, Novartis and Roche gained innovative-drugmaker status with pricing perks while all 15 biotech applicants were rejected, and the cancer reimbursement committee turned down Pluvicto and subcutaneous Darzalex. Year-end pieces covered the FDA's trial modernisation push and US vaccine policy, and a study linked removing religious exemptions to higher kindergarten vaccination."
    },
    {
     "sec": "money",
     "ids": [
-     "059339a4352f",
-     "c646b5cbb54e",
+     "4e229c10a62e",
      "e940f31618ac",
-     "ddceafadd5a4",
-     "41828a6d95f7"
+     "b625d4576de7",
+     "2026-12-22-oatly-sells-greater-china-business"
     ],
-    "text": "The European Commission cleared Boston Scientific's $14.5 billion Penumbra takeover on condition it sells its embolization coil business, leaving only US FTC approval before an expected early-2027 close. AstraZeneca kept licensing, taking SpliSense's inhaled RNA therapy for up to $440 million and T-cell engager technology from Nona Biosciences, while Pfizer signed a multi-target induced-proximity pact with China's HitGen worth over $250 million per program. Formation Bio paid up to $397.5 million for a Medivir bone drug. GRAIL closed a $402.6 million share sale. In bioprocessing, Sartorius expanded its supply deal for Genetix's approved sickle cell gene therapies, and in agri-food ALDI SÜD is funding a five-year regenerative vegetable programme with Klim."
+    "text": "Oak Hill Bio listed on Nasdaq through an RA Capital SPAC with about $176 million to fund its phase 3 Angelman syndrome antisense drug. Pfizer signed a multi-target molecular glue and induced-proximity pact with China's HitGen, the latest in a long run of China out-licensing deals, and Antengene collected $20 million in milestones from UCB for its autoimmune T cell engager. Outside pharma, Oatly agreed to sell its Greater China business for about $30 million to a management-led group and license the brand for Asia. Dong-A ST joined Lilly's AI drug discovery network."
    },
    {
     "sec": "companies",
     "ids": [
      "6ef376f7d273",
-     "ae87496f1580",
-     "f78dd0cdd7a2",
-     "58b5faaa6d0c"
+     "d428d87d00c4"
     ],
-    "text": "Philips finalised a $335 million US settlement over its recall of 15 million sleep apnea devices, including a $75 million criminal penalty under a deferred prosecution agreement; a separate FDA consent decree still blocks some US sales. In fermentation, Spacemilk is putting protein powder made from fermented baker's yeast into more than 500 Sprouts stores, aimed at GLP-1 users. BioSpace counted 19 biotechs that shut down in 2026 despite the sector's rebound. Insilico Medicine unveiled an automated AI design-and-test system for cyclic peptides, Kolon Life Science passed an FDA inspection of its API plant with no findings, and BSV licensed ImmunoACT's Indian CAR-T for the Philippines."
+    "text": "Company news was thin ahead of Christmas. Philips finalised a $335 million US Justice Department settlement over its sleep apnea device recall, closing a major medtech liability chapter. Analysts surveyed the Duchenne pipeline after Capricor's latest setback, and outlets ran their 2026 year-in-review pieces on the market rebound, China's rise and the FDA's turbulent year."
    },
    {
     "sec": "biodef",
     "ids": [
-     "bea59275e296",
-     "0fe1e85b3703",
-     "f2ab402770dd"
+     "14b73dc291ac",
+     "89addab93646"
     ],
-    "text": "A quieter day for outbreaks. Scientists told Science that the unexplained MERS cases in China, possibly linked to infected camels, carry a low risk of a large human outbreak. Science also reported how years of vaccination failures in Bangladesh led to a measles epidemic that killed more than 1,400 children. The Pandemic Fund supplied lab and IT equipment to strengthen Ethiopia's preparedness, and the Congo Ebola outbreak remains the main concern, with WHO saying it will not end without a strain-specific vaccine."
+    "text": "Little new outbreak news. A deadly Valley fever outbreak among workers building a California solar farm showed how soil-disturbing construction spreads the fungal infection and exposed gaps in worker protection. Virologist Angela Rasmussen said she was fired by the University of Saskatchewan after a dispute over a flu-infected ostrich flock. The Ebola outbreak in DR Congo continues, with no major update today."
    }
   ]
  },
@@ -54435,9 +54431,6 @@
     }
    }
   },
-  "8a7c5545a69d": {
-   "drop": true
-  },
   "863f2a904f58": {
    "cat": "policy",
    "imp": 5,
@@ -54478,9 +54471,6 @@
      "why": "Local combination launch in a crowded diabetes market."
     }
    }
-  },
-  "d5c5e1dba54d": {
-   "drop": true
   },
   "faa993ba2a33": {
    "cat": "regulatory",
@@ -54673,192 +54663,6 @@
     }
    }
   },
-  "90ae09a68dbe": {
-   "drop": true
-  },
-  "1e7aa4081268": {
-   "drop": true
-  },
-  "2a6c6cdeca1b": {
-   "drop": true
-  },
-  "c0298904f371": {
-   "drop": true
-  },
-  "f140c7dc60fe": {
-   "drop": true
-  },
-  "b78e6736d7ab": {
-   "drop": true
-  },
-  "d3b599076d39": {
-   "drop": true
-  },
-  "547c5df861cb": {
-   "drop": true
-  },
-  "6f0cbf9f8cb5": {
-   "drop": true
-  },
-  "4d989901968f": {
-   "drop": true
-  },
-  "cc4c3433e7b9": {
-   "drop": true
-  },
-  "bb523eaa67f6": {
-   "drop": true
-  },
-  "177ad790e818": {
-   "drop": true
-  },
-  "e24389f14835": {
-   "drop": true
-  },
-  "674aec19503b": {
-   "drop": true
-  },
-  "0ec2b348b086": {
-   "drop": true
-  },
-  "0dad347a8b2f": {
-   "drop": true
-  },
-  "c83364bce079": {
-   "drop": true
-  },
-  "84d208593c69": {
-   "drop": true
-  },
-  "e4f3ed2ebb09": {
-   "drop": true
-  },
-  "1f4c9560695c": {
-   "drop": true
-  },
-  "e9f2be448676": {
-   "drop": true
-  },
-  "64ac7c48af09": {
-   "drop": true
-  },
-  "04af9000312b": {
-   "drop": true
-  },
-  "28f3d60d920b": {
-   "drop": true
-  },
-  "e181a81a87b0": {
-   "drop": true
-  },
-  "23e9960ea085": {
-   "drop": true
-  },
-  "a6e395bd4b54": {
-   "drop": true
-  },
-  "e922b75cad5a": {
-   "drop": true
-  },
-  "42ab7e2b076b": {
-   "drop": true
-  },
-  "3ae45193ece9": {
-   "drop": true
-  },
-  "3009ba97d8a0": {
-   "drop": true
-  },
-  "26fdfb2e5161": {
-   "drop": true
-  },
-  "9ef7fcabf328": {
-   "drop": true
-  },
-  "181e10f3182c": {
-   "drop": true
-  },
-  "f87107589fb7": {
-   "drop": true
-  },
-  "237780976555": {
-   "drop": true
-  },
-  "63a60699af6f": {
-   "drop": true
-  },
-  "fbe16f41e310": {
-   "drop": true
-  },
-  "4282ad5fe9cf": {
-   "drop": true
-  },
-  "cae9f7b0f968": {
-   "drop": true
-  },
-  "144c12eff383": {
-   "drop": true
-  },
-  "3143e69a53b2": {
-   "drop": true
-  },
-  "efe90e8f617e": {
-   "drop": true
-  },
-  "1f588b471203": {
-   "drop": true
-  },
-  "be49d970ddcd": {
-   "drop": true
-  },
-  "a3f3096e8394": {
-   "drop": true
-  },
-  "7b52ea70e63b": {
-   "drop": true
-  },
-  "e66725056106": {
-   "drop": true
-  },
-  "5fdcfaaa81e5": {
-   "drop": true
-  },
-  "4bacf6ca6162": {
-   "drop": true
-  },
-  "810496945017": {
-   "drop": true
-  },
-  "750d67236874": {
-   "drop": true
-  },
-  "597c8406700b": {
-   "drop": true
-  },
-  "3c2d63a06bdb": {
-   "drop": true
-  },
-  "f50ddd20f907": {
-   "drop": true
-  },
-  "db61c0e07e18": {
-   "drop": true
-  },
-  "439944265bb8": {
-   "drop": true
-  },
-  "862173061e58": {
-   "drop": true
-  },
-  "cb75c36937a1": {
-   "drop": true
-  },
-  "f27bba29e5c8": {
-   "drop": true
-  },
-  "000e26c63f5e": {
-   "dup": "05fa46f9120a"
-  },
   "16a21f828445": {
    "cat": "regulatory",
    "imp": 3,
@@ -54885,9 +54689,6 @@
     }
    }
   },
-  "945a8ebef879": {
-   "drop": true
-  },
   "bea59275e296": {
    "cat": "other",
    "imp": 7,
@@ -54907,24 +54708,6 @@
     }
    }
   },
-  "475c4963bde3": {
-   "drop": true
-  },
-  "f604d12ec321": {
-   "drop": true
-  },
-  "cb97227d6a87": {
-   "drop": true
-  },
-  "980e1e9fc65a": {
-   "dup": "4dc80f409a77"
-  },
-  "a83da9966c51": {
-   "drop": true
-  },
-  "dfb47bfebca6": {
-   "drop": true
-  },
   "01351f8abe4f": {
    "cat": "clinical",
    "imp": 3,
@@ -54936,12 +54719,6 @@
     }
    }
   },
-  "b19b80e2f2a3": {
-   "drop": true
-  },
-  "34818652faaf": {
-   "drop": true
-  },
   "93bb3797f5ff": {
    "cat": "other",
    "imp": 3,
@@ -54952,9 +54729,6 @@
      "why": "Leadership change at a leading insulin pump maker."
     }
    }
-  },
-  "711a5d4595f6": {
-   "drop": true
   },
   "6193a66e1f9c": {
    "cat": "funding",
@@ -54970,9 +54744,6 @@
      "why": "Plasma-derived product research."
     }
    }
-  },
-  "261238b4869f": {
-   "dup": "d9fd96892760"
   },
   "63ba634de615": {
    "cat": "regulatory",
@@ -55029,9 +54800,6 @@
      "why": "Expanded traveller-based pathogen surveillance."
     }
    }
-  },
-  "ae9f2fa15405": {
-   "drop": true
   },
   "40c6c42c457a": {
    "cat": "deals",
@@ -55108,9 +54876,6 @@
     }
    }
   },
-  "8d95e765dc26": {
-   "dup": "52956b513218"
-  },
   "2ca920018094": {
    "cat": "clinical",
    "imp": 6,
@@ -55121,9 +54886,6 @@
      "why": "Late-stage failure narrows the label expansion plan for a new autoimmune drug."
     }
    }
-  },
-  "f28bc2651ec6": {
-   "drop": true
   },
   "6b62f22808e7": {
    "cat": "science",
@@ -55155,9 +54917,6 @@
     }
    }
   },
-  "28ada8b8e04e": {
-   "dup": "bb9d8c3e61f5"
-  },
   "dd0bd2599b06": {
    "cat": "deals",
    "imp": 7,
@@ -55188,27 +54947,6 @@
     }
    }
   },
-  "045492eab51b": {
-   "drop": true
-  },
-  "2c23adcd9d9e": {
-   "dup": "2ca920018094"
-  },
-  "e13d8f2f5c78": {
-   "dup": "dd0bd2599b06"
-  },
-  "04f7ae2d521b": {
-   "dup": "b90159797794"
-  },
-  "1a6799badf99": {
-   "dup": "ddffd313ff0b"
-  },
-  "fba540790ae7": {
-   "dup": "bb9d8c3e61f5"
-  },
-  "de9b5f9f60fa": {
-   "drop": true
-  },
   "df63eb7e81c0": {
    "cat": "regulatory",
    "imp": 7,
@@ -55223,12 +54961,6 @@
      "why": "Cell-cultured protein regulation moves forward."
     }
    }
-  },
-  "b63b66f416f0": {
-   "dup": "014a668fff4a"
-  },
-  "d5ab7484d046": {
-   "dup": "2026-12-20-congress-health-extenders-package"
   },
   "79fefb1bee93": {
    "cat": "regulatory",
@@ -55256,9 +54988,6 @@
     }
    }
   },
-  "c2b307867f48": {
-   "drop": true
-  },
   "6114aa0155dc": {
    "cat": "regulatory",
    "imp": 4,
@@ -55269,9 +54998,6 @@
      "why": "First serotype E toxin approval in the UK."
     }
    }
-  },
-  "70624320e4df": {
-   "drop": true
   },
   "014a668fff4a": {
    "cat": "policy",
@@ -55287,9 +55013,6 @@
      "why": "Regulatory streamlining of clinical research."
     }
    }
-  },
-  "7e097de1922b": {
-   "dup": "dd0bd2599b06"
   },
   "c7016208451f": {
    "cat": "science",
@@ -55321,15 +55044,6 @@
     }
    }
   },
-  "3476f6fb3601": {
-   "drop": true
-  },
-  "815653490e7d": {
-   "drop": true
-  },
-  "698bebb7478d": {
-   "dup": "16c20ee7ca3e"
-  },
   "7d77859c1b30": {
    "cat": "funding",
    "imp": 5,
@@ -55344,9 +55058,6 @@
      "why": "Funds a pivotal ALS trial."
     }
    }
-  },
-  "552085ba516c": {
-   "dup": "16c20ee7ca3e"
   },
   "52956b513218": {
    "cat": "other",
@@ -55373,30 +55084,6 @@
      "why": "Small but notable big-pharma option on a multispecific programme."
     }
    }
-  },
-  "13a64482ace0": {
-   "drop": true
-  },
-  "22a873409e92": {
-   "drop": true
-  },
-  "8fdff45b8c7b": {
-   "dup": "b409f1f2315b"
-  },
-  "c2807533ae68": {
-   "drop": true
-  },
-  "1ee7f7f0e0be": {
-   "drop": true
-  },
-  "8c4670319eea": {
-   "drop": true
-  },
-  "c1108f4a8b7e": {
-   "dup": "2026-12-20-congress-health-extenders-package"
-  },
-  "ea92c004af58": {
-   "drop": true
   },
   "6b470fe5c629": {
    "cat": "other",
@@ -55435,12 +55122,6 @@
     }
    }
   },
-  "82c3a84eb6cf": {
-   "drop": true
-  },
-  "707ce9983d90": {
-   "dup": "176548ca405d"
-  },
   "cf0b13577cac": {
    "cat": "other",
    "imp": 3,
@@ -55455,9 +55136,6 @@
      "why": "API supply for Europe."
     }
    }
-  },
-  "b60671b3b29c": {
-   "drop": true
   },
   "b90159797794": {
    "cat": "clinical",
@@ -55474,24 +55152,6 @@
     }
    }
   },
-  "e412fb0c713c": {
-   "drop": true
-  },
-  "e603069b5495": {
-   "drop": true
-  },
-  "7ab6a739297d": {
-   "dup": "bb9d8c3e61f5"
-  },
-  "01b4106bb333": {
-   "drop": true
-  },
-  "9bbace4f4bfb": {
-   "drop": true
-  },
-  "c705182bf6d8": {
-   "drop": true
-  },
   "197b6783a30e": {
    "cat": "deals",
    "imp": 6,
@@ -55506,9 +55166,6 @@
      "why": "Sizeable biobucks for a small Nasdaq-listed platform company."
     }
    }
-  },
-  "42f5f967f5e0": {
-   "drop": true
   },
   "83dd94d1ad0b": {
    "cat": "deals",
@@ -55531,12 +55188,6 @@
      "why": "Outlook for biotech equity markets heading into 2027."
     }
    }
-  },
-  "a5b1cc1a54f3": {
-   "drop": true
-  },
-  "bc0b6c861a11": {
-   "dup": "ddffd313ff0b"
   },
   "53219799b96b": {
    "cat": "science",
@@ -55582,12 +55233,6 @@
     }
    }
   },
-  "a264daeb8736": {
-   "drop": true
-  },
-  "06a3cfae758b": {
-   "dup": "6b9f82bc8d62"
-  },
   "bd5bc108a753": {
    "cat": "other",
    "imp": 4,
@@ -55618,9 +55263,6 @@
     }
    }
   },
-  "82343bfe9c26": {
-   "dup": "c8c4737bb722"
-  },
   "176548ca405d": {
    "cat": "regulatory",
    "imp": 7,
@@ -55635,9 +55277,6 @@
      "why": "Adds an option for the large population with uncontrolled blood pressure."
     }
    }
-  },
-  "7347df2bf0e9": {
-   "dup": "4dc80f409a77"
   },
   "ddffd313ff0b": {
    "cat": "regulatory",
@@ -55654,12 +55293,6 @@
     }
    }
   },
-  "ceaa2a78581c": {
-   "dup": "2ca920018094"
-  },
-  "6e353c42cb68": {
-   "drop": true
-  },
   "1fa859a43f4e": {
    "cat": "other",
    "imp": 3,
@@ -55674,24 +55307,6 @@
      "why": "Consumer fermented product."
     }
    }
-  },
-  "35d814eb3c3f": {
-   "drop": true
-  },
-  "41d14d7a4228": {
-   "drop": true
-  },
-  "00f9eda24990": {
-   "drop": true
-  },
-  "1c61d87b262e": {
-   "dup": "176548ca405d"
-  },
-  "1563110067b8": {
-   "dup": "197b6783a30e"
-  },
-  "296a73ddff5b": {
-   "drop": true
   },
   "f5300a2269a5": {
    "cat": "deals",
@@ -55723,12 +55338,6 @@
     }
    }
   },
-  "4fd2cd0b533c": {
-   "drop": true
-  },
-  "6438e70baf61": {
-   "dup": "e915d891342b"
-  },
   "08b2251adb18": {
    "cat": "other",
    "imp": 3,
@@ -55743,12 +55352,6 @@
      "why": "Food-chain source investigation."
     }
    }
-  },
-  "8910faf113ac": {
-   "drop": true
-  },
-  "fbac3e1a065e": {
-   "drop": true
   },
   "bbb0a95e4688": {
    "cat": "policy",
@@ -55765,9 +55368,6 @@
     }
    }
   },
-  "9a2dd950b995": {
-   "drop": true
-  },
   "5b6c334dac6a": {
    "cat": "deals",
    "imp": 3,
@@ -55778,9 +55378,6 @@
      "why": "Milestone in a platform partnership."
     }
    }
-  },
-  "cc252f5c1052": {
-   "dup": "60833b58ed15"
   },
   "92a15eaca05a": {
    "cat": "science",
@@ -55811,12 +55408,6 @@
      "why": "Hong Kong biotech stock rally."
     }
    }
-  },
-  "9d9435fa6529": {
-   "drop": true
-  },
-  "3290ad6b9377": {
-   "drop": true
   },
   "158f4f1ec769": {
    "cat": "regulatory",
@@ -55881,15 +55472,6 @@
      "why": "Mid-size pharma expanding into ADCs for blood cancer."
     }
    }
-  },
-  "a0ed0a6d208f": {
-   "drop": true
-  },
-  "35f2da9b4ed0": {
-   "dup": "2026-12-21-cg-bio-mdsap"
-  },
-  "241271395082": {
-   "drop": true
   },
   "9fc8e55f49ad": {
    "cat": "science",
@@ -56002,9 +55584,6 @@
      "why": "Allogeneic versus autologous models."
     }
    }
-  },
-  "d31aeb02a6c8": {
-   "drop": true
   },
   "9767bd898289": {
    "drop": true
@@ -57084,9 +56663,6 @@
     }
    }
   },
-  "d661d046c419": {
-   "drop": true
-  },
   "f78dd0cdd7a2": {
    "cat": "other",
    "imp": 4,
@@ -57102,9 +56678,6 @@
     }
    }
   },
-  "0db55665cef2": {
-   "drop": true
-  },
   "089e725800a5": {
    "cat": "science",
    "imp": 5,
@@ -57119,12 +56692,6 @@
      "why": "New microfluidic computing approach."
     }
    }
-  },
-  "79fc41d3763b": {
-   "drop": true
-  },
-  "f39cfac56ac9": {
-   "drop": true
   },
   "685822d42b1d": {
    "cat": "science",
@@ -57189,48 +56756,6 @@
     }
    }
   },
-  "3057ca16d725": {
-   "drop": true
-  },
-  "5973e3d3dbab": {
-   "dup": "6ef376f7d273"
-  },
-  "aac577de2d39": {
-   "drop": true
-  },
-  "04f71833a40b": {
-   "drop": true
-  },
-  "ccb01c3fa655": {
-   "drop": true
-  },
-  "ef9371bb748a": {
-   "drop": true
-  },
-  "98e497de04a1": {
-   "drop": true
-  },
-  "d9ac6786371c": {
-   "drop": true
-  },
-  "1a485c7564cc": {
-   "drop": true
-  },
-  "2645a631289c": {
-   "drop": true
-  },
-  "32c65f5cf76a": {
-   "drop": true
-  },
-  "4c3c2cde4237": {
-   "drop": true
-  },
-  "1ea5a785dc81": {
-   "drop": true
-  },
-  "8e0f48eb3cad": {
-   "drop": true
-  },
   "1c6960b07a72": {
    "cat": "science",
    "imp": 3,
@@ -57252,12 +56777,6 @@
      "why": "Early microbiome link to Alzheimer's-type damage."
     }
    }
-  },
-  "985a01b65427": {
-   "drop": true
-  },
-  "8fa8d2b863d9": {
-   "drop": true
   },
   "6f92b0bb7196": {
    "cat": "science",
@@ -57330,24 +56849,6 @@
     }
    }
   },
-  "ec6b433b207a": {
-   "drop": true
-  },
-  "975bfed95946": {
-   "drop": true
-  },
-  "58813c6c9304": {
-   "drop": true
-  },
-  "315afc078131": {
-   "drop": true
-  },
-  "af2f84723e75": {
-   "drop": true
-  },
-  "a8d1859e131f": {
-   "drop": true
-  },
   "ef4d48cb41fd": {
    "cat": "science",
    "imp": 3,
@@ -57358,12 +56859,6 @@
      "why": "Model system for wastewater treatment biology."
     }
    }
-  },
-  "1873d9f4bfb0": {
-   "drop": true
-  },
-  "c2b56b084ac3": {
-   "drop": true
   },
   "71ba3e80bb7a": {
    "cat": "science",
@@ -57376,304 +56871,7 @@
     }
    }
   },
-  "66b71619d495": {
-   "drop": true
-  },
-  "6afea6f1091c": {
-   "drop": true
-  },
-  "acc97f7317bc": {
-   "drop": true
-  },
-  "cf1650b2fb4d": {
-   "drop": true
-  },
-  "b8d41f3935a6": {
-   "drop": true
-  },
-  "263a3f3caf04": {
-   "drop": true
-  },
   "a7622de8692b": {
-   "drop": true
-  },
-  "caa88a34c27d": {
-   "drop": true
-  },
-  "1960d0b90a24": {
-   "dup": "d593815c6b04"
-  },
-  "420cead2fc4d": {
-   "drop": true
-  },
-  "e7d6f84daf32": {
-   "drop": true
-  },
-  "27b0d355b834": {
-   "drop": true
-  },
-  "59c9de737513": {
-   "drop": true
-  },
-  "86333afd1a3c": {
-   "drop": true
-  },
-  "39895eacf774": {
-   "drop": true
-  },
-  "20172998de7d": {
-   "drop": true
-  },
-  "76a3b97bdac3": {
-   "drop": true
-  },
-  "0e910c2c1d0b": {
-   "drop": true
-  },
-  "71e010a5e261": {
-   "drop": true
-  },
-  "d587ccabbe6d": {
-   "drop": true
-  },
-  "98bf451a258a": {
-   "drop": true
-  },
-  "3b288f543422": {
-   "drop": true
-  },
-  "8195c18b90a1": {
-   "dup": "dabc47483c24"
-  },
-  "552e7828b20a": {
-   "drop": true
-  },
-  "982214c6da23": {
-   "dup": "3800f2feaa0c"
-  },
-  "76dfc5fbf30b": {
-   "drop": true
-  },
-  "73b760311506": {
-   "drop": true
-  },
-  "5f1ad947fc5c": {
-   "dup": "e7f89d7c61a1"
-  },
-  "c6af8ca3ad22": {
-   "drop": true
-  },
-  "e2d78c66793d": {
-   "drop": true
-  },
-  "4f11d23773d7": {
-   "drop": true
-  },
-  "35363ef965ef": {
-   "drop": true
-  },
-  "9ea5cb556fd9": {
-   "drop": true
-  },
-  "f59f00a42a43": {
-   "drop": true
-  },
-  "4a079b6938e3": {
-   "drop": true
-  },
-  "eb468e81a449": {
-   "drop": true
-  },
-  "e4a351fbc789": {
-   "drop": true
-  },
-  "5fabcaae2d89": {
-   "drop": true
-  },
-  "e002c2983ef3": {
-   "drop": true
-  },
-  "6578c3810be1": {
-   "drop": true
-  },
-  "17131cc896fc": {
-   "dup": "7756841636d0"
-  },
-  "e6d65ef7038a": {
-   "drop": true
-  },
-  "fd3259eaef21": {
-   "drop": true
-  },
-  "e13a8a540909": {
-   "drop": true
-  },
-  "cd10dbf6af32": {
-   "drop": true
-  },
-  "673dbc6a852a": {
-   "drop": true
-  },
-  "0567356a627e": {
-   "drop": true
-  },
-  "584e80f41358": {
-   "drop": true
-  },
-  "cae7ca59d03b": {
-   "drop": true
-  },
-  "3c1a6b43aa69": {
-   "drop": true
-  },
-  "b37d2d2245f6": {
-   "drop": true
-  },
-  "22ab03aed36f": {
-   "drop": true
-  },
-  "a27e5156ee1a": {
-   "drop": true
-  },
-  "a08dd5d2a80e": {
-   "drop": true
-  },
-  "a924fe9e0f8c": {
-   "drop": true
-  },
-  "c8ab969738d8": {
-   "drop": true
-  },
-  "349d810cc66c": {
-   "drop": true
-  },
-  "0e1ef93b64b4": {
-   "drop": true
-  },
-  "f959a5a11432": {
-   "drop": true
-  },
-  "651f1733d8ff": {
-   "drop": true
-  },
-  "650a5a617cb4": {
-   "drop": true
-  },
-  "92cab83aa200": {
-   "drop": true
-  },
-  "ed81817507a9": {
-   "dup": "c8dbfde74e30"
-  },
-  "3a5742dfe9a3": {
-   "drop": true
-  },
-  "946138a28992": {
-   "drop": true
-  },
-  "eb0dc8d17d55": {
-   "dup": "b65654ba2d88"
-  },
-  "1285a5164989": {
-   "drop": true
-  },
-  "915e2663bb52": {
-   "drop": true
-  },
-  "7fb5aff32973": {
-   "drop": true
-  },
-  "56d1cd88a2d1": {
-   "drop": true
-  },
-  "dce8a6b9492d": {
-   "drop": true
-  },
-  "04dda9c04083": {
-   "drop": true
-  },
-  "0413d33da1ef": {
-   "drop": true
-  },
-  "341f2b16bbf7": {
-   "drop": true
-  },
-  "41b5248342af": {
-   "dup": "57d2f91438dc"
-  },
-  "f6a4f8ca5399": {
-   "drop": true
-  },
-  "fb0ed773ef3f": {
-   "drop": true
-  },
-  "055b43898123": {
-   "drop": true
-  },
-  "f448747f29a4": {
-   "drop": true
-  },
-  "49570f26ecdf": {
-   "drop": true
-  },
-  "290a087c9f1a": {
-   "drop": true
-  },
-  "158c7e303459": {
-   "drop": true
-  },
-  "59bbe71e448e": {
-   "drop": true
-  },
-  "34a98ac6881a": {
-   "drop": true
-  },
-  "ebe691dc1f26": {
-   "dup": "59f6eda36f25"
-  },
-  "fb902873630e": {
-   "drop": true
-  },
-  "26c7d05ba61d": {
-   "drop": true
-  },
-  "ed69138b0cb9": {
-   "drop": true
-  },
-  "eed98eba196c": {
-   "drop": true
-  },
-  "de543acdcaf4": {
-   "dup": "c3bb075b98e0"
-  },
-  "ec22c7c3ae1f": {
-   "drop": true
-  },
-  "8a1c6b54e71f": {
-   "drop": true
-  },
-  "106dae019d33": {
-   "drop": true
-  },
-  "0824280d3925": {
-   "drop": true
-  },
-  "4ed18a6bdfea": {
-   "drop": true
-  },
-  "e45d659000c7": {
-   "drop": true
-  },
-  "9dfb26ebbc25": {
-   "drop": true
-  },
-  "2d6a9fa50183": {
-   "drop": true
-  },
-  "b6c37a098b03": {
-   "drop": true
-  },
-  "895ed49f9367": {
    "drop": true
   },
   "53b9ddd89bc5": {
@@ -57949,6 +57147,748 @@
   },
   "0f87b5cf4aac": {
    "drop": true
+  },
+  "fae046259198": {
+   "drop": true
+  },
+  "7393e09f1217": {
+   "drop": true
+  },
+  "fd8714b5f0b4": {
+   "drop": true
+  },
+  "a57d7a2719ee": {
+   "drop": true
+  },
+  "2ea316a2fd08": {
+   "drop": true
+  },
+  "55891c952ba9": {
+   "dup": "6c547d06b363"
+  },
+  "d33186b78c7f": {
+   "cat": "policy",
+   "imp": 6,
+   "summary": "Korea's health ministry certified 10 more companies as innovative drugmakers: Daewoong, Samsung Bioepis, Samjin, Ilyang, Chong Kun Dang, Korea United Pharm, Huons and JW Pharmaceutical, plus Novartis Korea and Roche Korea. All 15 biotech startups that applied were rejected, and the government now wants a separate 'quasi-innovative' tier for biotechs that struggle with the criteria. The label, valid to December 2029, brings preferential drug pricing, extra points in state R&D funding and regulatory support; 57 firms now hold it.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Certification sets drug pricing and R&D funding advantages for Korean drugmakers."
+    },
+    "investment": {
+     "score": 4,
+     "why": "All biotech applicants rejected, a signal for Korean startup prospects."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Feeds into Korea's drug pricing system."
+    }
+   }
+  },
+  "6bf7c61d5f28": {
+   "cat": "regulatory",
+   "imp": 4,
+   "summary": "Hanmi Pharmaceutical won Korean MFDS approval for Enzaron, an enzalutamide tablet for prostate cancer in 40, 80 and 160 mg strengths. The 160 mg tablet, made with Hanmi's polymer and amorphous solid dispersion technology, replaces several capsules with one daily tablet. Hanmi has nine months of exclusive marketing rights from a planned February 2027 launch.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Reformulated prostate cancer drug with a period of market exclusivity in Korea."
+    }
+   }
+  },
+  "80f39e475df2": {
+   "cat": "policy",
+   "imp": 5,
+   "summary": "Korea's HIRA cancer drug committee declined to set reimbursement criteria for Novartis' Pluvicto in PSMA-positive metastatic prostate cancer after hormonal therapy and taxanes, and for subcutaneous Darzalex in transplant-ineligible newly diagnosed myeloma. It approved criteria for Imfinzi in limited-stage small cell lung cancer, but asked for more data on Imfinzi in perioperative gastric and bladder cancer. Rejected applications can be resubmitted with more evidence.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Reimbursement setbacks for two major cancer drugs in Korea."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Shapes Korean patients' access to radioligand and myeloma therapy."
+    }
+   }
+  },
+  "0afa73e1844a": {
+   "drop": true
+  },
+  "bfa450ec3fce": {
+   "drop": true
+  },
+  "2edae9b77eba": {
+   "drop": true
+  },
+  "b9541afb6b59": {
+   "drop": true
+  },
+  "cdaa00565f90": {
+   "cat": "deals",
+   "imp": 4,
+   "summary": "Dong-A ST has joined Eli Lilly's AI drug discovery network, Korea Biomedical Review reports, adding to a growing number of Korean participants in Lilly's programme that shares AI models with partner biotechs.",
+   "rel": {
+    "ai": {
+     "score": 5,
+     "why": "Korean drugmaker joins a big-pharma AI discovery network."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Expands Lilly's partner base in Korea."
+    }
+   }
+  },
+  "b625d4576de7": {
+   "cat": "deals",
+   "imp": 4,
+   "summary": "Antengene says it has triggered the full $20 million of near-term milestone payments from UCB for ATG-201, a CD19 x CD3 T cell engager for B cell-driven autoimmune diseases. UCB licensed global rights in March 2026 for $60 million upfront and over $1.1 billion in possible milestones. Antengene runs the phase 1 ATTRACT study in China and Australia before handing development to UCB.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Milestone on a China-originated autoimmune T cell engager licensed to UCB."
+    },
+    "investment": {
+     "score": 3,
+     "why": "Non-dilutive cash for Antengene."
+    }
+   }
+  },
+  "89addab93646": {
+   "cat": "other",
+   "imp": 3,
+   "summary": "Virologist Angela Rasmussen, a prominent defender of pandemic public-health measures, says the University of Saskatchewan fired her after a public dispute over a flock of flu-infected ostriches, Science reports.",
+   "rel": {
+    "biosecurity": {
+     "score": 4,
+     "why": "Touches on the politics of avian flu response and scientists' public role."
+    }
+   }
+  },
+  "9406c0729ee4": {
+   "drop": true
+  },
+  "1cdc8459637b": {
+   "drop": true
+  },
+  "06730a94ae3a": {
+   "drop": true
+  },
+  "1f71361c2079": {
+   "cat": "clinical",
+   "imp": 4,
+   "summary": "Relmada says it filed an IND to start the phase 3 SPECTRUM programme of NDV-01, a sustained-release gemcitabine-docetaxel formulation given into the bladder in under five minutes, in non-muscle-invasive bladder cancer. SPECTRUM has two registrational arms, BCG-unresponsive high-risk disease and low-grade intermediate-risk disease, and should start in the first quarter of 2027.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Moves a new bladder cancer formulation into phase 3."
+    }
+   }
+  },
+  "b27a58230173": {
+   "dup": "6345e7837460"
+  },
+  "0902ad490dd7": {
+   "cat": "regulatory",
+   "imp": 5,
+   "summary": "Disc Medicine resubmitted its NDA for bitopertin in erythropoietic and X-linked protoporphyria, answering an FDA complete response letter from earlier in 2026 with phase 3 APOLLO data. APOLLO (183 patients) met both co-primary endpoints, adding about 12 hours of pain-free sunlight exposure and cutting protoporphyrin levels 41% versus placebo, the company says. Disc expects a decision by mid-2027.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Second try at approval for a rare-disease drug after a rejection."
+    }
+   }
+  },
+  "9191ea7253d7": {
+   "drop": true
+  },
+  "4e229c10a62e": {
+   "cat": "funding",
+   "imp": 5,
+   "summary": "Oak Hill Bio began trading on Nasdaq (OAKH) after merging with RA Capital's SPAC Research Alliance Corporation III, raising about $176 million gross. Its lead drug is rugonersen, an antisense oligonucleotide in the phase 3 BEACON trial for Angelman syndrome, with topline data expected in early 2029.",
+   "rel": {
+    "investment": {
+     "score": 6,
+     "why": "Large SPAC-plus-PIPE listing backed by RA Capital."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "Funds a phase 3 rare neurological disease ASO."
+    },
+    "cellgene": {
+     "score": 4,
+     "why": "Antisense genetic medicine."
+    }
+   }
+  },
+  "8802a5d11995": {
+   "cat": "regulatory",
+   "imp": 7,
+   "summary": "Abivax submitted a US NDA for obefazimod, a once-daily pill for moderate-to-severe ulcerative colitis. The filing rests on the phase 3 ABTECT induction trials, where 50 mg met clinical remission and all key secondary endpoints at week 8, and the maintenance trial, where 25 and 50 mg met their week-44 goals, the company says. Abivax plans other filings in 2027 and is testing the drug in Crohn's disease.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Filing for one of the most watched new oral drugs in inflammatory bowel disease."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Possible new oral option for ulcerative colitis patients."
+    }
+   }
+  },
+  "2b3133773e38": {
+   "drop": true
+  },
+  "a08685834e9d": {
+   "cat": "clinical",
+   "imp": 3,
+   "summary": "Jade Biosciences dosed the first healthy volunteers in a phase 1 trial of JADE301, a half-life-extended antibody against interferon beta. Interim data are expected in the second half of 2027.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Early-stage autoimmune antibody from a company with a phase 3 programme."
+    }
+   }
+  },
+  "80c7ad3ec645": {
+   "drop": true
+  },
+  "2330a66989a1": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "A CIDRAP-reported analysis finds that US states that removed religious exemptions from school vaccine rules saw higher kindergarten vaccination rates, evidence relevant to current debates over exemptions amid the measles resurgence.",
+   "rel": {
+    "healthcare": {
+     "score": 5,
+     "why": "Evidence on a policy lever for childhood vaccination coverage."
+    },
+    "biosecurity": {
+     "score": 3,
+     "why": "Bears on measles outbreak prevention."
+    }
+   }
+  },
+  "400b4e3db3e8": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "A team led by Thomas Borén at Umeå University reports in two Science Translational Medicine papers a protein vaccine built on BabA, the protein H. pylori uses to stick to the stomach lining. Vaccinated mice made blocking antibodies and none developed gastric cancer. Human serum from about 15 countries linked low blocking-antibody levels to more ulcers and cancer; the work is still preclinical and the team wants a pharma partner.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Preclinical vaccine aimed at the leading risk factor for stomach cancer."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Gastric cancer prevention approach."
+    }
+   }
+  },
+  "ccd0bb9a49ae": {
+   "drop": true
+  },
+  "431c51c15d27": {
+   "drop": true
+  },
+  "da482da1e9c3": {
+   "cat": "policy",
+   "imp": 5,
+   "summary": "Endpoints reports that the FDA is ending the year with a burst of actions on clinical trial policy, continuing a year-long push to modernise how trials are designed and run.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "FDA trial policy changes affect drug development timelines."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Trial access and design."
+    }
+   }
+  },
+  "46f2a07a0ac6": {
+   "drop": true
+  },
+  "60021faad89f": {
+   "drop": true
+  },
+  "f13d8cd07c1c": {
+   "drop": true
+  },
+  "131db5ee384b": {
+   "drop": true
+  },
+  "6552ac47e9cc": {
+   "drop": true
+  },
+  "304cc26a13f1": {
+   "drop": true
+  },
+  "2198b04d56cf": {
+   "drop": true
+  },
+  "eeef745f4b0f": {
+   "drop": true
+  },
+  "ea343bfc1bff": {
+   "drop": true
+  },
+  "b4625efb3c31": {
+   "drop": true
+  },
+  "a1df5c9b93d8": {
+   "drop": true
+  },
+  "380a48255fd4": {
+   "drop": true
+  },
+  "800c1aa04230": {
+   "drop": true
+  },
+  "c0a1b4e1736d": {
+   "drop": true
+  },
+  "30a8ce9344d0": {
+   "drop": true
+  },
+  "f757fdf8ca3f": {
+   "drop": true
+  },
+  "bc008980f960": {
+   "drop": true
+  },
+  "11adcc4c9d2c": {
+   "drop": true
+  },
+  "7ace63eb5f00": {
+   "drop": true
+  },
+  "57959171d200": {
+   "drop": true
+  },
+  "9b9cd00683a8": {
+   "drop": true
+  },
+  "95f1495002bd": {
+   "dup": "1bb7444e090c"
+  },
+  "2711a2a0fbe4": {
+   "cat": "policy",
+   "imp": 5,
+   "summary": "CIDRAP's year-end review of US vaccine policy covers a CDC plan to regain measles elimination status, a new surgeon general, and proposals to change the vaccine injury compensation system.",
+   "rel": {
+    "healthcare": {
+     "score": 5,
+     "why": "Summarises major shifts in US vaccine policy."
+    },
+    "biosecurity": {
+     "score": 4,
+     "why": "Measles elimination and vaccine confidence."
+    }
+   }
+  },
+  "91a9c15df310": {
+   "dup": "e52b4079656d"
+  },
+  "cb03b4a6345d": {
+   "cat": "regulatory",
+   "imp": 7,
+   "summary": "The FDA accepted Compass Pathways' application for COMP360, a synthetic psilocybin for treatment-resistant depression, with priority review and a decision due by July 4, 2027; a national priority voucher could shorten that to one or two months. The filing covers over 1,000 participants in three trials, two late-stage studies showed meaningful symptom relief, and no advisory committee is planned. COMP360 would be the first approved psychedelic medicine; Jefferies sees peak sales of at least $1.5 billion.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Could become the first FDA-approved psychedelic drug."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "New option for hard-to-treat depression."
+    }
+   }
+  },
+  "1c20890994e3": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Scientific American reports on renewed interest in bottromycin, an antibiotic shelved about 70 years ago that blocks bacterial protein production in a way no other antibiotic does, as researchers look for new drugs against resistant infections.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Old natural-product antibiotic class revisited against resistance."
+    },
+    "synbio": {
+     "score": 3,
+     "why": "Bottromycin is a ribosomally made peptide, a target for engineered biosynthesis."
+    }
+   }
+  },
+  "86d61e46294e": {
+   "cat": "clinical",
+   "imp": 5,
+   "summary": "Two seasons of real-world data estimate that RSV vaccines give older adults 60% to 70% protection against severe outcomes such as hospitalisation, CIDRAP reports, supporting continued use beyond the first season.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Durability data for GSK, Pfizer and Moderna RSV vaccines."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Informs RSV vaccination advice for older adults."
+    }
+   }
+  },
+  "d9306308628f": {
+   "drop": true
+  },
+  "ff0c153975ec": {
+   "dup": "51e3606c79ee"
+  },
+  "3fb66a3ba710": {
+   "drop": true
+  },
+  "14b73dc291ac": {
+   "cat": "other",
+   "imp": 4,
+   "summary": "A deadly outbreak of Valley fever, a fungal lung infection from soil spores, among workers building a California solar farm has exposed gaps in worker protections, CIDRAP reports.",
+   "rel": {
+    "biosecurity": {
+     "score": 6,
+     "why": "Fungal outbreak tied to soil disturbance at a construction site."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Occupational infection risk."
+    }
+   }
+  },
+  "7771580a4c7d": {
+   "cat": "policy",
+   "imp": 6,
+   "summary": "Congress passed, as part of the Health Care Extenders and Improvement Act, a policy that would codify faster Medicare coverage of FDA breakthrough devices, building on CMS's proposed RAPID pathway of coverage within about two months of authorisation. Diagnostics are eligible and CMS gets $25 million over five years to run it. As of June, 1,320 devices had breakthrough designation and 210 were authorised; AdvaMed and MDMA welcomed it.",
+   "rel": {
+    "meddevices": {
+     "score": 8,
+     "why": "Faster Medicare payment for breakthrough devices."
+    },
+    "diagnostics": {
+     "score": 6,
+     "why": "Diagnostics included in the pathway."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Changes Medicare coverage of new technology."
+    }
+   }
+  },
+  "cb6efc685aff": {
+   "drop": true
+  },
+  "51e3606c79ee": {
+   "cat": "policy",
+   "imp": 6,
+   "summary": "Italy's competition authority found Novartis, Genentech, Samsung and Biogen made illegal pay-for-delay agreements to divide the US and European markets for ranibizumab (Lucentis, Susvimo) and its biosimilars for macular degeneration, STAT reports. The visible text does not give the penalty.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Antitrust finding against big pharma and biosimilar makers."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Concerns pricing of eye drugs."
+    }
+   }
+  },
+  "1caf98fd77b0": {
+   "dup": "ab3b0a863573"
+  },
+  "d428d87d00c4": {
+   "cat": "other",
+   "imp": 4,
+   "summary": "After another FDA setback for Capricor's cell therapy deramiocel, BioPharma Dive looks at where Duchenne muscular dystrophy research goes next, noting other programmes still moving through the pipeline.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Overview of the Duchenne pipeline."
+    },
+    "cellgene": {
+     "score": 4,
+     "why": "Gene and cell therapy approaches in Duchenne."
+    }
+   }
+  },
+  "1a6b495fc2a9": {
+   "dup": "c646b5cbb54e"
+  },
+  "c3e2b3d5055e": {
+   "drop": true
+  },
+  "72156b3bb028": {
+   "drop": true
+  },
+  "70a19297a0b5": {
+   "drop": true
+  },
+  "e3f96a656935": {
+   "drop": true
+  },
+  "424cadfcec73": {
+   "drop": true
+  },
+  "105de2861ca2": {
+   "drop": true
+  },
+  "04021550c0f0": {
+   "drop": true
+  },
+  "5df484c06490": {
+   "drop": true
+  },
+  "da78ed7c229a": {
+   "drop": true
+  },
+  "6e2da80a2bed": {
+   "drop": true
+  },
+  "120f73229f35": {
+   "drop": true
+  },
+  "22d0c397d1b3": {
+   "dup": "2d02479ea878"
+  },
+  "371e702bab54": {
+   "cat": "deals",
+   "imp": 3,
+   "summary": "Bayer and Vanderbilt Health formed a partnership to widen patient access to clinical trials, Fierce Biotech reports.",
+   "rel": {
+    "pharma": {
+     "score": 3,
+     "why": "Trial access partnership."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Health system role in trials."
+    }
+   }
+  },
+  "58b191dc7272": {
+   "drop": true
+  },
+  "f5231700a60d": {
+   "drop": true
+  },
+  "e6c3934dfcef": {
+   "dup": "ec7cd656c83c"
+  },
+  "d2fd2754785d": {
+   "drop": true
+  },
+  "a1bc4f0c618f": {
+   "drop": true
+  },
+  "46fa28a9fdd8": {
+   "drop": true
+  },
+  "fb1cf0598e60": {
+   "drop": true
+  },
+  "b02d82cef1a0": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "A Nature comment argues that researchers keep using antibodies wrongly, wasting time and money and misdirecting research, and proposes three ways to fix reagent validation and reporting.",
+   "rel": {
+    "tools": {
+     "score": 7,
+     "why": "Antibody validation is a core reproducibility problem for research reagents."
+    }
+   }
+  },
+  "5d715c75c7aa": {
+   "cat": "science",
+   "imp": 6,
+   "summary": "A Nature paper shows that human somitogenesis, the segmentation of the embryo into the blocks that form vertebrae and muscle, is defective when HOX genes are absent, likely using stem-cell-derived human models of early development.",
+   "rel": {
+    "tools": {
+     "score": 4,
+     "why": "Stem-cell embryo models for studying human development."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Basic insight into developmental disorders of the spine."
+    }
+   }
+  },
+  "4435d5e7e5a3": {
+   "dup": "57d87afe8be6"
+  },
+  "efc6dd339bb8": {
+   "dup": "8b0ca15edb3f"
+  },
+  "6259e9b71b52": {
+   "dup": "fb8ee0ad9f9e"
+  },
+  "ebeb85cf9fad": {
+   "dup": "80582f87d6da"
+  },
+  "a3c593e6a14b": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "A Nature News & Views piece explains new work showing that nuclear features and tissue architecture in colorectal cancer change together with cancer-cell state, and that tissue fragmentation goes with poor prognosis, which could sharpen pathology-based outcome prediction.",
+   "rel": {
+    "diagnostics": {
+     "score": 5,
+     "why": "Tissue features as prognostic markers in colon cancer."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Biology of colorectal cancer progression."
+    }
+   }
+  },
+  "8b0ca15edb3f": {
+   "cat": "science",
+   "imp": 7,
+   "summary": "A Nature paper solves structures of active nickel(I) methyl-coenzyme M reductase, the enzyme behind most of Earth's biological methane. Water-mediated rearrangements of the cofactor set off protein-wide shape changes that drive the forming and breaking of C-H bonds. The work gives a blueprint for studying oxygen-sensitive enzymes and for efforts to curb livestock methane or engineer methane conversion.",
+   "rel": {
+    "industrial": {
+     "score": 6,
+     "why": "Mechanism of the key enzyme for biological methane production and conversion."
+    },
+    "synbio": {
+     "score": 5,
+     "why": "Blueprint for engineering methanogen and methane-converting enzymes."
+    },
+    "agrifood": {
+     "score": 5,
+     "why": "Relevant to livestock methane inhibitors."
+    },
+    "fermentation": {
+     "score": 4,
+     "why": "Biogas and methane bioprocesses."
+    }
+   }
+  },
+  "dd0bdbd3b012": {
+   "cat": "science",
+   "imp": 6,
+   "summary": "A Nature study finds that interferon-gamma-driven T cell responses appear in oral premalignant dysplasia years before invasive cancer and distinguish lesions that progress from those that do not, pointing to immune signatures for risk stratification and early interception.",
+   "rel": {
+    "diagnostics": {
+     "score": 6,
+     "why": "Immune signatures could predict which oral lesions become cancer."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Supports immune-based cancer interception."
+    }
+   }
+  },
+  "f179f9765184": {
+   "drop": true
+  },
+  "1ba9c28dcf98": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "A Nature study in worms shows that extracellular protein aggregates disrupt endosomal trafficking and switch on a conserved mitochondrial stress pathway (ATFS-1, via ZIP-3) that boosts recycling and clearance of toxic aggregates.",
+   "rel": {
+    "pharma": {
+     "score": 3,
+     "why": "Basic mechanism relevant to protein-aggregation diseases."
+    }
+   }
+  },
+  "44ccd189caee": {
+   "cat": "science",
+   "imp": 6,
+   "summary": "A Nature study shows that SARS-CoV-2 particles mature through a condensate of nucleocapsid protein and viral RNA that shapes the virus's inner core and mechanically deforms membranes so the genome can be packaged into new particles, a possible new antiviral target.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Identifies a new step to target with antivirals."
+    },
+    "biosecurity": {
+     "score": 4,
+     "why": "Basic coronavirus assembly biology."
+    }
+   }
+  },
+  "22fbc998994b": {
+   "drop": true
+  },
+  "ff33cbc4fff1": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Scientists have found a contagious cancer that spreads directly between catfish, with living tumour cells acting like parasites; it may be centuries old and suggests transmissible cancers are more common in nature than thought, ScienceDaily reports.",
+   "rel": {
+    "agrifood": {
+     "score": 4,
+     "why": "Disease relevant to fish farming."
+    }
+   }
+  },
+  "c4a9abbda5e6": {
+   "dup": "c1191ec72fd0"
+  },
+  "ad8d512fd24a": {
+   "cat": "regulatory",
+   "imp": 3,
+   "summary": "MiMedx says it received FDA 510(k) clearance for Axiofill NXT, a placental-tissue-based product in its wound and surgical portfolio.",
+   "rel": {
+    "meddevices": {
+     "score": 4,
+     "why": "Incremental device clearance."
+    }
+   }
+  },
+  "ea4888127738": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Researchers engineered affinex binder proteins to replace antibodies in a rapid Ebola test, aiming for better sensitivity and heat stability in low-resource settings. Not yet peer-reviewed.",
+   "rel": {
+    "diagnostics": {
+     "score": 6,
+     "why": "Non-antibody binders for point-of-care outbreak testing."
+    },
+    "biosecurity": {
+     "score": 5,
+     "why": "Faster outbreak diagnosis."
+    }
+   }
+  },
+  "3b5dd02a7d02": {
+   "drop": true
+  },
+  "0e099554ea81": {
+   "drop": true
+  },
+  "be9a1aabdc7c": {
+   "drop": true
+  },
+  "53f0830b78ad": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "A preprint describes a quantitative latex agglutination test read by a small imager and AI image analysis, aiming at sensitive, cheap point-of-care biomarker testing. Not yet peer-reviewed.",
+   "rel": {
+    "diagnostics": {
+     "score": 5,
+     "why": "Low-cost quantitative point-of-care immunoassay."
+    },
+    "ai": {
+     "score": 3,
+     "why": "AI image analysis for test readout."
+    }
+   }
+  },
+  "9bf4aa5fd234": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A preprint tests ethyl cellulose ethanol tumour ablation as a way to change the immune environment of triple-negative breast cancer before surgery and improve immunotherapy response in models. Not yet peer-reviewed.",
+   "rel": {
+    "pharma": {
+     "score": 3,
+     "why": "Early local approach to boost cancer immunotherapy."
+    }
+   }
+  },
+  "e6f782644bb8": {
+   "dup": "2026-12-21-cg-bio-mdsap"
+  },
+  "63abaca10e32": {
+   "dup": "2026-12-20-congress-health-extenders-package"
   }
  },
  "extra": [
@@ -60716,6 +60656,52 @@
     "investment": {
      "score": 3,
      "why": "Seed-stage venture funding."
+    }
+   }
+  },
+  {
+   "id": "2026-12-24-kisunla-korea-approval",
+   "title": "Lilly's Kisunla approved in Korea for early Alzheimer's",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34323",
+   "source": "Korea Biomedical Review",
+   "kind": "news",
+   "published": "2026-12-24T06:07:00Z",
+   "cat": "regulatory",
+   "imp": 6,
+   "summary": "Korea's MFDS approved Eli Lilly's Kisunla (donanemab) for adults with mild cognitive impairment or mild dementia due to Alzheimer's with confirmed amyloid, making it the second amyloid antibody there after Leqembi in 2024. The label uses the gradual dosing schedule from TRAILBLAZER-ALZ 6, which cut brain-swelling (ARIA-E) to 15.6% from 24.2%, with treatment capped at 18 months. In TRAILBLAZER-ALZ 2 it slowed decline 22.3% versus placebo at 76 weeks. Price and launch date were not disclosed.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Second amyloid-clearing Alzheimer's drug cleared in Korea."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Requires amyloid testing and MRI monitoring capacity."
+    },
+    "diagnostics": {
+     "score": 4,
+     "why": "Amyloid confirmation needed before treatment."
+    }
+   }
+  },
+  {
+   "id": "2026-12-22-oatly-sells-greater-china-business",
+   "title": "Oatly to sell Greater China business for $30M and license brand for Asian markets",
+   "url": "https://www.greenqueen.com.hk/oatly-greater-china-business-asia-sale-startegic-review-oat-milk-revenue/",
+   "source": "Green Queen",
+   "kind": "news",
+   "published": "2026-12-22T08:00:00Z",
+   "cat": "other",
+   "imp": 5,
+   "summary": "Oatly agreed to sell its Greater China business for about $30 million to a consortium led by its own Greater China president, David Zhang, and license its brand and IP for China and several Southeast Asian markets, with royalties from 2031. Oatly will also fund about $11 million of pre-agreed losses and capex and expects a $55-60 million impairment in the fourth quarter; China sales fell 3.2% in the first nine months of 2026. Closing is expected in the first quarter of 2027.",
+   "rel": {
+    "agrifood": {
+     "score": 6,
+     "why": "Leading plant-based dairy brand retreats from direct operation in China."
+    },
+    "investment": {
+     "score": 3,
+     "why": "Small divestment with an impairment charge."
     }
    }
   }
