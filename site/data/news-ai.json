@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:42:13.498Z",
+ "updated": "2026-12-25T13:39:02.127Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
   "date": "2026-12-25T06:42:13.498Z",
@@ -58484,6 +58484,81 @@
      "why": "Computational protein design workflow."
     }
    }
+  },
+  "9b84606a3778": {
+   "dup": "52956b513218"
+  },
+  "65be3a9747fd": {
+   "drop": true
+  },
+  "7a42e0e8eb57": {
+   "drop": true
+  },
+  "006a12d1fc0d": {
+   "drop": true
+  },
+  "0d9e5bd0517d": {
+   "drop": true
+  },
+  "ef47e2a4a402": {
+   "drop": true
+  },
+  "22fbc998994b": {
+   "drop": true
+  },
+  "cc8350fb4253": {
+   "drop": true
+  },
+  "15638ff160c1": {
+   "dup": "95bae9459939"
+  },
+  "e3f20cbc400e": {
+   "drop": true
+  },
+  "4f961a56bf01": {
+   "drop": true
+  },
+  "28653401cf3e": {
+   "drop": true
+  },
+  "05d3e682381f": {
+   "dup": "4459653a2b78"
+  },
+  "09da6a5a21a1": {
+   "drop": true
+  },
+  "e2f9a6dea81c": {
+   "dup": "dd0bd2599b06"
+  },
+  "b5ef0bcc8367": {
+   "dup": "782d5b29197f"
+  },
+  "f9d82aa86ef2": {
+   "drop": true
+  },
+  "d18e892612c2": {
+   "drop": true
+  },
+  "600a253dd3d1": {
+   "drop": true
+  },
+  "aa474e50147e": {
+   "dup": "0640ece86b84"
+  },
+  "0656f125b3a3": {
+   "dup": "c1191ec72fd0"
+  },
+  "54c8ad24594d": {
+   "drop": true
+  },
+  "a9d551013412": {
+   "drop": true
+  },
+  "4ffa1e0c1ceb": {
+   "drop": true
+  },
+  "63abaca10e32": {
+   "dup": "2026-12-20-congress-health-extenders-package"
   }
  },
  "extra": [
