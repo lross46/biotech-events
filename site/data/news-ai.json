@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T06:40:21.117Z",
+ "updated": "2026-12-26T13:39:29.799Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
   "date": "2026-12-26T06:40:21.114Z",
@@ -58031,6 +58031,460 @@
   },
   "14d19b803658": {
    "drop": true
+  },
+  "e13a8a540909": {
+   "drop": true
+  },
+  "cd10dbf6af32": {
+   "drop": true
+  },
+  "cf1650b2fb4d": {
+   "drop": true
+  },
+  "17131cc896fc": {
+   "dup": "7756841636d0"
+  },
+  "e6d65ef7038a": {
+   "drop": true
+  },
+  "fd3259eaef21": {
+   "drop": true
+  },
+  "0567356a627e": {
+   "drop": true
+  },
+  "349d810cc66c": {
+   "drop": true
+  },
+  "b8d41f3935a6": {
+   "drop": true
+  },
+  "263a3f3caf04": {
+   "drop": true
+  },
+  "caa88a34c27d": {
+   "drop": true
+  },
+  "584e80f41358": {
+   "drop": true
+  },
+  "cae7ca59d03b": {
+   "drop": true
+  },
+  "3c1a6b43aa69": {
+   "drop": true
+  },
+  "b37d2d2245f6": {
+   "drop": true
+  },
+  "22ab03aed36f": {
+   "drop": true
+  },
+  "a27e5156ee1a": {
+   "drop": true
+  },
+  "a08dd5d2a80e": {
+   "drop": true
+  },
+  "a924fe9e0f8c": {
+   "drop": true
+  },
+  "c8ab969738d8": {
+   "drop": true
+  },
+  "420cead2fc4d": {
+   "drop": true
+  },
+  "e7d6f84daf32": {
+   "drop": true
+  },
+  "27b0d355b834": {
+   "drop": true
+  },
+  "59c9de737513": {
+   "drop": true
+  },
+  "86333afd1a3c": {
+   "drop": true
+  },
+  "39895eacf774": {
+   "drop": true
+  },
+  "20172998de7d": {
+   "drop": true
+  },
+  "76a3b97bdac3": {
+   "drop": true
+  },
+  "0e910c2c1d0b": {
+   "drop": true
+  },
+  "71e010a5e261": {
+   "drop": true
+  },
+  "d587ccabbe6d": {
+   "drop": true
+  },
+  "98bf451a258a": {
+   "drop": true
+  },
+  "3b288f543422": {
+   "drop": true
+  },
+  "8195c18b90a1": {
+   "dup": "dabc47483c24"
+  },
+  "552e7828b20a": {
+   "drop": true
+  },
+  "982214c6da23": {
+   "dup": "3800f2feaa0c"
+  },
+  "76dfc5fbf30b": {
+   "drop": true
+  },
+  "73b760311506": {
+   "drop": true
+  },
+  "c6af8ca3ad22": {
+   "drop": true
+  },
+  "e2d78c66793d": {
+   "drop": true
+  },
+  "4f11d23773d7": {
+   "drop": true
+  },
+  "35363ef965ef": {
+   "drop": true
+  },
+  "9ea5cb556fd9": {
+   "drop": true
+  },
+  "4a079b6938e3": {
+   "drop": true
+  },
+  "5fabcaae2d89": {
+   "drop": true
+  },
+  "e002c2983ef3": {
+   "drop": true
+  },
+  "6578c3810be1": {
+   "drop": true
+  },
+  "0e1ef93b64b4": {
+   "drop": true
+  },
+  "3a5742dfe9a3": {
+   "drop": true
+  },
+  "90ae09a68dbe": {
+   "drop": true
+  },
+  "946138a28992": {
+   "drop": true
+  },
+  "1285a5164989": {
+   "drop": true
+  },
+  "915e2663bb52": {
+   "drop": true
+  },
+  "7fb5aff32973": {
+   "drop": true
+  },
+  "56d1cd88a2d1": {
+   "drop": true
+  },
+  "dce8a6b9492d": {
+   "drop": true
+  },
+  "04dda9c04083": {
+   "drop": true
+  },
+  "0413d33da1ef": {
+   "drop": true
+  },
+  "41b5248342af": {
+   "dup": "57d2f91438dc"
+  },
+  "4ed18a6bdfea": {
+   "drop": true
+  },
+  "f570d58cb1de": {
+   "drop": true
+  },
+  "ac6da833a4e5": {
+   "drop": true
+  },
+  "71e1efbcc0bf": {
+   "dup": "e5e7c64ef832"
+  },
+  "f4b6611fd83b": {
+   "drop": true
+  },
+  "2be75991b296": {
+   "drop": true
+  },
+  "e3af34b67e6e": {
+   "drop": true
+  },
+  "375416c59d8c": {
+   "drop": true
+  },
+  "2ba33af6131b": {
+   "drop": true
+  },
+  "6382aa6852be": {
+   "drop": true
+  },
+  "b5e499e97548": {
+   "drop": true
+  },
+  "dcb53ba118a5": {
+   "drop": true
+  },
+  "87833839fcc1": {
+   "drop": true
+  },
+  "71fdd73fcbc8": {
+   "drop": true
+  },
+  "b9541afb6b59": {
+   "drop": true
+  },
+  "b27a58230173": {
+   "dup": "6345e7837460"
+  },
+  "2b3133773e38": {
+   "drop": true
+  },
+  "80c7ad3ec645": {
+   "drop": true
+  },
+  "431c51c15d27": {
+   "drop": true
+  },
+  "60021faad89f": {
+   "drop": true
+  },
+  "f13d8cd07c1c": {
+   "drop": true
+  },
+  "131db5ee384b": {
+   "drop": true
+  },
+  "6552ac47e9cc": {
+   "drop": true
+  },
+  "304cc26a13f1": {
+   "drop": true
+  },
+  "2198b04d56cf": {
+   "drop": true
+  },
+  "eeef745f4b0f": {
+   "drop": true
+  },
+  "ea343bfc1bff": {
+   "drop": true
+  },
+  "b4625efb3c31": {
+   "drop": true
+  },
+  "a1df5c9b93d8": {
+   "drop": true
+  },
+  "380a48255fd4": {
+   "drop": true
+  },
+  "800c1aa04230": {
+   "drop": true
+  },
+  "c0a1b4e1736d": {
+   "drop": true
+  },
+  "30a8ce9344d0": {
+   "drop": true
+  },
+  "91a9c15df310": {
+   "dup": "e52b4079656d"
+  },
+  "d9306308628f": {
+   "drop": true
+  },
+  "cb6efc685aff": {
+   "drop": true
+  },
+  "1a6b495fc2a9": {
+   "dup": "c646b5cbb54e"
+  },
+  "c3e2b3d5055e": {
+   "drop": true
+  },
+  "72156b3bb028": {
+   "drop": true
+  },
+  "70a19297a0b5": {
+   "drop": true
+  },
+  "5df484c06490": {
+   "drop": true
+  },
+  "da78ed7c229a": {
+   "drop": true
+  },
+  "6e2da80a2bed": {
+   "drop": true
+  },
+  "58b191dc7272": {
+   "drop": true
+  },
+  "4fd2cd0b533c": {
+   "drop": true
+  },
+  "0db55665cef2": {
+   "drop": true
+  },
+  "f39cfac56ac9": {
+   "drop": true
+  },
+  "28ada8b8e04e": {
+   "dup": "bb9d8c3e61f5"
+  },
+  "045492eab51b": {
+   "drop": true
+  },
+  "d5ab7484d046": {
+   "dup": "2026-12-20-congress-health-extenders-package"
+  },
+  "7e097de1922b": {
+   "dup": "dd0bd2599b06"
+  },
+  "a5b1cc1a54f3": {
+   "drop": true
+  },
+  "1a485c7564cc": {
+   "drop": true
+  },
+  "9a2dd950b995": {
+   "drop": true
+  },
+  "9d9435fa6529": {
+   "drop": true
+  },
+  "66b71619d495": {
+   "drop": true
+  },
+  "6afea6f1091c": {
+   "drop": true
+  },
+  "acc97f7317bc": {
+   "drop": true
+  },
+  "2d6a9fa50183": {
+   "drop": true
+  },
+  "9dfb26ebbc25": {
+   "drop": true
+  },
+  "cb4bd0276086": {
+   "drop": true
+  },
+  "76cf2f6f6595": {
+   "drop": true
+  },
+  "3a2613bc298c": {
+   "drop": true
+  },
+  "006a12d1fc0d": {
+   "drop": true
+  },
+  "0d9e5bd0517d": {
+   "drop": true
+  },
+  "ef47e2a4a402": {
+   "drop": true
+  },
+  "cc8350fb4253": {
+   "drop": true
+  },
+  "15638ff160c1": {
+   "dup": "95bae9459939"
+  },
+  "e3f20cbc400e": {
+   "drop": true
+  },
+  "4f961a56bf01": {
+   "drop": true
+  },
+  "28653401cf3e": {
+   "drop": true
+  },
+  "05d3e682381f": {
+   "dup": "4459653a2b78"
+  },
+  "09da6a5a21a1": {
+   "drop": true
+  },
+  "e2f9a6dea81c": {
+   "dup": "dd0bd2599b06"
+  },
+  "b5ef0bcc8367": {
+   "dup": "782d5b29197f"
+  },
+  "f9d82aa86ef2": {
+   "drop": true
+  },
+  "d18e892612c2": {
+   "drop": true
+  },
+  "600a253dd3d1": {
+   "drop": true
+  },
+  "aa474e50147e": {
+   "dup": "0640ece86b84"
+  },
+  "0656f125b3a3": {
+   "dup": "c1191ec72fd0"
+  },
+  "54c8ad24594d": {
+   "drop": true
+  },
+  "a9d551013412": {
+   "drop": true
+  },
+  "4ffa1e0c1ceb": {
+   "drop": true
+  },
+  "63abaca10e32": {
+   "dup": "2026-12-20-congress-health-extenders-package"
+  },
+  "304131ebfedc": {
+   "drop": true
+  },
+  "99d3f3e92527": {
+   "drop": true
+  },
+  "f264185e52e9": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Researchers at Japan’s AIST used machine-learning screening to find alternative enzymes for making methyl 12-aminododecanoate, a precursor of the plastic Nylon 12, in E. coli. A new alkane-oxidising enzyme from Alcanivorax, paired with partner proteins and fused into one unit, more than doubled intermediate output versus the standard Pseudomonas putida system; with a new transaminase, final product rose 3.3-fold. Not yet peer-reviewed.",
+   "rel": {
+    "industrial": {
+     "score": 7,
+     "why": "Bio-based route to a Nylon 12 monomer, a target for replacing petrochemical production."
+    },
+    "synbio": {
+     "score": 6,
+     "why": "Pathway and enzyme-fusion engineering in E. coli guided by machine learning."
+    },
+    "ai": {
+     "score": 4,
+     "why": "Machine-learning screening used to pick enzyme homologs."
+    }
+   }
   }
  },
  "extra": [
