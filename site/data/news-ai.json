@@ -1,17 +1,18 @@
 {
- "updated": "2026-12-25T13:39:02.127Z",
+ "updated": "2026-12-26T06:40:21.117Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
-  "date": "2026-12-25T06:42:13.498Z",
+  "date": "2026-12-26T06:40:21.114Z",
   "points": [
    {
     "sec": "results",
     "ids": [
+     "532150a3602b",
      "da50d4cb96e4",
      "07cc00a4517b",
      "86d61e46294e"
     ],
-    "text": "Christmas Eve brought almost no trial readouts. A study reported by CIDRAP found people vaccinated against mpox had milder illness when they were infected, adding to the case for vaccination in outbreaks. An NEJM letter showed an Ebola vaccine raised antibodies that cross-neutralise Bundibugyo virus, the species behind the DR Congo outbreak, a hint that existing shots may help. Earlier in the week, two seasons of real-world data put RSV vaccine protection against severe outcomes in older adults at 60% to 70%."
+    "text": "The holiday brought almost no new readouts. Junshi published six-year JUPITER-02 data in the Journal of Clinical Oncology: adding its PD-1 drug toripalimab to chemotherapy in metastatic nasopharyngeal cancer gave median survival of 64.8 versus 33.7 months, among the longest follow-ups for a checkpoint inhibitor in this cancer. A study reported by CIDRAP found people vaccinated against mpox had milder illness when infected, and an NEJM letter showed an Ebola vaccine raised antibodies that cross-neutralise Bundibugyo virus, the species behind the DR Congo outbreak. Earlier in the week, two seasons of real-world data put RSV vaccine protection against severe outcomes in older adults at 60% to 70%."
    },
    {
     "sec": "science",
@@ -23,7 +24,7 @@
      "8e25ec5e7e76",
      "b3fad236041e"
     ],
-    "text": "Science's holiday issue carried two protein-design papers in which de novo designed proteins template the growth of metal oxides and confine calcium phosphate, the mineral of bone, pointing to biologically built materials for industry and medicine. Helaina published a lab-gut-model study showing its precision-fermented human lactoferrin beat cow's milk lactoferrin on gut-barrier strength, though not yet in humans. Science also reported high-resolution nerve implants that control pelvic organs and a PET method that spots senescent cells. Cell papers found tumours starve T cells of vitamin B2 and reported probes that trigger ferroptosis in cancer. Preprints included a two-stage process turning CO gas into yeast protein."
+    "text": "Science's holiday issue carried two protein-design papers in which de novo designed proteins template the growth of metal oxides and confine calcium phosphate, the mineral of bone, pointing to biologically built materials for industry and medicine. Helaina published a lab-gut-model study showing its precision-fermented human lactoferrin beat cow's milk lactoferrin on gut-barrier strength, though not yet in humans. Science also reported high-resolution nerve implants that control pelvic organs and a PET method that spots senescent cells. Cell papers found tumours starve T cells of vitamin B2 and reported probes that trigger ferroptosis in cancer. Preprints included a two-stage process turning CO gas into yeast protein and a 'collapsing retrovirus' vector that can deliver transgenes toxic to the virus itself."
    },
    {
     "sec": "approvals",
@@ -58,10 +59,11 @@
    {
     "sec": "companies",
     "ids": [
+     "2026-12-23-agfunder-biomanufacturing-prove-it",
      "60533be51c19",
      "6ef376f7d273"
     ],
-    "text": "Company news was minimal over Christmas. Year-end reviews dominated, including Scientific American's verdict that a 2026 synthetic cell was the closest science has come to building life from scratch. Earlier in the week, Philips finalised a $335 million US settlement over its sleep apnea device recall."
+    "text": "Company news was minimal over Christmas, and year-end reviews dominated. AgFunderNews judged that biomanufacturing has entered a 'prove-it' phase, with money going mainly to firms that show demand or lower costs: Liberation Bioindustries' Indiana plant still needs $25 million to open, Unibio won an $80 million Saudi loan for a single-cell protein plant, and Calysta lost its Chinese partner's funding. Scientific American called a 2026 synthetic cell the closest science has come to building life from scratch. Earlier in the week, Philips finalised a $335 million US settlement over its sleep apnea device recall."
    },
    {
     "sec": "biodef",
@@ -55614,12 +55616,6 @@
     }
    }
   },
-  "f570d58cb1de": {
-   "drop": true
-  },
-  "ac6da833a4e5": {
-   "drop": true
-  },
   "00b24bd1b222": {
    "cat": "other",
    "imp": 3,
@@ -56357,9 +56353,6 @@
     }
    }
   },
-  "ce2a5f236f4c": {
-   "dup": "69994f2dd503"
-  },
   "af6608fbd71c": {
    "cat": "science",
    "imp": 3,
@@ -56485,9 +56478,6 @@
      "why": "Points to microbiome-based protection for a staple crop."
     }
    }
-  },
-  "a7622de8692b": {
-   "drop": true
   },
   "53b9ddd89bc5": {
    "cat": "regulatory",
@@ -56691,72 +56681,6 @@
     }
    }
   },
-  "71e1efbcc0bf": {
-   "dup": "e5e7c64ef832"
-  },
-  "f4b6611fd83b": {
-   "drop": true
-  },
-  "2be75991b296": {
-   "drop": true
-  },
-  "e3af34b67e6e": {
-   "drop": true
-  },
-  "375416c59d8c": {
-   "drop": true
-  },
-  "fad09f7d6f9c": {
-   "drop": true
-  },
-  "bfea8ff32cd1": {
-   "drop": true
-  },
-  "81b4562cd0f4": {
-   "drop": true
-  },
-  "5c9af9fd7866": {
-   "drop": true
-  },
-  "9b2976078ef0": {
-   "drop": true
-  },
-  "969df1e666a0": {
-   "drop": true
-  },
-  "2ba33af6131b": {
-   "drop": true
-  },
-  "7438dad4b8e1": {
-   "drop": true
-  },
-  "6382aa6852be": {
-   "drop": true
-  },
-  "b5e499e97548": {
-   "drop": true
-  },
-  "35873ad46843": {
-   "drop": true
-  },
-  "dcb53ba118a5": {
-   "drop": true
-  },
-  "6501eb4f56d4": {
-   "drop": true
-  },
-  "87833839fcc1": {
-   "drop": true
-  },
-  "71fdd73fcbc8": {
-   "drop": true
-  },
-  "b6ec4f973357": {
-   "drop": true
-  },
-  "10182225faa8": {
-   "drop": true
-  },
   "d33186b78c7f": {
    "cat": "policy",
    "imp": 6,
@@ -56811,9 +56735,6 @@
   "2edae9b77eba": {
    "drop": true
   },
-  "b9541afb6b59": {
-   "drop": true
-  },
   "cdaa00565f90": {
    "cat": "deals",
    "imp": 4,
@@ -56855,15 +56776,6 @@
     }
    }
   },
-  "9406c0729ee4": {
-   "drop": true
-  },
-  "1cdc8459637b": {
-   "drop": true
-  },
-  "06730a94ae3a": {
-   "drop": true
-  },
   "1f71361c2079": {
    "cat": "clinical",
    "imp": 4,
@@ -56875,9 +56787,6 @@
     }
    }
   },
-  "b27a58230173": {
-   "dup": "6345e7837460"
-  },
   "0902ad490dd7": {
    "cat": "regulatory",
    "imp": 5,
@@ -56888,9 +56797,6 @@
      "why": "Second try at approval for a rare-disease drug after a rejection."
     }
    }
-  },
-  "9191ea7253d7": {
-   "drop": true
   },
   "4e229c10a62e": {
    "cat": "funding",
@@ -56926,9 +56832,6 @@
     }
    }
   },
-  "2b3133773e38": {
-   "drop": true
-  },
   "a08685834e9d": {
    "cat": "clinical",
    "imp": 3,
@@ -56939,9 +56842,6 @@
      "why": "Early-stage autoimmune antibody from a company with a phase 3 programme."
     }
    }
-  },
-  "80c7ad3ec645": {
-   "drop": true
   },
   "2330a66989a1": {
    "cat": "policy",
@@ -56973,12 +56873,6 @@
     }
    }
   },
-  "ccd0bb9a49ae": {
-   "drop": true
-  },
-  "431c51c15d27": {
-   "drop": true
-  },
   "da482da1e9c3": {
    "cat": "policy",
    "imp": 5,
@@ -56994,72 +56888,6 @@
     }
    }
   },
-  "46f2a07a0ac6": {
-   "drop": true
-  },
-  "60021faad89f": {
-   "drop": true
-  },
-  "f13d8cd07c1c": {
-   "drop": true
-  },
-  "131db5ee384b": {
-   "drop": true
-  },
-  "6552ac47e9cc": {
-   "drop": true
-  },
-  "304cc26a13f1": {
-   "drop": true
-  },
-  "2198b04d56cf": {
-   "drop": true
-  },
-  "eeef745f4b0f": {
-   "drop": true
-  },
-  "ea343bfc1bff": {
-   "drop": true
-  },
-  "b4625efb3c31": {
-   "drop": true
-  },
-  "a1df5c9b93d8": {
-   "drop": true
-  },
-  "380a48255fd4": {
-   "drop": true
-  },
-  "800c1aa04230": {
-   "drop": true
-  },
-  "c0a1b4e1736d": {
-   "drop": true
-  },
-  "30a8ce9344d0": {
-   "drop": true
-  },
-  "f757fdf8ca3f": {
-   "drop": true
-  },
-  "bc008980f960": {
-   "drop": true
-  },
-  "11adcc4c9d2c": {
-   "drop": true
-  },
-  "7ace63eb5f00": {
-   "drop": true
-  },
-  "57959171d200": {
-   "drop": true
-  },
-  "9b9cd00683a8": {
-   "drop": true
-  },
-  "95f1495002bd": {
-   "dup": "1bb7444e090c"
-  },
   "2711a2a0fbe4": {
    "cat": "policy",
    "imp": 5,
@@ -57074,9 +56902,6 @@
      "why": "Measles elimination and vaccine confidence."
     }
    }
-  },
-  "91a9c15df310": {
-   "dup": "e52b4079656d"
   },
   "cb03b4a6345d": {
    "cat": "regulatory",
@@ -57123,15 +56948,6 @@
     }
    }
   },
-  "d9306308628f": {
-   "drop": true
-  },
-  "ff0c153975ec": {
-   "dup": "51e3606c79ee"
-  },
-  "3fb66a3ba710": {
-   "drop": true
-  },
   "14b73dc291ac": {
    "cat": "other",
    "imp": 4,
@@ -57166,9 +56982,6 @@
     }
    }
   },
-  "cb6efc685aff": {
-   "drop": true
-  },
   "51e3606c79ee": {
    "cat": "policy",
    "imp": 6,
@@ -57183,9 +56996,6 @@
      "why": "Concerns pricing of eye drugs."
     }
    }
-  },
-  "1caf98fd77b0": {
-   "dup": "ab3b0a863573"
   },
   "d428d87d00c4": {
    "cat": "other",
@@ -57202,45 +57012,6 @@
     }
    }
   },
-  "1a6b495fc2a9": {
-   "dup": "c646b5cbb54e"
-  },
-  "c3e2b3d5055e": {
-   "drop": true
-  },
-  "72156b3bb028": {
-   "drop": true
-  },
-  "70a19297a0b5": {
-   "drop": true
-  },
-  "e3f96a656935": {
-   "drop": true
-  },
-  "424cadfcec73": {
-   "drop": true
-  },
-  "105de2861ca2": {
-   "drop": true
-  },
-  "04021550c0f0": {
-   "drop": true
-  },
-  "5df484c06490": {
-   "drop": true
-  },
-  "da78ed7c229a": {
-   "drop": true
-  },
-  "6e2da80a2bed": {
-   "drop": true
-  },
-  "120f73229f35": {
-   "drop": true
-  },
-  "22d0c397d1b3": {
-   "dup": "2d02479ea878"
-  },
   "371e702bab54": {
    "cat": "deals",
    "imp": 3,
@@ -57255,24 +57026,6 @@
      "why": "Health system role in trials."
     }
    }
-  },
-  "58b191dc7272": {
-   "drop": true
-  },
-  "f5231700a60d": {
-   "drop": true
-  },
-  "e6c3934dfcef": {
-   "dup": "ec7cd656c83c"
-  },
-  "d2fd2754785d": {
-   "drop": true
-  },
-  "a1bc4f0c618f": {
-   "drop": true
-  },
-  "46fa28a9fdd8": {
-   "drop": true
   },
   "b02d82cef1a0": {
    "cat": "science",
@@ -57444,303 +57197,6 @@
   },
   "000e26c63f5e": {
    "dup": "05fa46f9120a"
-  },
-  "4fd2cd0b533c": {
-   "drop": true
-  },
-  "0db55665cef2": {
-   "drop": true
-  },
-  "f39cfac56ac9": {
-   "drop": true
-  },
-  "3057ca16d725": {
-   "drop": true
-  },
-  "f28bc2651ec6": {
-   "drop": true
-  },
-  "28ada8b8e04e": {
-   "dup": "bb9d8c3e61f5"
-  },
-  "045492eab51b": {
-   "drop": true
-  },
-  "d5ab7484d046": {
-   "dup": "2026-12-20-congress-health-extenders-package"
-  },
-  "7e097de1922b": {
-   "dup": "dd0bd2599b06"
-  },
-  "a5b1cc1a54f3": {
-   "drop": true
-  },
-  "1a485c7564cc": {
-   "drop": true
-  },
-  "90ae09a68dbe": {
-   "drop": true
-  },
-  "9a2dd950b995": {
-   "drop": true
-  },
-  "9d9435fa6529": {
-   "drop": true
-  },
-  "66b71619d495": {
-   "drop": true
-  },
-  "6afea6f1091c": {
-   "drop": true
-  },
-  "acc97f7317bc": {
-   "drop": true
-  },
-  "2d6a9fa50183": {
-   "drop": true
-  },
-  "9dfb26ebbc25": {
-   "drop": true
-  },
-  "895ed49f9367": {
-   "drop": true
-  },
-  "b6c37a098b03": {
-   "drop": true
-  },
-  "4ed18a6bdfea": {
-   "drop": true
-  },
-  "420cead2fc4d": {
-   "drop": true
-  },
-  "e7d6f84daf32": {
-   "drop": true
-  },
-  "27b0d355b834": {
-   "drop": true
-  },
-  "59c9de737513": {
-   "drop": true
-  },
-  "86333afd1a3c": {
-   "drop": true
-  },
-  "39895eacf774": {
-   "drop": true
-  },
-  "20172998de7d": {
-   "drop": true
-  },
-  "76a3b97bdac3": {
-   "drop": true
-  },
-  "0e910c2c1d0b": {
-   "drop": true
-  },
-  "71e010a5e261": {
-   "drop": true
-  },
-  "d587ccabbe6d": {
-   "drop": true
-  },
-  "98bf451a258a": {
-   "drop": true
-  },
-  "4a079b6938e3": {
-   "drop": true
-  },
-  "9ea5cb556fd9": {
-   "drop": true
-  },
-  "c6af8ca3ad22": {
-   "drop": true
-  },
-  "e2d78c66793d": {
-   "drop": true
-  },
-  "5fabcaae2d89": {
-   "drop": true
-  },
-  "4f11d23773d7": {
-   "drop": true
-  },
-  "35363ef965ef": {
-   "drop": true
-  },
-  "3b288f543422": {
-   "drop": true
-  },
-  "8195c18b90a1": {
-   "dup": "dabc47483c24"
-  },
-  "552e7828b20a": {
-   "drop": true
-  },
-  "982214c6da23": {
-   "dup": "3800f2feaa0c"
-  },
-  "76dfc5fbf30b": {
-   "drop": true
-  },
-  "73b760311506": {
-   "drop": true
-  },
-  "263a3f3caf04": {
-   "drop": true
-  },
-  "b8d41f3935a6": {
-   "drop": true
-  },
-  "caa88a34c27d": {
-   "drop": true
-  },
-  "5f1ad947fc5c": {
-   "dup": "e7f89d7c61a1"
-  },
-  "cf1650b2fb4d": {
-   "drop": true
-  },
-  "e002c2983ef3": {
-   "drop": true
-  },
-  "17131cc896fc": {
-   "dup": "7756841636d0"
-  },
-  "e6d65ef7038a": {
-   "drop": true
-  },
-  "fd3259eaef21": {
-   "drop": true
-  },
-  "e13a8a540909": {
-   "drop": true
-  },
-  "cd10dbf6af32": {
-   "drop": true
-  },
-  "673dbc6a852a": {
-   "drop": true
-  },
-  "0567356a627e": {
-   "drop": true
-  },
-  "584e80f41358": {
-   "drop": true
-  },
-  "cae7ca59d03b": {
-   "drop": true
-  },
-  "3c1a6b43aa69": {
-   "drop": true
-  },
-  "b37d2d2245f6": {
-   "drop": true
-  },
-  "22ab03aed36f": {
-   "drop": true
-  },
-  "a27e5156ee1a": {
-   "drop": true
-  },
-  "a08dd5d2a80e": {
-   "drop": true
-  },
-  "a924fe9e0f8c": {
-   "drop": true
-  },
-  "c8ab969738d8": {
-   "drop": true
-  },
-  "349d810cc66c": {
-   "drop": true
-  },
-  "0e1ef93b64b4": {
-   "drop": true
-  },
-  "f959a5a11432": {
-   "drop": true
-  },
-  "651f1733d8ff": {
-   "drop": true
-  },
-  "650a5a617cb4": {
-   "drop": true
-  },
-  "92cab83aa200": {
-   "drop": true
-  },
-  "3a5742dfe9a3": {
-   "drop": true
-  },
-  "6578c3810be1": {
-   "drop": true
-  },
-  "946138a28992": {
-   "drop": true
-  },
-  "eb0dc8d17d55": {
-   "dup": "b65654ba2d88"
-  },
-  "1285a5164989": {
-   "drop": true
-  },
-  "915e2663bb52": {
-   "drop": true
-  },
-  "7fb5aff32973": {
-   "drop": true
-  },
-  "56d1cd88a2d1": {
-   "drop": true
-  },
-  "dce8a6b9492d": {
-   "drop": true
-  },
-  "04dda9c04083": {
-   "drop": true
-  },
-  "0413d33da1ef": {
-   "drop": true
-  },
-  "341f2b16bbf7": {
-   "drop": true
-  },
-  "41b5248342af": {
-   "dup": "57d2f91438dc"
-  },
-  "f6a4f8ca5399": {
-   "drop": true
-  },
-  "fb0ed773ef3f": {
-   "drop": true
-  },
-  "055b43898123": {
-   "drop": true
-  },
-  "f448747f29a4": {
-   "drop": true
-  },
-  "49570f26ecdf": {
-   "drop": true
-  },
-  "290a087c9f1a": {
-   "drop": true
-  },
-  "158c7e303459": {
-   "drop": true
-  },
-  "59bbe71e448e": {
-   "drop": true
-  },
-  "8a52c0889057": {
-   "drop": true
-  },
-  "7c08159d48ba": {
-   "drop": true
-  },
-  "e45d659000c7": {
-   "drop": true
   },
   "5bca6071990a": {
    "drop": true
@@ -58201,9 +57657,6 @@
     }
    }
   },
-  "cb4bd0276086": {
-   "drop": true
-  },
   "edd23d747d5d": {
    "cat": "other",
    "imp": 7,
@@ -58218,9 +57671,6 @@
      "why": "Strain on health services in DR Congo."
     }
    }
-  },
-  "76cf2f6f6595": {
-   "drop": true
   },
   "07cc00a4517b": {
    "cat": "clinical",
@@ -58278,9 +57728,6 @@
     }
    }
   },
-  "b31ce21c4690": {
-   "drop": true
-  },
   "58fee7626c18": {
    "cat": "science",
    "imp": 3,
@@ -58291,9 +57738,6 @@
      "why": "Bears on herbicide effects on soil and gut bacteria."
     }
    }
-  },
-  "387f0b994c52": {
-   "drop": true
   },
   "b3fad236041e": {
    "cat": "science",
@@ -58340,9 +57784,6 @@
     }
    }
   },
-  "302be4236269": {
-   "drop": true
-  },
   "cd4815067ed1": {
    "cat": "policy",
    "imp": 5,
@@ -58357,15 +57798,6 @@
      "why": "Lower coverage raises the risk of preventable outbreaks."
     }
    }
-  },
-  "b8c72916b0bd": {
-   "drop": true
-  },
-  "3a2613bc298c": {
-   "drop": true
-  },
-  "bcebfe0f8449": {
-   "drop": true
   },
   "4f00ca8d8a63": {
    "cat": "science",
@@ -58463,9 +57895,6 @@
     }
    }
   },
-  "4cfa3efbcb58": {
-   "drop": true
-  },
   "210ce01e8201": {
    "cat": "science",
    "imp": 5,
@@ -58494,71 +57923,114 @@
   "7a42e0e8eb57": {
    "drop": true
   },
-  "006a12d1fc0d": {
+  "7393e09f1217": {
    "drop": true
   },
-  "0d9e5bd0517d": {
+  "fd8714b5f0b4": {
    "drop": true
   },
-  "ef47e2a4a402": {
+  "c6fa8ab845ab": {
    "drop": true
   },
-  "22fbc998994b": {
+  "532150a3602b": {
+   "cat": "clinical",
+   "imp": 5,
+   "summary": "Junshi Biosciences says six-year follow-up of its phase 3 JUPITER-02 trial of toripalimab (Loqtorzi) plus gemcitabine-cisplatin in first-line recurrent or metastatic nasopharyngeal carcinoma is now published in the Journal of Clinical Oncology. In 289 patients, median overall survival was 64.8 months with toripalimab versus 33.7 months with chemotherapy alone (HR 0.62, exploratory analysis), after an earlier PFS gain of 11.7 versus 8.0 months. The data, first shown at ESMO Asia 2025, back the drug's US and EU labels as the longest survival follow-up for a PD-1 inhibitor in this cancer.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Long-term survival data supporting a marketed Chinese PD-1 antibody's first-line label."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Firms up standard of care for metastatic nasopharyngeal cancer, common in East and Southeast Asia."
+    }
+   }
+  },
+  "ef866b81309c": {
    "drop": true
   },
-  "cc8350fb4253": {
+  "341c53c81535": {
    "drop": true
   },
-  "15638ff160c1": {
-   "dup": "95bae9459939"
-  },
-  "e3f20cbc400e": {
+  "216893f3bbcb": {
    "drop": true
   },
-  "4f961a56bf01": {
+  "611dfac943b6": {
    "drop": true
   },
-  "28653401cf3e": {
+  "519ab0f7dc59": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "A University of Texas San Antonio team describes 'collapsing retroviruses', a vector design that lets retroviruses deliver cargoes that would normally wreck virus production, such as the antiviral DNA deaminase APOBEC3B. The gene is split by a stop cassette flanked by a repeat of its own sequence, and the virus's own recombination during transduction restores it in target cells, with efficiency rising from 90% to nearly 100% when coupled to a selectable marker. Not yet peer-reviewed.",
+   "rel": {
+    "tools": {
+     "score": 5,
+     "why": "A general trick for packaging toxic transgenes into retroviral and lentiviral delivery vectors."
+    },
+    "cellgene": {
+     "score": 4,
+     "why": "Could widen what retroviral vectors used in cell engineering can carry."
+    }
+   }
+  },
+  "c70119cb9bc7": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Kyushu University researchers grouped gut bacteria into 23 co-abundance 'guilds' and used them to define reproducible gut microbiome types in a 116-person discovery cohort and a 404-person validation cohort of Japanese adults. A low-diversity, low-butyrate type was linked to higher alcohol intake and abnormal liver enzyme (gamma-GTP) levels (OR 2.57), while a butyrate-producer-rich type was linked to fewer such abnormalities. Not yet peer-reviewed.",
+   "rel": {
+    "healthcare": {
+     "score": 3,
+     "why": "Proposes a portable way to stratify people by gut microbiome type for health studies."
+    },
+    "diagnostics": {
+     "score": 3,
+     "why": "Microbiome typing framework that could feed into stool-based risk markers."
+    }
+   }
+  },
+  "d38aa3718603": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A preprint reports that exposing gut commensal bacteria to naphthalene switches on homologs of aromatic-hydrocarbon breakdown enzymes, suggesting the gut microbiota may help metabolise ingested polycyclic aromatic hydrocarbons rather than only the host liver. The work widens the picture of how pollutants are processed in the body. Not yet peer-reviewed.",
+   "rel": {
+    "healthcare": {
+     "score": 3,
+     "why": "Adds microbial metabolism to the toxicology of common dietary and environmental pollutants."
+    }
+   }
+  },
+  "8abdb4e80484": {
    "drop": true
   },
-  "05d3e682381f": {
-   "dup": "4459653a2b78"
+  "1d233d8504c4": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A preprint shows that when cartilage cells grow inside hydrogels, the matrix they secrete is physically confined and builds up solid stress, and this stress, not just the gel's stiffness, shapes the chondrocytes' behaviour. The finding matters for designing hydrogels used in cartilage tissue engineering. Not yet peer-reviewed.",
+   "rel": {
+    "tools": {
+     "score": 3,
+     "why": "Design consideration for hydrogel scaffolds used in 3D cell culture."
+    },
+    "cellgene": {
+     "score": 3,
+     "why": "Relevant to engineered cartilage and cell-based joint repair."
+    }
+   }
   },
-  "09da6a5a21a1": {
+  "32d428970e9b": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Researchers tested how the print orientation of stereolithography 3D-printed open microchannels changes their surface roughness and the capillary-driven flow through them, giving practical rules for printing microfluidic devices for tissue models and lab assays. Not yet peer-reviewed.",
+   "rel": {
+    "tools": {
+     "score": 4,
+     "why": "Practical fabrication guidance for low-cost 3D-printed microfluidic lab devices."
+    }
+   }
+  },
+  "14d19b803658": {
    "drop": true
-  },
-  "e2f9a6dea81c": {
-   "dup": "dd0bd2599b06"
-  },
-  "b5ef0bcc8367": {
-   "dup": "782d5b29197f"
-  },
-  "f9d82aa86ef2": {
-   "drop": true
-  },
-  "d18e892612c2": {
-   "drop": true
-  },
-  "600a253dd3d1": {
-   "drop": true
-  },
-  "aa474e50147e": {
-   "dup": "0640ece86b84"
-  },
-  "0656f125b3a3": {
-   "dup": "c1191ec72fd0"
-  },
-  "54c8ad24594d": {
-   "drop": true
-  },
-  "a9d551013412": {
-   "drop": true
-  },
-  "4ffa1e0c1ceb": {
-   "drop": true
-  },
-  "63abaca10e32": {
-   "dup": "2026-12-20-congress-health-extenders-package"
   }
  },
  "extra": [
@@ -61389,6 +60861,39 @@
     "bioprocessing": {
      "score": 3,
      "why": "JCR keeps manufacturing and supply of the biologic."
+    }
+   }
+  },
+  {
+   "id": "2026-12-23-agfunder-biomanufacturing-prove-it",
+   "title": "Biomanufacturing enters its prove-it phase: Hard truths, new tools, and six startups to watch in 2027",
+   "url": "https://agfundernews.com/biomanufacturing-enters-its-prove-it-phase-hard-truths-new-tools-and-six-startups-to-watch-in-2027",
+   "source": "AgFunderNews",
+   "kind": "news",
+   "published": "2026-12-23T12:00:00Z",
+   "cat": "other",
+   "imp": 5,
+   "summary": "AgFunderNews' year-end analysis argues biomanufacturing has moved from hype to a 'prove-it' phase: money still flows, but mostly to firms with real demand, distinctive capacity or credible cost cuts, and fermentation funding stays well below its 2021-22 peak. It cites Liberation Bioindustries' Indiana plant, about $125 million in and still needing $25 million to open; Unibio's roughly $80 million Saudi loan for a single-cell protein plant; and Calysta losing its Chinese partner's funding. It names six startups to watch, including Enduro Genetics, which it says lifted Vivici's titres by 30%.",
+   "rel": {
+    "fermentation": {
+     "score": 7,
+     "why": "Takes stock of precision and biomass fermentation capacity, funding and failures going into 2027."
+    },
+    "bioprocessing": {
+     "score": 6,
+     "why": "Covers the shortage of mid-scale CMO capacity and plants still waiting for funding."
+    },
+    "industrial": {
+     "score": 5,
+     "why": "Industrial biomanufacturing economics and which products have reached commercial scale."
+    },
+    "investment": {
+     "score": 5,
+     "why": "Investor shift towards firms with demand and cost proof rather than platform promises."
+    },
+    "synbio": {
+     "score": 4,
+     "why": "Strain-engineering startups such as Enduro Genetics and Fermeate feature among those to watch."
     }
    }
   }
