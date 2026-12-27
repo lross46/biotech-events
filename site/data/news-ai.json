@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-26T13:39:29.799Z",
+ "updated": "2026-12-27T06:40:33.542Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
-  "date": "2026-12-26T06:40:21.114Z",
+  "date": "2026-12-27T06:40:33.542Z",
   "points": [
    {
     "sec": "results",
@@ -24,7 +24,7 @@
      "8e25ec5e7e76",
      "b3fad236041e"
     ],
-    "text": "Science's holiday issue carried two protein-design papers in which de novo designed proteins template the growth of metal oxides and confine calcium phosphate, the mineral of bone, pointing to biologically built materials for industry and medicine. Helaina published a lab-gut-model study showing its precision-fermented human lactoferrin beat cow's milk lactoferrin on gut-barrier strength, though not yet in humans. Science also reported high-resolution nerve implants that control pelvic organs and a PET method that spots senescent cells. Cell papers found tumours starve T cells of vitamin B2 and reported probes that trigger ferroptosis in cancer. Preprints included a two-stage process turning CO gas into yeast protein and a 'collapsing retrovirus' vector that can deliver transgenes toxic to the virus itself."
+    "text": "Science's holiday issue carried two protein-design papers in which de novo designed proteins template the growth of metal oxides and confine calcium phosphate, the mineral of bone, pointing to biologically built materials for industry and medicine. Helaina published a lab-gut-model study showing its precision-fermented human lactoferrin beat cow's milk lactoferrin on gut-barrier strength, though not yet in humans. Science also reported high-resolution nerve implants that control pelvic organs and a PET method that spots senescent cells. Cell papers found tumours starve T cells of vitamin B2 and reported probes that trigger ferroptosis in cancer. Preprints included a two-stage process turning CO gas into yeast protein and a 'collapsing retrovirus' vector that can deliver transgenes toxic to the virus itself. A new Imperial College preprint reports the first Cas12a-based gene drive in the malaria mosquito, targeting doublesex to suppress populations without harming carrier females' fertility."
    },
    {
     "sec": "approvals",
@@ -39,12 +39,13 @@
    {
     "sec": "policy",
     "ids": [
+     "2026-12-24-us-farm-bill-biotech-office",
      "b156e3c56ebe",
      "cd4815067ed1",
      "083462227cc1",
      "520df181e4ad"
     ],
-    "text": "HHS made final its policy letting 503A pharmacies compound six unapproved wellness peptides, including BPC-157 and TB-500, while FDA writes rules; an FDA advisory panel weighs five more in February. Florida's health department removed four vaccines from the school-entry list, the latest loosening of US vaccine mandates, and CIDRAP noted HIV prevention drugs remain underused among young and rural people. Korea's planned wider reimbursement of diabetes combination therapies is set to slip to 2027 amid price talks with more than 100 drugmakers. A South China Morning Post analysis argued new US clinical-trial rules will not blunt China's biotech edge."
+    "text": "The US farm bill, signed on 23 December, runs through 2031 and creates a USDA Office of Biotechnology Policy to coordinate rules for biotech, biomanufacturing and synthetic biology. HHS made final its policy letting 503A pharmacies compound six unapproved wellness peptides, including BPC-157 and TB-500, while FDA writes rules; an FDA advisory panel weighs five more in February. Florida's health department removed four vaccines from the school-entry list, the latest loosening of US vaccine mandates, and CIDRAP noted HIV prevention drugs remain underused among young and rural people. Korea's planned wider reimbursement of diabetes combination therapies is set to slip to 2027 amid price talks with more than 100 drugmakers. A South China Morning Post analysis argued new US clinical-trial rules will not blunt China's biotech edge."
    },
    {
     "sec": "money",
@@ -56726,15 +56727,6 @@
     }
    }
   },
-  "0afa73e1844a": {
-   "drop": true
-  },
-  "bfa450ec3fce": {
-   "drop": true
-  },
-  "2edae9b77eba": {
-   "drop": true
-  },
   "cdaa00565f90": {
    "cat": "deals",
    "imp": 4,
@@ -57195,24 +57187,6 @@
     }
    }
   },
-  "000e26c63f5e": {
-   "dup": "05fa46f9120a"
-  },
-  "5bca6071990a": {
-   "drop": true
-  },
-  "04af42b82faf": {
-   "drop": true
-  },
-  "e5591b600f1e": {
-   "drop": true
-  },
-  "268706f47e6f": {
-   "drop": true
-  },
-  "6c72ffaaac0c": {
-   "drop": true
-  },
   "b156e3c56ebe": {
    "cat": "policy",
    "imp": 5,
@@ -57232,9 +57206,6 @@
     }
    }
   },
-  "7f317ad02ae4": {
-   "drop": true
-  },
   "a07a98925997": {
    "cat": "regulatory",
    "imp": 5,
@@ -57250,9 +57221,6 @@
     }
    }
   },
-  "24796d148f0c": {
-   "drop": true
-  },
   "083462227cc1": {
    "cat": "policy",
    "imp": 4,
@@ -57267,9 +57235,6 @@
      "why": "Affects sales of SGLT-2, DPP-4 and GLP-1 drugs in Korea."
     }
    }
-  },
-  "b298de239734": {
-   "drop": true
   },
   "a5006c53b28f": {
    "cat": "regulatory",
@@ -57289,9 +57254,6 @@
      "why": "Amyloid confirmation needed before treatment."
     }
    }
-  },
-  "0a3bf019ad95": {
-   "drop": true
   },
   "0a8ed8a86a69": {
    "cat": "policy",
@@ -57323,24 +57285,6 @@
     }
    }
   },
-  "fed5fc457da8": {
-   "drop": true
-  },
-  "eeb1f3d8a2ee": {
-   "drop": true
-  },
-  "712f9a63456d": {
-   "drop": true
-  },
-  "5ac91507ef60": {
-   "drop": true
-  },
-  "ce8ae29b0794": {
-   "drop": true
-  },
-  "16294080a3f8": {
-   "drop": true
-  },
   "003ebb1bec87": {
    "cat": "regulatory",
    "imp": 5,
@@ -57355,12 +57299,6 @@
      "why": "Chinese in vivo CAR-T gains a US regulatory incentive."
     }
    }
-  },
-  "df9400acc56f": {
-   "drop": true
-  },
-  "54f6b31ab115": {
-   "drop": true
   },
   "ce34257c17a6": {
    "cat": "science",
@@ -57380,9 +57318,6 @@
      "why": "Engineered yeast producing a human protein for food."
     }
    }
-  },
-  "f6f3097e7b90": {
-   "drop": true
   },
   "b61eca097070": {
    "cat": "deals",
@@ -57414,9 +57349,6 @@
     }
    }
   },
-  "74a6948f21c8": {
-   "drop": true
-  },
   "e75f2dbe6512": {
    "cat": "regulatory",
    "imp": 7,
@@ -57431,15 +57363,6 @@
      "why": "Adds a domestic targeted lung cancer option in China."
     }
    }
-  },
-  "a4a0f4c472a9": {
-   "drop": true
-  },
-  "7e2c3e0cf408": {
-   "drop": true
-  },
-  "3921543fdbbd": {
-   "drop": true
   },
   "3b994f9084ad": {
    "cat": "science",
@@ -57486,9 +57409,6 @@
     }
    }
   },
-  "60bf0315c73b": {
-   "drop": true
-  },
   "83fc9d005d3e": {
    "cat": "science",
    "imp": 4,
@@ -57499,12 +57419,6 @@
      "why": "Summarises a growing area of cell biology."
     }
    }
-  },
-  "d69969272e2c": {
-   "drop": true
-  },
-  "4a8050f8e000": {
-   "dup": "69994f2dd503"
   },
   "b7ee7e86737a": {
    "cat": "science",
@@ -57527,12 +57441,6 @@
      "why": "Understanding outbreak emergence."
     }
    }
-  },
-  "a4a916a0411b": {
-   "dup": "a0257efc2287"
-  },
-  "adf381e1dd58": {
-   "dup": "f722aa293875"
   },
   "f4ed2cf81fea": {
    "cat": "science",
@@ -57920,15 +57828,6 @@
   "65be3a9747fd": {
    "drop": true
   },
-  "7a42e0e8eb57": {
-   "drop": true
-  },
-  "7393e09f1217": {
-   "drop": true
-  },
-  "fd8714b5f0b4": {
-   "drop": true
-  },
   "c6fa8ab845ab": {
    "drop": true
   },
@@ -57948,15 +57847,6 @@
    }
   },
   "ef866b81309c": {
-   "drop": true
-  },
-  "341c53c81535": {
-   "drop": true
-  },
-  "216893f3bbcb": {
-   "drop": true
-  },
-  "611dfac943b6": {
    "drop": true
   },
   "519ab0f7dc59": {
@@ -58000,9 +57890,6 @@
     }
    }
   },
-  "8abdb4e80484": {
-   "drop": true
-  },
   "1d233d8504c4": {
    "cat": "science",
    "imp": 3,
@@ -58029,438 +57916,6 @@
     }
    }
   },
-  "14d19b803658": {
-   "drop": true
-  },
-  "e13a8a540909": {
-   "drop": true
-  },
-  "cd10dbf6af32": {
-   "drop": true
-  },
-  "cf1650b2fb4d": {
-   "drop": true
-  },
-  "17131cc896fc": {
-   "dup": "7756841636d0"
-  },
-  "e6d65ef7038a": {
-   "drop": true
-  },
-  "fd3259eaef21": {
-   "drop": true
-  },
-  "0567356a627e": {
-   "drop": true
-  },
-  "349d810cc66c": {
-   "drop": true
-  },
-  "b8d41f3935a6": {
-   "drop": true
-  },
-  "263a3f3caf04": {
-   "drop": true
-  },
-  "caa88a34c27d": {
-   "drop": true
-  },
-  "584e80f41358": {
-   "drop": true
-  },
-  "cae7ca59d03b": {
-   "drop": true
-  },
-  "3c1a6b43aa69": {
-   "drop": true
-  },
-  "b37d2d2245f6": {
-   "drop": true
-  },
-  "22ab03aed36f": {
-   "drop": true
-  },
-  "a27e5156ee1a": {
-   "drop": true
-  },
-  "a08dd5d2a80e": {
-   "drop": true
-  },
-  "a924fe9e0f8c": {
-   "drop": true
-  },
-  "c8ab969738d8": {
-   "drop": true
-  },
-  "420cead2fc4d": {
-   "drop": true
-  },
-  "e7d6f84daf32": {
-   "drop": true
-  },
-  "27b0d355b834": {
-   "drop": true
-  },
-  "59c9de737513": {
-   "drop": true
-  },
-  "86333afd1a3c": {
-   "drop": true
-  },
-  "39895eacf774": {
-   "drop": true
-  },
-  "20172998de7d": {
-   "drop": true
-  },
-  "76a3b97bdac3": {
-   "drop": true
-  },
-  "0e910c2c1d0b": {
-   "drop": true
-  },
-  "71e010a5e261": {
-   "drop": true
-  },
-  "d587ccabbe6d": {
-   "drop": true
-  },
-  "98bf451a258a": {
-   "drop": true
-  },
-  "3b288f543422": {
-   "drop": true
-  },
-  "8195c18b90a1": {
-   "dup": "dabc47483c24"
-  },
-  "552e7828b20a": {
-   "drop": true
-  },
-  "982214c6da23": {
-   "dup": "3800f2feaa0c"
-  },
-  "76dfc5fbf30b": {
-   "drop": true
-  },
-  "73b760311506": {
-   "drop": true
-  },
-  "c6af8ca3ad22": {
-   "drop": true
-  },
-  "e2d78c66793d": {
-   "drop": true
-  },
-  "4f11d23773d7": {
-   "drop": true
-  },
-  "35363ef965ef": {
-   "drop": true
-  },
-  "9ea5cb556fd9": {
-   "drop": true
-  },
-  "4a079b6938e3": {
-   "drop": true
-  },
-  "5fabcaae2d89": {
-   "drop": true
-  },
-  "e002c2983ef3": {
-   "drop": true
-  },
-  "6578c3810be1": {
-   "drop": true
-  },
-  "0e1ef93b64b4": {
-   "drop": true
-  },
-  "3a5742dfe9a3": {
-   "drop": true
-  },
-  "90ae09a68dbe": {
-   "drop": true
-  },
-  "946138a28992": {
-   "drop": true
-  },
-  "1285a5164989": {
-   "drop": true
-  },
-  "915e2663bb52": {
-   "drop": true
-  },
-  "7fb5aff32973": {
-   "drop": true
-  },
-  "56d1cd88a2d1": {
-   "drop": true
-  },
-  "dce8a6b9492d": {
-   "drop": true
-  },
-  "04dda9c04083": {
-   "drop": true
-  },
-  "0413d33da1ef": {
-   "drop": true
-  },
-  "41b5248342af": {
-   "dup": "57d2f91438dc"
-  },
-  "4ed18a6bdfea": {
-   "drop": true
-  },
-  "f570d58cb1de": {
-   "drop": true
-  },
-  "ac6da833a4e5": {
-   "drop": true
-  },
-  "71e1efbcc0bf": {
-   "dup": "e5e7c64ef832"
-  },
-  "f4b6611fd83b": {
-   "drop": true
-  },
-  "2be75991b296": {
-   "drop": true
-  },
-  "e3af34b67e6e": {
-   "drop": true
-  },
-  "375416c59d8c": {
-   "drop": true
-  },
-  "2ba33af6131b": {
-   "drop": true
-  },
-  "6382aa6852be": {
-   "drop": true
-  },
-  "b5e499e97548": {
-   "drop": true
-  },
-  "dcb53ba118a5": {
-   "drop": true
-  },
-  "87833839fcc1": {
-   "drop": true
-  },
-  "71fdd73fcbc8": {
-   "drop": true
-  },
-  "b9541afb6b59": {
-   "drop": true
-  },
-  "b27a58230173": {
-   "dup": "6345e7837460"
-  },
-  "2b3133773e38": {
-   "drop": true
-  },
-  "80c7ad3ec645": {
-   "drop": true
-  },
-  "431c51c15d27": {
-   "drop": true
-  },
-  "60021faad89f": {
-   "drop": true
-  },
-  "f13d8cd07c1c": {
-   "drop": true
-  },
-  "131db5ee384b": {
-   "drop": true
-  },
-  "6552ac47e9cc": {
-   "drop": true
-  },
-  "304cc26a13f1": {
-   "drop": true
-  },
-  "2198b04d56cf": {
-   "drop": true
-  },
-  "eeef745f4b0f": {
-   "drop": true
-  },
-  "ea343bfc1bff": {
-   "drop": true
-  },
-  "b4625efb3c31": {
-   "drop": true
-  },
-  "a1df5c9b93d8": {
-   "drop": true
-  },
-  "380a48255fd4": {
-   "drop": true
-  },
-  "800c1aa04230": {
-   "drop": true
-  },
-  "c0a1b4e1736d": {
-   "drop": true
-  },
-  "30a8ce9344d0": {
-   "drop": true
-  },
-  "91a9c15df310": {
-   "dup": "e52b4079656d"
-  },
-  "d9306308628f": {
-   "drop": true
-  },
-  "cb6efc685aff": {
-   "drop": true
-  },
-  "1a6b495fc2a9": {
-   "dup": "c646b5cbb54e"
-  },
-  "c3e2b3d5055e": {
-   "drop": true
-  },
-  "72156b3bb028": {
-   "drop": true
-  },
-  "70a19297a0b5": {
-   "drop": true
-  },
-  "5df484c06490": {
-   "drop": true
-  },
-  "da78ed7c229a": {
-   "drop": true
-  },
-  "6e2da80a2bed": {
-   "drop": true
-  },
-  "58b191dc7272": {
-   "drop": true
-  },
-  "4fd2cd0b533c": {
-   "drop": true
-  },
-  "0db55665cef2": {
-   "drop": true
-  },
-  "f39cfac56ac9": {
-   "drop": true
-  },
-  "28ada8b8e04e": {
-   "dup": "bb9d8c3e61f5"
-  },
-  "045492eab51b": {
-   "drop": true
-  },
-  "d5ab7484d046": {
-   "dup": "2026-12-20-congress-health-extenders-package"
-  },
-  "7e097de1922b": {
-   "dup": "dd0bd2599b06"
-  },
-  "a5b1cc1a54f3": {
-   "drop": true
-  },
-  "1a485c7564cc": {
-   "drop": true
-  },
-  "9a2dd950b995": {
-   "drop": true
-  },
-  "9d9435fa6529": {
-   "drop": true
-  },
-  "66b71619d495": {
-   "drop": true
-  },
-  "6afea6f1091c": {
-   "drop": true
-  },
-  "acc97f7317bc": {
-   "drop": true
-  },
-  "2d6a9fa50183": {
-   "drop": true
-  },
-  "9dfb26ebbc25": {
-   "drop": true
-  },
-  "cb4bd0276086": {
-   "drop": true
-  },
-  "76cf2f6f6595": {
-   "drop": true
-  },
-  "3a2613bc298c": {
-   "drop": true
-  },
-  "006a12d1fc0d": {
-   "drop": true
-  },
-  "0d9e5bd0517d": {
-   "drop": true
-  },
-  "ef47e2a4a402": {
-   "drop": true
-  },
-  "cc8350fb4253": {
-   "drop": true
-  },
-  "15638ff160c1": {
-   "dup": "95bae9459939"
-  },
-  "e3f20cbc400e": {
-   "drop": true
-  },
-  "4f961a56bf01": {
-   "drop": true
-  },
-  "28653401cf3e": {
-   "drop": true
-  },
-  "05d3e682381f": {
-   "dup": "4459653a2b78"
-  },
-  "09da6a5a21a1": {
-   "drop": true
-  },
-  "e2f9a6dea81c": {
-   "dup": "dd0bd2599b06"
-  },
-  "b5ef0bcc8367": {
-   "dup": "782d5b29197f"
-  },
-  "f9d82aa86ef2": {
-   "drop": true
-  },
-  "d18e892612c2": {
-   "drop": true
-  },
-  "600a253dd3d1": {
-   "drop": true
-  },
-  "aa474e50147e": {
-   "dup": "0640ece86b84"
-  },
-  "0656f125b3a3": {
-   "dup": "c1191ec72fd0"
-  },
-  "54c8ad24594d": {
-   "drop": true
-  },
-  "a9d551013412": {
-   "drop": true
-  },
-  "4ffa1e0c1ceb": {
-   "drop": true
-  },
-  "63abaca10e32": {
-   "dup": "2026-12-20-congress-health-extenders-package"
-  },
   "304131ebfedc": {
    "drop": true
   },
@@ -58483,6 +57938,76 @@
     "ai": {
      "score": 4,
      "why": "Machine-learning screening used to pick enzyme homologs."
+    }
+   }
+  },
+  "9c2231233d7f": {
+   "drop": true
+  },
+  "206c95ba5327": {
+   "drop": true
+  },
+  "57edf38cd6c4": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A revised preprint tests two platelet-derived products, extracellular vesicles and heat-treated platelet lysate, against mitochondrial damage caused by the toxin rotenone in a cell model of Parkinson's disease. The authors report that both reduced oxidative stress and protected neuronal cells. Early lab work only. Not yet peer-reviewed.",
+   "rel": {
+    "pharma": {
+     "score": 3,
+     "why": "Early cell-model evidence for platelet-derived biomaterials as neuroprotective candidates in Parkinson's."
+    }
+   }
+  },
+  "84f23b415b7a": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Researchers describe a controlled gradient chamber that lets them watch filamentous fungi grow towards nutrients (chemotropism) and dissect the physiology behind it. Fungal nutrient-seeking underpins both crop infections and how moulds colonise substrates. Not yet peer-reviewed.",
+   "rel": {
+    "tools": {
+     "score": 4,
+     "why": "A new lab chamber for measuring fungal chemotropism under controlled nutrient gradients."
+    },
+    "agrifood": {
+     "score": 3,
+     "why": "Basic biology of how fungi, including plant pathogens, find nutrients."
+    }
+   }
+  },
+  "ed0dbf4c8eb1": {
+   "cat": "science",
+   "imp": 6,
+   "summary": "Imperial College London's Crisanti lab reports the first Cas12a-based homing gene drive in the African malaria mosquito Anopheles gambiae, targeting the female-specific exon of the doublesex gene to suppress populations. The drive showed super-Mendelian inheritance that depended on temperature, with no significant loss of egg production, larval output or hatching in carrier females. A second nuclease beside Cas9 could help counter target-site resistance and widen the targets available for gene drives. Not yet peer-reviewed.",
+   "rel": {
+    "synbio": {
+     "score": 7,
+     "why": "Adds Cas12a to the gene-drive toolkit, the first such homing suppression drive in a malaria vector."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Gene drives are one of the main new tools proposed for malaria control in Africa."
+    },
+    "biosecurity": {
+     "score": 4,
+     "why": "Gene drives that spread through wild populations raise governance and release-oversight questions."
+    }
+   }
+  },
+  "b7abedaf97cd": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "KAIST and Tomocube researchers combine label-free holotomography with AI nuclear segmentation to track the summed nuclear volume of living colorectal cancer organoids over time and build dose-response curves. With doxorubicin, the nuclear-volume IC50 fell about threefold between days 2 and 3, and some organoids kept growing in size while their nuclear volume dropped, so size-based assays can misjudge drug sensitivity. Not yet peer-reviewed.",
+   "rel": {
+    "tools": {
+     "score": 6,
+     "why": "A label-free imaging method for repeated drug-response measurements in intact organoids."
+    },
+    "ai": {
+     "score": 4,
+     "why": "Uses AI-based 3D nuclear segmentation to quantify response."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Could refine organoid-based drug sensitivity testing in oncology."
     }
    }
   }
@@ -61348,6 +60873,35 @@
     "synbio": {
      "score": 4,
      "why": "Strain-engineering startups such as Enduro Genetics and Fermeate feature among those to watch."
+    }
+   }
+  },
+  {
+   "id": "2026-12-24-us-farm-bill-biotech-office",
+   "title": "US Farm Bill 2026: What It Means for the Future Food Industry",
+   "url": "https://www.greenqueen.com.hk/us-farm-bill-2026-future-food-waste-climate-resilience-national-security-act/",
+   "source": "Green Queen",
+   "kind": "news",
+   "published": "2026-12-24T08:00:00Z",
+   "cat": "policy",
+   "imp": 6,
+   "summary": "The US Farm, Food and National Security Act of 2026, a five-year farm bill of about $1.4 trillion over a decade, passed the House 376-43 and the Senate 88-9, and was signed into law on 23 December. Green Queen notes it creates a USDA Office of Biotechnology Policy to coordinate rules, labelling, commercialisation and trade for biotechnology, biomanufacturing and synthetic biology ($1 million a year, 2027-2031), plus research hubs including one on animal and plant biotech and a $50 million-a-year climate-resilience centre. It does not mention cultivated meat or gene editing directly.",
+   "rel": {
+    "agrifood": {
+     "score": 7,
+     "why": "The main US agriculture law through 2031, with new USDA biotech research hubs."
+    },
+    "synbio": {
+     "score": 5,
+     "why": "Creates a USDA office coordinating synthetic-biology and biomanufacturing policy and regulation."
+    },
+    "industrial": {
+     "score": 4,
+     "why": "Biomanufacturing policy gets a dedicated coordinating office at USDA."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Adds conflict-of-interest rules to US dietary guidelines."
     }
    }
   }
