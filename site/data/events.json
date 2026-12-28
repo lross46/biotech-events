@@ -1,76 +1,7 @@
 {
- "updated": "2026-12-21T05:46:48Z",
+ "updated": "2026-12-28T05:47:56Z",
  "horizon": "Events from now to about 18 months ahead",
  "events": [
-  {
-   "id": "esmo-2026",
-   "name": "ESMO Congress 2026",
-   "start": "2026-10-23",
-   "end": "2026-10-27",
-   "type": "conference",
-   "format": "hybrid",
-   "region": "europe",
-   "city": "Madrid",
-   "country": "Spain",
-   "organiser": "European Society for Medical Oncology",
-   "url": "https://www.esmo.org/meeting-calendar/esmo-congress-2026",
-   "free": null,
-   "summary": "Europe's largest oncology congress, where major cancer trial results, new therapies and treatment guidelines are presented to clinicians, researchers and industry.",
-   "rel": {
-    "pharma": {
-     "score": 9,
-     "why": "Late-breaking oncology trial data that moves drug valuations and pipelines."
-    },
-    "healthcare": {
-     "score": 8,
-     "why": "Sets clinical practice for cancer care across Europe."
-    },
-    "diagnostics": {
-     "score": 6,
-     "why": "Biomarker and companion-diagnostic studies feature heavily."
-    },
-    "investment": {
-     "score": 5,
-     "why": "Analysts and investors track readouts closely."
-    },
-    "ai": {
-     "score": 3,
-     "why": "Growing sessions on AI in oncology imaging and pathology."
-    }
-   },
-   "added": "2026-10-25",
-   "checked": "2026-10-25"
-  },
-  {
-   "id": "labroots-micro-id-2026",
-   "name": "Unlock New Insights in Microbiology and Infectious Disease Research",
-   "start": "2026-10-26",
-   "end": "2026-10-26",
-   "type": "webinar",
-   "format": "online",
-   "region": "global",
-   "organiser": "Labroots",
-   "url": "https://www.labroots.com/virtual-event/unlock-insights-microbiology-infectious-disease-research",
-   "free": null,
-   "summary": "Online event on new tools and findings in microbiology and infectious disease research.",
-   "rel": {
-    "biosecurity": {
-     "score": 5,
-     "why": "Infectious disease research methods relevant to pathogen surveillance and preparedness."
-    },
-    "diagnostics": {
-     "score": 5,
-     "why": "Covers lab methods used to detect and characterise microbes."
-    },
-    "healthcare": {
-     "score": 4,
-     "why": "Infectious disease research with clinical relevance."
-    }
-   },
-   "added": "2026-10-25",
-   "checked": "2026-10-25",
-   "time": "10:00 PT"
-  },
   {
    "id": "aiddd-boston-2026",
    "name": "AI Drug Discovery & Development Summit 2026",
@@ -102,52 +33,6 @@
    "keywords": [
     "AIDDD",
     "machine learning"
-   ],
-   "added": "2026-10-26",
-   "checked": "2026-10-26"
-  },
-  {
-   "id": "labroots-crispr-2026",
-   "name": "CRISPR Virtual Event Series 2026",
-   "start": "2026-10-28",
-   "end": "2026-10-28",
-   "time": "05:30 PDT",
-   "type": "webinar",
-   "format": "online",
-   "region": "global",
-   "organiser": "Labroots",
-   "url": "https://www.labroots.com/virtual-event/crispr-virtual-event-series-2026",
-   "free": true,
-   "summary": "Free one-day online conference on CRISPR gene editing in medicine, diagnostics and agriculture, including ethics, regulation and IP.",
-   "rel": {
-    "pharma": {
-     "score": 6,
-     "why": "Talks on CRISPR gene therapies and CAR-T engineering."
-    },
-    "diagnostics": {
-     "score": 6,
-     "why": "Dedicated sessions on CRISPR-based rapid and field-deployable tests."
-    },
-    "agrifood": {
-     "score": 4,
-     "why": "Covers CRISPR crop improvement."
-    },
-    "biosecurity": {
-     "score": 3,
-     "why": "Discusses regulation and risks of human gene editing."
-    },
-    "cellgene": {
-     "score": 6,
-     "why": "Gene-editing therapeutics are a major topic."
-    },
-    "tools": {
-     "score": 6,
-     "why": "CRISPR screening and editing tools."
-    }
-   },
-   "keywords": [
-    "gene editing",
-    "Cas9"
    ],
    "added": "2026-10-26",
    "checked": "2026-10-26"
@@ -1717,7 +1602,7 @@
     "bioeconomy"
    ],
    "added": "2026-11-06",
-   "checked": "2026-11-06"
+   "checked": "2026-12-28"
   },
   {
    "id": "idex-2027",
@@ -1748,7 +1633,7 @@
     "International Defence Exhibition"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "id": "keystone-genome-engineering-2027",
@@ -1781,7 +1666,7 @@
     "gene editing"
    ],
    "added": "2026-11-09",
-   "checked": "2026-11-09"
+   "checked": "2026-12-28"
   },
   {
    "id": "keystone-nucleic-acid-delivery-2027",
@@ -1814,7 +1699,7 @@
     "delivery"
    ],
    "added": "2026-11-09",
-   "checked": "2026-11-09"
+   "checked": "2026-12-28"
   },
   {
    "id": "whx-dubai-2027",
@@ -1853,7 +1738,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25",
+   "checked": "2026-12-28",
    "keywords": [
     "Arab Health"
    ]
@@ -1891,7 +1776,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25",
+   "checked": "2026-12-28",
    "keywords": [
     "Medlab"
    ]
@@ -1925,7 +1810,7 @@
     }
    },
    "added": "2026-11-06",
-   "checked": "2026-11-06"
+   "checked": "2026-12-28"
   },
   {
    "id": "festival-of-genomics-london-2027",
@@ -1968,7 +1853,7 @@
     "multi-omics"
    ],
    "added": "2026-11-02",
-   "checked": "2026-11-02"
+   "checked": "2026-12-28"
   },
   {
    "id": "fst-precision-fermentation-2027",
@@ -2007,7 +1892,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25"
+   "checked": "2026-12-28"
   },
   {
    "free": false,
@@ -2051,7 +1936,7 @@
     "genomics"
    ],
    "added": "2026-11-23",
-   "checked": "2026-11-23"
+   "checked": "2026-12-28"
   },
   {
    "id": "slas-2027",
@@ -2090,7 +1975,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25"
+   "checked": "2026-12-28"
   },
   {
    "id": "labroots-ai-2027",
@@ -2259,7 +2144,7 @@
     "medical device manufacturing"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "free": null,
@@ -2912,7 +2797,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25",
+   "checked": "2026-12-28",
    "keywords": [
     "CBRN",
     "biodefense",
@@ -3119,7 +3004,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "id": "advanced-therapies-uk-2027",
@@ -3158,7 +3043,7 @@
     "ATMP"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "free": null,
@@ -3274,7 +3159,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25"
+   "checked": "2026-12-28"
   },
   {
    "id": "world-biosecurity-usa-2027",
@@ -3309,7 +3194,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25",
+   "checked": "2026-12-28",
    "keywords": [
     "biodefense",
     "biodefence",
@@ -3388,7 +3273,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25"
+   "checked": "2026-12-28"
   },
   {
    "free": null,
@@ -3426,7 +3311,7 @@
    "id": "bpi-us-west-2027",
    "name": "BioProcess International US West 2027",
    "start": "2027-03-16",
-   "end": "2027-03-17",
+   "end": "2027-03-18",
    "type": "conference",
    "format": "inperson",
    "region": "namerica",
@@ -3451,7 +3336,7 @@
     "CMC"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "free": null,
@@ -3552,7 +3437,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25",
+   "checked": "2026-12-28",
    "keywords": [
     "CBRN",
     "homeland security"
@@ -4073,7 +3958,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25",
+   "checked": "2026-12-28",
    "time": "05:30 PDT"
   },
   {
@@ -4109,7 +3994,7 @@
     "Indonesia"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "id": "aacr-2027",
@@ -4148,7 +4033,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25"
+   "checked": "2026-12-28"
   },
   {
    "id": "bio-europe-spring-2027",
@@ -4183,7 +4068,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-26",
+   "checked": "2026-12-28",
    "keywords": [
     "partnering",
     "licensing"
@@ -4398,7 +4283,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25",
+   "checked": "2026-12-28",
    "keywords": [
     "ECCMID",
     "AMR",
@@ -4572,7 +4457,7 @@
     "biosimilars"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "id": "interphex-2027",
@@ -4602,7 +4487,7 @@
     "pharma manufacturing"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "id": "drug-discovery-chemistry-2027",
@@ -4637,7 +4522,7 @@
     "protein degraders"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "free": false,
@@ -4749,7 +4634,7 @@
     "CDMO"
    ],
    "added": "2026-11-06",
-   "checked": "2026-11-06"
+   "checked": "2026-12-28"
   },
   {
    "free": null,
@@ -4933,7 +4818,7 @@
     "SBD"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "free": false,
@@ -5004,7 +4889,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-26",
+   "checked": "2026-12-28",
    "keywords": [
     "BPI",
     "CMC"
@@ -5077,7 +4962,7 @@
     "Korea biotech"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "id": "labroots-io-2027",
@@ -5195,7 +5080,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25",
+   "checked": "2026-12-28",
    "keywords": [
     "synthetic biology",
     "synbio"
@@ -5372,7 +5257,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25",
+   "checked": "2026-12-28",
    "keywords": [
     "BioEquity"
    ]
@@ -5418,7 +5303,7 @@
     "antibodies"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "free": null,
@@ -5638,7 +5523,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25"
+   "checked": "2026-12-28"
   },
   {
    "id": "hospitalar-2027",
@@ -5672,7 +5557,7 @@
     "Brazil healthcare"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "free": null,
@@ -5871,7 +5756,7 @@
     "World Health Expo"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "id": "devicetalks-boston-2027",
@@ -5902,7 +5787,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25"
+   "checked": "2026-12-28"
   },
   {
    "id": "asco-2027",
@@ -6042,7 +5927,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25",
+   "checked": "2026-12-28",
    "keywords": [
     "BIO convention"
    ]
@@ -6146,7 +6031,7 @@
     "Brazil pharma"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "free": null,
@@ -6439,7 +6324,7 @@
     "CDMO"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "id": "isscr-2027",
@@ -6483,7 +6368,7 @@
     "regenerative medicine"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "id": "cphi-china-2027",
@@ -6518,7 +6403,7 @@
     "API"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "id": "nvgct-2027",
@@ -6584,7 +6469,7 @@
     "World Health Expo"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "id": "ada-2027",
@@ -6736,7 +6621,7 @@
     "AMR"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "free": null,
@@ -6837,7 +6722,7 @@
     "clinical trials"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "free": null,
@@ -6901,7 +6786,7 @@
     "biologicals"
    ],
    "added": "2026-11-09",
-   "checked": "2026-11-09"
+   "checked": "2026-12-28"
   },
   {
    "free": null,
@@ -7044,7 +6929,7 @@
     "World Health Expo"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "id": "adlm-2027",
@@ -7079,7 +6964,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25",
+   "checked": "2026-12-28",
    "keywords": [
     "AACC"
    ]
@@ -7120,7 +7005,7 @@
     "Taiwan biotech"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "id": "ausbiotech-2027",
@@ -7158,7 +7043,7 @@
     "Australia biotech"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "free": false,
@@ -7235,7 +7120,7 @@
     "Brazil"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "id": "labroots-microbiology-2027",
@@ -7296,7 +7181,7 @@
     "partnering"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "id": "bpi-apac-2027",
@@ -7327,7 +7212,7 @@
     "CMC"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "id": "dsei-2027",
@@ -7358,7 +7243,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25",
+   "checked": "2026-12-28",
    "keywords": [
     "CBRN"
    ]
@@ -7536,7 +7421,7 @@
     "World Health Expo"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "free": null,
@@ -7763,7 +7648,7 @@
     "World Agri-Tech"
    ],
    "added": "2026-11-09",
-   "checked": "2026-11-09"
+   "checked": "2026-12-28"
   },
   {
    "free": false,
@@ -7829,7 +7714,7 @@
     "alternative proteins"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "id": "analitica-latam-2027",
@@ -7964,7 +7849,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25",
+   "checked": "2026-12-28",
    "keywords": [
     "AdvaMed"
    ]
@@ -8042,7 +7927,7 @@
     "World Health Expo"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "free": null,
@@ -8263,7 +8148,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25"
+   "checked": "2026-12-28"
   },
   {
    "id": "hlth-2027",
@@ -8302,7 +8187,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25"
+   "checked": "2026-12-28"
   },
   {
    "free": false,
@@ -8458,7 +8343,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25",
+   "checked": "2026-12-28",
    "keywords": [
     "biodefence",
     "CBRN"
@@ -8501,7 +8386,7 @@
     "WVC"
    ],
    "added": "2026-10-26",
-   "checked": "2026-10-26"
+   "checked": "2026-12-28"
   },
   {
    "id": "ashg-2027",
@@ -8703,7 +8588,7 @@
     }
    },
    "added": "2026-10-25",
-   "checked": "2026-10-25",
+   "checked": "2026-12-28",
    "keywords": [
     "CPhI",
     "CDMO"
@@ -9564,7 +9449,7 @@
     "packaging"
    ],
    "added": "2026-11-30",
-   "checked": "2026-11-30"
+   "checked": "2026-12-28"
   },
   {
    "id": "cphi-americas-2027",
@@ -9594,7 +9479,7 @@
     "CPHI Americas"
    ],
    "added": "2026-11-30",
-   "checked": "2026-11-30"
+   "checked": "2026-12-28"
   },
   {
    "id": "cphi-korea-2027",
@@ -9624,7 +9509,7 @@
     "CPHI Korea"
    ],
    "added": "2026-11-30",
-   "checked": "2026-11-30"
+   "checked": "2026-12-28"
   },
   {
    "id": "cphi-sea-2027",
@@ -9654,7 +9539,7 @@
     "CPHI SEA"
    ],
    "added": "2026-11-30",
-   "checked": "2026-11-30"
+   "checked": "2026-12-28"
   },
   {
    "id": "iscb-uk-2027",
@@ -10070,7 +9955,7 @@
     "CPHI Spain"
    ],
    "added": "2026-11-30",
-   "checked": "2026-11-30"
+   "checked": "2026-12-28"
   },
   {
    "id": "pharmapack-asia-2027",
@@ -10100,7 +9985,7 @@
     "Pharmapack"
    ],
    "added": "2026-11-30",
-   "checked": "2026-11-30"
+   "checked": "2026-12-28"
   },
   {
    "id": "chemspec-europe-2027",
@@ -10746,7 +10631,7 @@
     "health innovation"
    ],
    "added": "2026-12-07",
-   "checked": "2026-12-07"
+   "checked": "2026-12-28"
   },
   {
    "id": "gas-fermentation-2027",
@@ -12370,6 +12255,370 @@
    ],
    "added": "2026-12-21",
    "checked": "2026-12-21"
+  },
+  {
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "id": "biochina-2027",
+   "name": "BIOCHINA 2027 (EBC)",
+   "start": "2027-03-10",
+   "end": "2027-03-12",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "apac",
+   "city": "Suzhou",
+   "country": "China",
+   "organiser": "Shanghai Enmore Medical Technology (NextMore Bio)",
+   "url": "https://www.biocn.cn/en/en.html",
+   "free": null,
+   "summary": "China's largest biotech exhibition and partnering event at Suzhou International Expo Center, with 400+ exhibitors, 250+ forums and thousands of one-to-one partnering meetings. Draws biopharma companies, suppliers, investors and licensing teams from 40+ countries.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "China-origin assets now make up a large share of big licensing deals, and partnering here targets them."
+    },
+    "bioprocessing": {
+     "score": 7,
+     "why": "Large supplier hall for reagents, consumables and pharma manufacturing equipment."
+    },
+    "investment": {
+     "score": 6,
+     "why": "Partnering programme and investor forums on cross-border deals."
+    },
+    "tools": {
+     "score": 6,
+     "why": "Lab instruments, reagents and consumables exhibitors."
+    },
+    "cellgene": {
+     "score": 4,
+     "why": "Some forums on cell and gene therapy development in China."
+    }
+   },
+   "keywords": [
+    "BIO CHINA",
+    "EBC",
+    "China biotech",
+    "Suzhou",
+    "licensing"
+   ]
+  },
+  {
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "id": "cphi-middle-east-2027",
+   "name": "CPHI Middle East 2027",
+   "start": "2027-04-26",
+   "end": "2027-04-28",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "mena",
+   "city": "Riyadh",
+   "country": "Saudi Arabia",
+   "organiser": "Informa Markets / Tahaluf",
+   "url": "https://www.cphi.com/middle-east/",
+   "free": null,
+   "summary": "Pharmaceutical ingredients, manufacturing and supply-chain trade show at Riyadh Exhibition and Convention Centre (Malham), aimed at the Gulf's push to localise drug production.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "APIs, excipients, finished dose and pharma supply chain for Gulf markets."
+    },
+    "bioprocessing": {
+     "score": 5,
+     "why": "CDMOs and manufacturing equipment as Saudi Arabia builds local capacity."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Ministry-backed localisation of medicines supply."
+    }
+   },
+   "keywords": [
+    "CPhI",
+    "Saudi Arabia",
+    "Riyadh",
+    "API",
+    "localisation"
+   ]
+  },
+  {
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "id": "cphi-shenzhen-2027",
+   "name": "CPHI & PMEC Shenzhen 2027",
+   "start": "2027-09-08",
+   "end": "2027-09-10",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "apac",
+   "city": "Shenzhen",
+   "country": "China",
+   "organiser": "Informa Markets",
+   "url": "https://www.cphi.com/china-shenzhen/",
+   "free": null,
+   "summary": "South China edition of CPHI at Shenzhen Convention & Exhibition Center, covering pharmaceutical ingredients, machinery and packaging.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Pharma ingredients and supply chain in southern China."
+    },
+    "bioprocessing": {
+     "score": 5,
+     "why": "Pharma machinery and manufacturing exhibitors (PMEC)."
+    }
+   },
+   "keywords": [
+    "CPhI",
+    "PMEC",
+    "China",
+    "API"
+   ]
+  },
+  {
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "id": "biojapan-2027",
+   "name": "BioJapan 2027",
+   "start": "2027-10-13",
+   "end": "2027-10-15",
+   "type": "partnering",
+   "format": "inperson",
+   "region": "apac",
+   "city": "Yokohama",
+   "country": "Japan",
+   "organiser": "JTB Communication Design",
+   "url": "https://jcd-expo.jp/en/",
+   "free": null,
+   "summary": "Asia's largest biotech partnering event and exhibition at PACIFICO Yokohama, co-located with regenerative medicine and healthcare venture shows. Attended by Japanese pharma, biotechs, academia and international business development teams.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Main venue for licensing deals with Japanese pharma."
+    },
+    "investment": {
+     "score": 7,
+     "why": "Large one-to-one partnering system and venture pitches."
+    },
+    "cellgene": {
+     "score": 6,
+     "why": "Co-located regenerative medicine show."
+    },
+    "tools": {
+     "score": 4,
+     "why": "Research tools and CRO exhibitors."
+    },
+    "agrifood": {
+     "score": 3,
+     "why": "Some food and agri biotech exhibitors."
+    }
+   },
+   "keywords": [
+    "BioJapan",
+    "Yokohama",
+    "partnering",
+    "regenerative medicine"
+   ]
+  },
+  {
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "id": "pmwc-yale-2027",
+   "name": "PMWC 2027 Yale (Precision Medicine World Conference, East Coast)",
+   "start": "2027-06-24",
+   "end": "2027-06-25",
+   "type": "conference",
+   "format": "inperson",
+   "region": "namerica",
+   "city": "New Haven",
+   "country": "USA",
+   "organiser": "PMWC (with Yale)",
+   "url": "https://pmwcintl.com/",
+   "free": false,
+   "summary": "East Coast edition of the Precision Medicine World Conference, held with Yale. Clinicians, diagnostics and pharma leaders discuss genomics, AI and the clinical use of precision medicine.",
+   "rel": {
+    "diagnostics": {
+     "score": 7,
+     "why": "Genomic and molecular diagnostics in clinical practice."
+    },
+    "healthcare": {
+     "score": 7,
+     "why": "Implementation of precision medicine in health systems."
+    },
+    "ai": {
+     "score": 6,
+     "why": "AI in diagnosis and drug development sessions."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Biomarker-led drug development."
+    }
+   },
+   "keywords": [
+    "precision medicine",
+    "PMWC",
+    "Yale",
+    "genomics"
+   ]
+  },
+  {
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "id": "synbyss-2028",
+   "name": "3rd International SynBYSS Conference 2028",
+   "start": "2028-05-29",
+   "end": "2028-06-01",
+   "type": "conference",
+   "format": "inperson",
+   "region": "apac",
+   "city": "Kobe",
+   "country": "Japan",
+   "organiser": "SynBYSS (J. Craig Venter Institute and partners)",
+   "url": "https://www.jcvi.org/synbyss",
+   "free": null,
+   "summary": "International synthetic biology conference focused on developing early-career researchers, held at Kobe University Convention Hall.",
+   "rel": {
+    "synbio": {
+     "score": 9,
+     "why": "Synthetic biology research and the next generation of synbio scientists."
+    },
+    "industrial": {
+     "score": 4,
+     "why": "Engineered organisms for biomanufacturing applications."
+    },
+    "tools": {
+     "score": 3,
+     "why": "DNA design and engineering methods."
+    }
+   },
+   "keywords": [
+    "synthetic biology",
+    "SynBYSS",
+    "early career",
+    "Kobe"
+   ]
+  },
+  {
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "id": "apac-agrifood-innovation-2027",
+   "name": "Asia-Pacific Agri-Food Innovation Summit 2027",
+   "start": "2027-11-16",
+   "end": "2027-11-18",
+   "type": "conference",
+   "format": "inperson",
+   "region": "apac",
+   "city": "Singapore",
+   "country": "Singapore",
+   "organiser": "Rethink Events",
+   "url": "https://agrifoodinnovation.com/",
+   "free": false,
+   "summary": "Agri-food innovation and investment summit at Marina Bay Sands during Singapore International Agri-Food Week. Brings together food companies, agtech and alternative-protein startups, investors and regulators from across Asia.",
+   "rel": {
+    "agrifood": {
+     "score": 9,
+     "why": "Core focus: agtech, food innovation and food security in Asia-Pacific."
+    },
+    "fermentation": {
+     "score": 6,
+     "why": "Precision fermentation and alternative protein sessions."
+    },
+    "investment": {
+     "score": 6,
+     "why": "Investor-heavy audience for agri-food startups."
+    },
+    "synbio": {
+     "score": 3,
+     "why": "Some engineered-ingredient startups."
+    }
+   },
+   "keywords": [
+    "agtech",
+    "alternative protein",
+    "food tech",
+    "Singapore Agri-Food Week"
+   ]
+  },
+  {
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "id": "whx-dubai-2028",
+   "name": "World Health Expo (WHX) Dubai 2028",
+   "start": "2028-03-20",
+   "end": "2028-03-23",
+   "type": "tradeshow",
+   "format": "inperson",
+   "region": "mena",
+   "city": "Dubai",
+   "country": "UAE",
+   "organiser": "Informa Markets",
+   "url": "https://www.worldhealthexpo.com/events/healthcare/dubai",
+   "free": null,
+   "summary": "Formerly Arab Health: one of the largest healthcare trade shows, covering medical devices, hospital equipment, laboratory medicine and digital health. The 2028 edition moves to March.",
+   "rel": {
+    "meddevices": {
+     "score": 9,
+     "why": "Huge medical device exhibition and gateway to Gulf markets."
+    },
+    "healthcare": {
+     "score": 8,
+     "why": "Hospital groups and health ministries attend."
+    },
+    "diagnostics": {
+     "score": 5,
+     "why": "Laboratory medicine now runs as a zone within WHX."
+    },
+    "ai": {
+     "score": 4,
+     "why": "Digital health and AI zones."
+    },
+    "investment": {
+     "score": 3,
+     "why": "Healthcare investment forums."
+    }
+   },
+   "keywords": [
+    "Arab Health",
+    "Medlab"
+   ]
+  },
+  {
+   "added": "2026-12-28",
+   "checked": "2026-12-28",
+   "id": "biolatam-digital-2027",
+   "name": "BioLatam Digital 2027",
+   "start": "2027-04-19",
+   "end": "2027-04-23",
+   "type": "partnering",
+   "format": "online",
+   "region": "latam",
+   "organiser": "AseBio with Latin American biotech associations",
+   "url": "https://www.b2match.com/e/biolatam-2027",
+   "free": null,
+   "summary": "Online partnering week of one-to-one meetings between biotech companies, investors and research groups in Latin America, Spain and Portugal.",
+   "rel": {
+    "investment": {
+     "score": 6,
+     "why": "Business and investor meetings for Ibero-American biotechs."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "Health biotech is the largest group of participants."
+    },
+    "agrifood": {
+     "score": 4,
+     "why": "Agri-food biotech companies from Latin America."
+    },
+    "industrial": {
+     "score": 3,
+     "why": "Some industrial biotech participants."
+    }
+   },
+   "keywords": [
+    "BioLatam",
+    "AseBio",
+    "Latin America",
+    "Ibero-America",
+    "partnering"
+   ]
   }
  ]
 }

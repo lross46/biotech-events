@@ -1,64 +1,10 @@
 {
  "about": "Working file for the weekly event update (see UPDATING.md). Not shown in the app.",
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "lastGapCheck": "2026-12-14",
  "lastOrganiserCheck": "2026-11-30",
- "leads": [
-  {
-   "name": "BIOCHINA 2027",
-   "dates": "10-12 March 2027",
-   "city": "Suzhou",
-   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34257",
-   "source": "Korea Biomedical Review",
-   "added": "2026-12-21"
-  },
-  {
-   "name": "Bio-Expo Live: Bioprocess Quality, Data & Analytical Solutions (virtual)",
-   "dates": null,
-   "city": null,
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSnI2TEtoeGxEYnQyRFJJNkFRYzhZTGx5amUxd3pjN3dVT2lVWXNjVFBZdVBaYUFMWkl1eXFwc0pvTnZJWVJ5UEhOb0ZXYTRaZ1I4d19IWHl2N2NSZ2RhWUliLXZYcmxVZERDWnFqS045RjJKd2cteWpzWmZ6OERYVVI3ZG9nZ1NBQ3JwTHVMNW5RNy12ZW9KSGpyMkpjZw?oc=5",
-   "source": "Bioprocess Online via Fierce Biotech",
-   "added": "2026-12-26"
-  }
- ],
- "candidates": [
-  {
-   "name": "Pomegranate Compound Improves Heart Function by up to 80%",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "url": "https://www.labroots.com/trending/nocat/31575/pomegranate-compound-improves-heart-function-80",
-   "city": "",
-   "country": "",
-   "online": false,
-   "guessed": true,
-   "source": "Labroots virtual events",
-   "seen": "2026-12-27"
-  },
-  {
-   "name": "FDA Approves Ekitna Combination for Rare GI Cancer",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "url": "https://www.labroots.com/trending/nocat/31584/fda-approves-ekitna-combination-rare-gi-cancer",
-   "city": "",
-   "country": "",
-   "online": false,
-   "guessed": true,
-   "source": "Labroots virtual events",
-   "seen": "2026-12-27"
-  },
-  {
-   "name": "Vitamin D May Reduce Cancer Deaths in Deficient People",
-   "start": "2026-12-27",
-   "end": "2026-12-27",
-   "url": "https://www.labroots.com/trending/nocat/31593/vitamin-reduce-cancer-deaths-deficient-people",
-   "city": "",
-   "country": "",
-   "online": false,
-   "guessed": true,
-   "source": "Labroots virtual events",
-   "seen": "2026-12-27"
-  }
- ],
+ "leads": [],
+ "candidates": [],
  "dismissed": [
   {
    "name": "Novel Mechanism of Wound Healing Helps Tumors Evade Immunity",
@@ -295,6 +241,18 @@
   {
    "name": "Comic Con London",
    "reason": "not biotech"
+  },
+  {
+   "name": "Pomegranate Compound Improves Heart Function by up to 80%",
+   "reason": "not an event (Labroots news article picked up by the scan)"
+  },
+  {
+   "name": "FDA Approves Ekitna Combination for Rare GI Cancer",
+   "reason": "not an event (Labroots news article picked up by the scan)"
+  },
+  {
+   "name": "Vitamin D May Reduce Cancer Deaths in Deficient People",
+   "reason": "not an event (Labroots news article picked up by the scan)"
   }
  ],
  "organisers": [
@@ -1050,7 +1008,8 @@
    "lastStart": "2027-04-09",
    "lastId": "escmid-global-2027",
    "url": "https://www.escmid.org/congress-events/escmid-global/",
-   "nextKnown": false
+   "nextKnown": false,
+   "note": "2028 edition listed for 31 Mar-4 Apr 2028, city not yet announced (2026-12-28)."
   },
   {
    "series": "ESMO Congress",
@@ -1423,11 +1382,12 @@
   },
   {
    "series": "World Health Expo (WHX) Dubai",
-   "lastYear": 2027,
-   "lastStart": "2027-01-25",
-   "lastId": "whx-dubai-2027",
+   "lastYear": 2028,
+   "lastStart": "2028-03-20",
+   "lastId": "whx-dubai-2028",
    "url": "https://www.worldhealthexpo.com/events/healthcare/dubai",
-   "nextKnown": false
+   "nextKnown": false,
+   "note": "Later Dubai editions: 12-15 Mar 2029, 11-14 Mar 2030."
   },
   {
    "series": "World Vaccine Congress Europe",
@@ -2273,10 +2233,10 @@
   },
   {
    "series": "BioJapan",
-   "lastYear": 2026,
-   "lastStart": "2026-10-07",
-   "lastId": null,
-   "url": "https://www.jetro.go.jp/en/database/j-messe/tradefair/detail/158622",
+   "lastYear": 2027,
+   "lastStart": "2027-10-13",
+   "lastId": "biojapan-2027",
+   "url": "https://jcd-expo.jp/en/",
    "nextKnown": false
   },
   {
@@ -3158,6 +3118,71 @@
    "lastStart": "2027-09-15",
    "lastId": "livestock-health-live-2027",
    "url": "https://www.terrapinn.com/exhibition/livestock-health-live",
+   "nextKnown": false
+  },
+  {
+   "series": "Bio-Expo Live (Bioprocess Online virtual events)",
+   "lastYear": null,
+   "lastStart": null,
+   "lastId": null,
+   "url": "https://www.bioprocessonline.com/solution/bio-expo-live",
+   "nextKnown": false,
+   "note": "Page lists 23, 24 and 26 February (upstream, downstream, quality/data/analytics) at 10:00 ET but no year. Add once the year is stated (2026-12-28)."
+  },
+  {
+   "series": "BIOCHINA (EBC, Suzhou)",
+   "lastYear": 2027,
+   "lastStart": "2027-03-10",
+   "lastId": "biochina-2027",
+   "url": "https://www.biocn.cn/en/en.html",
+   "nextKnown": false
+  },
+  {
+   "series": "CPHI Middle East",
+   "lastYear": 2027,
+   "lastStart": "2027-04-26",
+   "lastId": "cphi-middle-east-2027",
+   "url": "https://www.cphi.com/middle-east/",
+   "nextKnown": false
+  },
+  {
+   "series": "CPHI & PMEC Shenzhen",
+   "lastYear": 2027,
+   "lastStart": "2027-09-08",
+   "lastId": "cphi-shenzhen-2027",
+   "url": "https://www.cphi.com/china-shenzhen/",
+   "nextKnown": false
+  },
+  {
+   "series": "PMWC Yale (East Coast)",
+   "lastYear": 2027,
+   "lastStart": "2027-06-24",
+   "lastId": "pmwc-yale-2027",
+   "url": "https://pmwcintl.com/",
+   "nextKnown": false
+  },
+  {
+   "series": "International SynBYSS Conference",
+   "lastYear": 2028,
+   "lastStart": "2028-05-29",
+   "lastId": "synbyss-2028",
+   "url": "https://www.jcvi.org/synbyss",
+   "nextKnown": false
+  },
+  {
+   "series": "Asia-Pacific Agri-Food Innovation Summit",
+   "lastYear": 2027,
+   "lastStart": "2027-11-16",
+   "lastId": "apac-agrifood-innovation-2027",
+   "url": "https://agrifoodinnovation.com/",
+   "nextKnown": false
+  },
+  {
+   "series": "BioLatam Digital",
+   "lastYear": 2027,
+   "lastStart": "2027-04-19",
+   "lastId": "biolatam-digital-2027",
+   "url": "https://www.b2match.com/e/biolatam-2027",
    "nextKnown": false
   }
  ],
