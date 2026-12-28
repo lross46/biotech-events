@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-27T13:39:25.816Z",
+ "updated": "2026-12-28T06:40:00.007Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
-  "date": "2026-12-27T06:40:33.542Z",
+  "date": "2026-12-28T06:40:00.007Z",
   "points": [
    {
     "sec": "results",
@@ -17,24 +17,24 @@
    {
     "sec": "science",
     "ids": [
+     "85adabc87153",
      "69994f2dd503",
      "4b851b198889",
      "ce34257c17a6",
-     "3b994f9084ad",
-     "8e25ec5e7e76",
-     "b3fad236041e"
+     "3b994f9084ad"
     ],
-    "text": "Science's holiday issue carried two protein-design papers in which de novo designed proteins template the growth of metal oxides and confine calcium phosphate, the mineral of bone, pointing to biologically built materials for industry and medicine. Helaina published a lab-gut-model study showing its precision-fermented human lactoferrin beat cow's milk lactoferrin on gut-barrier strength, though not yet in humans. Science also reported high-resolution nerve implants that control pelvic organs and a PET method that spots senescent cells. Cell papers found tumours starve T cells of vitamin B2 and reported probes that trigger ferroptosis in cancer. Preprints included a two-stage process turning CO gas into yeast protein and a 'collapsing retrovirus' vector that can deliver transgenes toxic to the virus itself. A new Imperial College preprint reports the first Cas12a-based gene drive in the malaria mosquito, targeting doublesex to suppress populations without harming carrier females' fertility."
+    "text": "An Austrian team reported in Nature that several high-risk autism mutations in mice disrupt the same cell types in early cortical development, mostly as temporary maturation delays that fade within about two weeks of birth, hinting at a shared window across genetically distinct forms of autism. Science's holiday issue carried two protein-design papers in which de novo designed proteins template metal oxides and confine calcium phosphate, pointing to biologically built materials. Helaina showed in a lab gut model that its precision-fermented human lactoferrin beat the cow's milk version on gut-barrier strength. Cell papers found tumours starve T cells of vitamin B2. Preprints included a two-stage process turning CO gas into yeast protein and the first Cas12a-based gene drive in the malaria mosquito."
    },
    {
     "sec": "approvals",
     "ids": [
+     "26669c7a246e",
      "e75f2dbe6512",
-     "a5006c53b28f",
-     "a07a98925997",
-     "003ebb1bec87"
+     "a46f876f177b",
+     "ab9b5905fd0f",
+     "a07a98925997"
     ],
-    "text": "China approved Kelun-Biotech's lunbotinib, its first home-grown selective RET inhibitor, for RET fusion-positive lung cancer, with company-reported response rates of 81% to 87%. Korea approved Lilly's Alzheimer's antibody Kisunla, its second amyloid drug. The FDA put a second Huons plant in Korea under an import alert, blocking US shipments of its injectables after earlier findings of manipulated test data. Vivacta Bio's in vivo mRNA CAR-T GT801 won FDA orphan status in systemic sclerosis. Earlier, Abivax filed obefazimod in ulcerative colitis and Compass's psilocybin drug got priority review."
+    "text": "China accepted Innovent's filing for efdamrofusp alfa, a first-in-class drug blocking both VEGF and complement in wet macular degeneration, after a phase 3 that matched aflibercept with 72.8% of patients reaching 16-week dosing. China also approved Kelun-Biotech's RET inhibitor lunbotinib for lung cancer. Japan approved Celltrion's rituximab biosimilar Truxima for lymphoma and vasculitis, and Korea approved Lilly's Kisunla. The FDA put a second Huons plant in Korea under an import alert. Looking ahead, HLB's liver cancer combination has an FDA date of 9 April 2027 after three rejections, and a US decision on HK inno.N's reflux drug K-CAB could come in January."
    },
    {
     "sec": "policy",
@@ -51,20 +51,22 @@
     "sec": "money",
     "ids": [
      "b61eca097070",
+     "1acf7edd1cfc",
      "902b67de721a",
      "2026-12-24-medigen-vaxart-oral-norovirus",
      "2026-12-24-italfarmaco-jcr-jr171-mps1"
     ],
-    "text": "Ionis left its Wainua partnership after its phase 3 heart trial failed in July: AstraZeneca takes full control and pays $374 million in two instalments, plus up to $625 million in approval and sales milestones, with lower royalties. In food biotech, Solar Foods signed a three-year deal to supply its gas-fermented Solein protein to an unnamed US supplements company, taking a large share of its demo plant's output. Asia-Pacific licensing continued, with Taiwan's Medigen taking Vaxart's oral norovirus vaccine into phase 2 for about $100 million in milestones and Italfarmaco licensing JCR's brain-penetrant MPS I enzyme therapy outside Japan."
+    "text": "Ionis left its Wainua partnership after a failed heart trial: AstraZeneca takes full control, paying $374 million plus up to $625 million in milestones. In AI diagnostics, Lunit was chosen to supply mammography AI to Egypt's national breast screening programme, which covers about 28 million women, after a three-year evaluation; terms were not disclosed. In food biotech, Solar Foods signed a three-year deal to supply its gas-fermented Solein protein to a US supplements company. Asia-Pacific licensing continued, with Medigen taking Vaxart's oral norovirus vaccine into phase 2 and Italfarmaco licensing JCR's brain-penetrant MPS I enzyme therapy."
    },
    {
     "sec": "companies",
     "ids": [
+     "2bbc2785eacd",
      "2026-12-23-agfunder-biomanufacturing-prove-it",
-     "60533be51c19",
+     "fc5630344066",
      "6ef376f7d273"
     ],
-    "text": "Company news was minimal over Christmas, and year-end reviews dominated. AgFunderNews judged that biomanufacturing has entered a 'prove-it' phase, with money going mainly to firms that show demand or lower costs: Liberation Bioindustries' Indiana plant still needs $25 million to open, Unibio won an $80 million Saudi loan for a single-cell protein plant, and Calysta lost its Chinese partner's funding. Scientific American called a 2026 synthetic cell the closest science has come to building life from scratch. Earlier in the week, Philips finalised a $335 million US settlement over its sleep apnea device recall."
+    "text": "Company news stayed thin over the holidays. Eisai and Biogen launched the at-home subcutaneous autoinjector of Leqembi in China as a starting treatment for early Alzheimer's, replacing infusions, after US and Japanese approvals this year. AgFunderNews judged that biomanufacturing has entered a 'prove-it' phase, with money going mainly to firms that show demand or lower costs: Liberation Bioindustries still needs $25 million to open its Indiana plant and Unibio won an $80 million Saudi loan for single-cell protein. Hugel added Turkish and Brazilian approvals for its toxin and filler. Earlier, Philips finalised a $335 million US settlement over its sleep apnea device recall."
    },
    {
     "sec": "biodef",
@@ -57822,12 +57824,6 @@
     }
    }
   },
-  "9b84606a3778": {
-   "dup": "52956b513218"
-  },
-  "c6fa8ab845ab": {
-   "drop": true
-  },
   "532150a3602b": {
    "cat": "clinical",
    "imp": 5,
@@ -57909,9 +57905,6 @@
      "why": "Practical fabrication guidance for low-cost 3D-printed microfluidic lab devices."
     }
    }
-  },
-  "304131ebfedc": {
-   "drop": true
   },
   "f264185e52e9": {
    "cat": "science",
@@ -58002,507 +57995,6 @@
     }
    }
   },
-  "5bca6071990a": {
-   "drop": true
-  },
-  "04af42b82faf": {
-   "drop": true
-  },
-  "e5591b600f1e": {
-   "drop": true
-  },
-  "6c72ffaaac0c": {
-   "drop": true
-  },
-  "24796d148f0c": {
-   "drop": true
-  },
-  "b298de239734": {
-   "drop": true
-  },
-  "0a3bf019ad95": {
-   "drop": true
-  },
-  "fed5fc457da8": {
-   "drop": true
-  },
-  "eeb1f3d8a2ee": {
-   "drop": true
-  },
-  "5ac91507ef60": {
-   "drop": true
-  },
-  "0afa73e1844a": {
-   "drop": true
-  },
-  "ce8ae29b0794": {
-   "drop": true
-  },
-  "bfa450ec3fce": {
-   "drop": true
-  },
-  "16294080a3f8": {
-   "drop": true
-  },
-  "2edae9b77eba": {
-   "drop": true
-  },
-  "df9400acc56f": {
-   "drop": true
-  },
-  "54f6b31ab115": {
-   "drop": true
-  },
-  "f6f3097e7b90": {
-   "drop": true
-  },
-  "74a6948f21c8": {
-   "drop": true
-  },
-  "a4a0f4c472a9": {
-   "drop": true
-  },
-  "7e2c3e0cf408": {
-   "drop": true
-  },
-  "7a42e0e8eb57": {
-   "drop": true
-  },
-  "60bf0315c73b": {
-   "drop": true
-  },
-  "d69969272e2c": {
-   "drop": true
-  },
-  "4a8050f8e000": {
-   "dup": "69994f2dd503"
-  },
-  "a4a916a0411b": {
-   "dup": "a0257efc2287"
-  },
-  "adf381e1dd58": {
-   "dup": "f722aa293875"
-  },
-  "b9541afb6b59": {
-   "drop": true
-  },
-  "cb4bd0276086": {
-   "drop": true
-  },
-  "b27a58230173": {
-   "dup": "6345e7837460"
-  },
-  "2b3133773e38": {
-   "drop": true
-  },
-  "80c7ad3ec645": {
-   "drop": true
-  },
-  "431c51c15d27": {
-   "drop": true
-  },
-  "60021faad89f": {
-   "drop": true
-  },
-  "f13d8cd07c1c": {
-   "drop": true
-  },
-  "131db5ee384b": {
-   "drop": true
-  },
-  "6552ac47e9cc": {
-   "drop": true
-  },
-  "304cc26a13f1": {
-   "drop": true
-  },
-  "2198b04d56cf": {
-   "drop": true
-  },
-  "eeef745f4b0f": {
-   "drop": true
-  },
-  "ea343bfc1bff": {
-   "drop": true
-  },
-  "b4625efb3c31": {
-   "drop": true
-  },
-  "a1df5c9b93d8": {
-   "drop": true
-  },
-  "380a48255fd4": {
-   "drop": true
-  },
-  "800c1aa04230": {
-   "drop": true
-  },
-  "c0a1b4e1736d": {
-   "drop": true
-  },
-  "4fd2cd0b533c": {
-   "drop": true
-  },
-  "f4b6611fd83b": {
-   "drop": true
-  },
-  "91a9c15df310": {
-   "dup": "e52b4079656d"
-  },
-  "d9306308628f": {
-   "drop": true
-  },
-  "2be75991b296": {
-   "drop": true
-  },
-  "cb6efc685aff": {
-   "drop": true
-  },
-  "e3af34b67e6e": {
-   "drop": true
-  },
-  "1a6b495fc2a9": {
-   "dup": "c646b5cbb54e"
-  },
-  "c3e2b3d5055e": {
-   "drop": true
-  },
-  "72156b3bb028": {
-   "drop": true
-  },
-  "70a19297a0b5": {
-   "drop": true
-  },
-  "5df484c06490": {
-   "drop": true
-  },
-  "da78ed7c229a": {
-   "drop": true
-  },
-  "6e2da80a2bed": {
-   "drop": true
-  },
-  "58b191dc7272": {
-   "drop": true
-  },
-  "375416c59d8c": {
-   "drop": true
-  },
-  "71e1efbcc0bf": {
-   "dup": "e5e7c64ef832"
-  },
-  "2ba33af6131b": {
-   "drop": true
-  },
-  "6382aa6852be": {
-   "drop": true
-  },
-  "b5e499e97548": {
-   "drop": true
-  },
-  "dcb53ba118a5": {
-   "drop": true
-  },
-  "f570d58cb1de": {
-   "drop": true
-  },
-  "76cf2f6f6595": {
-   "drop": true
-  },
-  "ac6da833a4e5": {
-   "drop": true
-  },
-  "87833839fcc1": {
-   "drop": true
-  },
-  "71fdd73fcbc8": {
-   "drop": true
-  },
-  "006a12d1fc0d": {
-   "drop": true
-  },
-  "0d9e5bd0517d": {
-   "drop": true
-  },
-  "ef47e2a4a402": {
-   "drop": true
-  },
-  "cc8350fb4253": {
-   "drop": true
-  },
-  "15638ff160c1": {
-   "dup": "95bae9459939"
-  },
-  "e3f20cbc400e": {
-   "drop": true
-  },
-  "4f961a56bf01": {
-   "drop": true
-  },
-  "28653401cf3e": {
-   "drop": true
-  },
-  "05d3e682381f": {
-   "dup": "4459653a2b78"
-  },
-  "09da6a5a21a1": {
-   "drop": true
-  },
-  "e2f9a6dea81c": {
-   "dup": "dd0bd2599b06"
-  },
-  "b5ef0bcc8367": {
-   "dup": "782d5b29197f"
-  },
-  "f9d82aa86ef2": {
-   "drop": true
-  },
-  "d18e892612c2": {
-   "drop": true
-  },
-  "600a253dd3d1": {
-   "drop": true
-  },
-  "aa474e50147e": {
-   "dup": "0640ece86b84"
-  },
-  "0656f125b3a3": {
-   "dup": "c1191ec72fd0"
-  },
-  "54c8ad24594d": {
-   "drop": true
-  },
-  "a9d551013412": {
-   "drop": true
-  },
-  "4ffa1e0c1ceb": {
-   "drop": true
-  },
-  "0db55665cef2": {
-   "drop": true
-  },
-  "3a2613bc298c": {
-   "drop": true
-  },
-  "f39cfac56ac9": {
-   "drop": true
-  },
-  "28ada8b8e04e": {
-   "dup": "bb9d8c3e61f5"
-  },
-  "045492eab51b": {
-   "drop": true
-  },
-  "d5ab7484d046": {
-   "dup": "2026-12-20-congress-health-extenders-package"
-  },
-  "7e097de1922b": {
-   "dup": "dd0bd2599b06"
-  },
-  "63abaca10e32": {
-   "dup": "2026-12-20-congress-health-extenders-package"
-  },
-  "a5b1cc1a54f3": {
-   "drop": true
-  },
-  "1a485c7564cc": {
-   "drop": true
-  },
-  "90ae09a68dbe": {
-   "drop": true
-  },
-  "9a2dd950b995": {
-   "drop": true
-  },
-  "9d9435fa6529": {
-   "drop": true
-  },
-  "2d6a9fa50183": {
-   "drop": true
-  },
-  "9dfb26ebbc25": {
-   "drop": true
-  },
-  "4ed18a6bdfea": {
-   "drop": true
-  },
-  "420cead2fc4d": {
-   "drop": true
-  },
-  "e7d6f84daf32": {
-   "drop": true
-  },
-  "27b0d355b834": {
-   "drop": true
-  },
-  "59c9de737513": {
-   "drop": true
-  },
-  "86333afd1a3c": {
-   "drop": true
-  },
-  "39895eacf774": {
-   "drop": true
-  },
-  "20172998de7d": {
-   "drop": true
-  },
-  "76a3b97bdac3": {
-   "drop": true
-  },
-  "0e910c2c1d0b": {
-   "drop": true
-  },
-  "71e010a5e261": {
-   "drop": true
-  },
-  "7393e09f1217": {
-   "drop": true
-  },
-  "d587ccabbe6d": {
-   "drop": true
-  },
-  "fd8714b5f0b4": {
-   "drop": true
-  },
-  "98bf451a258a": {
-   "drop": true
-  },
-  "4a079b6938e3": {
-   "drop": true
-  },
-  "acc97f7317bc": {
-   "drop": true
-  },
-  "9ea5cb556fd9": {
-   "drop": true
-  },
-  "c6af8ca3ad22": {
-   "drop": true
-  },
-  "e2d78c66793d": {
-   "drop": true
-  },
-  "5fabcaae2d89": {
-   "drop": true
-  },
-  "4f11d23773d7": {
-   "drop": true
-  },
-  "35363ef965ef": {
-   "drop": true
-  },
-  "3b288f543422": {
-   "drop": true
-  },
-  "8195c18b90a1": {
-   "dup": "dabc47483c24"
-  },
-  "552e7828b20a": {
-   "drop": true
-  },
-  "982214c6da23": {
-   "dup": "3800f2feaa0c"
-  },
-  "76dfc5fbf30b": {
-   "drop": true
-  },
-  "73b760311506": {
-   "drop": true
-  },
-  "263a3f3caf04": {
-   "drop": true
-  },
-  "b8d41f3935a6": {
-   "drop": true
-  },
-  "caa88a34c27d": {
-   "drop": true
-  },
-  "cf1650b2fb4d": {
-   "drop": true
-  },
-  "e002c2983ef3": {
-   "drop": true
-  },
-  "17131cc896fc": {
-   "dup": "7756841636d0"
-  },
-  "e6d65ef7038a": {
-   "drop": true
-  },
-  "fd3259eaef21": {
-   "drop": true
-  },
-  "e13a8a540909": {
-   "drop": true
-  },
-  "cd10dbf6af32": {
-   "drop": true
-  },
-  "0567356a627e": {
-   "drop": true
-  },
-  "584e80f41358": {
-   "drop": true
-  },
-  "cae7ca59d03b": {
-   "drop": true
-  },
-  "3c1a6b43aa69": {
-   "drop": true
-  },
-  "b37d2d2245f6": {
-   "drop": true
-  },
-  "22ab03aed36f": {
-   "drop": true
-  },
-  "a27e5156ee1a": {
-   "drop": true
-  },
-  "a08dd5d2a80e": {
-   "drop": true
-  },
-  "a924fe9e0f8c": {
-   "drop": true
-  },
-  "c8ab969738d8": {
-   "drop": true
-  },
-  "349d810cc66c": {
-   "drop": true
-  },
-  "0e1ef93b64b4": {
-   "drop": true
-  },
-  "3a5742dfe9a3": {
-   "drop": true
-  },
-  "946138a28992": {
-   "drop": true
-  },
-  "1285a5164989": {
-   "drop": true
-  },
-  "915e2663bb52": {
-   "drop": true
-  },
-  "7fb5aff32973": {
-   "drop": true
-  },
-  "56d1cd88a2d1": {
-   "drop": true
-  },
-  "dce8a6b9492d": {
-   "drop": true
-  },
-  "04dda9c04083": {
-   "drop": true
-  },
-  "0413d33da1ef": {
-   "drop": true
-  },
   "e22ff6144598": {
    "drop": true
   },
@@ -58523,6 +58015,177 @@
   },
   "1d1c004dd43b": {
    "drop": true
+  },
+  "14d19b803658": {
+   "drop": true
+  },
+  "66b71619d495": {
+   "drop": true
+  },
+  "6afea6f1091c": {
+   "drop": true
+  },
+  "cabf4d05d61f": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A Seoul National University Bundang Hospital study of national health-insurance claims from 2002 to 2020 (138,132 primary and 26,758 revision hip replacements) found that patients given blood transfusions had about 1.6 to 1.8 times the risk of joint infection and of death within 30 days, after adjustment for age, sex and other illnesses. Transfusion rates fell from 85% to 48.7% in primary surgery over the period. The authors stress this is an association, not proof of cause, and call for systematic patient blood management. Published in the Journal of Korean Medical Science.",
+   "rel": {
+    "healthcare": {
+     "score": 6,
+     "why": "Large national dataset supporting patient blood management in joint replacement."
+    },
+    "meddevices": {
+     "score": 3,
+     "why": "Concerns outcomes of hip implant surgery."
+    }
+   }
+  },
+  "a46f876f177b": {
+   "cat": "regulatory",
+   "imp": 4,
+   "summary": "Japan's health ministry approved Celltrion's Truxima, a rituximab biosimilar, for CD20-positive B-cell non-Hodgkin lymphoma, two forms of vasculitis (GPA and MPA) and treatment-resistant lupus nephritis. It is Celltrion's first blood cancer drug in Japan, where its trastuzumab and bevacizumab biosimilars already hold 78% and 64% of their markets. In the US, Truxima has about 39% of the rituximab market and in July became the first rituximab biosimilar designated interchangeable by the FDA.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Biosimilar approval extends Celltrion's oncology portfolio in Japan."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Adds a cheaper rituximab option for Japanese patients."
+    }
+   }
+  },
+  "4e02063c2e8a": {
+   "drop": true
+  },
+  "fc5630344066": {
+   "cat": "regulatory",
+   "imp": 3,
+   "summary": "Korean aesthetics company Hugel won Turkish approval for its botulinum toxin Botulax (100 units) for blepharospasm, frown lines, muscle spasticity and paediatric cerebral palsy, and Brazilian approval from Anvisa for its hyaluronic acid filler Revolax. Hugel added four toxin and three filler markets in 2026, bringing it to 74 countries for the toxin and 60 for the filler.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Market expansion for a Korean botulinum toxin maker."
+    },
+    "meddevices": {
+     "score": 3,
+     "why": "Filler approval in Brazil is a device-class authorisation."
+    }
+   }
+  },
+  "a237a5ad0427": {
+   "dup": "fc5630344066"
+  },
+  "1acf7edd1cfc": {
+   "cat": "contracts",
+   "imp": 5,
+   "summary": "Korean cancer-AI company Lunit was selected to supply its Lunit INSIGHT MMG mammography software to Egypt's national breast cancer screening programme, after a roughly three-year government evaluation of several AI vendors. The software will be rolled out to screening centres in phases, aiming at nationwide coverage; about 28 million women are eligible, and the programme has detected about 41,000 cancers since 2019. Financial terms were not disclosed. Lunit already serves Qatar's national programme, Abu Dhabi's SEHA and Saudi Arabia's National Guard health service.",
+   "rel": {
+    "ai": {
+     "score": 7,
+     "why": "National-scale deployment of AI for cancer screening."
+    },
+    "diagnostics": {
+     "score": 6,
+     "why": "AI mammography reading for population screening."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Screening programme covering about 28 million women."
+    }
+   }
+  },
+  "ab9b5905fd0f": {
+   "cat": "regulatory",
+   "imp": 4,
+   "summary": "Korea Biomedical Review's year-end look at Korean drugmakers' FDA prospects. HLB and Elevar's liver cancer combination of rivoceranib and camrelizumab, rejected three times in three years over manufacturing at a Hengrui plant, was resubmitted on 9 October and has an FDA target date of 9 April 2027; the plants are now rated 'voluntary action indicated'. HK inno.N's reflux drug tegoprazan (K-CAB), partnered with Sebela in the US, could get an FDA decision in January. The piece also notes Celltrion's Eylea biosimilar can launch in the US on 31 December.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Upcoming FDA decisions on two Korean-origin drugs."
+    },
+    "investment": {
+     "score": 4,
+     "why": "Catalysts for HLB and HK inno.N shares in early 2027."
+    }
+   }
+  },
+  "d5e2410f1e12": {
+   "drop": true
+  },
+  "82d1f4d4029f": {
+   "drop": true
+  },
+  "36b283de3588": {
+   "drop": true
+  },
+  "7e258a954186": {
+   "drop": true
+  },
+  "072a761343b3": {
+   "drop": true
+  },
+  "55827871196d": {
+   "drop": true
+  },
+  "ab94f9e62db8": {
+   "drop": true
+  },
+  "26669c7a246e": {
+   "cat": "regulatory",
+   "imp": 5,
+   "summary": "China's drug regulator accepted Innovent's application for efdamrofusp alfa (IBI302), a first-in-class fusion protein that blocks both VEGF and complement, for wet age-related macular degeneration. Innovent says its phase 3 STAR trial met its main goal of matching 2 mg aflibercept on vision at weeks 44-52, with a mean gain of 10.37 letters, 72.8% of patients able to stretch to 16-week dosing, and about half the rate of new macular atrophy. Full data have not yet been published.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "First dual anti-VEGF and anti-complement eye drug filed for approval."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Could reduce injection frequency for wet AMD patients."
+    }
+   }
+  },
+  "2bbc2785eacd": {
+   "cat": "other",
+   "imp": 5,
+   "summary": "Eisai and Biogen launched the subcutaneous autoinjector of Leqembi (lecanemab) in China as a starting treatment for early Alzheimer's disease, after approval there in September. It is given at home as 500 mg weekly (two 15-second 250 mg injections), replacing infusions at the start of treatment. The companies say it is China's only anti-amyloid therapy that can be self-administered; the US approved subcutaneous starting doses in July 2026 and Japan in September, with four other countries reviewing.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Home dosing could widen uptake of anti-amyloid therapy in China."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Removes the need for infusion visits at treatment start."
+    }
+   }
+  },
+  "85adabc87153": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "A team at the Institute of Science and Technology Austria, publishing in Nature, used single-nucleus multi-omics on more than 250 samples from several autism mouse models across developmental stages and two brain regions. Different high-risk autism mutations disrupted many of the same cell types and processes in early cortical development, and many changes were temporary delays in cell maturation that faded about two weeks after birth. Female mice responded differently. The work suggests a shared developmental window across genetically distinct forms of autism.",
+   "rel": {
+    "tools": {
+     "score": 4,
+     "why": "Shows single-nucleus multi-omics resolving developmental timing across disease models."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Points to a common early window for possible autism interventions."
+    }
+   }
+  },
+  "a6bbc9936af5": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A bioRxiv study in E. coli reports that the enzyme SpoT, which makes the growth-control signal (p)ppGpp, links glutamate balance in the cell to its ability to withstand acid. The work connects how the bacterium allocates metabolism with how it prepares for stress. Not yet peer-reviewed.",
+   "rel": {
+    "industrial": {
+     "score": 3,
+     "why": "Acid tolerance and glutamate handling matter for E. coli production strains."
+    }
+   }
   }
  },
  "extra": [
