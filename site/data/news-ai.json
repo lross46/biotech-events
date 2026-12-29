@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T06:40:00.007Z",
+ "updated": "2026-12-29T06:41:06.927Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
-  "date": "2026-12-28T06:40:00.007Z",
+  "date": "2026-12-29T06:41:06.927Z",
   "points": [
    {
     "sec": "results",
@@ -12,51 +12,50 @@
      "07cc00a4517b",
      "86d61e46294e"
     ],
-    "text": "The holiday brought almost no new readouts. Junshi published six-year JUPITER-02 data in the Journal of Clinical Oncology: adding its PD-1 drug toripalimab to chemotherapy in metastatic nasopharyngeal cancer gave median survival of 64.8 versus 33.7 months, among the longest follow-ups for a checkpoint inhibitor in this cancer. A study reported by CIDRAP found people vaccinated against mpox had milder illness when infected, and an NEJM letter showed an Ebola vaccine raised antibodies that cross-neutralise Bundibugyo virus, the species behind the DR Congo outbreak. Earlier in the week, two seasons of real-world data put RSV vaccine protection against severe outcomes in older adults at 60% to 70%."
+    "text": "The holiday week brought almost no new readouts, and 28 December added none. Junshi's six-year JUPITER-02 data in the Journal of Clinical Oncology remain the standout: adding its PD-1 drug toripalimab to chemotherapy in metastatic nasopharyngeal cancer gave median survival of 64.8 versus 33.7 months, among the longest follow-ups for a checkpoint inhibitor in this cancer. A study reported by CIDRAP found people vaccinated against mpox had milder illness when infected, and an NEJM letter showed an Ebola vaccine raised antibodies that cross-neutralise Bundibugyo virus, the species behind the DR Congo outbreak. Earlier, two seasons of real-world data put RSV vaccine protection against severe outcomes in older adults at 60% to 70%."
    },
    {
     "sec": "science",
     "ids": [
+     "d47297ea2d5c",
+     "707453d085a3",
      "85adabc87153",
-     "69994f2dd503",
-     "4b851b198889",
-     "ce34257c17a6",
-     "3b994f9084ad"
+     "4db2dae7ad7c",
+     "69994f2dd503"
     ],
-    "text": "An Austrian team reported in Nature that several high-risk autism mutations in mice disrupt the same cell types in early cortical development, mostly as temporary maturation delays that fade within about two weeks of birth, hinting at a shared window across genetically distinct forms of autism. Science's holiday issue carried two protein-design papers in which de novo designed proteins template metal oxides and confine calcium phosphate, pointing to biologically built materials. Helaina showed in a lab gut model that its precision-fermented human lactoferrin beat the cow's milk version on gut-barrier strength. Cell papers found tumours starve T cells of vitamin B2. Preprints included a two-stage process turning CO gas into yeast protein and the first Cas12a-based gene drive in the malaria mosquito."
+    "text": "Two engineering preprints stood out. A Tuebingen team found the yeast Cyberlindnera jadinii turns acetate into protein with 1.5 times the energy efficiency of baker's yeast, a better host for power-to-protein systems that make food from CO2 and electricity. Technion researchers had engineered bacteria write sensor results straight into nanowire resistance, with no battery, and detected bleeding markers in mouse faeces. In journals, an Austrian Nature study found several high-risk autism mutations in mice cause the same temporary delay in cortical development. Penn State showed in Science Advances that dietary selenium helps macrophages resolve gut inflammation. Science's protein-design papers on proteins that template minerals, and a Cas12a gene drive in malaria mosquitoes, round out the week."
    },
    {
     "sec": "approvals",
     "ids": [
+     "2026-12-28-japan-approves-meiji-nacubactam",
      "26669c7a246e",
+     "65d65a70711a",
      "e75f2dbe6512",
-     "a46f876f177b",
-     "ab9b5905fd0f",
-     "a07a98925997"
+     "2026-12-29-celltrion-ct-p77-fcrn-ind"
     ],
-    "text": "China accepted Innovent's filing for efdamrofusp alfa, a first-in-class drug blocking both VEGF and complement in wet macular degeneration, after a phase 3 that matched aflibercept with 72.8% of patients reaching 16-week dosing. China also approved Kelun-Biotech's RET inhibitor lunbotinib for lung cancer. Japan approved Celltrion's rituximab biosimilar Truxima for lymphoma and vasculitis, and Korea approved Lilly's Kisunla. The FDA put a second Huons plant in Korea under an import alert. Looking ahead, HLB's liver cancer combination has an FDA date of 9 April 2027 after three rejections, and a US decision on HK inno.N's reflux drug K-CAB could come in January."
+    "text": "Japan approved Meiji Seika's Rynfobel (nacubactam), a home-grown beta-lactamase inhibitor paired with cefepime or aztreonam against carbapenem-resistant bacteria, a rare new antimicrobial-resistance drug. Kazakhstan made permanent its 15-working-day route for drugs already approved by trusted regulators, including Korea, the US and EU. China accepted Innovent's filing for efdamrofusp alfa in wet macular degeneration and approved Kelun's RET inhibitor lunbotinib. Japan gave Duchenne drug Agamree orphan status ahead of a 2027 filing, Celltrion filed to start testing its FcRn antibody CT-P77 for myasthenia gravis, and the FDA did not object to the first stage of a phase 2b/3 plan for Medicus's prostate cancer drug teverelix. In devices, Apyx's surgical energy console won a CE mark."
    },
    {
     "sec": "policy",
     "ids": [
+     "80d35d56aa61",
      "2026-12-24-us-farm-bill-biotech-office",
-     "b156e3c56ebe",
-     "cd4815067ed1",
-     "083462227cc1",
-     "520df181e4ad"
+     "92a14da7d600",
+     "2026-12-29-korea-covers-keytruda-sc",
+     "164bdca40b02"
     ],
-    "text": "The US farm bill, signed on 23 December, runs through 2031 and creates a USDA Office of Biotechnology Policy to coordinate rules for biotech, biomanufacturing and synthetic biology. HHS made final its policy letting 503A pharmacies compound six unapproved wellness peptides, including BPC-157 and TB-500, while FDA writes rules; an FDA advisory panel weighs five more in February. Florida's health department removed four vaccines from the school-entry list, the latest loosening of US vaccine mandates, and CIDRAP noted HIV prevention drugs remain underused among young and rural people. Korea's planned wider reimbursement of diabetes combination therapies is set to slip to 2027 amid price talks with more than 100 drugmakers. A South China Morning Post analysis argued new US clinical-trial rules will not blunt China's biotech edge."
+    "text": "The EU's new pharmaceutical law is now in force: companies must give 12 months' notice before permanently withdrawing a medicine, must keep shortage prevention plans from June 2027, and must first offer to transfer some critical medicines to another firm before leaving. The US farm bill, signed 23 December, creates a USDA Office of Biotechnology Policy covering biomanufacturing and synthetic biology. California extends genetic privacy to life and disability insurance from 1 January, the second state after Florida. Korea will cover MSD's under-the-skin Keytruda for 19 indications from Friday. A STAT opinion argued US coverage rules hold back newer HIV prevention shots, and HHS finalised compounding of six wellness peptides."
    },
    {
     "sec": "money",
     "ids": [
      "b61eca097070",
+     "2026-12-28-everest-sinocelltech-il17a-licence",
      "1acf7edd1cfc",
-     "902b67de721a",
-     "2026-12-24-medigen-vaxart-oral-norovirus",
-     "2026-12-24-italfarmaco-jcr-jr171-mps1"
+     "902b67de721a"
     ],
-    "text": "Ionis left its Wainua partnership after a failed heart trial: AstraZeneca takes full control, paying $374 million plus up to $625 million in milestones. In AI diagnostics, Lunit was chosen to supply mammography AI to Egypt's national breast screening programme, which covers about 28 million women, after a three-year evaluation; terms were not disclosed. In food biotech, Solar Foods signed a three-year deal to supply its gas-fermented Solein protein to a US supplements company. Asia-Pacific licensing continued, with Medigen taking Vaxart's oral norovirus vaccine into phase 2 and Italfarmaco licensing JCR's brain-penetrant MPS I enzyme therapy."
+    "text": "Ionis left its Wainua partnership after a failed heart trial: AstraZeneca takes full control, paying $374 million plus up to $625 million in milestones. Everest Medicines licensed Greater China rights to Sinocelltech's IL-17A antibody SCT650C for four immune diseases, for RMB220 million upfront and up to RMB4.16 billion in milestones. In AI diagnostics, Lunit will supply mammography AI to Egypt's national breast screening programme, which covers about 28 million women. In food biotech, Solar Foods signed a three-year deal to supply its gas-fermented Solein protein to a US supplements company. Asia-Pacific licensing also included Medigen taking Vaxart's oral norovirus vaccine and Italfarmaco licensing JCR's MPS I enzyme therapy."
    },
    {
     "sec": "companies",
@@ -66,15 +65,16 @@
      "fc5630344066",
      "6ef376f7d273"
     ],
-    "text": "Company news stayed thin over the holidays. Eisai and Biogen launched the at-home subcutaneous autoinjector of Leqembi in China as a starting treatment for early Alzheimer's, replacing infusions, after US and Japanese approvals this year. AgFunderNews judged that biomanufacturing has entered a 'prove-it' phase, with money going mainly to firms that show demand or lower costs: Liberation Bioindustries still needs $25 million to open its Indiana plant and Unibio won an $80 million Saudi loan for single-cell protein. Hugel added Turkish and Brazilian approvals for its toxin and filler. Earlier, Philips finalised a $335 million US settlement over its sleep apnea device recall."
+    "text": "Company news stayed thin, with a run of firms announcing slots at January's J.P. Morgan Healthcare Conference. Eisai and Biogen launched the at-home subcutaneous Leqembi autoinjector in China as a starting treatment for early Alzheimer's. AgFunderNews judged that biomanufacturing has entered a 'prove-it' phase, with money going mainly to firms that show demand or lower costs: Liberation Bioindustries still needs $25 million to open its Indiana plant and Unibio won an $80 million Saudi loan for single-cell protein. Hugel added Turkish and Brazilian approvals for its toxin and filler, and Philips finalised a $335 million US settlement over its sleep apnea device recall."
    },
    {
     "sec": "biodef",
     "ids": [
      "edd23d747d5d",
+     "6505845c503a",
      "84eb8a0c73e2"
     ],
-    "text": "The Ebola outbreak in DR Congo, caused by Bundibugyo virus for which no vaccine is licensed, had its deadliest week yet, CIDRAP reported, with insecurity still hampering the response. CIDRAP's vaccine team highlighted an analysis of next-generation flu vaccine candidates for pandemic preparedness, and a Science perspective examined why some infections spark outbreaks while others fade."
+    "text": "The Ebola outbreak in DR Congo, caused by Bundibugyo virus for which no vaccine is licensed, had its deadliest week yet, CIDRAP reported, with insecurity still hampering the response. On military health, NRx signed a three-year research agreement with US Defense Health Agency medical centres to test its one-day depression treatment in active-duty personnel. CIDRAP's vaccine team highlighted an analysis of next-generation flu vaccines for pandemic preparedness, and a Science perspective examined why some infections spark outbreaks while others fade."
    }
   ]
  },
@@ -57928,9 +57928,6 @@
   "9c2231233d7f": {
    "drop": true
   },
-  "206c95ba5327": {
-   "drop": true
-  },
   "57edf38cd6c4": {
    "cat": "science",
    "imp": 3,
@@ -57996,33 +57993,6 @@
    }
   },
   "e22ff6144598": {
-   "drop": true
-  },
-  "ad0a18bf14e9": {
-   "drop": true
-  },
-  "97425d0d30ea": {
-   "drop": true
-  },
-  "5c32535b997c": {
-   "drop": true
-  },
-  "b8ddfb8be516": {
-   "drop": true
-  },
-  "b8de53feb12a": {
-   "drop": true
-  },
-  "1d1c004dd43b": {
-   "drop": true
-  },
-  "14d19b803658": {
-   "drop": true
-  },
-  "66b71619d495": {
-   "drop": true
-  },
-  "6afea6f1091c": {
    "drop": true
   },
   "cabf4d05d61f": {
@@ -58122,13 +58092,7 @@
   "7e258a954186": {
    "drop": true
   },
-  "072a761343b3": {
-   "drop": true
-  },
   "55827871196d": {
-   "drop": true
-  },
-  "ab94f9e62db8": {
    "drop": true
   },
   "26669c7a246e": {
@@ -58184,6 +58148,782 @@
     "industrial": {
      "score": 3,
      "why": "Acid tolerance and glutamate handling matter for E. coli production strains."
+    }
+   }
+  },
+  "9b84606a3778": {
+   "dup": "52956b513218"
+  },
+  "c6fa8ab845ab": {
+   "drop": true
+  },
+  "304131ebfedc": {
+   "drop": true
+  },
+  "5bca6071990a": {
+   "drop": true
+  },
+  "04af42b82faf": {
+   "drop": true
+  },
+  "6c72ffaaac0c": {
+   "drop": true
+  },
+  "24796d148f0c": {
+   "drop": true
+  },
+  "b298de239734": {
+   "drop": true
+  },
+  "eeb1f3d8a2ee": {
+   "drop": true
+  },
+  "5ac91507ef60": {
+   "drop": true
+  },
+  "0afa73e1844a": {
+   "drop": true
+  },
+  "ce8ae29b0794": {
+   "drop": true
+  },
+  "bfa450ec3fce": {
+   "drop": true
+  },
+  "16294080a3f8": {
+   "drop": true
+  },
+  "2edae9b77eba": {
+   "drop": true
+  },
+  "54f6b31ab115": {
+   "drop": true
+  },
+  "f6f3097e7b90": {
+   "drop": true
+  },
+  "7e2c3e0cf408": {
+   "drop": true
+  },
+  "7a42e0e8eb57": {
+   "drop": true
+  },
+  "60bf0315c73b": {
+   "drop": true
+  },
+  "d69969272e2c": {
+   "drop": true
+  },
+  "4a8050f8e000": {
+   "dup": "69994f2dd503"
+  },
+  "a4a916a0411b": {
+   "dup": "a0257efc2287"
+  },
+  "adf381e1dd58": {
+   "dup": "f722aa293875"
+  },
+  "b9541afb6b59": {
+   "drop": true
+  },
+  "cb4bd0276086": {
+   "drop": true
+  },
+  "b27a58230173": {
+   "dup": "6345e7837460"
+  },
+  "60021faad89f": {
+   "drop": true
+  },
+  "f13d8cd07c1c": {
+   "drop": true
+  },
+  "131db5ee384b": {
+   "drop": true
+  },
+  "6552ac47e9cc": {
+   "drop": true
+  },
+  "304cc26a13f1": {
+   "drop": true
+  },
+  "2198b04d56cf": {
+   "drop": true
+  },
+  "eeef745f4b0f": {
+   "drop": true
+  },
+  "ea343bfc1bff": {
+   "drop": true
+  },
+  "b4625efb3c31": {
+   "drop": true
+  },
+  "a1df5c9b93d8": {
+   "drop": true
+  },
+  "4fd2cd0b533c": {
+   "drop": true
+  },
+  "f4b6611fd83b": {
+   "drop": true
+  },
+  "91a9c15df310": {
+   "dup": "e52b4079656d"
+  },
+  "d9306308628f": {
+   "drop": true
+  },
+  "2be75991b296": {
+   "drop": true
+  },
+  "e3af34b67e6e": {
+   "drop": true
+  },
+  "1a6b495fc2a9": {
+   "dup": "c646b5cbb54e"
+  },
+  "c3e2b3d5055e": {
+   "drop": true
+  },
+  "72156b3bb028": {
+   "drop": true
+  },
+  "70a19297a0b5": {
+   "drop": true
+  },
+  "5df484c06490": {
+   "drop": true
+  },
+  "da78ed7c229a": {
+   "drop": true
+  },
+  "6e2da80a2bed": {
+   "drop": true
+  },
+  "71e1efbcc0bf": {
+   "dup": "e5e7c64ef832"
+  },
+  "2ba33af6131b": {
+   "drop": true
+  },
+  "6382aa6852be": {
+   "drop": true
+  },
+  "b5e499e97548": {
+   "drop": true
+  },
+  "dcb53ba118a5": {
+   "drop": true
+  },
+  "f570d58cb1de": {
+   "drop": true
+  },
+  "76cf2f6f6595": {
+   "drop": true
+  },
+  "ac6da833a4e5": {
+   "drop": true
+  },
+  "87833839fcc1": {
+   "drop": true
+  },
+  "71fdd73fcbc8": {
+   "drop": true
+  },
+  "006a12d1fc0d": {
+   "drop": true
+  },
+  "0d9e5bd0517d": {
+   "drop": true
+  },
+  "ef47e2a4a402": {
+   "drop": true
+  },
+  "cc8350fb4253": {
+   "drop": true
+  },
+  "e3f20cbc400e": {
+   "drop": true
+  },
+  "4f961a56bf01": {
+   "drop": true
+  },
+  "05d3e682381f": {
+   "dup": "4459653a2b78"
+  },
+  "b5ef0bcc8367": {
+   "dup": "782d5b29197f"
+  },
+  "f9d82aa86ef2": {
+   "drop": true
+  },
+  "d18e892612c2": {
+   "drop": true
+  },
+  "600a253dd3d1": {
+   "drop": true
+  },
+  "aa474e50147e": {
+   "dup": "0640ece86b84"
+  },
+  "0656f125b3a3": {
+   "dup": "c1191ec72fd0"
+  },
+  "54c8ad24594d": {
+   "drop": true
+  },
+  "a9d551013412": {
+   "drop": true
+  },
+  "3a2613bc298c": {
+   "drop": true
+  },
+  "0db55665cef2": {
+   "drop": true
+  },
+  "f39cfac56ac9": {
+   "drop": true
+  },
+  "28ada8b8e04e": {
+   "dup": "bb9d8c3e61f5"
+  },
+  "045492eab51b": {
+   "drop": true
+  },
+  "d5ab7484d046": {
+   "dup": "2026-12-20-congress-health-extenders-package"
+  },
+  "7e097de1922b": {
+   "dup": "dd0bd2599b06"
+  },
+  "63abaca10e32": {
+   "dup": "2026-12-20-congress-health-extenders-package"
+  },
+  "a5b1cc1a54f3": {
+   "drop": true
+  },
+  "1a485c7564cc": {
+   "drop": true
+  },
+  "90ae09a68dbe": {
+   "drop": true
+  },
+  "9a2dd950b995": {
+   "drop": true
+  },
+  "9d9435fa6529": {
+   "drop": true
+  },
+  "2d6a9fa50183": {
+   "drop": true
+  },
+  "9dfb26ebbc25": {
+   "drop": true
+  },
+  "4ed18a6bdfea": {
+   "drop": true
+  },
+  "420cead2fc4d": {
+   "drop": true
+  },
+  "e7d6f84daf32": {
+   "drop": true
+  },
+  "27b0d355b834": {
+   "drop": true
+  },
+  "59c9de737513": {
+   "drop": true
+  },
+  "86333afd1a3c": {
+   "drop": true
+  },
+  "39895eacf774": {
+   "drop": true
+  },
+  "20172998de7d": {
+   "drop": true
+  },
+  "76a3b97bdac3": {
+   "drop": true
+  },
+  "0e910c2c1d0b": {
+   "drop": true
+  },
+  "71e010a5e261": {
+   "drop": true
+  },
+  "d587ccabbe6d": {
+   "drop": true
+  },
+  "98bf451a258a": {
+   "drop": true
+  },
+  "7393e09f1217": {
+   "drop": true
+  },
+  "fd8714b5f0b4": {
+   "drop": true
+  },
+  "4a079b6938e3": {
+   "drop": true
+  },
+  "acc97f7317bc": {
+   "drop": true
+  },
+  "9ea5cb556fd9": {
+   "drop": true
+  },
+  "c6af8ca3ad22": {
+   "drop": true
+  },
+  "e2d78c66793d": {
+   "drop": true
+  },
+  "5fabcaae2d89": {
+   "drop": true
+  },
+  "4f11d23773d7": {
+   "drop": true
+  },
+  "35363ef965ef": {
+   "drop": true
+  },
+  "3b288f543422": {
+   "drop": true
+  },
+  "552e7828b20a": {
+   "drop": true
+  },
+  "982214c6da23": {
+   "dup": "3800f2feaa0c"
+  },
+  "76dfc5fbf30b": {
+   "drop": true
+  },
+  "73b760311506": {
+   "drop": true
+  },
+  "263a3f3caf04": {
+   "drop": true
+  },
+  "b8d41f3935a6": {
+   "drop": true
+  },
+  "caa88a34c27d": {
+   "drop": true
+  },
+  "cf1650b2fb4d": {
+   "drop": true
+  },
+  "e002c2983ef3": {
+   "drop": true
+  },
+  "17131cc896fc": {
+   "dup": "7756841636d0"
+  },
+  "e6d65ef7038a": {
+   "drop": true
+  },
+  "fd3259eaef21": {
+   "drop": true
+  },
+  "e13a8a540909": {
+   "drop": true
+  },
+  "cd10dbf6af32": {
+   "drop": true
+  },
+  "0567356a627e": {
+   "drop": true
+  },
+  "584e80f41358": {
+   "drop": true
+  },
+  "cae7ca59d03b": {
+   "drop": true
+  },
+  "3c1a6b43aa69": {
+   "drop": true
+  },
+  "b37d2d2245f6": {
+   "drop": true
+  },
+  "22ab03aed36f": {
+   "drop": true
+  },
+  "a27e5156ee1a": {
+   "drop": true
+  },
+  "a08dd5d2a80e": {
+   "drop": true
+  },
+  "a924fe9e0f8c": {
+   "drop": true
+  },
+  "c8ab969738d8": {
+   "drop": true
+  },
+  "349d810cc66c": {
+   "drop": true
+  },
+  "0e1ef93b64b4": {
+   "drop": true
+  },
+  "3a5742dfe9a3": {
+   "drop": true
+  },
+  "946138a28992": {
+   "drop": true
+  },
+  "1285a5164989": {
+   "drop": true
+  },
+  "915e2663bb52": {
+   "drop": true
+  },
+  "068610d2d5ff": {
+   "drop": true
+  },
+  "21ddd5c63735": {
+   "drop": true
+  },
+  "b8761025b4e4": {
+   "drop": true
+  },
+  "af81349de923": {
+   "drop": true
+  },
+  "05005bbcda38": {
+   "drop": true
+  },
+  "09ba51554f7d": {
+   "drop": true
+  },
+  "67d6b46559ca": {
+   "drop": true
+  },
+  "59679248eafe": {
+   "drop": true
+  },
+  "ca5935c7c884": {
+   "drop": true
+  },
+  "65d65a70711a": {
+   "cat": "regulatory",
+   "imp": 5,
+   "summary": "Kazakhstan has made permanent a 15-working-day registration route for drugs already approved in Korea, the US, UK, EU, Switzerland, Canada, Japan, Australia, Saudi Arabia or Singapore, relying on those regulators' assessments instead of a full review. The pilot ends this week and the new rules take effect on Friday. During the pilot, 44 applications were filed by mid-October: 7 registered, 10 refused and 27 still under review. The normal procedure can take up to 100 working days.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Gives drugmakers from reference markets a much faster way into Kazakhstan."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Reliance on foreign reviews should speed patient access to new drugs in Kazakhstan."
+    }
+   }
+  },
+  "80d35d56aa61": {
+   "cat": "policy",
+   "imp": 7,
+   "summary": "The EU's new pharmaceutical legislation, now in force, requires companies to tell regulators at least 12 months before permanently withdrawing a medicine, and about six months before a temporary disruption of over two weeks. From 24 June 2027, holders must keep shortage prevention plans for all prescription medicines, covering manufacturing sites and supply chain weak points. For some critical medicines and priority antimicrobials, a company leaving the market must first publicly offer to transfer the authorisation or its dossier to another firm.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "New legal duties for every marketing authorisation holder in the EU on withdrawals and shortages."
+    },
+    "healthcare": {
+     "score": 7,
+     "why": "Aims to stop company exits from leaving EU patients without their medicines."
+    },
+    "bioprocessing": {
+     "score": 3,
+     "why": "Shortage plans must map API and finished-product manufacturing sites."
+    }
+   }
+  },
+  "04a1d524693b": {
+   "drop": true
+  },
+  "26dfb6ba731b": {
+   "drop": true
+  },
+  "4db2dae7ad7c": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Penn State researchers reported in Science Advances that dietary selenium helps immune cells called macrophages make selenoprotein W, which switches on their clearing of dead cells and raises the enzyme COX-1, letting gut inflammation resolve. Colitis mice whose macrophages lacked selenoprotein W stayed inflamed, and people with active ulcerative colitis had lower levels of both proteins than those in remission. The work is preclinical; the authors say human studies are needed.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Points to a possible new target for inflammatory bowel disease drugs."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Links a dietary trace element to resolution of gut inflammation."
+    },
+    "agrifood": {
+     "score": 3,
+     "why": "Bears on the role of dietary selenium."
+    }
+   }
+  },
+  "199969053117": {
+   "drop": true
+  },
+  "5f0881be1013": {
+   "cat": "other",
+   "imp": 3,
+   "summary": "Kraig Biocraft Laboratories says its Project Atlas has placed all planned spider-silk protein genes into silkworms, giving more than 200 possible gene combinations to test for composite silk fibres with tunable properties. The next step is breeding stable silkworm lines; no performance data or commercial timeline was given. The release was distributed as a paid promotion.",
+   "rel": {
+    "synbio": {
+     "score": 5,
+     "why": "Genetically engineered silkworms making spider-silk protein composite fibres."
+    },
+    "industrial": {
+     "score": 4,
+     "why": "Aims at bio-based high-performance fibres."
+    }
+   }
+  },
+  "8b689609d888": {
+   "drop": true
+  },
+  "09be5cf52180": {
+   "drop": true
+  },
+  "1d5886329d87": {
+   "drop": true
+  },
+  "5287cba55aa6": {
+   "drop": true
+  },
+  "ac16306c5cb1": {
+   "drop": true
+  },
+  "734f5683a3c8": {
+   "cat": "regulatory",
+   "imp": 3,
+   "summary": "Apyx Medical says its Apyx One console, a 3-in-1 surgical energy platform built on its Renuvion plasma technology, has received CE marking, expanding its product range in Europe.",
+   "rel": {
+    "meddevices": {
+     "score": 5,
+     "why": "CE mark for a surgical energy device platform."
+    }
+   }
+  },
+  "f9287370fc67": {
+   "drop": true
+  },
+  "8ab187243c67": {
+   "drop": true
+  },
+  "e1601fde2996": {
+   "drop": true
+  },
+  "3e18c5c8e82f": {
+   "drop": true
+  },
+  "9eaefe736b6b": {
+   "drop": true
+  },
+  "3b0cdf1462cb": {
+   "drop": true
+  },
+  "b52cd198f2f7": {
+   "drop": true
+  },
+  "61c4772a1bcf": {
+   "drop": true
+  },
+  "1cc598faae7a": {
+   "drop": true
+  },
+  "55538a8d3bee": {
+   "drop": true
+  },
+  "c9ae5b93d26d": {
+   "drop": true
+  },
+  "d749f017ed3b": {
+   "drop": true
+  },
+  "edaedf054074": {
+   "drop": true
+  },
+  "cdae47a2aaba": {
+   "drop": true
+  },
+  "73064653af19": {
+   "cat": "regulatory",
+   "imp": 4,
+   "summary": "Medicus Pharma says the FDA, in written feedback dated 22 December, did not object to an initial randomised stage of about 80 patients in its phase 2b/3 study of teverelix in advanced prostate cancer, replacing a separate 40-patient open-label study. The trial will measure testosterone suppression and heart events (MACE); the company now plans for about 1,200 patients, up from 608, and the FDA has not agreed a final size. Starting the study depends on finding a pharma partner.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Regulatory path for a GnRH antagonist in prostate cancer with a cardiovascular-safety endpoint."
+    }
+   }
+  },
+  "6505845c503a": {
+   "cat": "contracts",
+   "imp": 4,
+   "summary": "NRx Pharmaceuticals says its defence subsidiary signed a three-year cooperative research agreement with Defense Health Agency military medical centres for a randomised trial of its one-day depression treatment, which combines robotic magnetic brain stimulation with the drug NRX-101, against usual care for active-duty personnel. The study still needs ethics and Defense Department approvals. In October, DARPA awarded NRx $11.25 million for a phase 3 trial of the same treatment.",
+   "rel": {
+    "defence": {
+     "score": 6,
+     "why": "US military medical centres to test a rapid depression treatment in active-duty personnel."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Clinical path for NRX-101 combined with TMS."
+    },
+    "meddevices": {
+     "score": 3,
+     "why": "Uses robotic neuronavigated TMS."
+    }
+   }
+  },
+  "1d81e0a8a9af": {
+   "cat": "deals",
+   "imp": 3,
+   "summary": "Psyence BioMed's Texas subsidiary signed an exclusive US licence, supply and distribution deal with PsyLabs, in which Psyence holds about 43%, for ibogaine drug candidates in all indications. Terms include up to about $1.3 million in milestones for the first candidate and a low single-digit royalty. Ibogaine is unapproved and Schedule I in the US, and no clinical trial was announced.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Related-party licence to develop ibogaine as a psychedelic medicine."
+    }
+   }
+  },
+  "164bdca40b02": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "In a STAT opinion piece, a health lawyer and former Moderna policy executive argues that US coverage rules leave newer HIV prevention drugs behind: 2024 federal guidance names only three PrEP formulations, so insurers can restrict later ones such as Gilead's twice-yearly lenacapavir shot. He cites a 2026 review finding 84% of 310 marketplace plans did not offer all PrEP options without cost sharing, and urges HHS, Labor and Treasury to confirm the rules cover every FDA-approved PrEP product, ahead of a once-yearly injection now in phase 3.",
+   "rel": {
+    "healthcare": {
+     "score": 6,
+     "why": "Insurance coverage rules shape access to new HIV prevention drugs."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "Affects uptake of long-acting PrEP products."
+    }
+   }
+  },
+  "92a14da7d600": {
+   "cat": "policy",
+   "imp": 5,
+   "summary": "From 1 January, California's Safeguarding Genetic Information Act bars life, long-term care and non-health disability insurers from using DNA data in underwriting. California becomes the second state after Florida (2020) to close gaps left by the federal GINA law of 2008, which covers employers and health insurers but not other insurance, housing or lending.",
+   "rel": {
+    "diagnostics": {
+     "score": 5,
+     "why": "Lowers a known barrier to genetic testing uptake."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Extends genetic-discrimination protections to more insurance types."
+    }
+   }
+  },
+  "2a52cbee5df1": {
+   "cat": "regulatory",
+   "imp": 4,
+   "summary": "Japan's health ministry granted orphan drug designation to Agamree (vamorolone) for Duchenne muscular dystrophy on 24 December, says Santhera's partner Nxera Pharma, which plans to file for approval in 2027 and launch in 2028. In South Korea, Nxera filed in October and targets approval in the third quarter of 2027, with an accelerated reimbursement pilot that could allow a 2027 launch.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Regulatory steps for a Duchenne steroid in Japan and Korea."
+    }
+   }
+  },
+  "bba8434bede7": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Researchers made flexible, screen-printed organic electrochemical transistors that sense glucose using platinum nanoparticles and glucose oxidase, a scalable design for low-cost biosensors. Not yet peer-reviewed.",
+   "rel": {
+    "diagnostics": {
+     "score": 4,
+     "why": "Low-cost printed glucose sensor design."
+    },
+    "meddevices": {
+     "score": 3,
+     "why": "Possible wearable sensing hardware."
+    }
+   }
+  },
+  "968c45466700": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "In a pig model, kidneys stored at 10C before machine perfusion showed better early function and different extracellular matrix gene activity than kidneys stored on ice, extending to kidneys an approach already shown to help thoracic organ transplants. Not yet peer-reviewed.",
+   "rel": {
+    "healthcare": {
+     "score": 4,
+     "why": "Could improve organ preservation practice for kidney transplants."
+    },
+    "meddevices": {
+     "score": 3,
+     "why": "Relevant to organ storage and perfusion devices."
+    }
+   }
+  },
+  "6c51096e12c8": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Organic solvent extraction recovered over 90% of elastin-like polypeptide diblock copolymers from waste fractions left by the standard inverse transition cycling purification, a yield gain for these peptide-delivery biomaterials. Not yet peer-reviewed.",
+   "rel": {
+    "bioprocessing": {
+     "score": 5,
+     "why": "Improves recovery yield in purifying recombinant polypeptide biomaterials."
+    }
+   }
+  },
+  "d47297ea2d5c": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "A University of Tuebingen team screened 12 yeasts for making protein from acetate, the intermediate in power-to-protein systems that turn CO2 and renewable electricity into food. Cyberlindnera jadinii beat baker's yeast in chemostats, with 1.5-fold higher energy transfer efficiency and 20.4 mg biomass per kJ of electrolysis energy; about 152 g of dry biomass a day would meet an adult's protein needs. Not yet peer-reviewed.",
+   "rel": {
+    "fermentation": {
+     "score": 7,
+     "why": "Identifies a better yeast host for gas-to-protein fermentation."
+    },
+    "agrifood": {
+     "score": 6,
+     "why": "Advances microbial protein as an alternative food source."
+    },
+    "industrial": {
+     "score": 5,
+     "why": "CO2 and electricity converted to protein."
+    }
+   }
+  },
+  "707453d085a3": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Technion researchers built a battery-free sensing platform in which engineered bacteria on tungsten nanowires record signals as lasting changes in electrical resistance: programmed bacterial lysis lets the wire corrode, while growing bacteria protect it. They showed single-input sensing, two-input AND logic and a heme-responsive circuit that detected bleeding markers in mouse faeces. Not yet peer-reviewed.",
+   "rel": {
+    "synbio": {
+     "score": 7,
+     "why": "Genetic circuits that write their output directly into electronic memory."
+    },
+    "diagnostics": {
+     "score": 5,
+     "why": "Possible route to ingestible battery-free biosensors."
+    }
+   }
+  },
+  "cf9215214319": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Chemically modifying carrageenan, a sulfated seaweed polysaccharide studied for bone tissue engineering, redirected how innate immune cells recognise it, avoiding the TLR4-driven inflammation that limits its use and supporting bone formation. Not yet peer-reviewed.",
+   "rel": {
+    "meddevices": {
+     "score": 3,
+     "why": "Biomaterial design for bone implants."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Possible bone repair material."
     }
    }
   }
@@ -61078,6 +61818,90 @@
     "healthcare": {
      "score": 3,
      "why": "Adds conflict-of-interest rules to US dietary guidelines."
+    }
+   }
+  },
+  {
+   "id": "2026-12-28-japan-approves-meiji-nacubactam",
+   "title": "Japan gives regulatory nod to Meiji Seika Pharma's novel beta-lactamase inhibitor to combat AMR",
+   "url": "https://www.biospectrumasia.com/news/25/28848/japan-gives-regulatory-nod-to-meiji-seika-pharmas-novel-lactamase-inhibitor-to-combat-amr.html",
+   "source": "BioSpectrum Asia",
+   "kind": "news",
+   "published": "2026-12-28T06:00:00Z",
+   "cat": "regulatory",
+   "imp": 6,
+   "summary": "Japan's health ministry approved Meiji Seika Pharma's Rynfobel (nacubactam), a home-grown beta-lactamase inhibitor given by infusion with cefepime or aztreonam, for infections caused by carbapenem-resistant Gram-negative bacteria. Besides blocking the enzymes that destroy antibiotics, nacubactam binds bacterial penicillin-binding proteins itself and boosts its partner drug. New agents against carbapenem-resistant bacteria are rare, making this a notable antimicrobial-resistance approval.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Rare new approval of an antibiotic adjuvant against carbapenem-resistant bacteria."
+    },
+    "healthcare": {
+     "score": 6,
+     "why": "Adds a treatment option for drug-resistant hospital infections."
+    },
+    "biosecurity": {
+     "score": 3,
+     "why": "Antimicrobial resistance preparedness."
+    }
+   }
+  },
+  {
+   "id": "2026-12-28-everest-sinocelltech-il17a-licence",
+   "title": "Everest Medicines inks deal with SinoCelltech for autoimmune diseases treatment in Greater China",
+   "url": "https://www.biospectrumasia.com/news/25/28847/everest-medicines-inks-50-m-deal-with-sinocelltech-for-autoimmune-diseases-treatment-in-greater-china.html",
+   "source": "BioSpectrum Asia",
+   "kind": "news",
+   "published": "2026-12-28T06:00:00Z",
+   "cat": "deals",
+   "imp": 5,
+   "summary": "Everest Medicines licensed Greater China rights to Sinocelltech's investigational anti-IL-17A antibody SCT650C for psoriasis, ankylosing spondylitis, rheumatoid arthritis and hidradenitis suppurativa. Everest pays RMB220 million upfront, up to RMB810 million in development, regulatory and commercial milestones and up to RMB3.35 billion in sales milestones, plus low double-digit royalties. Sinocelltech keeps running and paying for mainland China development.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "In-China licensing of an IL-17A antibody across four immune diseases."
+    },
+    "investment": {
+     "score": 4,
+     "why": "Sizeable milestone-heavy deal structure in China biotech."
+    }
+   }
+  },
+  {
+   "id": "2026-12-29-korea-covers-keytruda-sc",
+   "title": "MSD's Keytruda SC to be covered in Korea for 19 indications",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34341",
+   "source": "Korea Biomedical Review",
+   "kind": "news",
+   "published": "2026-12-29T00:00:00Z",
+   "cat": "policy",
+   "imp": 5,
+   "summary": "Korea's national health insurance will start covering MSD's under-the-skin Keytruda this Friday under the same criteria as the IV version, for 19 indications, and patients on infusions can switch. The shot takes 1-2 minutes versus about 30 minutes for IV; in a 377-patient lung cancer phase 3 it matched IV on drug exposure, with response rates of 45.4% versus 42.1%. Korea approved it in May; MSD sees it as a way to hold Keytruda sales once IV patents expire.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Reimbursement of subcutaneous Keytruda, central to MSD's patent-cliff strategy."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Shorter cancer treatment visits for Korean patients."
+    }
+   }
+  },
+  {
+   "id": "2026-12-29-celltrion-ct-p77-fcrn-ind",
+   "title": "Celltrion files to test myasthenia gravis injection in US and Korea",
+   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34344",
+   "source": "Korea Biomedical Review",
+   "kind": "news",
+   "published": "2026-12-29T00:00:00Z",
+   "cat": "regulatory",
+   "imp": 4,
+   "summary": "Celltrion filed IND applications with the FDA and Korea's MFDS for a first-in-human phase 1 trial of CT-P77, an FcRn-blocking antibody for generalised myasthenia gravis licensed from Kaigene in 2025. The drug lowers disease-causing IgG antibodies; company simulations suggest dosing one to four weeks apart. It is the last of five new candidates Celltrion planned to move toward the clinic this year, as it builds a pipeline beyond biosimilars.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Celltrion's push into new antibody drugs in a competitive FcRn class."
     }
    }
   }
