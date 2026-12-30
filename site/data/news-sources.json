@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T06:40:33.580Z",
+ "updated": "2026-12-30T06:44:07.115Z",
  "note": "Feeds read by scripts/fetch-news.mjs 4 times a day. kind sets the evidence badge. filter=true keeps only items that mention biotech terms (for broad feeds). status 'trial' = added by Claude, reviewed when trialEnds passes. See NEWS-UPDATING.md.",
  "sources": [
   {
@@ -507,8 +507,7 @@
    "\"precision fermentation\" funding OR plant OR scale-up OR approval",
    "site:fiercebiotech.com OR site:fiercepharma.com",
    "site:agfundernews.com",
-   "site:cidrap.umn.edu",
-   "site:nature.com"
+   "site:cidrap.umn.edu"
   ],
   "trustedOutlets": [
    "reuters.com",
@@ -637,6 +636,10 @@
   {
    "date": "2026-12-27",
    "text": "Nature, Nature Biotechnology, Nature Medicine and Nature Chemical Biology feeds have returned HTTP 503 to the fetcher since 24-25 Dec (nature.com also unreachable for automated readers). Added a Google News query for nature.com as a fallback (biotech filter applies); direct feeds kept in case they recover."
+  },
+  {
+   "date": "2026-12-30",
+   "text": "Nature, Nature Biotechnology, Nature Medicine and Nature Chemical Biology feeds work again since 29 Dec (12 papers added). Removed the Google News nature.com fallback added on 27 Dec: it brought only job ads and topic pages."
   }
  ]
 }
