@@ -1,78 +1,81 @@
 {
- "updated": "2026-12-31T06:42:41.478Z",
+ "updated": "2027-01-01T06:42:36.661Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
-  "date": "2026-12-31T06:42:41.478Z",
+  "date": "2027-01-01T06:42:36.661Z",
   "points": [
    {
     "sec": "results",
     "ids": [
+     "1c3b61a14439",
      "8d7327896df6",
      "d85d05ab98f4",
-     "9c3f8c11b3a7",
-     "1128c4ea6c50"
+     "9c3f8c11b3a7"
     ],
-    "text": "Holiday readouts stayed thin, so the news was trial starts. Enliven dosed the first patient in ENABLE-2, a 450-patient pivotal phase 3 pitting its CML drug relcobatinib against second-generation TKIs, with week-24 molecular response data due in the first half of 2029. Korea cleared JW Pharmaceutical's 640-patient phase 3 obesity trial of Gan & Lee's every-two-week GLP-1 bofanglutide, which cut weight by up to 18.5% in China. Genmab's second Rina-S phase 3, RAINFOL-07 in platinum-sensitive ovarian cancer (688 patients), opened in Europe. In devices, StimCardio began a 450-patient sham-controlled pivotal study of wearable neuromodulation alongside atrial fibrillation ablation, and a small US case series hinted that high starting doses of SK's cenobamate may help in emergency seizures."
+    "text": "NEJM published the registrational ARROS-1 data for Nuvalent's zidesamtinib in ROS1-positive lung cancer: 47% of 118 patients already treated with ROS1 drugs responded, 54% after crizotinib or entrectinib with median progression-free survival of 23.8 months, and it worked in brain metastases and the G2032R resistance mutation. Otherwise the holiday week brought trial starts: Enliven dosed the first patient in its 450-patient ENABLE-2 phase 3 of relcobatinib in CML, Korea cleared JW Pharmaceutical's phase 3 of Gan & Lee's every-two-week GLP-1 bofanglutide, and Genmab opened a second Rina-S phase 3 in ovarian cancer. In devices, StimCardio began a pivotal wearable neuromodulation study alongside atrial fibrillation ablation."
    },
    {
     "sec": "science",
     "ids": [
-     "01c0c04930ea",
-     "77a1e947c56c",
-     "129594d11fb6",
-     "60b7f93d5809",
-     "33ce02b2ab62"
+     "b653a88aceb5",
+     "0623f69d8945",
+     "ebe036d5779a",
+     "17b1e1f185cd",
+     "e7df370978af"
     ],
-    "text": "Industrial and food biotech preprints stood out. A hydrogel-bead bioreactor using Stutzerimonas stutzeri removed the greenhouse gas nitrous oxide in the presence of oxygen, which existing biological systems cannot do, and a design-of-experiments and transcriptomics approach produced serum-free media for bovine fat cells, a key cost barrier for cultivated fat. A graph neural network predicted which feedstocks the chassis Pseudomonas putida can use from chemical structure alone, and the MAP-GAP model ranked antisense oligonucleotides by interpretable biophysical features. Tools included genome-wide CRISPRi in Candida albicans and a fibre endoscope for recording gut neurons; CIDRAP reported a study confirming pertussis vaccination prevents deaths and severe illness, most strongly in babies."
+    "text": "Yonsei University released the Human Reference Gut Virome, 857,289 viral genomes from 49 countries that more than double known gut viral diversity, and found viral profiles often predict disease better than bacterial ones (preprint). For industrial biotech, Meihua Biotech reported a scarless CRISPR editing method for Pantoea ananatis, an emerging glutamic acid fermentation chassis, with up to 100% editing efficiency, and UBC Okanagan identified the two plant enzymes that make the rare anticancer alkaloid mitraphylline, a route to engineered production. Liège and Rockefeller researchers solved the structure of the trypanosome trans-spliceosome in Nature Communications, a parasite-only drug target. Smaller items: modular protein filaments for materials, a Nipah minigenome for antiviral screening, and CIDRAP coverage of two-dose HPV vaccine data."
    },
    {
     "sec": "approvals",
     "ids": [
      "73ac3da0b1b4",
+     "5dd274d8e1a8",
      "707d128390f2",
-     "321662152110",
-     "e408633a5a5d",
-     "35228e65fac7"
+     "04d87dbff93d",
+     "321662152110"
     ],
-    "text": "Israel gave the world's first approval of Alpha Tau's Alpha DaRT for pancreatic cancer, the radium-224 implant's first clearance in an internal organ. The FDA closed out Hengrui's 2024 warning letter at a Lianyungang plant as Hengrui and HLB's Elevar await a fourth decision on camrelizumab plus rivoceranib for liver cancer on 9 April 2027, after three rejections tied to inspections. Korea approved Celltrion's autoinjector version of its Stelara biosimilar Steqeyma. The FDA's COVID-19 device emergency use authorizations have now ended, Medline drew its third FDA warning letter of 2026 for quality failures, and Evolus won approval for a hyaluronic acid filler."
+    "text": "Israel gave the world's first approval of Alpha Tau's radium-224 Alpha DaRT implant for pancreatic cancer. China's regulator accepted Vcare PharmaTech's NDA for VC005, an oral JAK1 inhibitor for atopic dermatitis that the company says reached EASI-75 in up to 79% of patients at week 16. The FDA closed out Hengrui's warning letter ahead of a 9 April 2027 decision on its liver cancer combination, Samsung Bioepis's Keytruda biosimilar joined Formycon's under FDA review, and Korea approved Celltrion's Stelara biosimilar autoinjector. Medline drew its third FDA warning letter of 2026."
    },
    {
     "sec": "policy",
     "ids": [
+     "a84e4396d539",
+     "d00935637e05",
      "1986d15081db",
-     "2026-12-31-korea-cdmo-special-act",
-     "b7b396bce54e",
-     "f4295d65674a",
-     "f22cf24b0620"
+     "83ce1e664bc7",
+     "b6960bbebf49",
+     "40763e35bfb0"
     ],
-    "text": "Korea closed a 200 billion won ($150 million) state-backed fund that must put most of its money into companies running phase 3 trials, plus a 188.6 billion won first close of its seventh K-Bio and vaccine fund, to stop biotechs out-licensing early. Its new CDMO law took effect on 31 December, letting export-only biologics plants register instead of obtaining full licences. In France, President Macron secured faster supply of Revolution Medicines' pancreatic cancer drug daraxonrasib after a patient filed a criminal complaint over delays. US patient groups protested the FDA's planned drug-ad rules, which experts say would effectively end TV ads; STAT flagged user-fee renewal and AI as the FDA's 2027 tests, and the MHRA published a 2026-2030 women's health programme."
+    "text": "Korea's CDMO special act took effect on 31 December, letting export-only biologics plants register instead of holding a full manufacturing licence, alongside 388 billion won in new policy funds for late-stage drug developers. In the US, Lilly cut Zepbound's price by $100 for the first two months to counter Novo's new obesity drug Glemway, an NEJM Perspective questioned Medicare coverage of multicancer blood tests before proof of benefit, and Lucid's EsoGuard test won an 8% higher Medicare rate. CIDRAP covered a report on US reliance on foreign generic makers, and analyses warned that China biotech curbs could backfire. The Lancet called cybersecurity a patient-safety issue and reported lenacapavir shortages slowing HIV prevention in Zambia."
    },
    {
     "sec": "money",
     "ids": [
+     "b14a8d5feee6",
      "897ee4557a58",
-     "1b95a356a6d5",
-     "e96a80a7a53b"
+     "2026-12-31-orchid-acino-exblifep-expansion",
+     "2026-12-30-agfunder-agtech-2027-outlook"
     ],
-    "text": "Zydus licensed European rights in 21 markets to Formycon's proposed Keytruda biosimilar FYB206, adding to their US and Canada deal, with EU filings from early 2027 and an FDA decision due in Q3 2027. In medtech, Wuhan's Silicon Life raised more than RMB 60 million for a brain-computer-interface artificial bladder, and smart-ring maker Oura refiled its IPO papers three months after postponing its listing. Otherwise year-end wires carried only buybacks, share consolidations and conference notices."
+    "text": "Junshi licensed China rights to its CD20xCD3 bispecific JS203, in phase 3 for lymphoma, to Fosun Wanbang for RMB 218 million upfront and up to about RMB 1.64 billion in milestones. Zydus took European rights to Formycon's Keytruda biosimilar, and India's Orchid Pharma extended its Exblifep antibiotic deal with Acino to six more markets in Africa and the Middle East. In agtech, AgFunderNews's year review highlighted Halter's $255 million round at a $5.3 billion valuation and a patent cliff pushing crop-protection majors towards sales and biologicals partnerships. Year-end wires otherwise carried small medtech deals and tender offers."
    },
    {
     "sec": "companies",
     "ids": [
-     "504fbdeb117e",
+     "3f9d7928af7b",
+     "cad200d189e4",
      "8822c8da4ff3",
-     "f8a8f438bca8",
-     "56c2721f331c"
+     "f8a8f438bca8"
     ],
-    "text": "Microbiome pioneer Seres Therapeutics, which developed Vowst before selling it to Nestlé, began exploring a sale, merger or wind-down with about $20 million in cash, enough only to the end of the first quarter. In industrial biotech, Locus Bio-Energy said a well treated with its biosurfactant produced 19% more oil over 18 months than a matched untreated well, though the comparison is one well against one. Yuhan said its in-house generative AI drug-design platform Yu-NIVUS will be finished in the first half of 2027, and Korean doctors warned Japan's approval of Lilly's oral GLP-1 orforglipron could fuel weight-loss trips to cheaper Japanese clinics."
+    "text": "Samsung Biologics ended a year-long labour dispute when 80.6% of voting union members approved a 6.2% average pay rise, removing a supply risk after strikes in May and November at the largest CDMO. Microbiome pioneer Seres Therapeutics began exploring a sale, merger or wind-down with about $20 million in cash, enough only into the first quarter. In industrial biotech, Locus Bio-Energy reported higher oil output from a biosurfactant-treated well, and Yuhan said its generative AI drug-design platform will be finished in 2027. Lupin launched first-to-file generic vortioxetine in the US."
    },
    {
     "sec": "biodef",
     "ids": [
-     "e408633a5a5d",
-     "928c91aacddd"
+     "7db6c84dca71",
+     "d4cf22055e28",
+     "1d087f1df475"
     ],
-    "text": "A quiet day: CIDRAP noted a third Ebola treatment centre has opened as DR Congo's Bundibugyo outbreak passes 7,000 deaths, and a hospital-water study found Phytobacter bacteria acting as a reservoir of antibiotic and metal resistance plasmids."
+    "text": "The UK Animal and Plant Health Agency reported H3N2 flu in a northern England pig herd, the first in Great Britain since 1997, apparently a human seasonal virus that passed into pigs and reassorted and that differs from the licensed pig vaccine (preprint). CIDRAP noted an FDA investigation into a Listeria outbreak and new WHO details on MERS cases, and UKHSA published the areas of England at level 1 of its West Nile virus plan. Otherwise a quiet holiday period."
    }
   ]
  },
@@ -58373,9 +58376,6 @@
     }
    }
   },
-  "1d1c004dd43b": {
-   "drop": true
-  },
   "04d87dbff93d": {
    "cat": "regulatory",
    "imp": 6,
@@ -58390,15 +58390,6 @@
      "why": "Biosimilar antibody manufacturing at scale."
     }
    }
-  },
-  "dad556f7b439": {
-   "drop": true
-  },
-  "a2cc13da756b": {
-   "drop": true
-  },
-  "66a6ef88f0b0": {
-   "drop": true
   },
   "76c7ff0f1c27": {
    "cat": "policy",
@@ -58445,9 +58436,6 @@
     }
    }
   },
-  "034e7db048b0": {
-   "drop": true
-  },
   "9a9e12f1b8a8": {
    "cat": "policy",
    "imp": 3,
@@ -58474,9 +58462,6 @@
     }
    }
   },
-  "d0ba20c64b4e": {
-   "drop": true
-  },
   "23a5911d1943": {
    "cat": "clinical",
    "imp": 3,
@@ -58499,21 +58484,6 @@
     }
    }
   },
-  "31d102868141": {
-   "drop": true
-  },
-  "62bb14595642": {
-   "drop": true
-  },
-  "b201a0a8137f": {
-   "drop": true
-  },
-  "1d0031df2590": {
-   "drop": true
-  },
-  "3b4739e4c72d": {
-   "drop": true
-  },
   "ca379afa6e5f": {
    "cat": "other",
    "imp": 4,
@@ -58528,9 +58498,6 @@
      "why": "Seasonal influenza surveillance."
     }
    }
-  },
-  "544d3aba4ee3": {
-   "drop": true
   },
   "928c91aacddd": {
    "cat": "other",
@@ -58570,21 +58537,6 @@
     }
    }
   },
-  "0472f64543e5": {
-   "drop": true
-  },
-  "e2e07e6bd29c": {
-   "drop": true
-  },
-  "d630bd68454f": {
-   "drop": true
-  },
-  "ff041360c6a5": {
-   "drop": true
-  },
-  "80e29c273a30": {
-   "drop": true
-  },
   "94eed3a476cc": {
    "cat": "regulatory",
    "imp": 4,
@@ -58611,9 +58563,6 @@
     }
    }
   },
-  "cd8d2694e572": {
-   "drop": true
-  },
   "85a45fdf2278": {
    "cat": "deals",
    "imp": 5,
@@ -58629,12 +58578,6 @@
     }
    }
   },
-  "caa37de690b0": {
-   "drop": true
-  },
-  "656cca5e1ef9": {
-   "drop": true
-  },
   "4e538c57a6ec": {
    "cat": "deals",
    "imp": 3,
@@ -58649,15 +58592,6 @@
      "why": "Shingles vaccine development in Korea."
     }
    }
-  },
-  "3d5ab429fdf2": {
-   "drop": true
-  },
-  "dcc833d4fed0": {
-   "drop": true
-  },
-  "835e0d831e68": {
-   "drop": true
   },
   "e101b58b8891": {
    "cat": "clinical",
@@ -58685,12 +58619,6 @@
     }
    }
   },
-  "e452ab10e6b1": {
-   "drop": true
-  },
-  "177c76621214": {
-   "drop": true
-  },
   "501f44d9bdd6": {
    "cat": "policy",
    "imp": 4,
@@ -58710,9 +58638,6 @@
     }
    }
   },
-  "b2a3c03c8553": {
-   "drop": true
-  },
   "8caae3dbfc33": {
    "cat": "policy",
    "imp": 3,
@@ -58727,9 +58652,6 @@
      "why": "Affects use of long-acting interferon drugs."
     }
    }
-  },
-  "e5c50f0f9b5a": {
-   "drop": true
   },
   "f409c5c1aac2": {
    "cat": "other",
@@ -58746,9 +58668,6 @@
     }
    }
   },
-  "214126e8624c": {
-   "drop": true
-  },
   "a2cf9e5a7196": {
    "cat": "regulatory",
    "imp": 4,
@@ -58763,21 +58682,6 @@
      "why": "Counterfeit and unlicensed obesity drugs remain a regulatory problem."
     }
    }
-  },
-  "5b316a38cab9": {
-   "drop": true
-  },
-  "b137f02b0013": {
-   "drop": true
-  },
-  "b81d531cad1f": {
-   "drop": true
-  },
-  "474646002c9a": {
-   "drop": true
-  },
-  "00422b146b49": {
-   "drop": true
   },
   "2b30f07d6ff3": {
    "cat": "regulatory",
@@ -59303,9 +59207,6 @@
     }
    }
   },
-  "c4ce9369d737": {
-   "drop": true
-  },
   "15678f571c3a": {
    "cat": "science",
    "imp": 4,
@@ -59339,310 +59240,7 @@
     }
    }
   },
-  "9c2231233d7f": {
-   "drop": true
-  },
-  "d5e2410f1e12": {
-   "drop": true
-  },
-  "82d1f4d4029f": {
-   "drop": true
-  },
-  "c6fa8ab845ab": {
-   "drop": true
-  },
-  "5bca6071990a": {
-   "drop": true
-  },
-  "6c72ffaaac0c": {
-   "drop": true
-  },
-  "24796d148f0c": {
-   "drop": true
-  },
-  "b298de239734": {
-   "drop": true
-  },
-  "5ac91507ef60": {
-   "drop": true
-  },
-  "0afa73e1844a": {
-   "drop": true
-  },
-  "ce8ae29b0794": {
-   "drop": true
-  },
-  "bfa450ec3fce": {
-   "drop": true
-  },
-  "2edae9b77eba": {
-   "drop": true
-  },
-  "54f6b31ab115": {
-   "drop": true
-  },
-  "7e2c3e0cf408": {
-   "drop": true
-  },
-  "7a42e0e8eb57": {
-   "drop": true
-  },
-  "60bf0315c73b": {
-   "drop": true
-  },
-  "d69969272e2c": {
-   "drop": true
-  },
-  "4a8050f8e000": {
-   "dup": "69994f2dd503"
-  },
-  "a4a916a0411b": {
-   "dup": "a0257efc2287"
-  },
-  "adf381e1dd58": {
-   "dup": "f722aa293875"
-  },
-  "b9541afb6b59": {
-   "drop": true
-  },
-  "cb4bd0276086": {
-   "drop": true
-  },
-  "60021faad89f": {
-   "drop": true
-  },
-  "f13d8cd07c1c": {
-   "drop": true
-  },
-  "131db5ee384b": {
-   "drop": true
-  },
-  "6552ac47e9cc": {
-   "drop": true
-  },
-  "4fd2cd0b533c": {
-   "drop": true
-  },
-  "91a9c15df310": {
-   "dup": "e52b4079656d"
-  },
-  "d9306308628f": {
-   "drop": true
-  },
-  "70a19297a0b5": {
-   "drop": true
-  },
-  "5df484c06490": {
-   "drop": true
-  },
-  "71e1efbcc0bf": {
-   "dup": "e5e7c64ef832"
-  },
-  "6382aa6852be": {
-   "drop": true
-  },
-  "dcb53ba118a5": {
-   "drop": true
-  },
-  "76cf2f6f6595": {
-   "drop": true
-  },
-  "71fdd73fcbc8": {
-   "drop": true
-  },
-  "006a12d1fc0d": {
-   "drop": true
-  },
-  "0d9e5bd0517d": {
-   "drop": true
-  },
-  "ef47e2a4a402": {
-   "drop": true
-  },
-  "cc8350fb4253": {
-   "drop": true
-  },
-  "e3f20cbc400e": {
-   "drop": true
-  },
-  "4f961a56bf01": {
-   "drop": true
-  },
-  "05d3e682381f": {
-   "dup": "4459653a2b78"
-  },
-  "b5ef0bcc8367": {
-   "dup": "782d5b29197f"
-  },
-  "f9d82aa86ef2": {
-   "drop": true
-  },
-  "d18e892612c2": {
-   "drop": true
-  },
-  "600a253dd3d1": {
-   "drop": true
-  },
-  "aa474e50147e": {
-   "dup": "0640ece86b84"
-  },
-  "0656f125b3a3": {
-   "dup": "c1191ec72fd0"
-  },
-  "54c8ad24594d": {
-   "drop": true
-  },
-  "a9d551013412": {
-   "drop": true
-  },
-  "3a2613bc298c": {
-   "drop": true
-  },
-  "0db55665cef2": {
-   "drop": true
-  },
-  "f39cfac56ac9": {
-   "drop": true
-  },
-  "28ada8b8e04e": {
-   "dup": "bb9d8c3e61f5"
-  },
-  "045492eab51b": {
-   "drop": true
-  },
-  "d5ab7484d046": {
-   "dup": "2026-12-20-congress-health-extenders-package"
-  },
-  "7e097de1922b": {
-   "dup": "dd0bd2599b06"
-  },
-  "63abaca10e32": {
-   "dup": "2026-12-20-congress-health-extenders-package"
-  },
-  "a5b1cc1a54f3": {
-   "drop": true
-  },
-  "1a485c7564cc": {
-   "drop": true
-  },
   "90ae09a68dbe": {
-   "drop": true
-  },
-  "9a2dd950b995": {
-   "drop": true
-  },
-  "9d9435fa6529": {
-   "drop": true
-  },
-  "2d6a9fa50183": {
-   "drop": true
-  },
-  "9dfb26ebbc25": {
-   "drop": true
-  },
-  "4ed18a6bdfea": {
-   "drop": true
-  },
-  "420cead2fc4d": {
-   "drop": true
-  },
-  "e7d6f84daf32": {
-   "drop": true
-  },
-  "27b0d355b834": {
-   "drop": true
-  },
-  "59c9de737513": {
-   "drop": true
-  },
-  "86333afd1a3c": {
-   "drop": true
-  },
-  "39895eacf774": {
-   "drop": true
-  },
-  "20172998de7d": {
-   "drop": true
-  },
-  "76a3b97bdac3": {
-   "drop": true
-  },
-  "0e910c2c1d0b": {
-   "drop": true
-  },
-  "71e010a5e261": {
-   "drop": true
-  },
-  "d587ccabbe6d": {
-   "drop": true
-  },
-  "98bf451a258a": {
-   "drop": true
-  },
-  "7393e09f1217": {
-   "drop": true
-  },
-  "fd8714b5f0b4": {
-   "drop": true
-  },
-  "4a079b6938e3": {
-   "drop": true
-  },
-  "acc97f7317bc": {
-   "drop": true
-  },
-  "9ea5cb556fd9": {
-   "drop": true
-  },
-  "c6af8ca3ad22": {
-   "drop": true
-  },
-  "e2d78c66793d": {
-   "drop": true
-  },
-  "5fabcaae2d89": {
-   "drop": true
-  },
-  "4f11d23773d7": {
-   "drop": true
-  },
-  "35363ef965ef": {
-   "drop": true
-  },
-  "3b288f543422": {
-   "drop": true
-  },
-  "552e7828b20a": {
-   "drop": true
-  },
-  "982214c6da23": {
-   "dup": "3800f2feaa0c"
-  },
-  "76dfc5fbf30b": {
-   "drop": true
-  },
-  "73b760311506": {
-   "drop": true
-  },
-  "263a3f3caf04": {
-   "drop": true
-  },
-  "b8d41f3935a6": {
-   "drop": true
-  },
-  "caa88a34c27d": {
-   "drop": true
-  },
-  "cf1650b2fb4d": {
-   "drop": true
-  },
-  "e002c2983ef3": {
-   "drop": true
-  },
-  "17131cc896fc": {
-   "dup": "7756841636d0"
-  },
-  "e6d65ef7038a": {
    "drop": true
   },
   "321662152110": {
@@ -59765,19 +59363,7 @@
    "drop": true
   },
   "504fbdeb117e": {
-   "cat": "other",
-   "imp": 5,
-   "summary": "Seres Therapeutics, which developed the first FDA-approved oral microbiome therapy Vowst before selling it to Nestlé Health Science, is exploring strategic alternatives, including a merger, sale, licence, restructuring or wind-down, with MTS Health Partners advising. Seres says it will end 2026 with about $20 million in cash, including a $12.5 million Nestlé payment, which funds operations only through the first quarter of 2027. No timetable was set.",
-   "rel": {
-    "pharma": {
-     "score": 5,
-     "why": "A microbiome-therapy pioneer near the end of its cash runway."
-    },
-    "investment": {
-     "score": 4,
-     "why": "Possible sale or wind-down of a listed biotech."
-    }
-   }
+   "dup": "cad200d189e4"
   },
   "00aeab2eb5d5": {
    "drop": true
@@ -60204,9 +59790,6 @@
     }
    }
   },
-  "c83bb8bb1b15": {
-   "drop": true
-  },
   "afad405a454b": {
    "cat": "science",
    "imp": 3,
@@ -60217,12 +59800,6 @@
      "why": "New imaging tool for gut neuroscience."
     }
    }
-  },
-  "25a3ecc602d3": {
-   "drop": true
-  },
-  "a658b2f0e092": {
-   "drop": true
   },
   "1e54db8a8842": {
    "cat": "science",
@@ -60287,9 +59864,6 @@
     }
    }
   },
-  "f190323a30de": {
-   "drop": true
-  },
   "d422d78d6c35": {
    "cat": "science",
    "imp": 4,
@@ -60300,9 +59874,6 @@
      "why": "Antiviral design for a disease with no approved treatment."
     }
    }
-  },
-  "d17b584418c9": {
-   "drop": true
   },
   "ebad7f5a06ae": {
    "cat": "science",
@@ -60315,9 +59886,6 @@
     }
    }
   },
-  "52fe77dee019": {
-   "drop": true
-  },
   "acd8c00fe5f6": {
    "cat": "science",
    "imp": 3,
@@ -60326,6 +59894,670 @@
     "healthcare": {
      "score": 4,
      "why": "Hospital infection control and resistance surveillance."
+    }
+   }
+  },
+  "1494355ebf2b": {
+   "drop": true
+  },
+  "253a0e6399ba": {
+   "drop": true
+  },
+  "09ba51554f7d": {
+   "drop": true
+  },
+  "ca5935c7c884": {
+   "drop": true
+  },
+  "04a1d524693b": {
+   "drop": true
+  },
+  "199969053117": {
+   "drop": true
+  },
+  "ac16306c5cb1": {
+   "drop": true
+  },
+  "4e02063c2e8a": {
+   "drop": true
+  },
+  "3e18c5c8e82f": {
+   "drop": true
+  },
+  "3b0cdf1462cb": {
+   "drop": true
+  },
+  "b52cd198f2f7": {
+   "drop": true
+  },
+  "61c4772a1bcf": {
+   "drop": true
+  },
+  "55538a8d3bee": {
+   "drop": true
+  },
+  "c9ae5b93d26d": {
+   "drop": true
+  },
+  "206c95ba5327": {
+   "drop": true
+  },
+  "b8ddfb8be516": {
+   "drop": true
+  },
+  "ad0a18bf14e9": {
+   "drop": true
+  },
+  "97425d0d30ea": {
+   "drop": true
+  },
+  "5c32535b997c": {
+   "drop": true
+  },
+  "4435d5e7e5a3": {
+   "dup": "57d87afe8be6"
+  },
+  "efc6dd339bb8": {
+   "dup": "8b0ca15edb3f"
+  },
+  "6259e9b71b52": {
+   "dup": "fb8ee0ad9f9e"
+  },
+  "ebeb85cf9fad": {
+   "dup": "80582f87d6da"
+  },
+  "f179f9765184": {
+   "drop": true
+  },
+  "fd928d6483fc": {
+   "drop": true
+  },
+  "fae046259198": {
+   "drop": true
+  },
+  "b6c37a098b03": {
+   "drop": true
+  },
+  "895ed49f9367": {
+   "drop": true
+  },
+  "66b71619d495": {
+   "drop": true
+  },
+  "6afea6f1091c": {
+   "drop": true
+  },
+  "65be3a9747fd": {
+   "drop": true
+  },
+  "b6960bbebf49": {
+   "cat": "policy",
+   "imp": 5,
+   "summary": "A Lancet editorial says nearly one in seven cyber incidents recorded worldwide in 2026 by the European Repository of Cyber Incidents targeted the health sector, from hospitals to insurers. It argues cybersecurity should be treated as a core part of patient safety, because attacks disrupt care, not just data.",
+   "rel": {
+    "healthcare": {
+     "score": 7,
+     "why": "Frames hospital and insurer cyberattacks as a patient-safety issue."
+    },
+    "meddevices": {
+     "score": 4,
+     "why": "Connected clinical systems are part of the attack surface."
+    }
+   }
+  },
+  "94382a653935": {
+   "drop": true
+  },
+  "40763e35bfb0": {
+   "cat": "policy",
+   "imp": 5,
+   "summary": "A Lancet World Report from Lusaka says the roll-out of twice-yearly lenacapavir for HIV prevention in Zambia has slowed because of supply shortages. Health workers hope the arrival of generic versions will close the gap. It shows the practical limits on scaling a drug widely hailed as a prevention game-changer.",
+   "rel": {
+    "healthcare": {
+     "score": 7,
+     "why": "Access to long-acting HIV prevention in a high-burden country."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "Supply and generic entry for lenacapavir."
+    }
+   }
+  },
+  "c68ca0a8477e": {
+   "drop": true
+  },
+  "11d071cef6e8": {
+   "drop": true
+  },
+  "af22ba1da255": {
+   "drop": true
+  },
+  "bab25023543e": {
+   "drop": true
+  },
+  "3aa05bf511b2": {
+   "drop": true
+  },
+  "eec3a20201ea": {
+   "drop": true
+  },
+  "98c50032d760": {
+   "drop": true
+  },
+  "85909a813f7a": {
+   "drop": true
+  },
+  "7d4964fb0f3d": {
+   "drop": true
+  },
+  "104336f89a0b": {
+   "drop": true
+  },
+  "6909bf74b8d6": {
+   "drop": true
+  },
+  "17a670c36118": {
+   "drop": true
+  },
+  "d777cc9e4246": {
+   "drop": true
+  },
+  "6a732a035786": {
+   "drop": true
+  },
+  "c5b1b6d3f192": {
+   "drop": true
+  },
+  "e4c442a49ba2": {
+   "drop": true
+  },
+  "a39a0b3b48f8": {
+   "drop": true
+  },
+  "5c555c019e6a": {
+   "drop": true
+  },
+  "5f127ff1a130": {
+   "cat": "policy",
+   "imp": 5,
+   "summary": "CIDRAP reports on a new report highlighting how much the US relies on foreign manufacturers for essential generic drugs. The article itself could not be opened, so the report's author and figures are not shown here; it adds to a run of US reports in 2026 on drug supply-chain dependence.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Generic drug supply-chain dependence."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Shortage risk for essential medicines."
+    }
+   }
+  },
+  "d4cf22055e28": {
+   "cat": "other",
+   "imp": 4,
+   "summary": "CIDRAP's quick takes for 31 December: the FDA is investigating a Listeria outbreak, NIH is about to begin enrolment in a vaccine-injury study, and WHO has released details of MERS cases. The roundup page could not be opened, so only these headline points are shown.",
+   "rel": {
+    "biosecurity": {
+     "score": 6,
+     "why": "Outbreak updates on Listeria and MERS."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Food-safety and vaccine-safety items."
+    }
+   }
+  },
+  "dd63ee03feae": {
+   "drop": true
+  },
+  "21585847b3a2": {
+   "drop": true
+  },
+  "8036fc4df3f2": {
+   "drop": true
+  },
+  "7a8d96bbdfe2": {
+   "drop": true
+  },
+  "a27180ced3af": {
+   "drop": true
+  },
+  "cd7f5569a1c7": {
+   "drop": true
+  },
+  "33fc0389d7f3": {
+   "drop": true
+  },
+  "2d866c9372ef": {
+   "drop": true
+  },
+  "269d16ea99db": {
+   "drop": true
+  },
+  "dad999254126": {
+   "drop": true
+  },
+  "e5cad90b32c2": {
+   "drop": true
+  },
+  "dd433f10d7a7": {
+   "drop": true
+  },
+  "2d4efa2d091d": {
+   "drop": true
+  },
+  "f428c0c3fe32": {
+   "drop": true
+  },
+  "6490db8046cf": {
+   "drop": true
+  },
+  "176028d6d37b": {
+   "drop": true
+  },
+  "0eafa45f633f": {
+   "drop": true
+  },
+  "c7592620f35c": {
+   "drop": true
+  },
+  "9847227fe88a": {
+   "drop": true
+  },
+  "818d39b277ad": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "A Fierce Pharma analysis argues that the FDA's next user-fee agreement, the PDUFA VIII deal covering fiscal 2028 to 2032, falls short for one of medicine's fastest-moving fields. The article could not be opened, so the field and the specific gaps it names are not shown here.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "User-fee terms shape FDA review commitments for drugs and biologics."
+    },
+    "cellgene": {
+     "score": 4,
+     "why": "Fast-moving modalities are the likely subject."
+    }
+   }
+  },
+  "dca4026cfd59": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "BioWorld reports that Australia is positioning itself for a bigger role in biotech as the global industry shifts. The article is paywalled, so only the headline is shown; it follows other recent coverage of Australia's early-phase clinical trial advantage amid US uncertainty.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Australia as a base for trials and development."
+    },
+    "investment": {
+     "score": 4,
+     "why": "Regional competition for biotech activity."
+    }
+   }
+  },
+  "bb17bb7b883b": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "A BioWorld analysis argues that Washington's crackdown on biotech ties with China could backfire on the US. The article is paywalled; it echoes warnings from experts and lawmakers in December that outbound investment curbs and the BIOSECURE push could hurt US drug development.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "US-China restrictions affect licensing and outsourcing."
+    },
+    "investment": {
+     "score": 5,
+     "why": "Curbs on investment in Chinese biotech."
+    }
+   }
+  },
+  "4674ef1c1114": {
+   "cat": "other",
+   "imp": 3,
+   "summary": "Lupin says it has launched generic vortioxetine tablets in the US, bioequivalent to Takeda's antidepressant Trintellix. As a first-to-file applicant, Lupin says it is eligible for 180 days of shared generic exclusivity. The release gives no sales figures.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Generic entry for a branded antidepressant."
+    }
+   }
+  },
+  "a5e9d53c1297": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "CIDRAP reports data suggesting that two doses of HPV vaccine produce an immune response similar to three doses. The article could not be opened; the finding adds to evidence behind WHO's move to fewer-dose HPV schedules, which cut cost and ease roll-out.",
+   "rel": {
+    "healthcare": {
+     "score": 6,
+     "why": "Simpler HPV vaccination schedules."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Vaccine dosing evidence."
+    }
+   }
+  },
+  "cad200d189e4": {
+   "cat": "other",
+   "imp": 5,
+   "summary": "Seres Therapeutics has hired MTS Health Partners to explore strategic alternatives, including a sale, merger, licensing or wind-down, with no timetable set. It expects about $20 million in cash at the end of 2026, enough only into the first quarter of 2027. The Flagship-founded microbiome pioneer sold its approved drug Vowst to Nestlé; its lead asset SER-155 for bloodstream infections after stem cell transplant is phase 2-ready with Breakthrough designation.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "A pioneer of live biotherapeutics may be sold or wound down."
+    },
+    "investment": {
+     "score": 5,
+     "why": "Cash runway into Q1 2027 only."
+    }
+   }
+  },
+  "3f9d7928af7b": {
+   "cat": "other",
+   "imp": 5,
+   "summary": "Samsung Biologics has settled its year-long wage dispute: 80.6% of voting union members approved a deal with an average 6.2% pay rise (4.1% base plus 2.1% performance) and a new body to discuss bonuses. The union staged the company's first full strike in May and partial strikes from 6 November, raising supply concerns at the world's largest CDMO.",
+   "rel": {
+    "bioprocessing": {
+     "score": 7,
+     "why": "Labour peace at the largest biologics contract manufacturer."
+    },
+    "pharma": {
+     "score": 5,
+     "why": "Removes a supply risk for Samsung's clients."
+    }
+   }
+  },
+  "a84e4396d539": {
+   "cat": "policy",
+   "imp": 6,
+   "summary": "Korea's Special Act on Regulatory Support for Biopharmaceutical CDMOs took effect on 31 December, letting plants that make biologics under contract only for export register with regulators instead of obtaining a full manufacturing licence; selling those products in Korea means losing registration for a year. The law also puts CDMO quality certification on a legal footing (three-year certificates) and promises faster imports of cell lines, cell banks, media and vectors plus pre-construction advice. It targets expansion by Samsung Biologics, Lotte Biologics and Celltrion, but does not remove US FDA inspections.",
+   "rel": {
+    "bioprocessing": {
+     "score": 7,
+     "why": "Changes how contract biologics plants in a major CDMO hub are regulated."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Supply-side capacity for biologics makers."
+    }
+   }
+  },
+  "d00935637e05": {
+   "cat": "policy",
+   "imp": 6,
+   "summary": "Eli Lilly is cutting the price of its obesity drug Zepbound, the best-selling obesity medicine, by $100 for the first two months of treatment. The move is aimed at Novo Nordisk's newly launched rival Glemway. Other details of the offer were behind a paywall.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Price competition between the two leading obesity drugmakers."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Lower out-of-pocket costs for obesity treatment."
+    }
+   }
+  },
+  "5dd274d8e1a8": {
+   "cat": "regulatory",
+   "imp": 5,
+   "summary": "China's drug regulator has accepted for review the new drug application for Vcare PharmaTech's VC005, an oral JAK1 inhibitor with moderate TYK2 activity, for moderate-to-severe atopic dermatitis. The company says its phase 3 trial in China reached EASI-75 in 66% and 79% of patients at week 16 on low and high doses, rising above 82% and near 90% by week 52. Huadong Medicine holds mainland China commercial rights.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "New oral JAK inhibitor heads for approval decision in China."
+    }
+   }
+  },
+  "51df70b3cc8b": {
+   "cat": "deals",
+   "imp": 3,
+   "summary": "Intelligent Bio Solutions says it has signed a definitive agreement to buy SMARTOX, a US non-invasive drug-testing business. The company says the deal should add more than $2 million in annual revenue and 121 active US accounts to its base of over 500.",
+   "rel": {
+    "diagnostics": {
+     "score": 5,
+     "why": "Consolidation in workplace drug testing."
+    }
+   }
+  },
+  "b14a8d5feee6": {
+   "cat": "deals",
+   "imp": 5,
+   "summary": "Junshi Biosciences has licensed China rights to JS203, a CD20xCD3 bispecific antibody, to Fosun Wanbang for RMB 218 million upfront, a RMB 53 million near-term milestone and up to about RMB 1.64 billion in further milestones, plus double-digit royalties. JS203 is in phase 3 with chemotherapy for relapsed or refractory DLBCL; the companies say phase 1 data showed a 69.7% response rate at 30 mg.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "Domestic licensing of a late-stage T-cell engager in China."
+    }
+   }
+  },
+  "6ce9a2679fd3": {
+   "cat": "policy",
+   "imp": 4,
+   "summary": "Lucid Diagnostics says Medicare's 2027 lab fee schedule raises the payment for its EsoGuard oesophageal precancer test to $2,089, an 8% rise, expected to hold through 2029. Reimbursement level is key to uptake of this screening test.",
+   "rel": {
+    "diagnostics": {
+     "score": 6,
+     "why": "Medicare payment rate for a molecular screening test."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Access to oesophageal precancer screening."
+    }
+   }
+  },
+  "5f56c161e7b5": {
+   "cat": "other",
+   "imp": 3,
+   "summary": "A BioSpectrum Asia opinion piece argues that China has built a strong talent base in computational biology and AI, supporting its rise in drug discovery. It is an interview-style commentary rather than news.",
+   "rel": {
+    "ai": {
+     "score": 5,
+     "why": "AI talent in Chinese biotech."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "China's drug discovery capacity."
+    }
+   }
+  },
+  "1d087f1df475": {
+   "cat": "other",
+   "imp": 3,
+   "summary": "UKHSA has published a map and table of local authorities in England with one or more sites at level 1 of its West Nile virus plan. The plan sets surveillance and response steps after the virus was found in UK mosquitoes.",
+   "rel": {
+    "biosecurity": {
+     "score": 5,
+     "why": "Vector-borne virus surveillance in England."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Public health planning for West Nile virus."
+    }
+   }
+  },
+  "17b1e1f185cd": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "UBC Okanagan researchers, with the University of Florida, identified two plant enzymes that together make mitraphylline, a rare anticancer and anti-inflammatory alkaloid found only in trace amounts in kratom and cat's claw. The work, published in The Plant Cell in 2025 and publicised now, gives a blueprint for producing the compound more sustainably, for example by engineering other organisms.",
+   "rel": {
+    "synbio": {
+     "score": 5,
+     "why": "Enzyme pathway for engineered production of a plant alkaloid."
+    },
+    "pharma": {
+     "score": 4,
+     "why": "Potential supply route for a drug lead."
+    },
+    "industrial": {
+     "score": 3,
+     "why": "Sustainable natural-product manufacturing."
+    }
+   }
+  },
+  "ebe036d5779a": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Researchers at the University of Liège and Rockefeller University solved the cryo-EM structure of the trans-spliceosome, the machine that adds a short leader RNA to nearly all messenger RNAs in trypanosomatid parasites, which cause sleeping sickness, Chagas disease and leishmaniasis. Published in Nature Communications, it captures two stages of the reaction and shows parasite-only proteins, giving drug targets absent in humans.",
+   "rel": {
+    "pharma": {
+     "score": 6,
+     "why": "New target class for neglected tropical disease drugs."
+    },
+    "tools": {
+     "score": 4,
+     "why": "Structural biology of a long-unsolved complex."
+    }
+   }
+  },
+  "96b73c2568f6": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Mayo Clinic researchers screened over 100 trillion random DNA sequences and found rare aptamers that bind senescent mouse cells, several by recognising a variant of fibronectin. Published in Aging Cell in 2025, it is a proof of concept in mouse cells only; the aptamers could one day deliver drugs to senescent cells.",
+   "rel": {
+    "tools": {
+     "score": 4,
+     "why": "Aptamer reagents for identifying senescent cells."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Early senolytic targeting idea."
+    }
+   }
+  },
+  "8486151cbfac": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Researchers built a two-reporter minigenome system for Nipah virus that can be used at lower biosafety levels to screen antiviral drugs and study how the virus copies its RNA. Not yet peer-reviewed.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Screening tool for Nipah antivirals."
+    },
+    "biosecurity": {
+     "score": 5,
+     "why": "Supports countermeasures for a priority pathogen."
+    }
+   }
+  },
+  "132ec14e5235": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "A lab study reports that the antifungal isavuconazole led to resistance less often than fluconazole in Cryptococcus neoformans, which causes about 147,000 deaths a year. Not yet peer-reviewed.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Antifungal choice and resistance."
+    },
+    "healthcare": {
+     "score": 3,
+     "why": "Cryptococcal meningitis treatment."
+    }
+   }
+  },
+  "7db6c84dca71": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "The UK Animal and Plant Health Agency found H3N2 influenza in a pig herd in northern England, the first swine H3N2 detection in Great Britain since 1997. Sequencing suggests a human seasonal H3N2 virus passed into pigs and reassorted with local swine viruses; it differs from the H3N2 in the licensed UK pig vaccine. Not yet peer-reviewed.",
+   "rel": {
+    "biosecurity": {
+     "score": 6,
+     "why": "New flu subtype circulating in UK pigs."
+    },
+    "agrifood": {
+     "score": 5,
+     "why": "Pig health and vaccine match."
+    }
+   }
+  },
+  "b653a88aceb5": {
+   "cat": "science",
+   "imp": 6,
+   "summary": "Yonsei University researchers built the Human Reference Gut Virome, 857,289 viral genomes from 29,798 samples in 49 countries, expanding known gut viral diversity 2.55-fold and linking 90.6% of genomes to bacterial hosts. Across 63 cohorts, viral profiles often predicted disease better than bacterial ones. Not yet peer-reviewed.",
+   "rel": {
+    "tools": {
+     "score": 7,
+     "why": "Large reference resource for gut virome studies."
+    },
+    "diagnostics": {
+     "score": 4,
+     "why": "Viral signatures for disease prediction."
+    },
+    "ai": {
+     "score": 3,
+     "why": "Structure-aware protein annotation."
+    }
+   }
+  },
+  "0623f69d8945": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Meihua Biotech researchers report an efficient, scarless CRISPR/Cas9 editing method for Pantoea ananatis, an emerging chassis for industrial glutamic acid fermentation. They reached 50 to 100% gene insertion, 87.5% point mutation and 100% deletion of a 10 kb region, and used it to make the pigment indigoidine in the organism for the first time. Not yet peer-reviewed.",
+   "rel": {
+    "synbio": {
+     "score": 7,
+     "why": "Genome editing tool for a new industrial chassis."
+    },
+    "fermentation": {
+     "score": 6,
+     "why": "Supports amino acid and chemical fermentation strains."
+    },
+    "industrial": {
+     "score": 5,
+     "why": "Bioproduction of chemicals."
+    }
+   }
+  },
+  "e7df370978af": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "University of Arizona researchers designed modular protein building blocks that assemble into filaments longer than 10 micrometres, with shape tuned by the length of flexible linkers. The method could help build hierarchical protein materials. Not yet peer-reviewed.",
+   "rel": {
+    "synbio": {
+     "score": 5,
+     "why": "Design rules for protein materials."
+    },
+    "industrial": {
+     "score": 4,
+     "why": "Bio-based materials."
+    }
+   }
+  },
+  "8ca0bc75053d": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Researchers describe a neural temporal point-process model that detects and corrects wrong or ectopic heartbeats in ECG and PPG signals in real time, improving heart rate variability analysis. Not yet peer-reviewed.",
+   "rel": {
+    "meddevices": {
+     "score": 5,
+     "why": "Signal processing for wearables and monitors."
+    },
+    "ai": {
+     "score": 4,
+     "why": "Machine learning for beat detection."
+    }
+   }
+  },
+  "1c3b61a14439": {
+   "cat": "clinical",
+   "imp": 7,
+   "summary": "In the registrational ARROS-1 trial published in NEJM, Nuvalent's zidesamtinib produced responses in 47% of 118 patients with ROS1-positive lung cancer already treated with at least one ROS1 drug, and 54% after crizotinib or entrectinib, with median progression-free survival of 23.8 months in that group. It worked in brain metastases and in 5 of 6 patients with the G2032R resistance mutation; side effects were mostly mild.",
+   "rel": {
+    "pharma": {
+     "score": 8,
+     "why": "Pivotal data for a next-generation ROS1 inhibitor."
+    }
+   }
+  },
+  "83ce1e664bc7": {
+   "cat": "policy",
+   "imp": 5,
+   "summary": "An NEJM Perspective asks whether Medicare should cover multicancer early-detection blood tests before trials prove they reduce cancer deaths.",
+   "rel": {
+    "diagnostics": {
+     "score": 7,
+     "why": "Coverage policy for multicancer screening tests."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Evidence standards for screening."
     }
    }
   }
@@ -63333,27 +63565,6 @@
    }
   },
   {
-   "id": "2026-12-31-korea-cdmo-special-act",
-   "title": "Korea's new CDMO law swaps licensing for registration at export-only plants",
-   "url": "https://www.koreabiomed.com/news/articleView.html?idxno=34371",
-   "source": "Korea Biomedical Review",
-   "kind": "news",
-   "published": "2026-12-31T06:07:00Z",
-   "cat": "policy",
-   "imp": 6,
-   "summary": "Korea's Special Act on Regulatory Support for Biopharmaceutical CDMOs took effect on 31 December, letting plants that make biologics under contract only for export register with regulators instead of obtaining a full manufacturing licence; selling those products in Korea means losing registration for a year. The law also puts CDMO quality certification on a legal footing (three-year certificates) and promises faster imports of cell lines, cell banks, media and vectors plus pre-construction advice. It targets expansion by Samsung Biologics, Lotte Biologics and Celltrion, but does not remove US FDA inspections.",
-   "rel": {
-    "bioprocessing": {
-     "score": 7,
-     "why": "Changes how contract biologics plants in a major CDMO hub are regulated."
-    },
-    "pharma": {
-     "score": 4,
-     "why": "Supply-side capacity for biologics makers."
-    }
-   }
-  },
-  {
    "id": "2026-12-28-nus-crispr-nanoparticle-cd73",
    "title": "Singapore develops nanoparticle treatment to activate immune attack on cancer",
    "url": "https://www.biospectrumasia.com/news/26/28849/singapore-develops-nanoparticle-treatment-to-activate-immune-attack-on-cancer.html",
@@ -63371,6 +63582,52 @@
     "pharma": {
      "score": 3,
      "why": "Combined chemo-immunotherapy approach, preclinical."
+    }
+   }
+  },
+  {
+   "id": "2026-12-31-orchid-acino-exblifep-expansion",
+   "title": "Orchid Pharma and Arcera Life Sciences expand Exblifep partnership to Iraq, Morocco, Egypt, Kenya, Namibia and Mauritius",
+   "url": "https://www.biospectrumasia.com/news/25/28869/orchid-pharma-and-arcera-life-sciences-expand-exblifep-partnership-to-iraq-morocco-egypt-kenya-namibia-and-mauritius.html",
+   "source": "BioSpectrum Asia",
+   "kind": "news",
+   "published": "2026-12-31T06:00:00Z",
+   "cat": "deals",
+   "imp": 4,
+   "summary": "India's Orchid Pharma and Acino, part of UAE-based Arcera Life Sciences, have amended their licensing and supply deal for the antibiotic Exblifep (cefepime/enmetazobactam) to add Iraq, Morocco, Egypt, Kenya, Namibia and Mauritius. Acino will register and sell the drug and Orchid will supply it; the expansion is estimated at about $31 million over 10 years. The partnership already covered South Africa and the Gulf states since June 2024.",
+   "rel": {
+    "pharma": {
+     "score": 5,
+     "why": "Wider access to a new beta-lactamase inhibitor antibiotic."
+    },
+    "healthcare": {
+     "score": 4,
+     "why": "Antimicrobial resistance treatment in Africa and the Middle East."
+    }
+   }
+  },
+  {
+   "id": "2026-12-30-agfunder-agtech-2027-outlook",
+   "title": "Major events in cybersecurity, animal ag, and crop protection hint at what's in store for agtech in 2027",
+   "url": "https://agfundernews.com/major-events-in-cybersecurity-animal-ag-and-crop-protection-hint-at-whats-in-store-for-agtech-in-2027",
+   "source": "AgFunderNews",
+   "kind": "news",
+   "published": "2026-12-30T12:00:00Z",
+   "cat": "other",
+   "imp": 4,
+   "summary": "AgFunderNews reviews 2026 agtech: Halter raised a $255 million Series F at a $5.3 billion valuation for virtual cattle fencing, while big crop-protection firms face a patent cliff, with FMC exploring a sale and BASF and Corteva divesting. Corteva partnered with Micropep on peptide biocontrols and Syngenta with Provivi on a pheromone for fall armyworm in Brazil. Cyberattacks hit French supermarket freezers, USDA payment systems and Nestlé, and 80 Acres Farms shut down.",
+   "rel": {
+    "agrifood": {
+     "score": 7,
+     "why": "Year-end view of agtech funding, crop protection and biologicals."
+    },
+    "investment": {
+     "score": 4,
+     "why": "Large agtech rounds and failures."
+    },
+    "synbio": {
+     "score": 3,
+     "why": "Peptide and pheromone biocontrols."
     }
    }
   }
