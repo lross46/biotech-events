@@ -1,8 +1,8 @@
 {
- "updated": "2027-01-01T06:42:36.661Z",
+ "updated": "2027-01-02T06:40:11.955Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
-  "date": "2027-01-01T06:42:36.661Z",
+  "date": "2027-01-02T06:40:11.955Z",
   "points": [
    {
     "sec": "results",
@@ -17,13 +17,14 @@
    {
     "sec": "science",
     "ids": [
+     "59262619408e",
+     "7c01769ef623",
+     "f97bc5759071",
+     "9740941b7eff",
      "b653a88aceb5",
-     "0623f69d8945",
-     "ebe036d5779a",
-     "17b1e1f185cd",
-     "e7df370978af"
+     "0623f69d8945"
     ],
-    "text": "Yonsei University released the Human Reference Gut Virome, 857,289 viral genomes from 49 countries that more than double known gut viral diversity, and found viral profiles often predict disease better than bacterial ones (preprint). For industrial biotech, Meihua Biotech reported a scarless CRISPR editing method for Pantoea ananatis, an emerging glutamic acid fermentation chassis, with up to 100% editing efficiency, and UBC Okanagan identified the two plant enzymes that make the rare anticancer alkaloid mitraphylline, a route to engineered production. Liège and Rockefeller researchers solved the structure of the trypanosome trans-spliceosome in Nature Communications, a parasite-only drug target. Smaller items: modular protein filaments for materials, a Nipah minigenome for antiviral screening, and CIDRAP coverage of two-dose HPV vaccine data."
+    "text": "A Nature Chemical Biology paper used molecular dynamics simulations to design psychedelic-like drugs that hit the serotonin 5-HT2A receptor while sparing 5-HT2B, whose activation causes heart-valve disease, a route to safer psychedelic antidepressants. Synthetic biology preprints led the rest: Zhejiang University built a compact autoluminescence pathway that made eight plant species glow bright enough to read by, Lawrence Livermore hid a toxin gene inside engineered genes to cut their transfer to soil microbes about 1,000-fold, and Princeton designed condensates that concentrate enzymes and substrates to speed acetoin production. Earlier in the week Yonsei released a gut virome atlas of 857,289 viral genomes and Meihua Biotech reported scarless CRISPR editing of a glutamic acid fermentation chassis. Smaller items covered protein and sequence-library design tools."
    },
    {
     "sec": "approvals",
@@ -40,13 +41,12 @@
     "sec": "policy",
     "ids": [
      "a84e4396d539",
+     "2027-01-01-biospectrum-india-us-trade-pharma",
      "d00935637e05",
      "1986d15081db",
-     "83ce1e664bc7",
-     "b6960bbebf49",
-     "40763e35bfb0"
+     "83ce1e664bc7"
     ],
-    "text": "Korea's CDMO special act took effect on 31 December, letting export-only biologics plants register instead of holding a full manufacturing licence, alongside 388 billion won in new policy funds for late-stage drug developers. In the US, Lilly cut Zepbound's price by $100 for the first two months to counter Novo's new obesity drug Glemway, an NEJM Perspective questioned Medicare coverage of multicancer blood tests before proof of benefit, and Lucid's EsoGuard test won an 8% higher Medicare rate. CIDRAP covered a report on US reliance on foreign generic makers, and analyses warned that China biotech curbs could backfire. The Lancet called cybersecurity a patient-safety issue and reported lenacapavir shortages slowing HIV prevention in Zambia."
+    "text": "Korea's CDMO special act took effect on 31 December, letting export-only biologics plants register instead of holding a full manufacturing licence, alongside 388 billion won in new policy funds for late-stage drug developers. A BioSpectrum analysis of the India–US interim trade deal noted that about $14 billion of Indian generic and drug-ingredient exports keep tariff-free US access, though future products and planned Section 232 generic tariffs remain unresolved. In the US, Lilly cut Zepbound's price by $100 for the first two months to counter Novo's new obesity drug Glemway, an NEJM Perspective questioned Medicare coverage of multicancer blood tests before proof of benefit, and Lucid's EsoGuard test won a higher Medicare rate. The Lancet called cybersecurity a patient-safety issue."
    },
    {
     "sec": "money",
@@ -59240,9 +59240,6 @@
     }
    }
   },
-  "90ae09a68dbe": {
-   "drop": true
-  },
   "321662152110": {
    "cat": "regulatory",
    "imp": 4,
@@ -59333,18 +59330,6 @@
     }
    }
   },
-  "96e5ccd29a3d": {
-   "drop": true
-  },
-  "cae78ca89de7": {
-   "drop": true
-  },
-  "f33904041678": {
-   "drop": true
-  },
-  "17b443ad164a": {
-   "drop": true
-  },
   "8d7327896df6": {
    "cat": "clinical",
    "imp": 5,
@@ -59355,18 +59340,6 @@
      "why": "Head-to-head pivotal test of a new CML TKI."
     }
    }
-  },
-  "a04d313dc21a": {
-   "drop": true
-  },
-  "04c2a3588ee9": {
-   "drop": true
-  },
-  "504fbdeb117e": {
-   "dup": "cad200d189e4"
-  },
-  "00aeab2eb5d5": {
-   "drop": true
   },
   "e96a80a7a53b": {
    "cat": "funding",
@@ -59398,9 +59371,6 @@
     }
    }
   },
-  "0807bdba4aae": {
-   "drop": true
-  },
   "edb804264380": {
    "cat": "clinical",
    "imp": 3,
@@ -59411,9 +59381,6 @@
      "why": "Early signal for a possible new use of a Korean-developed epilepsy drug."
     }
    }
-  },
-  "c803db29d031": {
-   "drop": true
   },
   "c6a2ebc95166": {
    "cat": "other",
@@ -59429,9 +59396,6 @@
      "why": "Capital flows in APAC biotech."
     }
    }
-  },
-  "1f49e2b1529b": {
-   "drop": true
   },
   "b7b396bce54e": {
    "cat": "policy",
@@ -59500,9 +59464,6 @@
     }
    }
   },
-  "ca3ad27f1995": {
-   "drop": true
-  },
   "f8a8f438bca8": {
    "cat": "other",
    "imp": 3,
@@ -59548,15 +59509,6 @@
     }
    }
   },
-  "ca33d5eb49d9": {
-   "drop": true
-  },
-  "0c0da1ac540f": {
-   "drop": true
-  },
-  "659fa0ab7977": {
-   "drop": true
-  },
   "1b95a356a6d5": {
    "cat": "funding",
    "imp": 4,
@@ -59572,18 +59524,6 @@
     }
    }
   },
-  "8174412a8bd8": {
-   "drop": true
-  },
-  "fcace8994485": {
-   "drop": true
-  },
-  "70051aafcac0": {
-   "drop": true
-  },
-  "e41d4e2fe81b": {
-   "drop": true
-  },
   "f4295d65674a": {
    "cat": "policy",
    "imp": 6,
@@ -59598,15 +59538,6 @@
      "why": "Patient access to drug information."
     }
    }
-  },
-  "7db9f7082315": {
-   "drop": true
-  },
-  "6e8f6aac10ac": {
-   "drop": true
-  },
-  "1ae7215cf7c0": {
-   "drop": true
   },
   "1128c4ea6c50": {
    "cat": "clinical",
@@ -59630,15 +59561,6 @@
     }
    }
   },
-  "5153c719bb10": {
-   "drop": true
-  },
-  "6e3093db0c6f": {
-   "drop": true
-  },
-  "dc0bed445887": {
-   "drop": true
-  },
   "e1f5b1232af5": {
    "cat": "policy",
    "imp": 4,
@@ -59657,12 +59579,6 @@
      "why": "Medicines evidence in women."
     }
    }
-  },
-  "a5cc453f8324": {
-   "drop": true
-  },
-  "2cc93d881f70": {
-   "dup": "f22cf24b0620"
   },
   "f22cf24b0620": {
    "cat": "policy",
@@ -59683,9 +59599,6 @@
     }
    }
   },
-  "e332f9c5d2fd": {
-   "drop": true
-  },
   "9fb7fde8a491": {
    "cat": "other",
    "imp": 3,
@@ -59700,9 +59613,6 @@
      "why": "Medical education."
     }
    }
-  },
-  "97e79223a268": {
-   "dup": "e408633a5a5d"
   },
   "1a264339c575": {
    "cat": "regulatory",
@@ -59897,99 +59807,6 @@
     }
    }
   },
-  "1494355ebf2b": {
-   "drop": true
-  },
-  "253a0e6399ba": {
-   "drop": true
-  },
-  "09ba51554f7d": {
-   "drop": true
-  },
-  "ca5935c7c884": {
-   "drop": true
-  },
-  "04a1d524693b": {
-   "drop": true
-  },
-  "199969053117": {
-   "drop": true
-  },
-  "ac16306c5cb1": {
-   "drop": true
-  },
-  "4e02063c2e8a": {
-   "drop": true
-  },
-  "3e18c5c8e82f": {
-   "drop": true
-  },
-  "3b0cdf1462cb": {
-   "drop": true
-  },
-  "b52cd198f2f7": {
-   "drop": true
-  },
-  "61c4772a1bcf": {
-   "drop": true
-  },
-  "55538a8d3bee": {
-   "drop": true
-  },
-  "c9ae5b93d26d": {
-   "drop": true
-  },
-  "206c95ba5327": {
-   "drop": true
-  },
-  "b8ddfb8be516": {
-   "drop": true
-  },
-  "ad0a18bf14e9": {
-   "drop": true
-  },
-  "97425d0d30ea": {
-   "drop": true
-  },
-  "5c32535b997c": {
-   "drop": true
-  },
-  "4435d5e7e5a3": {
-   "dup": "57d87afe8be6"
-  },
-  "efc6dd339bb8": {
-   "dup": "8b0ca15edb3f"
-  },
-  "6259e9b71b52": {
-   "dup": "fb8ee0ad9f9e"
-  },
-  "ebeb85cf9fad": {
-   "dup": "80582f87d6da"
-  },
-  "f179f9765184": {
-   "drop": true
-  },
-  "fd928d6483fc": {
-   "drop": true
-  },
-  "fae046259198": {
-   "drop": true
-  },
-  "b6c37a098b03": {
-   "drop": true
-  },
-  "895ed49f9367": {
-   "drop": true
-  },
-  "66b71619d495": {
-   "drop": true
-  },
-  "6afea6f1091c": {
-   "drop": true
-  },
-  "65be3a9747fd": {
-   "drop": true
-  },
   "b6960bbebf49": {
    "cat": "policy",
    "imp": 5,
@@ -60129,39 +59946,6 @@
    "drop": true
   },
   "2d866c9372ef": {
-   "drop": true
-  },
-  "269d16ea99db": {
-   "drop": true
-  },
-  "dad999254126": {
-   "drop": true
-  },
-  "e5cad90b32c2": {
-   "drop": true
-  },
-  "dd433f10d7a7": {
-   "drop": true
-  },
-  "2d4efa2d091d": {
-   "drop": true
-  },
-  "f428c0c3fe32": {
-   "drop": true
-  },
-  "6490db8046cf": {
-   "drop": true
-  },
-  "176028d6d37b": {
-   "drop": true
-  },
-  "0eafa45f633f": {
-   "drop": true
-  },
-  "c7592620f35c": {
-   "drop": true
-  },
-  "9847227fe88a": {
    "drop": true
   },
   "818d39b277ad": {
@@ -60558,6 +60342,462 @@
     "healthcare": {
      "score": 5,
      "why": "Evidence standards for screening."
+    }
+   }
+  },
+  "a2cc13da756b": {
+   "drop": true
+  },
+  "66a6ef88f0b0": {
+   "drop": true
+  },
+  "c83bb8bb1b15": {
+   "drop": true
+  },
+  "25a3ecc602d3": {
+   "drop": true
+  },
+  "a658b2f0e092": {
+   "drop": true
+  },
+  "31d102868141": {
+   "drop": true
+  },
+  "62bb14595642": {
+   "drop": true
+  },
+  "b201a0a8137f": {
+   "drop": true
+  },
+  "544d3aba4ee3": {
+   "drop": true
+  },
+  "d630bd68454f": {
+   "drop": true
+  },
+  "ff041360c6a5": {
+   "drop": true
+  },
+  "cd8d2694e572": {
+   "drop": true
+  },
+  "e5c50f0f9b5a": {
+   "drop": true
+  },
+  "214126e8624c": {
+   "drop": true
+  },
+  "5b316a38cab9": {
+   "drop": true
+  },
+  "b137f02b0013": {
+   "drop": true
+  },
+  "b81d531cad1f": {
+   "drop": true
+  },
+  "00422b146b49": {
+   "drop": true
+  },
+  "82d1f4d4029f": {
+   "drop": true
+  },
+  "d5e2410f1e12": {
+   "drop": true
+  },
+  "9c2231233d7f": {
+   "drop": true
+  },
+  "c6fa8ab845ab": {
+   "drop": true
+  },
+  "5bca6071990a": {
+   "drop": true
+  },
+  "6c72ffaaac0c": {
+   "drop": true
+  },
+  "24796d148f0c": {
+   "drop": true
+  },
+  "b298de239734": {
+   "drop": true
+  },
+  "5ac91507ef60": {
+   "drop": true
+  },
+  "ce8ae29b0794": {
+   "drop": true
+  },
+  "54f6b31ab115": {
+   "drop": true
+  },
+  "7e2c3e0cf408": {
+   "drop": true
+  },
+  "7a42e0e8eb57": {
+   "drop": true
+  },
+  "60bf0315c73b": {
+   "drop": true
+  },
+  "d69969272e2c": {
+   "drop": true
+  },
+  "4a8050f8e000": {
+   "dup": "69994f2dd503"
+  },
+  "a4a916a0411b": {
+   "dup": "a0257efc2287"
+  },
+  "adf381e1dd58": {
+   "dup": "f722aa293875"
+  },
+  "b9541afb6b59": {
+   "drop": true
+  },
+  "cb4bd0276086": {
+   "drop": true
+  },
+  "4fd2cd0b533c": {
+   "drop": true
+  },
+  "91a9c15df310": {
+   "dup": "e52b4079656d"
+  },
+  "70a19297a0b5": {
+   "drop": true
+  },
+  "71e1efbcc0bf": {
+   "dup": "e5e7c64ef832"
+  },
+  "6382aa6852be": {
+   "drop": true
+  },
+  "dcb53ba118a5": {
+   "drop": true
+  },
+  "76cf2f6f6595": {
+   "drop": true
+  },
+  "71fdd73fcbc8": {
+   "drop": true
+  },
+  "006a12d1fc0d": {
+   "drop": true
+  },
+  "0d9e5bd0517d": {
+   "drop": true
+  },
+  "ef47e2a4a402": {
+   "drop": true
+  },
+  "cc8350fb4253": {
+   "drop": true
+  },
+  "e3f20cbc400e": {
+   "drop": true
+  },
+  "4f961a56bf01": {
+   "drop": true
+  },
+  "05d3e682381f": {
+   "dup": "4459653a2b78"
+  },
+  "b5ef0bcc8367": {
+   "dup": "782d5b29197f"
+  },
+  "f9d82aa86ef2": {
+   "drop": true
+  },
+  "d18e892612c2": {
+   "drop": true
+  },
+  "600a253dd3d1": {
+   "drop": true
+  },
+  "aa474e50147e": {
+   "dup": "0640ece86b84"
+  },
+  "0656f125b3a3": {
+   "dup": "c1191ec72fd0"
+  },
+  "54c8ad24594d": {
+   "drop": true
+  },
+  "a9d551013412": {
+   "drop": true
+  },
+  "0db55665cef2": {
+   "drop": true
+  },
+  "3a2613bc298c": {
+   "drop": true
+  },
+  "f39cfac56ac9": {
+   "drop": true
+  },
+  "28ada8b8e04e": {
+   "dup": "bb9d8c3e61f5"
+  },
+  "045492eab51b": {
+   "drop": true
+  },
+  "63abaca10e32": {
+   "dup": "2026-12-20-congress-health-extenders-package"
+  },
+  "a5b1cc1a54f3": {
+   "drop": true
+  },
+  "1a485c7564cc": {
+   "drop": true
+  },
+  "9a2dd950b995": {
+   "drop": true
+  },
+  "9d9435fa6529": {
+   "drop": true
+  },
+  "2d6a9fa50183": {
+   "drop": true
+  },
+  "9dfb26ebbc25": {
+   "drop": true
+  },
+  "4ed18a6bdfea": {
+   "drop": true
+  },
+  "4a079b6938e3": {
+   "drop": true
+  },
+  "d0d5e2dcc5b4": {
+   "drop": true
+  },
+  "bfa866869d57": {
+   "drop": true
+  },
+  "5c480fce07e0": {
+   "drop": true
+  },
+  "d3956f5cdcc4": {
+   "drop": true
+  },
+  "7a63f88e0dd0": {
+   "drop": true
+  },
+  "b5263bb54a2f": {
+   "drop": true
+  },
+  "173f6d403f1c": {
+   "drop": true
+  },
+  "864e05d34131": {
+   "drop": true
+  },
+  "e9ae157a6a5c": {
+   "drop": true
+  },
+  "bb495b817cea": {
+   "drop": true
+  },
+  "4e80b9430bab": {
+   "drop": true
+  },
+  "cf6a45937446": {
+   "drop": true
+  },
+  "1bd046d041fa": {
+   "drop": true
+  },
+  "e777235c2fef": {
+   "drop": true
+  },
+  "7209d62f55ee": {
+   "drop": true
+  },
+  "ff67a6dcfd4e": {
+   "drop": true
+  },
+  "82f3e1bb5a85": {
+   "drop": true
+  },
+  "75912a3c3d7c": {
+   "drop": true
+  },
+  "d2eb3f008c09": {
+   "drop": true
+  },
+  "7c494a5714b1": {
+   "drop": true
+  },
+  "5707be73c7b7": {
+   "drop": true
+  },
+  "f16a031aa5b5": {
+   "drop": true
+  },
+  "349f9ae2c78e": {
+   "dup": "59262619408e"
+  },
+  "59262619408e": {
+   "cat": "science",
+   "imp": 6,
+   "summary": "A Nature Chemical Biology paper used molecular dynamics simulations to design psychedelic-like drugs that activate the serotonin 5-HT2A receptor, linked to antidepressant effects, while avoiding the closely related 5-HT2B receptor, whose activation can cause heart-valve disease. The work, highlighted in an accompanying News & Views piece, shows simulation-guided selectivity design for a hard pair of receptors and could help make safer psychedelic-derived treatments for depression and other psychiatric conditions.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Offers a route to psychedelic-derived antidepressants without the heart-valve risk of 5-HT2B activation."
+    },
+    "ai": {
+     "score": 4,
+     "why": "Computational simulation drives the selectivity design."
+    }
+   }
+  },
+  "7c01769ef623": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Zhejiang University researchers built a chimeric autoluminescence system for plants by swapping in an engineered plant polyketide synthase for the fungal enzyme in the fungal bioluminescence pathway, then using directed evolution and enzyme co-localisation to raise light output. The smaller construct worked in eight plant species, from monocots to woody plants, and glowed brightly enough to read nearby text in 1-second dark-room photos. Not yet peer-reviewed.",
+   "rel": {
+    "synbio": {
+     "score": 8,
+     "why": "Pathway engineering and directed evolution give a compact, portable glowing-plant module."
+    },
+    "agrifood": {
+     "score": 4,
+     "why": "A reporter platform usable across crop and woody species for plant science."
+    },
+    "tools": {
+     "score": 4,
+     "why": "Autonomous luminescence as a non-invasive readout in plants."
+    }
+   }
+  },
+  "9740941b7eff": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Princeton researchers designed synthetic membraneless organelles (biomolecular condensates) that recruit not only pathway enzymes but also their small-molecule substrates and intermediates, using a machine-learning guided design method checked by molecular dynamics. In a cell-free acetoin pathway, concentrating enzyme and substrate inside condensates raised enzyme activity compared with an evenly mixed reaction, pointing to a new way to speed biosynthetic pathways for chemical production. Not yet peer-reviewed.",
+   "rel": {
+    "synbio": {
+     "score": 7,
+     "why": "Designer condensates that also capture metabolites are a new metabolic-engineering tool."
+    },
+    "industrial": {
+     "score": 6,
+     "why": "Aims to boost pathway rates for bio-based chemical production, shown with acetoin."
+    },
+    "ai": {
+     "score": 3,
+     "why": "ML-guided design of recruitment motifs."
+    }
+   }
+  },
+  "f97bc5759071": {
+   "cat": "science",
+   "imp": 5,
+   "summary": "Lawrence Livermore researchers tested a biocontainment design that hides a RelE toxin gene in an alternative reading frame inside a useful gene, so any microbe picking up the engineered gene also gets the toxin. It limited gene transfer across varied soil bacteria and cut transformation about 1,000-fold in a soil-derived community, and only 0.8% of antitoxin homologues from soil metagenomes could neutralise the toxin. It addresses a key barrier to releasing engineered microbes in the environment. Not yet peer-reviewed.",
+   "rel": {
+    "synbio": {
+     "score": 8,
+     "why": "A generalisable way to stop engineered genes spreading from released microbes."
+    },
+    "agrifood": {
+     "score": 5,
+     "why": "Relevant to engineered soil microbes for agriculture."
+    },
+    "biosecurity": {
+     "score": 4,
+     "why": "Genetic containment of engineered organisms outside the lab."
+    }
+   }
+  },
+  "f50d2132562a": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "University of Oxford researchers present RamaSign, a generative protein-design model that diffuses over Ramachandran backbone-angle basins and adds physics-based statistical potentials while prioritising functionally important residues. They used it to generate human telomerase reverse transcriptase analogues that keep the native fold with high structural fidelity despite low sequence identity. Not yet peer-reviewed.",
+   "rel": {
+    "ai": {
+     "score": 6,
+     "why": "A new physics-informed generative model for protein design."
+    },
+    "synbio": {
+     "score": 5,
+     "why": "Adds to the toolkit for designing natural-like proteins."
+    }
+   }
+  },
+  "238454498a07": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Cold Spring Harbor Laboratory researchers show how to build maximally diverse DNA or protein sequence libraries that still meet targets set by additive sequence-to-function models, as fast as generating random sequences, with variants that constrain or evenly span a trait range. They release the method as the Python package FujiSampler and show it helps explore local regions of genomic AI model predictions. Not yet peer-reviewed.",
+   "rel": {
+    "ai": {
+     "score": 5,
+     "why": "Practical library design for sequence-to-function and genomic AI models."
+    },
+    "synbio": {
+     "score": 5,
+     "why": "Supports design of regulatory elements and protein libraries."
+    },
+    "tools": {
+     "score": 3,
+     "why": "Open-source package for library design."
+    }
+   }
+  },
+  "434f4f77328a": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Researchers made gold nanoparticles coated with PEG and the HER2 antibody trastuzumab as a targeted contrast agent, and report it improved detection of HER2-positive breast cancer in imaging tests. Not yet peer-reviewed.",
+   "rel": {
+    "diagnostics": {
+     "score": 5,
+     "why": "A targeted imaging contrast agent for HER2-positive tumours."
+    },
+    "meddevices": {
+     "score": 3,
+     "why": "Nanoparticle contrast for imaging systems."
+    }
+   }
+  },
+  "0dd96b21b03e": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Researchers report improved embryo vitrification methods for fruit flies that reduce strain-to-strain differences in survival, aiming to replace the costly upkeep of tens of thousands of live Drosophila stocks with long-term frozen storage. Not yet peer-reviewed.",
+   "rel": {
+    "tools": {
+     "score": 5,
+     "why": "Cheaper long-term storage of a core model-organism resource."
+    }
+   }
+  },
+  "550f2e6cbd09": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Researchers describe a reusable biosampler cartridge for aquatic environmental DNA that works either with a removable filter or as a sealed cartridge, aiming to combine flexible filter choice with low-handling extraction. Not yet peer-reviewed.",
+   "rel": {
+    "tools": {
+     "score": 5,
+     "why": "Sampling hardware for eDNA monitoring."
+    },
+    "biosecurity": {
+     "score": 3,
+     "why": "eDNA monitoring supports environmental surveillance."
+    }
+   }
+  },
+  "d5247861ea94": {
+   "cat": "science",
+   "imp": 3,
+   "summary": "Researchers combined high-throughput imaging with matched bulk RNA sequencing of stem-cell-derived 3D embryoid bodies to screen compounds for developmental toxicity, picking up molecular disruptions that imaging alone misses. Not yet peer-reviewed.",
+   "rel": {
+    "tools": {
+     "score": 5,
+     "why": "An in vitro developmental-toxicity screen combining imaging and transcriptomics."
+    },
+    "pharma": {
+     "score": 3,
+     "why": "Could support earlier safety screening of drug candidates."
     }
    }
   }
@@ -63628,6 +63868,31 @@
     "synbio": {
      "score": 3,
      "why": "Peptide and pheromone biocontrols."
+    }
+   }
+  },
+  {
+   "id": "2027-01-01-biospectrum-india-us-trade-pharma",
+   "title": "India–US Trade Deal: What Tariff Certainty Means for Asia-Pacific Pharma Supply Chains",
+   "url": "https://www.biospectrumasia.com/analysis/25/28867/indiaus-trade-deal-what-tariff-certainty-means-for-asia-pacific-pharma-supply-chains.html",
+   "source": "BioSpectrum Asia",
+   "kind": "news",
+   "published": "2027-01-01T06:00:00Z",
+   "cat": "policy",
+   "imp": 6,
+   "summary": "BioSpectrum Asia analyses the India–US interim trade agreement, whose joint statement was signed on 14 December 2026 at the G20 summit in Miami: current Indian exports of generic medicines and drug ingredients, worth about $14 billion, keep tariff-free US access. The legal text is not yet signed and treatment of future products is unresolved, against Section 232 plans for 100% generic tariffs from August 2028. India shipped $9.46 billion of medicines to the US in FY26, over 30% of its pharma exports, and supplies nearly half of US generic prescriptions.",
+   "rel": {
+    "pharma": {
+     "score": 7,
+     "why": "Sets tariff terms for the main supplier of US generic medicines."
+    },
+    "healthcare": {
+     "score": 5,
+     "why": "Affects US generic drug supply and prices."
+    },
+    "bioprocessing": {
+     "score": 3,
+     "why": "API supply chains, with about 70% of India's chemical APIs coming from China."
     }
    }
   }
