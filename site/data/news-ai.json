@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-02T06:40:11.955Z",
+ "updated": "2027-01-02T13:38:55.011Z",
  "note": "Written by the daily Claude review (NEWS-UPDATING.md). items: per-story summary, category, importance and sector scores, keyed by the story id in news.json. extra: stories Claude found itself. brief: today's key points.",
  "brief": {
   "date": "2027-01-02T06:40:11.955Z",
@@ -60798,6 +60798,132 @@
     "pharma": {
      "score": 3,
      "why": "Could support earlier safety screening of drug candidates."
+    }
+   }
+  },
+  "96e5ccd29a3d": {
+   "drop": true
+  },
+  "f33904041678": {
+   "drop": true
+  },
+  "1f49e2b1529b": {
+   "drop": true
+  },
+  "ca3ad27f1995": {
+   "drop": true
+  },
+  "dc0bed445887": {
+   "drop": true
+  },
+  "e5cad90b32c2": {
+   "drop": true
+  },
+  "dd433f10d7a7": {
+   "drop": true
+  },
+  "2d4efa2d091d": {
+   "drop": true
+  },
+  "f428c0c3fe32": {
+   "drop": true
+  },
+  "6490db8046cf": {
+   "drop": true
+  },
+  "176028d6d37b": {
+   "drop": true
+  },
+  "0eafa45f633f": {
+   "drop": true
+  },
+  "c7592620f35c": {
+   "drop": true
+  },
+  "9847227fe88a": {
+   "drop": true
+  },
+  "e332f9c5d2fd": {
+   "drop": true
+  },
+  "90ae09a68dbe": {
+   "drop": true
+  },
+  "1494355ebf2b": {
+   "drop": true
+  },
+  "253a0e6399ba": {
+   "drop": true
+  },
+  "ca5935c7c884": {
+   "drop": true
+  },
+  "199969053117": {
+   "drop": true
+  },
+  "4e02063c2e8a": {
+   "drop": true
+  },
+  "3b0cdf1462cb": {
+   "drop": true
+  },
+  "55538a8d3bee": {
+   "drop": true
+  },
+  "c9ae5b93d26d": {
+   "drop": true
+  },
+  "b8ddfb8be516": {
+   "drop": true
+  },
+  "ad0a18bf14e9": {
+   "drop": true
+  },
+  "97425d0d30ea": {
+   "drop": true
+  },
+  "5c32535b997c": {
+   "drop": true
+  },
+  "fd928d6483fc": {
+   "drop": true
+  },
+  "4435d5e7e5a3": {
+   "dup": "57d87afe8be6"
+  },
+  "efc6dd339bb8": {
+   "dup": "8b0ca15edb3f"
+  },
+  "6259e9b71b52": {
+   "dup": "fb8ee0ad9f9e"
+  },
+  "ebeb85cf9fad": {
+   "dup": "80582f87d6da"
+  },
+  "f179f9765184": {
+   "drop": true
+  },
+  "895ed49f9367": {
+   "drop": true
+  },
+  "fae046259198": {
+   "drop": true
+  },
+  "ecc3ed11422d": {
+   "drop": true
+  },
+  "0ffa9d4e98ca": {
+   "cat": "science",
+   "imp": 4,
+   "summary": "Researchers used massively parallel reporter assays in Jurkat and primary CD4+ T cells to measure how natural sequence variation in the HIV promoter region changes viral transcription, both within individual patients and across global HIV subtypes. The work maps which regulatory features drive differences in transcription and reactivation from latency, a question relevant to cure strategies that aim to wake up or silence the latent reservoir. Not yet peer-reviewed.",
+   "rel": {
+    "pharma": {
+     "score": 4,
+     "why": "Informs HIV latency-reversal and block-and-lock cure approaches."
+    },
+    "tools": {
+     "score": 3,
+     "why": "Applies massively parallel reporter assays to viral regulatory variation."
     }
    }
   }
